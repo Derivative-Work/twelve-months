@@ -1,0 +1,13 @@
+=== 15:27:30 .venv/bin/python -I scripts/stills.py --stage face_pass2
+fp_cast_front_v3_claude_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_claude_d60/fp_cast_front_v3_claude_d60_v2_s1225.png (43.1 s)
+fp_cast_front_v3_claude_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_claude_d75/fp_cast_front_v3_claude_d75_v2_s1225.png (43.1 s)
+fp_cast_front_v3_copilot_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_copilot_d60/fp_cast_front_v3_copilot_d60_v2_s1225.png (36.2 s)
+fp_cast_front_v3_copilot_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_copilot_d75/fp_cast_front_v3_copilot_d75_v2_s1225.png (41.3 s)
+fp_cast_front_v3_chatgpt_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_chatgpt_d60/fp_cast_front_v3_chatgpt_d60_v2_s1225.png (37.1 s)
+fp_cast_front_v3_chatgpt_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_chatgpt_d75/fp_cast_front_v3_chatgpt_d75_v2_s1225.png (41.4 s)
+fp_cast_front_v3_gemini_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_gemini_d60/fp_cast_front_v3_gemini_d60_v2_s1225.png (38.1 s)
+fp_cast_front_v3_gemini_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_gemini_d75/fp_cast_front_v3_gemini_d75_v2_s1225.png (43.2 s)
+Memory: lowest available 31.9 GB, peak swap 2.2 GB, peak VRAM 31.1 GB
+After stop: 36080 MB available
+Power, whole run: 341 s; GPU 43.841 Wh, mean 461.2 W, peak 584.13 W, peak 32049.0 MiB; UPS 63.067 Wh, mean 608.7 W, peak 792.0 W, ONLINE, 3 failed
+  stage 1: 323 s; GPU 43.244 Wh, mean 482.4 W, peak 584.13 W, peak 32049.0 MiB; UPS 61.581 Wh, mean 688.4 W, peak 792.0 W, ONLINE, 2 failed

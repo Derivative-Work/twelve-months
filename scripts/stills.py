@@ -2,7 +2,8 @@
 scripts/stills.py, after Sitting On It's; same author, MIT; same graph).
 
 Prompt = the item's subject + its style from config/stills.json. Items with "refs" are conditioned on the picked takes
-of those items (ReferenceLatent; picks in config/picks.json). Outputs assets/gen/stills/<item>/<stem>_s<seed>.png,
+of those items (ReferenceLatent; picks in config/picks.json). Items with "init" start from that image and redo only
+the last "denoise" share of the steps (img2img: the face pass, production log 13). Outputs assets/gen/stills/<item>/<stem>_s<seed>.png,
 prompts verbatim in log/prompts/stills/<stem>.txt, one row per take in log/prompts/stills.md. Existing takes are
 skipped, so the same command resumes a stopped batch.
 Usage: .venv/bin/python -I scripts/stills.py [item ...] [--stage plate|flats|props|cast|...] [--seeds 541,542]
@@ -27,8 +28,10 @@ def prompt_for(spec):
     return spec["subject"] + ", " + CFG["styles"][spec["style"]]
 
 
-def graph(prompt, seed, w, h, prefix, refs=()):
-    """refs: uploaded image names, each scaled to 1 MP, VAE-encoded and chained through ReferenceLatent."""
+def graph(prompt, seed, w, h, prefix, refs=(), init=None, denoise=1.0):
+    """refs: uploaded image names, each scaled to 1 MP, VAE-encoded and chained through ReferenceLatent.
+    init: an uploaded image to start from (img2img): scaled to w x h, VAE-encoded, and sampled over the last
+    `denoise` share of the steps, so its layout and light hold."""
     m = CFG["model"]
     g = {
         "12": {"class_type": "UNETLoader", "inputs": {"unet_name": m["unet"], "weight_dtype": "default"}},
@@ -57,6 +60,14 @@ def graph(prompt, seed, w, h, prefix, refs=()):
         g[f"ref{i}"] = {"class_type": "ReferenceLatent", "inputs": {"conditioning": cond, "latent": [f"ref{i}_enc", 0]}}
         cond = [f"ref{i}", 0]
     g["22"]["inputs"]["conditioning"] = cond
+    if init:
+        g["init_load"] = {"class_type": "LoadImage", "inputs": {"image": init}}
+        g["init_scale"] = {"class_type": "ImageScale", "inputs": {"image": ["init_load", 0], "upscale_method": "lanczos",
+                                                                  "width": w, "height": h, "crop": "disabled"}}
+        g["init_enc"] = {"class_type": "VAEEncode", "inputs": {"pixels": ["init_scale", 0], "vae": ["10", 0]}}
+        g["split"] = {"class_type": "SplitSigmasDenoise", "inputs": {"sigmas": ["48", 0], "denoise": denoise}}
+        g["13"]["inputs"]["latent_image"] = ["init_enc", 0]
+        g["13"]["inputs"]["sigmas"] = ["split", 1]
     return g
 
 
@@ -93,14 +104,16 @@ def main():
         w, h = spec["size"]
         seeds = [int(s) for s in a.seeds.split(",")] if a.seeds else SEEDS[:spec.get("takes", len(SEEDS))]
         refs = [cc.upload_image(pick_path(r)) for r in spec.get("refs", [])]
+        init = cc.upload_image(pick_path(spec["init"])) if spec.get("init") else None
         for seed in seeds:
             dest = OUT / item / f"{stem}_s{seed}.png"
             if dest.exists():
                 continue
-            outputs, secs = cc.run(graph(prompt, seed, w, h, f"tm/{stem}_s{seed}", refs))
+            outputs, secs = cc.run(graph(prompt, seed, w, h, f"tm/{stem}_s{seed}", refs, init, spec.get("denoise", 1.0)))
             cc.download(outputs["9"]["images"][0], dest)
             when = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
             via = f" (refs: {', '.join(spec['refs'])})" if spec.get("refs") else ""
+            via += f" (from {spec['init']}, denoise {spec['denoise']})" if spec.get("init") else ""
             with open(LOG, "a") as f:
                 f.write(f"| {stem}{via} | {seed} | {w}×{h} | `{dest}` | {secs:.1f} | {when} |\n")
             print(f"{item} seed {seed}: {dest} ({secs:.1f} s)", flush=True)

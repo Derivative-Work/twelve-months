@@ -1,0 +1,6 @@
+=== 15:17:30 .venv/bin/python -I scripts/face_pass.py matte
+mattes: assets/gen/face_pass/cast_front_v3_s1226/mattes.npz (4, 720, 1280), people found: 4, pixels [92466, 104981, 77628, 141861] (2.0 s)
+Memory: lowest available 32.9 GB, peak swap 2.2 GB, peak VRAM 2.9 GB
+After stop: 35845 MB available
+Power, whole run: 20 s; GPU 0.391 Wh, mean 69.0 W, peak 249.88 W, peak 2963.0 MiB; UPS 0.835 Wh, mean 221.1 W, peak 432.0 W, ONLINE
+  stage 1: 3 s; GPU 0.067 Wh, mean 135.0 W, peak 249.88 W, peak 2963.0 MiB; UPS 0.0 Wh, mean 189.0 W, peak 189.0 W, ONLINE

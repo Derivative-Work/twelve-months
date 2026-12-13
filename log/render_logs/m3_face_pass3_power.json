@@ -1,0 +1,56 @@
+{
+  "name": "m3_face_pass3",
+  "run": {
+    "window": [
+      "2026-12-13T15:27:21-05:00",
+      "2026-12-13T15:33:02-05:00"
+    ],
+    "seconds": 341.3,
+    "gpu": {
+      "energy_wh": 43.841,
+      "samples": 342,
+      "peak_power_w": 584.13,
+      "mean_power_w": 461.2,
+      "peak_mem_mib": 32049.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 63.067,
+      "samples": 215,
+      "failed_samples": 3,
+      "peak_power_w": 792.0,
+      "mean_power_w": 608.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T15:27:30-05:00",
+        "2026-12-13T15:32:53-05:00"
+      ],
+      "seconds": 323.0,
+      "gpu": {
+        "energy_wh": 43.244,
+        "samples": 323,
+        "peak_power_w": 584.13,
+        "mean_power_w": 482.4,
+        "peak_mem_mib": 32049.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 61.581,
+        "samples": 150,
+        "failed_samples": 2,
+        "peak_power_w": 792.0,
+        "mean_power_w": 688.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage face_pass2"
+    }
+  ]
+}

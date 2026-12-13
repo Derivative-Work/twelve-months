@@ -1,0 +1,56 @@
+{
+  "name": "m3_face_pass_matte",
+  "run": {
+    "window": [
+      "2026-12-13T15:17:21-05:00",
+      "2026-12-13T15:17:41-05:00"
+    ],
+    "seconds": 20.0,
+    "gpu": {
+      "energy_wh": 0.391,
+      "samples": 21,
+      "peak_power_w": 249.88,
+      "mean_power_w": 69.0,
+      "peak_mem_mib": 2963.0,
+      "peak_util_pct": 15.0
+    },
+    "ups": {
+      "energy_wh": 0.835,
+      "samples": 7,
+      "failed_samples": 0,
+      "peak_power_w": 432.0,
+      "mean_power_w": 221.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T15:17:30-05:00",
+        "2026-12-13T15:17:33-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.067,
+        "samples": 3,
+        "peak_power_w": 249.88,
+        "mean_power_w": 135.0,
+        "peak_mem_mib": 2963.0,
+        "peak_util_pct": 1.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 1,
+        "failed_samples": 0,
+        "peak_power_w": 189.0,
+        "mean_power_w": 189.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py matte"
+    }
+  ]
+}

@@ -127,3 +127,15 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   its person's two mattes, widened a few pixels into the background but never into the other carolers, and feathered
   outside that; the crop holds the whole figure down to the frame's edge, so no seam crosses the body.
 
+## 10. 2026-12-13 — Group stills get a face pass from the sheets (agent)
+
+- **Why:** at 1280x720 a face in a group of four is about 170 px. FLUX.2 cannot hold four faces from four references
+  at that size: the group still from the four heroes drifted where the night portraits held (production log 12).
+- **What** (`scripts/face_pass.py`, `config/face_pass.json`):
+  - Each person's head and shoulders are cut from the group still and made again at about 1 MP: img2img from the crop,
+    which keeps its layout, pose and light, with the caroler's sheet hero as the reference for the face.
+  - The result goes back inside that person's SAM 3.1 matte (decisions 9), aligned by phase correlation, widened a
+    few pixels into the background but never into another person, and feathered.
+  - `scripts/stills.py` gains img2img for this (an item's `"init"` and `"denoise"`); every other item is unchanged.
+- **Applies to:** every group plate with more than one face, before lip sync. A plate keeps its pre-pass take, and
+  both are logged.

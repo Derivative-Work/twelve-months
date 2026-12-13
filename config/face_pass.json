@@ -1,0 +1,86 @@
+{
+  "_doc": "A face pass on a group still (scripts/face_pass.py; human interventions 11): at 1280x720 each of the four faces gets about 170 px, too few for FLUX.2 to hold a face from four references at once, so the group still drifts from the sheets. Each person's head and shoulders are cut from the still and made again at about 1 MP: img2img from the crop (its layout, pose and light hold) at each of the \"passes\" denoise strengths, with the caroler's sheet hero as the reference for the face, then laid back inside that person's SAM 3.1 matte, aligned and feathered. A first try (stage face_pass, items fp_<plate>_<caroler>) gave the crop as a reference instead of a start: the faces held, but every portrait was re-framed, so nothing could be laid back (production log 13). Boxes and points are plate pixels, measured on the plate; a point is the face's centre. Version 2 adds \"{his} lips closed\" to the subject: version 1 opened the twin's mouth at both strengths (her identity text's \"lively, open face\"), and a lip-sync plate starts with lips closed. Each person's \"fade\" rows (plate pixels, just below the chin) fade the pass out: the head is what the pass is for, and at 0.75 it painted a lantern at the bottom of two crops and shifted the coats' tone. The matte is shrunk by 2 px, not widened: widened, the pass's own background showed as a halo round the pilot's cap and the twin's hair; shrunk, each outline stays the plate's own edge against its own background.",
+  "plate": "cast_front_v3",
+  "take": "cast_front_v3_s1226",
+  "out": "cast_front_v3_s1226_fp",
+  "megapixels": 1.0,
+  "preface": "Image 1 is a studio photograph, only a reference for who this {noun} is: keep {his} face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used.",
+  "passes": {
+    "d60": 0.6,
+    "d75": 0.75
+  },
+  "subject": "A night photograph of the same {noun}, head and shoulders, standing outdoors on a snowy street at night, {his} lips closed, lit warmly from below by a paper lantern, snowflakes falling",
+  "people": {
+    "claude": {
+      "box": [
+        170,
+        150,
+        430,
+        470
+      ],
+      "point": [
+        295,
+        300
+      ],
+      "fade": [
+        385,
+        430
+      ]
+    },
+    "copilot": {
+      "box": [
+        480,
+        130,
+        720,
+        420
+      ],
+      "point": [
+        600,
+        240
+      ],
+      "fade": [
+        305,
+        350
+      ]
+    },
+    "chatgpt": {
+      "box": [
+        760,
+        140,
+        990,
+        420
+      ],
+      "point": [
+        870,
+        260
+      ],
+      "fade": [
+        310,
+        355
+      ]
+    },
+    "gemini": {
+      "box": [
+        920,
+        270,
+        1170,
+        560
+      ],
+      "point": [
+        1035,
+        400
+      ],
+      "fade": [
+        475,
+        520
+      ]
+    }
+  },
+  "matte": {
+    "dilate": -2,
+    "feather": 1.5,
+    "ramp": 12,
+    "max_shift": 24
+  },
+  "v": 2
+}

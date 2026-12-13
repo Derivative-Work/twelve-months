@@ -336,3 +336,48 @@ in) for listening.
 - **GPU for the sheets in all:** GPU 781.2 Wh, UPS 1108.1 Wh over five runs, power logs in
   `log/render_logs/m3_sheet_*` (with stage 1 of `m3_face_pass` and `m3_face_pass2`).
 
+## 13. 2026-12-13 — A face pass on the group plate (GPU: FLUX.2, SAM 3.1)
+
+- **Why:** in production log 12 the group still drifted from the sheets (Gemini younger, Claude without freckles).
+  This is decisions 10.
+- **Script:** `scripts/face_pass.py`, new: `crops`, `matte` and `compose`; config `config/face_pass.json`.
+  `scripts/stills.py` gains img2img: an item's `"init"` image is VAE-encoded and only the last `"denoise"` share of
+  the 28 steps is sampled (`SplitSigmasDenoise`). Every other item's graph is unchanged.
+- **The plate:** `cast_front_v3_s1226` (picked: all four apart, every face clear). Boxes and face points were measured
+  on it.
+- **Mattes:** `scripts/comfy_batch.sh m3_face_pass_matte '.venv/bin/python -I scripts/face_pass.py matte'` runs SAM
+  3.1's `SAM3_Detect` with the text prompt "person:8", in 2.0 s (run 20 s, GPU 0.4 Wh, UPS 0.8 Wh). It found the four,
+  cleanly apart: `review/m3/cast_front_v3_s1226_mattes.jpg`.
+  - The first run (stage 2 of `m3_face_pass`) found one person. SAM 3.1's text encoder keeps one detection per prompt
+    unless the prompt says `:N` (`comfy/text_encoders/sam3_clip.py`). That matte is in `archive/face_pass/`.
+  - `scripts/lipsync_faces.py` tracks video with `SAM3_VideoTrack`, which takes `max_objects` and ignores `:N`.
+- **First try** (stage `face_pass`, items `fp_cast_front_v3_<caroler>`; stage 3 of `m3_face_pass`): the crop and the
+  hero both as references, 2 seeds per caroler, 85–95 s each; 712 s, GPU 103.0 Wh, UPS 139.5 Wh. The faces held
+  their heroes, but every portrait was re-framed (zoomed out and re-centred), so none could be laid back. Kept, not
+  used.
+- **img2img** (stage `face_pass2`, items `fp_cast_front_v3_<caroler>_d60` and `_d75`: the crop as init, the hero as
+  the reference, denoise 0.6 and 0.75, seed 1225; stage 2 of `m3_face_pass2`): 8 takes, 37–43 s each; 323 s, GPU
+  43.4 Wh, UPS 61.8 Wh.
+  - The layout, light and pose held. At 0.75 Copilot and Gemini moved clearly toward their heroes.
+  - Both of Gemini's passes opened her mouth: her identity text's "lively, open face".
+- **Version 2** adds "{his} lips closed" to the subject: `scripts/comfy_batch.sh m3_face_pass3
+  '.venv/bin/python -I scripts/stills.py --stage face_pass2'` made 8 takes, 36–43 s each; 341 s, GPU 43.8 Wh, UPS
+  63.1 Wh (peak 792 W). All lips are closed. Picks, against the heroes (`review/m3/face_pass_takes.jpg`):
+  - Claude d60: already close, so the lighter pass.
+  - Copilot d75: the hero's rounder face and fuller beard.
+  - ChatGPT d60: already close.
+  - Gemini d75: the hero's age, laugh lines and closed-lip smile.
+- **Compose:** `.venv/bin/python -I scripts/face_pass.py compose`. The phase-correlation shifts were 0/0, −1/−1, 0/0
+  and +3/−3 px. Two fixes came before the result:
+  - The first compose let the 0.75 passes paint a lantern at the bottom of Copilot's and Gemini's crops (the prompt's
+    "lit… by a paper lantern"), and left a step across Copilot's coat at his box's lower edge. Now each person's pass
+    fades out over about 45 px just below the chin (`"fade"`), so the plate keeps the scarves and coats.
+  - A matte widened 6 px into the background showed the pass's own background as a halo round the pilot's cap and
+    the twin's hair. The matte is now shrunk by 2 px instead (feather 1.5), so each outline is the plate's own edge
+    against its own background.
+- **Result:** `assets/gen/stills/cast_front_v3/cast_front_v3_s1226_fp.png`, the group plate for lip sync.
+  - Review: `review/m3/cast_front_v3_s1226_fp.jpg` (before and after, then each caroler's hero, before and after) and
+    `review/m3/cast_front_v3_s1226_fp_zoom.jpg` (2×).
+  - Gemini now has her hero's age and laugh lines, Copilot his face. Claude and ChatGPT change little (Claude's
+    freckles only faint at this size and light).
+  - At 2× no seam, halo or extra lantern shows.
