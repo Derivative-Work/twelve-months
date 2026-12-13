@@ -5,6 +5,8 @@
 # restarts with the same command.
 # From Chapter One's (after Press Create's and Effective Immediately's, MIT, with Sugar Push's --disable-pinned-memory: RAM ran within 1 GB of
 # 38 GB there, and within 0.6 GB in Chapter One before the flag).
+# GPU and UPS power every 1 s, per stage and for the batch (scripts/power_lib.sh, after Ration Your RAM's run logging;
+# human interventions 6).
 # Usage: scripts/comfy_batch.sh <name> '<stage command>' ['<stage command>' ...]
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
@@ -21,6 +23,10 @@ if [ "${LIGHT_RENDER_OK:-0}" != 1 ] && { pgrep -x blender >/dev/null || pgrep -f
 if [ "$(avail_mb)" -lt 28000 ]; then echo "Only $(avail_mb) MB available: refusing to start"; exit 1; fi
 gpu=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits)
 if [ "$gpu" -gt 2000 ]; then echo "GPU has $gpu MiB in use: refusing to start"; exit 1; fi
+
+POWER_NAME=$name
+. scripts/power_lib.sh
+power_start "$name"
 
 ~/ComfyUI/.venv/bin/python ~/ComfyUI/main.py --listen 127.0.0.1 --port 8188 --disable-pinned-memory > "$LOGS/${name}_comfy.log" 2>&1 &
 SERVER=$!
@@ -55,6 +61,7 @@ cleanup() {
   awk 'NR>1 { if (min=="" || $2<min) min=$2; if ($3>swap) swap=$3; if ($4>vram) vram=$4 }
        END { printf "Memory: lowest available %.1f GB, peak swap %.1f GB, peak VRAM %.1f GB\n", min/1024, swap/1024, vram/1024 }' "$MEM"
   echo "After stop: $(avail_mb) MB available"
+  power_stop "$name"
 }
 trap cleanup EXIT
 
@@ -64,7 +71,9 @@ curl -s -m 2 "$HOST/system_stats" >/dev/null || { echo "ComfyUI did not start (s
 status=0
 for stage in "$@"; do
   echo "=== $(date +%T) $stage"
+  power_stage_begin
   bash -c "$stage"; status=$?
+  power_stage_end "$stage"
   if [ "$status" -ne 0 ] || [ -e "$STOP" ]; then echo "Stopped at this stage (exit $status)"; status=1; break; fi
   free_models
 done

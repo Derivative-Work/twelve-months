@@ -70,3 +70,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** The singers' look is still open (M3). The brief plans the lip sync local first (LongCat, LTX-2.3,
   InfiniteTalk), with a cloud model as the fallback for the three close-ups only.
 - **The agent's answer:** production log 5 and 6; the open question in `docs/plan.md`.
+
+## 6. 2026-12-13 — Log GPU and UPS power on heavy runs
+
+- **What:** "Oh also from here on out log GPU and UPS power like Ration did for heavy generation and rendering runs"
+- **Why:** Ration Your RAM logged both for every run; this project logged only RAM, swap and VRAM.
+- **Done:** `scripts/ups_log.py` (Ration's, unchanged), `scripts/power_lib.sh`, `scripts/power_summary.py` and
+  `scripts/power_run.sh`; `scripts/comfy_batch.sh` logs power for every batch (production log 7).

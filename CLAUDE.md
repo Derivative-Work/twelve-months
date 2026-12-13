@@ -64,6 +64,9 @@ projects saw 32–33 GB held at idle and batches stopped for low memory.
 2. **Start ComfyUI fresh** for the batch and record its PID (`scripts/comfy_batch.sh` does 2 to 7).
 3. **One process, one job at a time.** Never point a second script at the same ComfyUI queue.
 4. **One model at a time.** Free the models (`POST /free`) between stages.
-5. **Sample RAM, swap and VRAM every 2 s** to `log/render_logs/`, and log the peak.
+5. **Sample RAM, swap and VRAM every 2 s** to `log/render_logs/`, and log the peak. **Log GPU and UPS power** every
+   1 s on every heavy generation or render run (`scripts/power_lib.sh`, after Ration Your RAM: nvidia-smi, and the UPS
+   through apcupsd on the VM host), with the energy and peaks per stage in `<name>_power.json`: `comfy_batch.sh` does
+   it; other heavy runs go through `scripts/power_run.sh`.
 6. **Make batches resumable** (skip existing takes), so a stopped batch restarts with the same command.
 7. **Afterwards:** free the models and stop the server by its PID. Confirm RAM is back to its idle level.

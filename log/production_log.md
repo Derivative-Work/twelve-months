@@ -181,3 +181,22 @@ in) for listening.
   saw. Its stages and clean-up ran as written. A running script is never edited in place again: write a new file and
   rename it over.
 
+## 8. 2026-12-13 — GPU and UPS power logging for heavy runs (human interventions 6)
+
+- **From Ration Your RAM** (same author, MIT; read only): `scripts/ups_log.py`, copied unchanged (apcupsd's network
+  protocol to the VM host, 192.168.122.1:3551, stdlib only; a reading every 1 s with a 5 s timeout), and the energy
+  sums of its `gen.py`, as `scripts/power_summary.py`. `python3 -I scripts/ups_log.py --once` read the UPS at 10:00:05:
+  ONLINE, 765 W of its 900 W rating (85% load), 3.9 min of battery runtime, during the 480p LongCat takes.
+- **New:** `scripts/power_lib.sh` starts nvidia-smi (timestamp, utilization, memory, power, every 1 s) and the UPS
+  logger 3 s before the work and stops them 3 s after, into `log/render_logs/<name>_gpu.csv` and `<name>_ups.csv`, with
+  each stage's start and end in `<name>_stages.tsv`; `power_summary.py` writes `<name>_power.json` (energy, mean and
+  peak power for the GPU and the UPS, peak memory and utilization, UPS statuses and failed readings, for the run and
+  each stage) and prints it. `scripts/comfy_batch.sh` does this for every batch; `scripts/power_run.sh` wraps other
+  heavy runs (WhisperX, renders) with the same logging and the RAM, swap and VRAM sampler. The memory plan in
+  CLAUDE.md says so.
+- **The first batch was logged by hand** from 10:00:22 (nvidia-smi and `ups_log.py` started by PID, stopped at the
+  batch's end): its last 52 s at 480p and the whole 720p take (`m2_longcat_stages.tsv` written afterwards from the run
+  log's times). The 720p take: 512 s, GPU 79.5 Wh (mean 559 W, peak 582 W), UPS 104.5 Wh (mean 741 W, peak 801 W:
+  89% of the rating, 3.8 min of battery runtime estimated at the lowest). 9 of 571 UPS readings timed out.
+- **The gated batch, the first through the new wrapper:** 386 s of work, GPU 56.5 Wh (mean 527 W, peak 583 W), UPS
+  76.1 Wh (mean 723 W, peak 765 W); 5 readings timed out. Idle before it: GPU 19.5 W, UPS 135–153 W.

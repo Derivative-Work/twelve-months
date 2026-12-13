@@ -1,0 +1,56 @@
+{
+  "name": "m2_longcat_gated720",
+  "run": {
+    "window": [
+      "2026-12-13T10:17:07-05:00",
+      "2026-12-13T10:25:56-05:00"
+    ],
+    "seconds": 529.3,
+    "gpu": {
+      "energy_wh": 79.776,
+      "samples": 530,
+      "peak_power_w": 582.05,
+      "mean_power_w": 541.6,
+      "peak_mem_mib": 31853.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 105.262,
+      "samples": 518,
+      "failed_samples": 6,
+      "peak_power_w": 756.0,
+      "mean_power_w": 733.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T10:17:16-05:00",
+        "2026-12-13T10:25:48-05:00"
+      ],
+      "seconds": 512.0,
+      "gpu": {
+        "energy_wh": 79.41,
+        "samples": 512,
+        "peak_power_w": 582.05,
+        "mean_power_w": 558.4,
+        "peak_mem_mib": 31853.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 104.084,
+        "samples": 514,
+        "failed_samples": 4,
+        "peak_power_w": 756.0,
+        "mean_power_w": 737.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_test.py 720p_gated --seeds 1225"
+    }
+  ]
+}

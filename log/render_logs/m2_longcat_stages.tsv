@@ -1,0 +1,3 @@
+start	end	stage
+2026-12-13T10:00:22-05:00	2026-12-13T10:01:14-05:00	the last 52 s of .venv/bin/python -I scripts/lipsync_test.py 480p (logging started 10:00:22, in its third take)
+2026-12-13T10:01:14-05:00	2026-12-13T10:09:46-05:00	.venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225

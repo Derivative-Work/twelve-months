@@ -1,0 +1,82 @@
+{
+  "name": "m2_longcat",
+  "run": {
+    "window": [
+      "2026-12-13T10:00:21-05:00",
+      "2026-12-13T10:10:02-05:00"
+    ],
+    "seconds": 581.4,
+    "gpu": {
+      "energy_wh": 87.6,
+      "samples": 582,
+      "peak_power_w": 581.76,
+      "mean_power_w": 542.0,
+      "peak_mem_mib": 31861.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 116.12,
+      "samples": 562,
+      "failed_samples": 9,
+      "peak_power_w": 801.0,
+      "mean_power_w": 736.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T10:00:22-05:00",
+        "2026-12-13T10:01:14-05:00"
+      ],
+      "seconds": 52.0,
+      "gpu": {
+        "energy_wh": 7.511,
+        "samples": 52,
+        "peak_power_w": 580.29,
+        "mean_power_w": 526.1,
+        "peak_mem_mib": 31461.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 9.779,
+        "samples": 19,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 729.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "the last 52 s of .venv/bin/python -I scripts/lipsync_test.py 480p (logging started 10:00:22, in its third take)"
+    },
+    {
+      "window": [
+        "2026-12-13T10:01:14-05:00",
+        "2026-12-13T10:09:46-05:00"
+      ],
+      "seconds": 512.0,
+      "gpu": {
+        "energy_wh": 79.528,
+        "samples": 512,
+        "peak_power_w": 581.76,
+        "mean_power_w": 559.4,
+        "peak_mem_mib": 31861.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 104.509,
+        "samples": 539,
+        "failed_samples": 6,
+        "peak_power_w": 801.0,
+        "mean_power_w": 740.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225"
+    }
+  ]
+}
