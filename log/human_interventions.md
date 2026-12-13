@@ -180,3 +180,16 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   `pick` is now `cast_oss_pin`). Her identity text takes the pin's wording: "a small plain brass lapel pin on her left
   lapel in the shape of an open padlock, its shackle raised and swung open" (`docs/cast.md`). Her sheet's items are
   written (`scripts/sheets.py expand`: 13 sheet items and `cast_oss_v2`); they run when the experiments free the GPU.
+
+## 17. 2026-12-13 — Try every option for the bass and the percussion
+
+- **What:** after round 2 (production log 17), the agent offered two options each for the parts LongCat will not
+  animate. For the bass: (a) the pilot sings the backing part and stays closed where only the bass plays, or (b) he hums
+  with his lips closed, with a code-made breath puff on each bass note. For the percussion: (c) one more try, a beatbox
+  made of real sung consonants placed on the drum hits, or (d) closed lips and a breath puff on each hit. It suggested
+  (b) and (c), with (d) as the fallback. The human: "once you're done, try them all so I can compare".
+- **Effect:** after the five-person plates, all four pairs on verse 2's plate (`verse_02_s1227`, the maintainer as the
+  percussionist), one composite each: experiments `x3_v02_ac`, `_ad`, `_bc`, `_bd` in `config/verse_clips.json`.
+  - The consonant drive is `audio/stems/derived/perc_syll.wav` (`scripts/proxy_drives.py perc_syll`).
+  - The breath puffs are a Python prototype (`scripts/breath_puffs.py`) for this comparison; the film's breath clouds
+    stay the brief's code layer at M5.

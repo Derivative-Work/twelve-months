@@ -30,7 +30,9 @@
   "actions": {
     "sing": "sings a Christmas carol",
     "bass": "sings the low bass part of a Christmas carol",
-    "beatbox": "beatboxes for a Christmas carol, making drum and percussion sounds with {his} mouth"
+    "beatbox": "beatboxes for a Christmas carol, making drum and percussion sounds with {his} mouth",
+    "hum": "hums the low bass part of a Christmas carol with {his} lips closed",
+    "keep": "keeps the beat for a Christmas carol with {his} lips closed, nodding in time"
   },
   "drives": {
     "lead": [
@@ -55,6 +57,9 @@
     ],
     "pvoice": [
       "audio/stems/derived/perc_voice.wav"
+    ],
+    "psyll": [
+      "audio/stems/derived/perc_syll.wav"
     ]
   },
   "default_faces": [
@@ -92,7 +97,8 @@
           0.614
         ]
       },
-      "note": "The first group plate (cast_front_v3_s1226 after its face pass), four people: the experiments of human interventions 14 run on it."
+      "note": "The first group plate (cast_front_v3_s1226 after its face pass), four people: the experiments of human interventions 14 run on it.",
+      "out": "{clip}"
     },
     "verse_02": {
       "where": "on a snowy front path, seen from an open front door",
@@ -411,6 +417,120 @@
           "action": "beatbox",
           "name": "gemini_pvoice"
         }
+      ]
+    },
+    {
+      "id": "x3_v02_ac",
+      "clip": "v02_open",
+      "comp": "comp_ac",
+      "note": "round 3 (human interventions 17), on the five-person plate: the pilot sings the backing part; the maintainer beatboxes on sung consonants placed on the drum hits (scripts/proxy_drives.py perc_syll)",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "backing",
+          "action": "sing",
+          "name": "copilot_backing"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        }
+      ]
+    },
+    {
+      "id": "x3_v02_ad",
+      "clip": "v02_open",
+      "comp": "comp_ad",
+      "note": "round 3 (human interventions 17), on the five-person plate: the pilot sings the backing part; the maintainer keeps the beat, lips closed, a breath puff on each hit",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "backing",
+          "action": "sing",
+          "name": "copilot_backing"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "oss",
+          "drive": "perc",
+          "action": "keep",
+          "name": "oss_keep"
+        }
+      ],
+      "puffs": [
+        "oss:perc"
+      ]
+    },
+    {
+      "id": "x3_v02_bc",
+      "clip": "v02_open",
+      "comp": "comp_bc",
+      "note": "round 3 (human interventions 17), on the five-person plate: the pilot hums the bass, lips closed, a breath puff on each bass note; the maintainer beatboxes on sung consonants placed on the drum hits (scripts/proxy_drives.py perc_syll)",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x3_v02_bd",
+      "clip": "v02_open",
+      "comp": "comp_bd",
+      "note": "round 3 (human interventions 17), on the five-person plate: the pilot hums the bass, lips closed, a breath puff on each bass note; the maintainer keeps the beat, lips closed, a breath puff on each hit",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "oss",
+          "drive": "perc",
+          "action": "keep",
+          "name": "oss_keep"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35",
+        "oss:perc"
       ]
     }
   ]
