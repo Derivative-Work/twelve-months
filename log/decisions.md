@@ -92,3 +92,38 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   Copilot, GitHub's own palette, because a purple would clash with Gemini's ombre); the accessories (Claudia's star clip,
   aviator goggles, a speech-bubble pin, twin bead earrings); four visibly different adults, of different ages, builds
   and backgrounds, none cast to echo a maker's executive.
+
+## 8. 2026-12-13 — Each caroler is held by a character sheet (human, with the agent's method)
+
+- **The human's call** (human interventions 11): a character sheet per caroler, like the Claudia kit's.
+- **The agent's method** (`config/sheets.json`, `scripts/sheets.py`), after the kit's face sheet and reference sheet
+  (claudia.gallery/kit; its wiki page on consistency):
+  - A studio hero per caroler, made from the cast pick: head and shoulders, face-on, upright, neutral, lips closed, in
+    costume, on a plain light grey backdrop. The kit's sheets show her in a white tank because her clothes change with
+    every film; the carolers wear one costume all night, so it is on their sheets.
+  - The rest made from the picked hero: five angles (both three-quarters, both profiles, the back), four expressions
+    (a closed-mouth smile, an open "ah", eyes closed on an "oo", and a beat of each character's own), and three
+    full-length views (front, three-quarters, back), each by FLUX.2 with the hero as its one reference.
+  - Laid out in code like the kit's: the hero large on the left, a row of angles and a row of expressions on the right,
+    the full-length row below on the reference sheet. No words on the sheets.
+- **How they are used:** every still of a caroler (first frames, plates) is made by FLUX.2 with that caroler's hero as a
+  reference beside the identity text, never the night picks; the sheets are the M3 record each plate is checked
+  against. LongCat takes one start image, so a face holds in a take when its start still came from the sheet.
+- **Identity text, draft 2** (`docs/cast.md`): sides in each caroler's own terms (the lead's streak on his right, the
+  clip above his left ear; the twin's braid over her right shoulder; the pin on the left lapel), with the face-on sides
+  added only to views from the front, so profiles and backs read right. ChatGPT's glasses become "thin silver
+  wire-rimmed", which FLUX.2 drew every time for "rimless" (production log 9); the twin's earrings are one bead each,
+  where the takes drew one, two or a cluster.
+
+## 9. 2026-12-13 — Group composites are matted with SAM 3.1 (agent)
+
+- **Why:** the ellipse let the base take's head show through its soft edge (human interventions 12).
+- **What:** SAM 3.1 (Meta, SAM License), the checkpoint ComfyUI's own video-segmentation blueprint names
+  (`Comfy-Org/sam3.1` at `7bb8374`, `sam3.1_multiplex_fp16.safetensors`, 1.75 GB, SHA-256 checked; its licence and
+  README beside it in `~/ComfyUI/models/_hf/Comfy-Org/sam3.1/`), run through ComfyUI's native SAM 3 nodes. The licence
+  allows use and modification; nothing of the model is redistributed, and the film carries only its masks' effect.
+  The disclosure card's tool list gains it.
+- **How** (`scripts/lipsync_faces.py`): each person tracked through both takes; a face take laid inside the union of
+  its person's two mattes, widened a few pixels into the background but never into the other carolers, and feathered
+  outside that; the crop holds the whole figure down to the frame's edge, so no seam crosses the body.
+

@@ -9,7 +9,8 @@
     "sampler": "euler"
   },
   "styles": {
-    "film": "cinematic film still, photographed at night on 35mm film with a fast lens, shallow depth of field, natural skin texture, warm lantern light against cool blue snow light, gentle film grain, no text, no lettering, no logos"
+    "film": "cinematic film still, photographed at night on 35mm film with a fast lens, shallow depth of field, natural skin texture, warm lantern light against cool blue snow light, gentle film grain, no text, no lettering, no logos",
+    "sheet": "a studio reference photograph, photographed on 35mm film, natural skin texture, even soft studio light, gentle film grain, no text, no lettering, no logos"
   },
   "items": {
     "c2_lead_test": {
@@ -133,6 +134,810 @@
       ],
       "_note": "cast_front with every face clear, for the per-face lip sync (human interventions 10): in v1 s1228 the twin's head hid the ChatGPT stand-in's mouth.",
       "subject": "The four people from images 1 to 4 together as a group of carolers, seen from the doorway of a house at night, a medium shot from the waist up, all four facing the camera and looking just past the lens, lips closed, standing on the snowy front path at slightly different depths, not in a line, a little apart from one another so that every face is fully visible and no one's head is in front of anyone's face: in front on the left, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings; a step behind them and between them, left of centre, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; a step behind them and between them, right of centre, his face clear between the others' heads, the trim man from image 3, in his teal-green beanie, rimless glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; behind them a snowy cul-de-sac, a half-built house in its timber frame across the street, snow falling, their breath visible in the cold air"
+    },
+    "sheet_claude_hero": {
+      "stage": "sheet_hero",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 4,
+      "refs": [
+        "cast_claude"
+      ],
+      "_note": "The sheet's hero (config/sheets.json; scripts/sheets.py expand): upright and neutral on purpose.",
+      "subject": "Image 1 is only a reference for who he is: his face, his hair and his clothes; its night, its lantern light, its snow and its framing are not used. A studio reference photograph of the same man: head and shoulders, face-on and square to the camera, his head upright, chin level, neck straight, shoulders level, looking straight into the lens, a neutral relaxed expression, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_q_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the left edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_q_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/stills/sheet_claude_q_right/sheet_claude_q_right_v2_s1226.png"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand). An edit of assets/gen/stills/sheet_claude_q_right/sheet_claude_q_right_v2_s1226.png.",
+      "subject": "Image 1 is a studio photograph of this man: keep it exactly as it is, his face, his hair, his clothes, his pose, the framing and the light, except for one thing. Nothing is in his hair above the ear that shows: no clip, no star and no ornament on this side of his head; the hair there is plain glossy black. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the right edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, his right side is toward the camera, the clay-orange streak in his fringe, plain black hair above his right ear, a plain light grey seamless studio backdrop",
+      "v": 3
+    },
+    "sheet_claude_p_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the left edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_p_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/stills/sheet_claude_p_right/sheet_claude_p_right_v2_s1226.png"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand). An edit of assets/gen/stills/sheet_claude_p_right/sheet_claude_p_right_v2_s1226.png.",
+      "subject": "Image 1 is a studio photograph of this man: keep it exactly as it is, his face, his hair, his clothes, his pose, the framing and the light, except for one thing. Nothing is in his hair above the ear that shows: no clip, no star and no ornament on this side of his head; the hair there is plain glossy black. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the right edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, his right side is toward the camera, the clay-orange streak in his fringe, plain black hair above his right ear, a plain light grey seamless studio backdrop",
+      "v": 3
+    },
+    "sheet_claude_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders seen from directly behind, his back to the camera, the back of his head upright, his face not visible; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_x_smile": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, a warm closed-mouth smile that reaches his eyes; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_x_ah": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing a long open ah, mouth open wide, eyebrows lifted; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_x_oo": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing with his eyes closed, lips rounded on an oo; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_x_beat": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, deadpan and curious, one eyebrow slightly raised, lips closed; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_full_front": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright and square to the camera, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing dark grey wool trousers and black leather boots; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_full_q": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright with his whole body and head turned three-quarters toward the right edge of the picture, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing dark grey wool trousers and black leather boots; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "sheet_claude_full_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, seen from directly behind, standing upright, arms relaxed at his sides, wearing dark grey wool trousers and black leather boots; a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a plain light grey seamless studio backdrop"
+    },
+    "cast_claude_v2": {
+      "stage": "sheet_check",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 2,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "cast_<caroler> again, from the sheet's hero: does the face hold at night?",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face, his hair and his clothes; its grey backdrop and its studio light are not used. A portrait of the same man, a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, from the front, the streak falls on the left of the picture and the star clip sits on the right, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "sheet_copilot_hero": {
+      "stage": "sheet_hero",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 4,
+      "refs": [
+        "cast_copilot"
+      ],
+      "_note": "The sheet's hero (config/sheets.json; scripts/sheets.py expand): upright and neutral on purpose.",
+      "subject": "Image 1 is only a reference for who he is: his face, his hair and his clothes; its night, its lantern light, its snow and its framing are not used. A studio reference photograph of the same man: head and shoulders, face-on and square to the camera, his head upright, chin level, neck straight, shoulders level, looking straight into the lens, a neutral relaxed expression, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_q_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the left edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_q_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the right edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_p_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the left edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_p_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the right edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders seen from directly behind, his back to the camera, the back of his head upright, his face not visible; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_x_smile": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, a warm closed-mouth smile that reaches his eyes; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_x_ah": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing a long open ah, mouth open wide, eyebrows lifted; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_x_oo": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing with his eyes closed, lips rounded on an oo; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_x_beat": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, a weary, knowing half-smile, lips closed; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_full_front": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright and square to the camera, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing black trousers and dark brown leather boots; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_full_q": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright with his whole body and head turned three-quarters toward the right edge of the picture, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing black trousers and dark brown leather boots; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "sheet_copilot_full_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, seen from directly behind, standing upright, arms relaxed at his sides, wearing black trousers and dark brown leather boots; a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a plain light grey seamless studio backdrop"
+    },
+    "cast_copilot_v2": {
+      "stage": "sheet_check",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 2,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "cast_<caroler> again, from the sheet's hero: does the face hold at night?",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face, his hair and his clothes; its grey backdrop and its studio light are not used. A portrait of the same man, a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "sheet_chatgpt_hero": {
+      "stage": "sheet_hero",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 4,
+      "refs": [
+        "cast_chatgpt"
+      ],
+      "_note": "The sheet's hero (config/sheets.json; scripts/sheets.py expand): upright and neutral on purpose.",
+      "subject": "Image 1 is only a reference for who he is: his face, his hair and his clothes; its night, its lantern light, its snow and its framing are not used. A studio reference photograph of the same man: head and shoulders, face-on and square to the camera, his head upright, chin level, neck straight, shoulders level, looking straight into the lens, a neutral relaxed expression, lips closed; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_q_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the left edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_q_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, his head, shoulders and body all turned three-quarters toward the right edge of the picture, his head upright, chin level, eyes looking where his face points, a neutral relaxed expression, lips closed; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, his nose and his eyes point toward the right edge of the picture, so the camera sees his right cheek and his right ear, and the back of his head is toward the left edge of the picture, a plain light grey seamless studio backdrop",
+      "v": 2
+    },
+    "sheet_chatgpt_p_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the left edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_p_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders in strict profile, his whole body and face pointing at the right edge of the picture, his head upright, chin level, a neutral relaxed expression, lips closed; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders seen from directly behind, his back to the camera, the back of his head upright, his face not visible; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_x_smile": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, a warm closed-mouth smile that reaches his eyes; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_x_ah": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing a long open ah, mouth open wide, eyebrows lifted; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_x_oo": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, singing with his eyes closed, lips rounded on an oo; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_x_beat": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, head and shoulders, face-on, his head upright, prim and pointed, lips pressed together, one eyebrow raised; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_full_front": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright and square to the camera, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing slim charcoal trousers and polished brown leather shoes; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_full_q": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, standing upright with his whole body and head turned three-quarters toward the right edge of the picture, arms relaxed at his sides, empty hands, a neutral relaxed expression, lips closed, wearing slim charcoal trousers and polished brown leather shoes; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "sheet_chatgpt_full_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this man: keep his face, his hair and his clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same man, full length from head to boots, seen from directly behind, standing upright, arms relaxed at his sides, wearing slim charcoal trousers and polished brown leather shoes; a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a plain light grey seamless studio backdrop"
+    },
+    "cast_chatgpt_v2": {
+      "stage": "sheet_check",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 2,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "cast_<caroler> again, from the sheet's hero: does the face hold at night?",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face, his hair and his clothes; its grey backdrop and its studio light are not used. A portrait of the same man, a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, from the front, the pin is on the right of the picture, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "sheet_gemini_hero": {
+      "stage": "sheet_hero",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 4,
+      "refs": [
+        "cast_gemini"
+      ],
+      "_note": "The sheet's hero (config/sheets.json; scripts/sheets.py expand): upright and neutral on purpose.",
+      "subject": "Image 1 is only a reference for who she is: her face, her hair and her clothes; its night, its lantern light, its snow and its framing are not used. A studio reference photograph of the same woman: head and shoulders, face-on and square to the camera, her head upright, chin level, neck straight, shoulders level, looking straight into the lens, a neutral relaxed expression, lips closed; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_q_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, her head, shoulders and body all turned three-quarters toward the left edge of the picture, her head upright, chin level, eyes looking where her face points, a neutral relaxed expression, lips closed; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_q_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, her head, shoulders and body all turned three-quarters toward the right edge of the picture, her head upright, chin level, eyes looking where her face points, a neutral relaxed expression, lips closed; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_p_left": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders in strict profile, her whole body and face pointing at the left edge of the picture, her head upright, chin level, a neutral relaxed expression, lips closed; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_p_right": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders in strict profile, her whole body and face pointing at the right edge of the picture, her head upright, chin level, a neutral relaxed expression, lips closed; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (angles) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders seen from directly behind, her back to the camera, the back of her head upright, her face not visible; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_x_smile": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, face-on, her head upright, a warm closed-mouth smile that reaches her eyes; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_x_ah": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, face-on, her head upright, singing a long open ah, mouth open wide, eyebrows lifted; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_x_oo": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, face-on, her head upright, singing with her eyes closed, lips rounded on an oo; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_x_beat": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (expressions) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, head and shoulders, face-on, her head upright, laughing, eyes creased, mouth open; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_full_front": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, full length from head to boots, standing upright and square to the camera, arms relaxed at her sides, empty hands, a neutral relaxed expression, lips closed, wearing dark trousers and black snow boots; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_full_q": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, full length from head to boots, standing upright with her whole body and head turned three-quarters toward the right edge of the picture, arms relaxed at her sides, empty hands, a neutral relaxed expression, lips closed, wearing dark trousers and black snow boots; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "sheet_gemini_full_back": {
+      "stage": "sheet",
+      "style": "sheet",
+      "size": [
+        832,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Sheet panel (full) from the picked hero (config/sheets.json; scripts/sheets.py expand).",
+      "subject": "Image 1 is a studio photograph of this woman: keep her face, her hair and her clothes exactly as they are there; its pose and framing are not used. A studio reference photograph of the same woman, full length from head to boots, seen from directly behind, standing upright, arms relaxed at her sides, wearing dark trousers and black snow boots; an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat, a plain light grey seamless studio backdrop"
+    },
+    "cast_gemini_v2": {
+      "stage": "sheet_check",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 2,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "cast_<caroler> again, from the sheet's hero: does the face hold at night?",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face, her hair and her clothes; its grey backdrop and its studio light are not used. A portrait of the same woman, an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, from the front, the braid hangs on the left of the picture, a dove-grey wool coat, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_front_v3": {
+      "stage": "sheet_check",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "cast_front_v2 again, from the four sheets' heroes instead of the night picks: does each face hold?",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from the doorway of a house at night, a medium shot from the waist up, all four facing the camera and looking just past the lens, lips closed, standing on the snowy front path at slightly different depths, not in a line, a little apart from one another so that every face is fully visible and no one's head is in front of anyone's face: in front on the left, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings; a step behind them and between them, left of centre, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; a step behind them and between them, right of centre, his face clear between the others' heads, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; behind them a snowy cul-de-sac, a half-built house in its timber frame across the street, snow falling, their breath visible in the cold air"
     }
   }
 }

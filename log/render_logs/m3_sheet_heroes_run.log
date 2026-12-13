@@ -1,0 +1,21 @@
+=== 13:28:31 .venv/bin/python -I scripts/stills.py --stage sheet_hero
+sheet_claude_hero seed 1225: assets/gen/stills/sheet_claude_hero/sheet_claude_hero_s1225.png (60.1 s)
+sheet_claude_hero seed 1226: assets/gen/stills/sheet_claude_hero/sheet_claude_hero_s1226.png (54.1 s)
+sheet_claude_hero seed 1227: assets/gen/stills/sheet_claude_hero/sheet_claude_hero_s1227.png (55.1 s)
+sheet_claude_hero seed 1228: assets/gen/stills/sheet_claude_hero/sheet_claude_hero_s1228.png (55.1 s)
+sheet_copilot_hero seed 1225: assets/gen/stills/sheet_copilot_hero/sheet_copilot_hero_s1225.png (57.1 s)
+sheet_copilot_hero seed 1226: assets/gen/stills/sheet_copilot_hero/sheet_copilot_hero_s1226.png (55.1 s)
+sheet_copilot_hero seed 1227: assets/gen/stills/sheet_copilot_hero/sheet_copilot_hero_s1227.png (55.1 s)
+sheet_copilot_hero seed 1228: assets/gen/stills/sheet_copilot_hero/sheet_copilot_hero_s1228.png (55.1 s)
+sheet_chatgpt_hero seed 1225: assets/gen/stills/sheet_chatgpt_hero/sheet_chatgpt_hero_s1225.png (57.4 s)
+sheet_chatgpt_hero seed 1226: assets/gen/stills/sheet_chatgpt_hero/sheet_chatgpt_hero_s1226.png (55.1 s)
+sheet_chatgpt_hero seed 1227: assets/gen/stills/sheet_chatgpt_hero/sheet_chatgpt_hero_s1227.png (55.1 s)
+sheet_chatgpt_hero seed 1228: assets/gen/stills/sheet_chatgpt_hero/sheet_chatgpt_hero_s1228.png (55.1 s)
+sheet_gemini_hero seed 1225: assets/gen/stills/sheet_gemini_hero/sheet_gemini_hero_s1225.png (58.1 s)
+sheet_gemini_hero seed 1226: assets/gen/stills/sheet_gemini_hero/sheet_gemini_hero_s1226.png (55.1 s)
+sheet_gemini_hero seed 1227: assets/gen/stills/sheet_gemini_hero/sheet_gemini_hero_s1227.png (55.1 s)
+sheet_gemini_hero seed 1228: assets/gen/stills/sheet_gemini_hero/sheet_gemini_hero_s1228.png (55.1 s)
+Memory: lowest available 31.9 GB, peak swap 2.2 GB, peak VRAM 31.3 GB
+After stop: 36098 MB available
+Power, whole run: 911 s; GPU 123.666 Wh, mean 488.2 W, peak 584.7 W, peak 32081.0 MiB; UPS 176.148 Wh, mean 707.1 W, peak 765.0 W, ONLINE, 12 failed
+  stage 1: 893 s; GPU 123.214 Wh, mean 497.1 W, peak 584.7 W, peak 32081.0 MiB; UPS 175.077 Wh, mean 717.3 W, peak 765.0 W, ONLINE, 12 failed

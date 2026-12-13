@@ -1,0 +1,108 @@
+{
+  "name": "m3_face_pass",
+  "run": {
+    "window": [
+      "2026-12-13T15:00:49-05:00",
+      "2026-12-13T15:16:58-05:00"
+    ],
+    "seconds": 968.9,
+    "gpu": {
+      "energy_wh": 134.891,
+      "samples": 969,
+      "peak_power_w": 584.19,
+      "mean_power_w": 500.7,
+      "peak_mem_mib": 32081.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 186.432,
+      "samples": 435,
+      "failed_samples": 20,
+      "peak_power_w": 765.0,
+      "mean_power_w": 697.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T15:00:58-05:00",
+        "2026-12-13T15:04:48-05:00"
+      ],
+      "seconds": 230.0,
+      "gpu": {
+        "energy_wh": 30.933,
+        "samples": 230,
+        "peak_power_w": 584.19,
+        "mean_power_w": 485.0,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 43.726,
+        "samples": 109,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 696.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py sheet_claude_q_right sheet_claude_p_right --seeds 1225,1226"
+    },
+    {
+      "window": [
+        "2026-12-13T15:04:51-05:00",
+        "2026-12-13T15:04:54-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.053,
+        "samples": 3,
+        "peak_power_w": 119.5,
+        "mean_power_w": 98.4,
+        "peak_mem_mib": 2965.0,
+        "peak_util_pct": 22.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 1,
+        "failed_samples": 0,
+        "peak_power_w": 207.0,
+        "mean_power_w": 207.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py matte"
+    },
+    {
+      "window": [
+        "2026-12-13T15:04:57-05:00",
+        "2026-12-13T15:16:49-05:00"
+      ],
+      "seconds": 712.0,
+      "gpu": {
+        "energy_wh": 102.968,
+        "samples": 711,
+        "peak_power_w": 580.98,
+        "mean_power_w": 521.4,
+        "peak_mem_mib": 31349.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 139.48,
+        "samples": 320,
+        "failed_samples": 18,
+        "peak_power_w": 765.0,
+        "mean_power_w": 705.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage face_pass"
+    }
+  ]
+}

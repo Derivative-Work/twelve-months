@@ -112,3 +112,20 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   try the per-face approach next, with only the lead's face singing on a lead-alone line, or work on the cast's looks
   first?
 - **Done:** production log 11: the others rest while the lead sings alone.
+
+## 11. 2026-12-13 — Character sheets for the four
+
+- **What:** "These look good. I think they all need character sheets like Claudia has to make sure they're consistent
+  between takes, there's already some drift in what you showed me" (after production log 11's composite).
+- **Why:** each caroler's face came from text and one night portrait; the group plate (`cast_front_v2`) and the M2 test
+  face each drew a different person from the same words. The Claudia kit holds her with a face-on reference sheet in
+  every take that shows her face, beside the canon text.
+- **Done:** production log 12.
+
+## 12. 2026-12-13 — A better mask for the group shot
+
+- **What:** "for when you do the group shot: looking at the composited one on a bigger screen, I can see the original
+  take underneath the composited one a bit, so this is going to need a better mask" (production log 11's composite).
+- **Why:** the ellipse's soft edge crossed the lead's hair, his scarf and the gap by the pilot, where the base take's
+  head and the lead's own take sit a few pixels apart, so both showed there; the ellipse also cut across his body.
+- **Done:** production log 13: SAM 3.1 mattes of the lead in both takes, and a crop that holds his whole figure.

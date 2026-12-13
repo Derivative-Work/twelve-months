@@ -1,0 +1,17 @@
+=== 15:19:08 .venv/bin/python -I scripts/stills.py sheet_chatgpt_q_right --seeds 1225,1226
+sheet_chatgpt_q_right seed 1225: assets/gen/stills/sheet_chatgpt_q_right/sheet_chatgpt_q_right_v2_s1225.png (61.1 s)
+sheet_chatgpt_q_right seed 1226: assets/gen/stills/sheet_chatgpt_q_right/sheet_chatgpt_q_right_v2_s1226.png (55.1 s)
+=== 15:21:07 .venv/bin/python -I scripts/stills.py --stage face_pass2
+fp_cast_front_v3_claude_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_claude_d60/fp_cast_front_v3_claude_d60_s1225.png (42.2 s)
+fp_cast_front_v3_claude_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_claude_d75/fp_cast_front_v3_claude_d75_s1225.png (43.1 s)
+fp_cast_front_v3_copilot_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_copilot_d60/fp_cast_front_v3_copilot_d60_s1225.png (37.1 s)
+fp_cast_front_v3_copilot_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_copilot_d75/fp_cast_front_v3_copilot_d75_s1225.png (41.1 s)
+fp_cast_front_v3_chatgpt_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_chatgpt_d60/fp_cast_front_v3_chatgpt_d60_s1225.png (37.1 s)
+fp_cast_front_v3_chatgpt_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_chatgpt_d75/fp_cast_front_v3_chatgpt_d75_s1225.png (41.3 s)
+fp_cast_front_v3_gemini_d60 seed 1225: assets/gen/stills/fp_cast_front_v3_gemini_d60/fp_cast_front_v3_gemini_d60_s1225.png (38.1 s)
+fp_cast_front_v3_gemini_d75 seed 1225: assets/gen/stills/fp_cast_front_v3_gemini_d75/fp_cast_front_v3_gemini_d75_s1225.png (43.1 s)
+Memory: lowest available 31.2 GB, peak swap 2.2 GB, peak VRAM 31.3 GB
+After stop: 36068 MB available
+Power, whole run: 459 s; GPU 59.279 Wh, mean 463.6 W, peak 585.16 W, peak 32081.0 MiB; UPS 84.445 Wh, mean 703.2 W, peak 765.0 W, ONLINE, 9 failed
+  stage 1: 116 s; GPU 15.095 Wh, mean 470.8 W, peak 583.75 W, peak 31857.0 MiB; UPS 20.865 Wh, mean 651.3 W, peak 765.0 W, ONLINE, 4 failed
+  stage 2: 323 s; GPU 43.436 Wh, mean 484.6 W, peak 585.16 W, peak 32081.0 MiB; UPS 61.753 Wh, mean 716.7 W, peak 765.0 W, ONLINE, 3 failed

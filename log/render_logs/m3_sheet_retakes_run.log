@@ -1,0 +1,17 @@
+=== 14:50:54 .venv/bin/python -I scripts/stills.py sheet_claude_q_right sheet_claude_p_right --seeds 1225,1226
+sheet_claude_q_right seed 1225: assets/gen/stills/sheet_claude_q_right/sheet_claude_q_right_v2_s1225.png (61.3 s)
+sheet_claude_q_right seed 1226: assets/gen/stills/sheet_claude_q_right/sheet_claude_q_right_v2_s1226.png (54.4 s)
+sheet_claude_p_right seed 1225: assets/gen/stills/sheet_claude_p_right/sheet_claude_p_right_v2_s1225.png (58.1 s)
+sheet_claude_p_right seed 1226: assets/gen/stills/sheet_claude_p_right/sheet_claude_p_right_v2_s1226.png (55.1 s)
+=== 14:54:46 .venv/bin/python -I scripts/stills.py sheet_claude_back sheet_chatgpt_q_right sheet_gemini_full_back --seeds 1226,1227
+sheet_claude_back seed 1226: assets/gen/stills/sheet_claude_back/sheet_claude_back_s1226.png (62.1 s)
+sheet_claude_back seed 1227: assets/gen/stills/sheet_claude_back/sheet_claude_back_s1227.png (55.1 s)
+sheet_chatgpt_q_right seed 1226: assets/gen/stills/sheet_chatgpt_q_right/sheet_chatgpt_q_right_s1226.png (58.1 s)
+sheet_chatgpt_q_right seed 1227: assets/gen/stills/sheet_chatgpt_q_right/sheet_chatgpt_q_right_s1227.png (55.1 s)
+sheet_gemini_full_back seed 1226: assets/gen/stills/sheet_gemini_full_back/sheet_gemini_full_back_s1226.png (59.1 s)
+sheet_gemini_full_back seed 1227: assets/gen/stills/sheet_gemini_full_back/sheet_gemini_full_back_s1227.png (56.2 s)
+Memory: lowest available 31.2 GB, peak swap 2.2 GB, peak VRAM 31.3 GB
+After stop: 36125 MB available
+Power, whole run: 596 s; GPU 78.439 Wh, mean 473.5 W, peak 585.65 W, peak 32081.0 MiB; UPS 113.169 Wh, mean 685.9 W, peak 774.0 W, ONLINE, 5 failed
+  stage 1: 229 s; GPU 30.563 Wh, mean 483.4 W, peak 584.43 W, peak 32081.0 MiB; UPS 43.723 Wh, mean 690.2 W, peak 774.0 W, ONLINE, 1 failed
+  stage 2: 346 s; GPU 46.996 Wh, mean 489.4 W, peak 585.65 W, peak 32081.0 MiB; UPS 66.702 Wh, mean 691.1 W, peak 774.0 W, ONLINE, 3 failed

@@ -1,0 +1,82 @@
+{
+  "name": "m3_sheet_retakes",
+  "run": {
+    "window": [
+      "2026-12-13T14:50:45-05:00",
+      "2026-12-13T15:00:41-05:00"
+    ],
+    "seconds": 595.5,
+    "gpu": {
+      "energy_wh": 78.439,
+      "samples": 596,
+      "peak_power_w": 585.65,
+      "mean_power_w": 473.5,
+      "peak_mem_mib": 32081.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 113.169,
+      "samples": 292,
+      "failed_samples": 5,
+      "peak_power_w": 774.0,
+      "mean_power_w": 685.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T14:50:54-05:00",
+        "2026-12-13T14:54:43-05:00"
+      ],
+      "seconds": 229.0,
+      "gpu": {
+        "energy_wh": 30.563,
+        "samples": 228,
+        "peak_power_w": 584.43,
+        "mean_power_w": 483.4,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 43.723,
+        "samples": 121,
+        "failed_samples": 1,
+        "peak_power_w": 774.0,
+        "mean_power_w": 690.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py sheet_claude_q_right sheet_claude_p_right --seeds 1225,1226"
+    },
+    {
+      "window": [
+        "2026-12-13T14:54:46-05:00",
+        "2026-12-13T15:00:32-05:00"
+      ],
+      "seconds": 346.0,
+      "gpu": {
+        "energy_wh": 46.996,
+        "samples": 346,
+        "peak_power_w": 585.65,
+        "mean_power_w": 489.4,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 66.702,
+        "samples": 166,
+        "failed_samples": 3,
+        "peak_power_w": 774.0,
+        "mean_power_w": 691.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py sheet_claude_back sheet_chatgpt_q_right sheet_gemini_full_back --seeds 1226,1227"
+    }
+  ]
+}

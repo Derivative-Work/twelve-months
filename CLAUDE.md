@@ -52,8 +52,9 @@ mirror (`scripts/mirror_brief.py`). The planning chat is captured in `docs/plann
   `../chapter-one` has the latest setup, logging, ComfyUI batch and Remotion conventions.
 - **Tools:** Python steps run on this repo's `.venv` (`uv sync`; torch 2.8 cu128, WhisperX 3.8.6; WhisperX needs
   `NLTK_DATA=$PWD/.venv/nltk_data`). Captures use Puppeteer (`npm ci`; Chrome from `~/.cache/puppeteer`). ComfyUI in
-  `~/ComfyUI` (v0.42.1; FLUX.2 [dev], LTX-2.3, and LongCat-Video-Avatar 1.6 through the community node pack
-  `custom_nodes/ComfyUI-LongCat-Avatar` at `31fbd22`: decisions 3) and WhisperX need the RTX 5090.
+  `~/ComfyUI` (v0.42.1; FLUX.2 [dev], LTX-2.3, LongCat-Video-Avatar 1.6 through the community node pack
+  `custom_nodes/ComfyUI-LongCat-Avatar` at `31fbd22`: decisions 3, and SAM 3.1 for mattes, Comfy-Org's repack at
+  `7bb8374` in `models/checkpoints`: decisions 9) and WhisperX need the RTX 5090.
 
 ## Shared machine: memory plan
 

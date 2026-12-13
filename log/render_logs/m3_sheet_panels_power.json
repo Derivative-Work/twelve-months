@@ -1,0 +1,82 @@
+{
+  "name": "m3_sheet_panels",
+  "run": {
+    "window": [
+      "2026-12-13T13:44:05-05:00",
+      "2026-12-13T14:48:56-05:00"
+    ],
+    "seconds": 3891.3,
+    "gpu": {
+      "energy_wh": 533.098,
+      "samples": 3889,
+      "peak_power_w": 585.74,
+      "mean_power_w": 493.1,
+      "peak_mem_mib": 32081.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 754.239,
+      "samples": 3136,
+      "failed_samples": 44,
+      "peak_power_w": 774.0,
+      "mean_power_w": 684.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T13:44:14-05:00",
+        "2026-12-13T14:30:44-05:00"
+      ],
+      "seconds": 2790.0,
+      "gpu": {
+        "energy_wh": 378.449,
+        "samples": 2788,
+        "peak_power_w": 585.74,
+        "mean_power_w": 488.4,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 541.706,
+        "samples": 2600,
+        "failed_samples": 29,
+        "peak_power_w": 774.0,
+        "mean_power_w": 681.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage sheet"
+    },
+    {
+      "window": [
+        "2026-12-13T14:30:47-05:00",
+        "2026-12-13T14:48:48-05:00"
+      ],
+      "seconds": 1081.0,
+      "gpu": {
+        "energy_wh": 153.925,
+        "samples": 1080,
+        "peak_power_w": 585.2,
+        "mean_power_w": 513.0,
+        "peak_mem_mib": 32049.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 210.621,
+        "samples": 530,
+        "failed_samples": 14,
+        "peak_power_w": 765.0,
+        "mean_power_w": 701.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage sheet_check"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "m3_sheet_heroes",
+  "run": {
+    "window": [
+      "2026-12-13T13:28:22-05:00",
+      "2026-12-13T13:43:33-05:00"
+    ],
+    "seconds": 910.9,
+    "gpu": {
+      "energy_wh": 123.666,
+      "samples": 911,
+      "peak_power_w": 584.7,
+      "mean_power_w": 488.2,
+      "peak_mem_mib": 32081.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 176.148,
+      "samples": 691,
+      "failed_samples": 12,
+      "peak_power_w": 765.0,
+      "mean_power_w": 707.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T13:28:31-05:00",
+        "2026-12-13T13:43:24-05:00"
+      ],
+      "seconds": 893.0,
+      "gpu": {
+        "energy_wh": 123.214,
+        "samples": 892,
+        "peak_power_w": 584.7,
+        "mean_power_w": 497.1,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 175.077,
+        "samples": 678,
+        "failed_samples": 12,
+        "peak_power_w": 765.0,
+        "mean_power_w": 717.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage sheet_hero"
+    }
+  ]
+}

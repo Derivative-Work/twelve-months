@@ -1,5 +1,5 @@
 {
- "_doc": "Picks: item -> file stem in assets/gen/stills/<item>/. The cast_* picks are the agent's, provisional, for the four-from-the-front lip-sync test (production log 9); the human approves the cast at M3.",
+ "_doc": "Picks: item -> file stem in assets/gen/stills/<item>/. The cast_* picks are the agent's, provisional, for the four-from-the-front lip-sync test (production log 9); the human approves the cast at M3. The sheet_*_hero picks are the agent's, the closest of four to the night picks (production log 12).",
  "stills": {
   "c2_recast_v2": "c2_recast_v2_s1227",
   "cast_claude": "cast_claude_s1225",
@@ -7,6 +7,16 @@
   "cast_chatgpt": "cast_chatgpt_s1226",
   "cast_gemini": "cast_gemini_s1226",
   "cast_front_v2": "cast_front_v2_s1228",
-  "cast_front": "cast_front_s1228"
+  "cast_front": "cast_front_s1228",
+  "sheet_claude_hero": "sheet_claude_hero_s1225",
+  "sheet_copilot_hero": "sheet_copilot_hero_s1227",
+  "sheet_chatgpt_hero": "sheet_chatgpt_hero_s1225",
+  "sheet_gemini_hero": "sheet_gemini_hero_s1227",
+  "sheet_claude_back": "sheet_claude_back_s1226",
+  "sheet_gemini_full_back": "sheet_gemini_full_back_s1227",
+  "sheet_claude_q_right": "sheet_claude_q_right_v3_s1226",
+  "sheet_claude_p_right": "sheet_claude_p_right_v3_s1226",
+  "sheet_chatgpt_q_right": "sheet_chatgpt_q_right_v2_s1226",
+  "cast_front_v3": "cast_front_v3_s1226"
  }
 }

@@ -1,0 +1,190 @@
+{
+  "_doc": "Character sheets for the four carolers, after the Claudia kit's face sheet and reference sheet (claudia.gallery/kit; its wiki/consistency): one studio hero per caroler, upright and neutral on purpose, then the angles, expressions and full-length views made from the hero (FLUX.2 ReferenceLatent). scripts/sheets.py expand writes the items into config/stills.json (stages sheet_hero, sheet, sheet_check); scripts/sheets.py compose lays out the sheets from the takes. Identity text is cast.md's, draft 2: sides in the caroler's own terms, so that profiles and backs read right. {he} {his} {him} are the caroler's pronouns.",
+  "style": "sheet",
+  "backdrop": "a plain light grey seamless studio backdrop",
+  "hero_preface": "Image 1 is only a reference for who {he} is: {his} face, {his} hair and {his} clothes; its night, its lantern light, its snow and its framing are not used.",
+  "panel_preface": "Image 1 is a studio photograph of this {noun}: keep {his} face, {his} hair and {his} clothes exactly as they are there; its pose and framing are not used.",
+  "edit_preface": "Image 1 is a studio photograph of this {noun}: keep it exactly as it is, {his} face, {his} hair, {his} clothes, {his} pose, the framing and the light, except for one thing.",
+  "carolers": {
+    "claude": {
+      "pick": "cast_claude",
+      "noun": "man",
+      "he": "he",
+      "his": "his",
+      "him": "him",
+      "identity": "a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear",
+      "costume": "a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin",
+      "legs": "dark grey wool trousers and black leather boots",
+      "face_on": "from the front, the streak falls on the left of the picture and the star clip sits on the right",
+      "beat": "deadpan and curious, one eyebrow slightly raised, lips closed",
+      "views": {
+        "q_right": {
+          "v": 3,
+          "drop": [
+            ", a small flat clay-orange eight-pointed star clip in his hair above his left ear"
+          ],
+          "edit_note": "Nothing is in {his} hair above the ear that shows: no clip, no star and no ornament on this side of {his} head; the hair there is plain glossy black.",
+          "note": "his right side is toward the camera, the clay-orange streak in his fringe, plain black hair above his right ear",
+          "edit": "assets/gen/stills/sheet_claude_q_right/sheet_claude_q_right_v2_s1226.png"
+        },
+        "p_right": {
+          "v": 3,
+          "drop": [
+            ", a small flat clay-orange eight-pointed star clip in his hair above his left ear"
+          ],
+          "edit_note": "Nothing is in {his} hair above the ear that shows: no clip, no star and no ornament on this side of {his} head; the hair there is plain glossy black.",
+          "note": "his right side is toward the camera, the clay-orange streak in his fringe, plain black hair above his right ear",
+          "edit": "assets/gen/stills/sheet_claude_p_right/sheet_claude_p_right_v2_s1226.png"
+        }
+      }
+    },
+    "copilot": {
+      "pick": "cast_copilot",
+      "noun": "man",
+      "he": "he",
+      "his": "his",
+      "him": "him",
+      "identity": "a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap",
+      "costume": "a long black wool overcoat and a plain white knit scarf",
+      "legs": "black trousers and dark brown leather boots",
+      "face_on": "",
+      "beat": "a weary, knowing half-smile, lips closed"
+    },
+    "chatgpt": {
+      "pick": "cast_chatgpt",
+      "noun": "man",
+      "he": "he",
+      "his": "his",
+      "him": "him",
+      "identity": "a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie",
+      "costume": "a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel",
+      "legs": "slim charcoal trousers and polished brown leather shoes",
+      "face_on": "from the front, the pin is on the right of the picture",
+      "beat": "prim and pointed, lips pressed together, one eyebrow raised",
+      "views": {
+        "q_right": {
+          "v": 2,
+          "note": "his nose and his eyes point toward the right edge of the picture, so the camera sees his right cheek and his right ear, and the back of his head is toward the left edge of the picture"
+        }
+      }
+    },
+    "gemini": {
+      "pick": "cast_gemini",
+      "noun": "woman",
+      "he": "she",
+      "his": "her",
+      "him": "her",
+      "identity": "an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop",
+      "costume": "a dove-grey wool coat",
+      "legs": "dark trousers and black snow boots",
+      "face_on": "from the front, the braid hangs on the left of the picture",
+      "beat": "laughing, eyes creased, mouth open"
+    }
+  },
+  "hero": {
+    "size": [
+      896,
+      1120
+    ],
+    "takes": 4,
+    "frame": "head and shoulders, face-on and square to the camera, {his} head upright, chin level, neck straight, shoulders level, looking straight into the lens, a neutral relaxed expression, lips closed"
+  },
+  "panels": {
+    "q_left": {
+      "row": "angles",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, {his} head, shoulders and body all turned three-quarters toward the left edge of the picture, {his} head upright, chin level, eyes looking where {his} face points, a neutral relaxed expression, lips closed"
+    },
+    "q_right": {
+      "row": "angles",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, {his} head, shoulders and body all turned three-quarters toward the right edge of the picture, {his} head upright, chin level, eyes looking where {his} face points, a neutral relaxed expression, lips closed"
+    },
+    "p_left": {
+      "row": "angles",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders in strict profile, {his} whole body and face pointing at the left edge of the picture, {his} head upright, chin level, a neutral relaxed expression, lips closed"
+    },
+    "p_right": {
+      "row": "angles",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders in strict profile, {his} whole body and face pointing at the right edge of the picture, {his} head upright, chin level, a neutral relaxed expression, lips closed"
+    },
+    "back": {
+      "row": "angles",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders seen from directly behind, {his} back to the camera, the back of {his} head upright, {his} face not visible"
+    },
+    "x_smile": {
+      "row": "expressions",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, face-on, {his} head upright, a warm closed-mouth smile that reaches {his} eyes"
+    },
+    "x_ah": {
+      "row": "expressions",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, face-on, {his} head upright, singing a long open ah, mouth open wide, eyebrows lifted"
+    },
+    "x_oo": {
+      "row": "expressions",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, face-on, {his} head upright, singing with {his} eyes closed, lips rounded on an oo"
+    },
+    "x_beat": {
+      "row": "expressions",
+      "size": [
+        896,
+        1120
+      ],
+      "frame": "head and shoulders, face-on, {his} head upright, {beat}"
+    },
+    "full_front": {
+      "row": "full",
+      "size": [
+        832,
+        1248
+      ],
+      "frame": "full length from head to boots, standing upright and square to the camera, arms relaxed at {his} sides, empty hands, a neutral relaxed expression, lips closed, wearing {legs}"
+    },
+    "full_q": {
+      "row": "full",
+      "size": [
+        832,
+        1248
+      ],
+      "frame": "full length from head to boots, standing upright with {his} whole body and head turned three-quarters toward the right edge of the picture, arms relaxed at {his} sides, empty hands, a neutral relaxed expression, lips closed, wearing {legs}"
+    },
+    "full_back": {
+      "row": "full",
+      "size": [
+        832,
+        1248
+      ],
+      "frame": "full length from head to boots, seen from directly behind, standing upright, arms relaxed at {his} sides, wearing {legs}"
+    }
+  }
+}

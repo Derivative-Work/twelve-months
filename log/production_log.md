@@ -275,3 +275,64 @@ in) for listening.
     "In the eleventh month of outage"; the lead alone sings it, shut before the m of "month", as at M2.
   - The seam: the lead's head in his own take stays where the base take has it, within a few pixels at every sampled
     frame, and the scarf runs on across the ellipse's edge. No step shows on the sheets; the human judges it moving.
+
+## 12. 2026-12-13 — Character sheets for the four carolers (GPU: FLUX.2)
+
+- **Why:** human interventions 11. The faces drifted between takes. Claude's face was softer and freckle-free in the
+  group plate, his M2 face had a different dome cut, and his star clip changed size. Copilot was heavier in the plate.
+  ChatGPT's face width and glasses varied. Gemini was younger in the plate, her earrings varied, and she smiled with an
+  open mouth. The method follows the Claudia kit (decisions 8).
+- **Config and script:** `config/sheets.json` holds identity text draft 2 (`docs/cast.md`): sides in the caroler's own
+  terms, a face-on note for front views, costume, legs and each caroler's beat, the hero frame and 12 panels.
+  `scripts/sheets.py`, new:
+  - `expand` writes 52 sheet items (stages `sheet_hero` and `sheet`) and 5 check items (`sheet_check`) into
+    `config/stills.json`; the existing items, styles and model are unchanged.
+  - `compose` lays out the sheets.
+- **Heroes:** `scripts/comfy_batch.sh m3_sheet_heroes '.venv/bin/python -I scripts/stills.py --stage sheet_hero'`
+  made 4 takes per caroler from the night pick, on a grey studio backdrop, upright and neutral with lips closed.
+  - Each take took 54–60 s; the run took 911 s, GPU 123.7 Wh, UPS 176.1 Wh (peak 765 W); peak VRAM 31.3 GB.
+  - All 16 hold the accessories with lips closed; Gemini's are closed at last. The picks are the closest of four to
+    the night picks: Claude s1225 (freckles, the angular face), Copilot s1227, ChatGPT s1225, Gemini s1227.
+    Review: `review/m3/sheet_heroes.jpg`.
+- **Panels and checks:** `scripts/comfy_batch.sh m3_sheet_panels '.venv/bin/python -I scripts/stills.py --stage
+  sheet' '.venv/bin/python -I scripts/stills.py --stage sheet_check'`.
+  - It made 48 panels, one take each at s1225 (57–59 s), from the picked hero: 4 angles and a back, 4 expressions, and
+    3 full-length views.
+  - It also made the checks: `cast_<caroler>_v2`, the night portrait again from the hero (2 takes each), and
+    `cast_front_v3`, the four from the front again from the four heroes (4 takes, about 160 s each).
+  - The run took 3891 s, GPU 533.1 Wh, UPS 754.2 Wh (peak 774 W); lowest 31.2 GB RAM available.
+- **Panel review:** 43 of 48 were right first time. The failures:
+  - Claude's back and Gemini's full-length back came out face-on.
+  - ChatGPT's right three-quarter faced left.
+  - Claude's right three-quarter and right profile showed the star clip over the right ear as well as the streak: the
+    model copies the clip from the hero onto whichever ear shows.
+- **Retakes:** `scripts/comfy_batch.sh m3_sheet_retakes` gave new seeds (1226, 1227) to the two backs and to ChatGPT's
+  view, and Claude's right views a side note (version 2, seeds 1225 and 1226); 596 s, GPU 78.4 Wh, UPS 113.2 Wh.
+  - Both backs came right: Claude s1226 (the clip on his left, seen from behind) and Gemini s1227.
+  - ChatGPT still faced left on both seeds: three of three, against the hero's slight turn.
+  - Claude's clip still sat over the right ear on all four takes.
+- **Edits:** `sheets.py` gained `"views"`, per caroler and panel: a side note, or an edit of an earlier take that drops
+  what the view must not show from the identity text. It also gained `"edit_preface"`.
+  - Claude's right views (version 3) are edits of the version 2 takes s1226: "nothing is in his hair above the ear that
+    shows", with the clip phrase dropped. This ran as stage 1 of `m3_face_pass`: 4 takes, 230 s, GPU 30.9 Wh, UPS
+    43.7 Wh. Picks: `sheet_claude_q_right_v3_s1226` and `sheet_claude_p_right_v3_s1226`, both with the streak and
+    without the clip. The other seed of the profile lost the streak and the scarf with the clip.
+  - ChatGPT's right three-quarter (version 2) states the direction ("so the camera sees his right cheek and his right
+    ear"). This ran as stage 1 of `m3_face_pass2`: 2 takes, 116 s, GPU 15.1 Wh, UPS 20.9 Wh. Both now face right but
+    nearer profile than three-quarter. Pick: s1226, the more turned of the two.
+- **The sheets:** `.venv/bin/python -I scripts/sheets.py compose` writes `assets/gen/sheets/<caroler>_face_sheet.png`
+  (2880x1148: the hero, then a row of angles and the back, then a row of expressions) and
+  `<caroler>_reference_sheet.png` (2880x2572: adds the three full-length views). Review copies:
+  `review/m3/sheet_<caroler>.jpg`. Picks are in `config/picks.json`; an unpicked panel is its only take, s1225.
+- **The checks** (`review/m3/sheet_check_faces.jpg`: hero, draft 1 night pick, the two `_v2` portraits and two group
+  faces per caroler; `review/m3/cast_v2.jpg`, `review/m3/cast_front_v3.jpg`):
+  - The night portraits made from the heroes hold the faces: Claude's freckles and angular face, Copilot's beard and
+    cap, ChatGPT's wire-rimmed glasses and pin on the right of the picture, and Gemini's laugh lines and closed-lip
+    smile (v2 s1226 is the closest to her hero).
+  - The group still holds them less well. Each face gets about 170 px at 1280x720 from four references at once:
+    Claude loses the freckles and Gemini comes out younger in all four takes.
+  - Every `cast_front_v3` take is framed through the open front door, with the timber frame across the street. s1226
+    has all four apart and every face clear, so it becomes the group plate, with a face pass (production log 13).
+- **GPU for the sheets in all:** GPU 781.2 Wh, UPS 1108.1 Wh over five runs, power logs in
+  `log/render_logs/m3_sheet_*` (with stage 1 of `m3_face_pass` and `m3_face_pass2`).
+
