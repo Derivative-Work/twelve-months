@@ -129,3 +129,17 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** the ellipse's soft edge crossed the lead's hair, his scarf and the gap by the pilot, where the base take's
   head and the lead's own take sit a few pixels apart, so both showed there; the ellipse also cut across his body.
 - **Done:** production log 13: SAM 3.1 mattes of the lead in both takes, and a crop that holds his whole figure.
+
+## 13. 2026-12-13 — The twin's smile stays; the shouted FIVE HUNDREDS stays; more singing carolers
+
+- **What:**
+  - On the twin's broad smile through the lead's solo in faces_v11b (production log 14): "That's fine."
+  - After the take-against-brief summary (AI changes 2): "I'm going to keep the shouted "FIVE HUNDREDS"".
+  - "the visibly singing carolers are very visually compelling, and I want to feature them more than the brief
+    originally called for -- see where else they could go".
+- **Why:** the brief kept lip sync to three C2 shots (verses 5, 9 and 12), with the carolers mostly seen from behind.
+  It also wrote the fifth line as a broad "Fi-ive hun-dreds!" of about 4 s; the take shouts it in 0.5–1.5 s.
+- **Effect:** the six FIVE HUNDREDS push-ins (TM16, TM22, TM35, TM49, TM58, TM68) are cut to the shout, about 1 s
+  each, not 4–5 s. The agent proposes where else lip sync could go, for the human to choose.
+- **Correction:** human interventions 12's "Done" names production log 13. That work is production log 14; the face
+  pass took 13.
