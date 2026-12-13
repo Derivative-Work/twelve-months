@@ -23,3 +23,7 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 ## Open questions for the human
 
 1. Licences: the series default (decisions 2)?
+2. The singers' look: a Claudia recast as the lead caroler (production log 6)? Viable as the lead of the four, not as a
+   one-singer Claudia film. The canon's streak and star clip are in Claude's own clay orange (#D97757), which the
+   brief's guardrails ban: lift the ban for him and say so on the disclosure card, or keep the brief's look.
+   The lip-sync test runs on a recast face either way (decisions 5).

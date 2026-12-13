@@ -107,3 +107,33 @@ Git-ignored; in the manifest.
     canon's sides; the cut still reads as a bowl cut. Seed 1227 is the test's still (the lantern lights the face from
     below).
 
+## 6. 2026-12-13 — Analysis: a Claudia video with a male recast (human interventions 5)
+
+Read: claudia.gallery's `use.md`, `claudia/` (the canon) and `wiki/recipe/` (curl, to scratch; not kept: the site is
+public and changes), and the Serfs video, for reference only (frames every 6 s and two close crops, in scratch). The
+test stills of production log 5 put the canon on a man.
+
+- **Why a man:** the take's lead is a tenor (the style prompt's "bright tenor lead"), and the C2 close-ups lip-sync it.
+- **The canon allows it, quietly.** Claudia is an open character: any use, commercial or not, credit appreciated
+  ("Claudia is an open character by anabology (claudia.gallery)"). Its one norm on her look is "Keep her herself": the
+  black bob, one clay streak, the star clip, the mic, an adult face. It says nothing on recasts. Serfs (another
+  creator) keeps black hair, one orange streak in the fringe and an orange star (worn as an earring), and drops the bob
+  for a wavy men's cut. FLUX.2 holds the streak and the clip on a man (v2, all four takes); the bob itself reads as a
+  wig (v1). Serfs's cut and earring are that creator's choices, so a recast here would start from the canon.
+- **The canon's accent is Claude's colour.** The streak is "#D97757" (claudia.md) and the clip a clay eight-pointed
+  star. The brief bans Anthropic's colours and marks (Guardrails), because Anthropic competes with Copilot and Claude
+  made the video (Disclosure). On the lead caroler, they would put a Claude-coded face at the front of a carol about
+  GitHub's outages, Copilot's included. Claudia's page says she is fan work about Claude, not affiliated with
+  Anthropic, and that Anthropic's names and marks are theirs. This is the human's call, with the M6 audit (Microsoft
+  Copilot among the auditors) told of it either way.
+- **The recipe's tone rule:** "Wry, not cruel. No roasts or digs at real people, groups or anyone's ideals, in the
+  lyric or the picture" (wiki, recipe). The song is built from GitHub's own reports and the Ballmer chant, with Ballmer
+  never shown; a norm, not a licence term, but one a film billed as Claudia's would be read against.
+- **Scale.** The brief's video is four carolers seen mostly from behind, singing through breath clouds, with 16 s of
+  lip sync (C2). A Claudia film is one singer performing to camera, lip-synced through the song, which here would fight
+  the ensemble, the choir's lines and the chant. A recast fits as the lead caroler: C2, and one of the four in C1 and
+  the G shots, the other three still visibly different people.
+- **Cloud models.** Claudia's takes are Seedance 2.5 hearing the lead stem (about $0.46 a second at 720p with her face
+  sheet, on Higgsfield; the wiki's list prices from October 2026, to be checked on the day). C2 alone, 16 s with as
+  many again for re-rolls: about $15. The whole song as sung takes: about $260. Seedance would join M2 as a cloud
+  candidate, named on the disclosure card if it wins; it needs an account and the human's spend approval first.
