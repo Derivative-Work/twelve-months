@@ -62,3 +62,12 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   test's start image is a recast (v2, seed 1227): if the look is chosen, the test is on the face that will sing; if
   not, the lip sync is judged the same way on any close face. Both stills are local and free; the generic caroler's
   takes are kept.
+
+## 6. 2026-12-13 — M2: LongCat-Video-Avatar 1.6, ungated (human)
+
+- **The tool:** LongCat-Video-Avatar 1.6 through the node pack (decisions 3), the distilled 8-step path, for the C2
+  close-ups (TM15, TM46, TM66), on the 5090. The other candidates (LTX-2.3, InfiniteTalk, the cloud fallback) were not
+  run. The disclosure card names LongCat-Video-Avatar 1.6 (Meituan) as the lip-sync model.
+- **Ungated:** the human judged the ungated takes good on playback, where the agent's frame sheets had failed them for
+  the mouth moving in the rests (production log 7). The close-ups are driven by the lead stem as it is; the gate stays
+  in `lipsync_test.py` as an option (`"gate": true`), not the default.

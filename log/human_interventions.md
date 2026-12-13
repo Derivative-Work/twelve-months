@@ -77,3 +77,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** Ration Your RAM logged both for every run; this project logged only RAM, swap and VRAM.
 - **Done:** `scripts/ups_log.py` (Ration's, unchanged), `scripts/power_lib.sh`, `scripts/power_summary.py` and
   `scripts/power_run.sh`; `scripts/comfy_batch.sh` logs power for every batch (production log 7).
+
+## 7. 2026-12-13 — M2 gate: LongCat, ungated; the competitors get stand-ins
+
+- **What:** After playing the eight takes the agent sent (the four gated, then the four ungated, each with the song):
+  "Ungated longcat is good. To address the branding issues, let's lean into it more by making standins for the
+  competitors"
+- **Decided:** the lip-sync tool is LongCat-Video-Avatar 1.6, driven by the lead stem as it is, without the gate
+  (decisions 6). The Claude-coloured lead stays, and the other carolers become stand-ins for Claude's competitors
+  (open question 2; production log 9).

@@ -7,7 +7,7 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 | # | Milestone | Agent does | Human gate | Needs the GPU |
 | --- | --- | --- | --- | --- |
 | Setup | Done 2026-12-13 (production log 1–3) | Brief mirror, planning chat and Suno captures, the draft take and 12 stems, audio checks, logs, licences | — | No |
-| M2 | **Waiting for the gate** (production log 4–8) | LongCat-Video-Avatar 1.6 installed in the existing ComfyUI (decisions 3); verse 10's opening as the test line (decisions 5); C2 test stills; seven LongCat takes. With the lead stem gated outside the line, it passes on the sheets at 480p and 720p (production log 7). If the human's playback doesn't pass it: LTX-2.3 audio-to-video, InfiniteTalk, the cloud fallback (Seedance 2.5 if the look is Claudia's) | Play `assets/gen/lipsync/longcat/*_song.mp4`; pick the tool | ComfyUI (FLUX.2, LongCat) |
+| M2 | **Done** 2026-12-13 (production log 4–8; decisions 6) | LongCat-Video-Avatar 1.6 installed in the existing ComfyUI (decisions 3); verse 10's opening as the test line (decisions 5); seven LongCat takes (production log 7). The human picked LongCat, ungated | Picked: LongCat, ungated | ComfyUI (FLUX.2, LongCat) |
 | M1 | Waiting for the human's edits | The post-filter, the human's edit and overdubs; the stems split by voice; the timing map; the cut list retimed | Approve the audio and the retimed list | WhisperX |
 | M3 | — | The four caroler sheets, the sets, the tree states, the shirt, the nursery tag | Approve the look | FLUX.2 |
 | M4 | — | Every generated shot, the three lip-sync close-ups | Approve takes | LTX-2.3, the lip-sync winner |
