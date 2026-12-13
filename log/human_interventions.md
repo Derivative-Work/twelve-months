@@ -60,3 +60,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   you can go ahead and analyze the track to find a suitable part for the test and run it."
 - **Why:** Start of production. The lip-sync test (the brief's M2) runs before M1, on the draft take (decisions 4).
   The session's model is Opus 5.5.
+
+## 5. 2026-12-13 — The singers' look: a Claudia video with a male recast?
+
+- **What:** "for the looks for the singers: I'm considering making this a "Claudia" video https://claudia.gallery for
+  how it's done and references; it's aimed at agents and targets cloud video models instead. This version needs a male
+  recast, much like was done in a different creator's "Serfs" video (archived for reference only at
+  ~/Downloads/Serfs*.webm) -- see how viable this is for this"
+- **Why:** The singers' look is still open (M3). The brief plans the lip sync local first (LongCat, LTX-2.3,
+  InfiniteTalk), with a cloud model as the fallback for the three close-ups only.
+- **The agent's answer:** production log 5 and 6; the open question in `docs/plan.md`.

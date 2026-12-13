@@ -1,0 +1,3209 @@
+{
+ "model": "large-v3",
+ "stem": "audio/stems/suno/0 Lead Vocals.wav",
+ "whisperx": null,
+ "segments": [
+  {
+   "start": 0.757,
+   "end": 5.202,
+   "text": "We all went home for Christmas and left the agents on",
+   "words": [
+    {
+     "w": "We",
+     "start": 0.757,
+     "end": 1.298,
+     "score": 0.965
+    },
+    {
+     "w": "all",
+     "start": 1.558,
+     "end": 1.698,
+     "score": 0.566
+    },
+    {
+     "w": "went",
+     "start": 1.718,
+     "end": 1.878,
+     "score": 0.478
+    },
+    {
+     "w": "home",
+     "start": 1.918,
+     "end": 2.199,
+     "score": 0.932
+    },
+    {
+     "w": "for",
+     "start": 2.239,
+     "end": 2.399,
+     "score": 0.923
+    },
+    {
+     "w": "Christmas",
+     "start": 2.479,
+     "end": 3.34,
+     "score": 0.742
+    },
+    {
+     "w": "and",
+     "start": 3.46,
+     "end": 3.62,
+     "score": 0.809
+    },
+    {
+     "w": "left",
+     "start": 3.68,
+     "end": 3.94,
+     "score": 0.96
+    },
+    {
+     "w": "the",
+     "start": 4.02,
+     "end": 4.161,
+     "score": 0.885
+    },
+    {
+     "w": "agents",
+     "start": 4.401,
+     "end": 4.921,
+     "score": 0.784
+    },
+    {
+     "w": "on",
+     "start": 5.082,
+     "end": 5.202,
+     "score": 0.944
+    }
+   ]
+  },
+  {
+   "start": 10.293,
+   "end": 18.92,
+   "text": "In the first month of outage my true love gave to me an agent in a pear tree.",
+   "words": [
+    {
+     "w": "In",
+     "start": 10.293,
+     "end": 10.454,
+     "score": 0.891
+    },
+    {
+     "w": "the",
+     "start": 10.534,
+     "end": 10.634,
+     "score": 0.992
+    },
+    {
+     "w": "first",
+     "start": 10.794,
+     "end": 11.254,
+     "score": 0.758
+    },
+    {
+     "w": "month",
+     "start": 11.394,
+     "end": 11.714,
+     "score": 0.852
+    },
+    {
+     "w": "of",
+     "start": 11.775,
+     "end": 11.855,
+     "score": 0.774
+    },
+    {
+     "w": "outage",
+     "start": 12.335,
+     "end": 12.795,
+     "score": 0.739
+    },
+    {
+     "w": "my",
+     "start": 12.875,
+     "end": 13.055,
+     "score": 0.781
+    },
+    {
+     "w": "true",
+     "start": 13.116,
+     "end": 13.396,
+     "score": 0.821
+    },
+    {
+     "w": "love",
+     "start": 13.456,
+     "end": 13.696,
+     "score": 0.832
+    },
+    {
+     "w": "gave",
+     "start": 13.736,
+     "end": 13.956,
+     "score": 0.84
+    },
+    {
+     "w": "to",
+     "start": 14.016,
+     "end": 14.156,
+     "score": 0.929
+    },
+    {
+     "w": "me",
+     "start": 14.316,
+     "end": 14.577,
+     "score": 0.84
+    },
+    {
+     "w": "an",
+     "start": 14.597,
+     "end": 14.637,
+     "score": 0.0
+    },
+    {
+     "w": "agent",
+     "start": 15.277,
+     "end": 16.718,
+     "score": 0.71
+    },
+    {
+     "w": "in",
+     "start": 16.878,
+     "end": 17.018,
+     "score": 0.81
+    },
+    {
+     "w": "a",
+     "start": 17.059,
+     "end": 17.079,
+     "score": 0.979
+    },
+    {
+     "w": "pear",
+     "start": 17.239,
+     "end": 17.699,
+     "score": 0.85
+    },
+    {
+     "w": "tree.",
+     "start": 17.799,
+     "end": 18.92,
+     "score": 0.884
+    }
+   ]
+  },
+  {
+   "start": 19.66,
+   "end": 29.888,
+   "text": "In the second month of outage my true love gave to me two cash stampies and an agent in a pear tree.",
+   "words": [
+    {
+     "w": "In",
+     "start": 19.66,
+     "end": 19.801,
+     "score": 0.994
+    },
+    {
+     "w": "the",
+     "start": 19.901,
+     "end": 20.021,
+     "score": 0.961
+    },
+    {
+     "w": "second",
+     "start": 20.141,
+     "end": 20.641,
+     "score": 0.917
+    },
+    {
+     "w": "month",
+     "start": 20.761,
+     "end": 21.082,
+     "score": 0.886
+    },
+    {
+     "w": "of",
+     "start": 21.142,
+     "end": 21.222,
+     "score": 0.891
+    },
+    {
+     "w": "outage",
+     "start": 21.682,
+     "end": 22.162,
+     "score": 0.737
+    },
+    {
+     "w": "my",
+     "start": 22.242,
+     "end": 22.423,
+     "score": 0.99
+    },
+    {
+     "w": "true",
+     "start": 22.483,
+     "end": 22.763,
+     "score": 0.825
+    },
+    {
+     "w": "love",
+     "start": 22.823,
+     "end": 23.063,
+     "score": 0.974
+    },
+    {
+     "w": "gave",
+     "start": 23.103,
+     "end": 23.323,
+     "score": 0.888
+    },
+    {
+     "w": "to",
+     "start": 23.383,
+     "end": 23.523,
+     "score": 0.842
+    },
+    {
+     "w": "me",
+     "start": 23.664,
+     "end": 24.004,
+     "score": 0.869
+    },
+    {
+     "w": "two",
+     "start": 24.824,
+     "end": 25.265,
+     "score": 0.932
+    },
+    {
+     "w": "cash",
+     "start": 25.405,
+     "end": 25.665,
+     "score": 0.933
+    },
+    {
+     "w": "stampies",
+     "start": 25.685,
+     "end": 26.546,
+     "score": 0.74
+    },
+    {
+     "w": "and",
+     "start": 26.766,
+     "end": 26.926,
+     "score": 0.745
+    },
+    {
+     "w": "an",
+     "start": 27.006,
+     "end": 27.146,
+     "score": 0.885
+    },
+    {
+     "w": "agent",
+     "start": 27.807,
+     "end": 28.367,
+     "score": 0.878
+    },
+    {
+     "w": "in",
+     "start": 28.547,
+     "end": 28.707,
+     "score": 0.67
+    },
+    {
+     "w": "a",
+     "start": 28.747,
+     "end": 28.787,
+     "score": 0.496
+    },
+    {
+     "w": "pear",
+     "start": 28.907,
+     "end": 29.388,
+     "score": 0.87
+    },
+    {
+     "w": "tree.",
+     "start": 29.468,
+     "end": 29.888,
+     "score": 0.942
+    }
+   ]
+  },
+  {
+   "start": 31.309,
+   "end": 44.679,
+   "text": "In the third month of outage, my true love gave to me three postmortems, two cash stampedes and an agent in a pear tree.",
+   "words": [
+    {
+     "w": "In",
+     "start": 31.309,
+     "end": 31.469,
+     "score": 0.622
+    },
+    {
+     "w": "the",
+     "start": 31.549,
+     "end": 31.67,
+     "score": 0.876
+    },
+    {
+     "w": "third",
+     "start": 31.81,
+     "end": 32.29,
+     "score": 0.753
+    },
+    {
+     "w": "month",
+     "start": 32.41,
+     "end": 32.71,
+     "score": 0.883
+    },
+    {
+     "w": "of",
+     "start": 32.81,
+     "end": 32.89,
+     "score": 0.869
+    },
+    {
+     "w": "outage,",
+     "start": 33.371,
+     "end": 33.831,
+     "score": 0.899
+    },
+    {
+     "w": "my",
+     "start": 33.891,
+     "end": 34.051,
+     "score": 0.894
+    },
+    {
+     "w": "true",
+     "start": 34.111,
+     "end": 34.411,
+     "score": 0.819
+    },
+    {
+     "w": "love",
+     "start": 34.472,
+     "end": 34.712,
+     "score": 0.928
+    },
+    {
+     "w": "gave",
+     "start": 34.752,
+     "end": 34.972,
+     "score": 0.909
+    },
+    {
+     "w": "to",
+     "start": 34.992,
+     "end": 35.172,
+     "score": 0.588
+    },
+    {
+     "w": "me",
+     "start": 35.312,
+     "end": 35.592,
+     "score": 0.852
+    },
+    {
+     "w": "three",
+     "start": 36.453,
+     "end": 36.853,
+     "score": 0.86
+    },
+    {
+     "w": "postmortems,",
+     "start": 37.073,
+     "end": 38.214,
+     "score": 0.845
+    },
+    {
+     "w": "two",
+     "start": 38.815,
+     "end": 39.235,
+     "score": 0.887
+    },
+    {
+     "w": "cash",
+     "start": 39.375,
+     "end": 39.635,
+     "score": 0.894
+    },
+    {
+     "w": "stampedes",
+     "start": 39.655,
+     "end": 40.576,
+     "score": 0.802
+    },
+    {
+     "w": "and",
+     "start": 40.776,
+     "end": 40.956,
+     "score": 0.675
+    },
+    {
+     "w": "an",
+     "start": 41.016,
+     "end": 41.056,
+     "score": 0.99
+    },
+    {
+     "w": "agent",
+     "start": 41.797,
+     "end": 42.357,
+     "score": 0.887
+    },
+    {
+     "w": "in",
+     "start": 42.557,
+     "end": 42.697,
+     "score": 0.822
+    },
+    {
+     "w": "a",
+     "start": 42.757,
+     "end": 42.777,
+     "score": 0.942
+    },
+    {
+     "w": "pear",
+     "start": 42.918,
+     "end": 43.398,
+     "score": 0.83
+    },
+    {
+     "w": "tree.",
+     "start": 43.458,
+     "end": 44.679,
+     "score": 0.884
+    }
+   ]
+  },
+  {
+   "start": 45.359,
+   "end": 60.21,
+   "text": "In the fourth month of outage, my true love gave to me four April fools, three postmortems, two cash stampedes and an agent in a pear tree.",
+   "words": [
+    {
+     "w": "In",
+     "start": 45.359,
+     "end": 45.519,
+     "score": 0.861
+    },
+    {
+     "w": "the",
+     "start": 45.579,
+     "end": 45.68,
+     "score": 0.988
+    },
+    {
+     "w": "fourth",
+     "start": 45.84,
+     "end": 46.26,
+     "score": 0.901
+    },
+    {
+     "w": "month",
+     "start": 46.42,
+     "end": 46.74,
+     "score": 0.845
+    },
+    {
+     "w": "of",
+     "start": 46.9,
+     "end": 47.0,
+     "score": 0.942
+    },
+    {
+     "w": "outage,",
+     "start": 47.421,
+     "end": 47.861,
+     "score": 0.865
+    },
+    {
+     "w": "my",
+     "start": 47.921,
+     "end": 48.081,
+     "score": 1.0
+    },
+    {
+     "w": "true",
+     "start": 48.141,
+     "end": 48.441,
+     "score": 0.907
+    },
+    {
+     "w": "love",
+     "start": 48.502,
+     "end": 48.742,
+     "score": 0.861
+    },
+    {
+     "w": "gave",
+     "start": 48.762,
+     "end": 49.002,
+     "score": 0.887
+    },
+    {
+     "w": "to",
+     "start": 49.062,
+     "end": 49.182,
+     "score": 0.875
+    },
+    {
+     "w": "me",
+     "start": 49.342,
+     "end": 49.642,
+     "score": 0.907
+    },
+    {
+     "w": "four",
+     "start": 50.503,
+     "end": 50.983,
+     "score": 0.797
+    },
+    {
+     "w": "April",
+     "start": 51.223,
+     "end": 51.584,
+     "score": 0.688
+    },
+    {
+     "w": "fools,",
+     "start": 51.684,
+     "end": 52.184,
+     "score": 0.904
+    },
+    {
+     "w": "three",
+     "start": 52.805,
+     "end": 53.165,
+     "score": 0.797
+    },
+    {
+     "w": "postmortems,",
+     "start": 53.425,
+     "end": 54.586,
+     "score": 0.873
+    },
+    {
+     "w": "two",
+     "start": 55.166,
+     "end": 55.567,
+     "score": 0.74
+    },
+    {
+     "w": "cash",
+     "start": 55.727,
+     "end": 56.007,
+     "score": 0.911
+    },
+    {
+     "w": "stampedes",
+     "start": 56.027,
+     "end": 56.928,
+     "score": 0.827
+    },
+    {
+     "w": "and",
+     "start": 57.148,
+     "end": 57.308,
+     "score": 0.696
+    },
+    {
+     "w": "an",
+     "start": 57.368,
+     "end": 57.428,
+     "score": 0.746
+    },
+    {
+     "w": "agent",
+     "start": 58.188,
+     "end": 58.729,
+     "score": 0.871
+    },
+    {
+     "w": "in",
+     "start": 58.909,
+     "end": 59.049,
+     "score": 0.843
+    },
+    {
+     "w": "a",
+     "start": 59.109,
+     "end": 59.129,
+     "score": 0.945
+    },
+    {
+     "w": "pear",
+     "start": 59.269,
+     "end": 59.75,
+     "score": 0.844
+    },
+    {
+     "w": "tree.",
+     "start": 59.81,
+     "end": 60.21,
+     "score": 0.884
+    }
+   ]
+  },
+  {
+   "start": 61.691,
+   "end": 66.794,
+   "text": "In the fifth month of outage, my true love gave to me 500!",
+   "words": [
+    {
+     "w": "In",
+     "start": 61.691,
+     "end": 61.851,
+     "score": 0.901
+    },
+    {
+     "w": "the",
+     "start": 61.911,
+     "end": 62.052,
+     "score": 0.939
+    },
+    {
+     "w": "fifth",
+     "start": 62.132,
+     "end": 62.432,
+     "score": 0.835
+    },
+    {
+     "w": "month",
+     "start": 62.752,
+     "end": 63.052,
+     "score": 0.88
+    },
+    {
+     "w": "of",
+     "start": 63.132,
+     "end": 63.252,
+     "score": 0.714
+    },
+    {
+     "w": "outage,",
+     "start": 63.672,
+     "end": 64.173,
+     "score": 0.701
+    },
+    {
+     "w": "my",
+     "start": 64.213,
+     "end": 64.393,
+     "score": 0.946
+    },
+    {
+     "w": "true",
+     "start": 64.453,
+     "end": 64.733,
+     "score": 0.706
+    },
+    {
+     "w": "love",
+     "start": 64.793,
+     "end": 65.033,
+     "score": 0.966
+    },
+    {
+     "w": "gave",
+     "start": 65.073,
+     "end": 65.313,
+     "score": 0.838
+    },
+    {
+     "w": "to",
+     "start": 65.353,
+     "end": 65.493,
+     "score": 0.882
+    },
+    {
+     "w": "me",
+     "start": 65.633,
+     "end": 65.874,
+     "score": 0.926
+    },
+    {
+     "w": "500!",
+     "start": 65.894,
+     "end": 66.794,
+     "score": 0.801
+    }
+   ]
+  },
+  {
+   "start": 67.074,
+   "end": 88.506,
+   "text": "Developers, developers, developers, developers Four April Fools, three postmortems Two cash stampedes and an agent in a pear tree In the sixth month of outage, my true love gave to me Six degraded doesn't count",
+   "words": [
+    {
+     "w": "Developers,",
+     "start": 67.074,
+     "end": 67.895,
+     "score": 0.846
+    },
+    {
+     "w": "developers,",
+     "start": 68.235,
+     "end": 69.055,
+     "score": 0.882
+    },
+    {
+     "w": "developers,",
+     "start": 69.376,
+     "end": 70.216,
+     "score": 0.852
+    },
+    {
+     "w": "developers",
+     "start": 70.516,
+     "end": 71.297,
+     "score": 0.85
+    },
+    {
+     "w": "Four",
+     "start": 71.377,
+     "end": 71.897,
+     "score": 0.786
+    },
+    {
+     "w": "April",
+     "start": 72.097,
+     "end": 72.457,
+     "score": 0.856
+    },
+    {
+     "w": "Fools,",
+     "start": 72.537,
+     "end": 73.118,
+     "score": 0.857
+    },
+    {
+     "w": "three",
+     "start": 73.658,
+     "end": 74.058,
+     "score": 0.875
+    },
+    {
+     "w": "postmortems",
+     "start": 74.258,
+     "end": 75.379,
+     "score": 0.896
+    },
+    {
+     "w": "Two",
+     "start": 75.979,
+     "end": 76.399,
+     "score": 0.889
+    },
+    {
+     "w": "cash",
+     "start": 76.539,
+     "end": 76.82,
+     "score": 0.841
+    },
+    {
+     "w": "stampedes",
+     "start": 76.84,
+     "end": 77.72,
+     "score": 0.772
+    },
+    {
+     "w": "and",
+     "start": 77.94,
+     "end": 78.12,
+     "score": 0.637
+    },
+    {
+     "w": "an",
+     "start": 78.16,
+     "end": 78.22,
+     "score": 0.726
+    },
+    {
+     "w": "agent",
+     "start": 78.981,
+     "end": 79.501,
+     "score": 0.894
+    },
+    {
+     "w": "in",
+     "start": 79.681,
+     "end": 79.821,
+     "score": 0.826
+    },
+    {
+     "w": "a",
+     "start": 79.881,
+     "end": 79.901,
+     "score": 0.945
+    },
+    {
+     "w": "pear",
+     "start": 80.041,
+     "end": 80.522,
+     "score": 0.727
+    },
+    {
+     "w": "tree",
+     "start": 80.602,
+     "end": 81.422,
+     "score": 0.892
+    },
+    {
+     "w": "In",
+     "start": 82.523,
+     "end": 82.663,
+     "score": 0.883
+    },
+    {
+     "w": "the",
+     "start": 82.723,
+     "end": 82.823,
+     "score": 0.71
+    },
+    {
+     "w": "sixth",
+     "start": 82.983,
+     "end": 83.363,
+     "score": 0.909
+    },
+    {
+     "w": "month",
+     "start": 83.603,
+     "end": 83.923,
+     "score": 0.91
+    },
+    {
+     "w": "of",
+     "start": 83.983,
+     "end": 84.204,
+     "score": 0.722
+    },
+    {
+     "w": "outage,",
+     "start": 84.484,
+     "end": 85.004,
+     "score": 0.759
+    },
+    {
+     "w": "my",
+     "start": 85.064,
+     "end": 85.244,
+     "score": 0.923
+    },
+    {
+     "w": "true",
+     "start": 85.304,
+     "end": 85.604,
+     "score": 0.742
+    },
+    {
+     "w": "love",
+     "start": 85.664,
+     "end": 85.904,
+     "score": 0.794
+    },
+    {
+     "w": "gave",
+     "start": 85.944,
+     "end": 86.185,
+     "score": 0.874
+    },
+    {
+     "w": "to",
+     "start": 86.245,
+     "end": 86.405,
+     "score": 0.863
+    },
+    {
+     "w": "me",
+     "start": 86.525,
+     "end": 86.965,
+     "score": 0.758
+    },
+    {
+     "w": "Six",
+     "start": 87.105,
+     "end": 87.385,
+     "score": 0.955
+    },
+    {
+     "w": "degraded",
+     "start": 87.425,
+     "end": 87.966,
+     "score": 0.97
+    },
+    {
+     "w": "doesn't",
+     "start": 87.986,
+     "end": 88.386,
+     "score": 0.208
+    },
+    {
+     "w": "count",
+     "start": 88.406,
+     "end": 88.506,
+     "score": 0.013
+    }
+   ]
+  },
+  {
+   "start": 89.4,
+   "end": 90.701,
+   "text": "Five hundreds!",
+   "words": [
+    {
+     "w": "Five",
+     "start": 89.4,
+     "end": 89.84,
+     "score": 0.733
+    },
+    {
+     "w": "hundreds!",
+     "start": 89.901,
+     "end": 90.701,
+     "score": 0.759
+    }
+   ]
+  },
+  {
+   "start": 90.801,
+   "end": 91.542,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 90.801,
+     "end": 91.542,
+     "score": 0.476
+    }
+   ]
+  },
+  {
+   "start": 91.562,
+   "end": 92.102,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 91.562,
+     "end": 92.102,
+     "score": 0.296
+    }
+   ]
+  },
+  {
+   "start": 92.122,
+   "end": 92.843,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 92.122,
+     "end": 92.843,
+     "score": 0.422
+    }
+   ]
+  },
+  {
+   "start": 92.863,
+   "end": 93.383,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 92.863,
+     "end": 93.383,
+     "score": 0.351
+    }
+   ]
+  },
+  {
+   "start": 93.403,
+   "end": 93.844,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 93.403,
+     "end": 93.844,
+     "score": 0.233
+    }
+   ]
+  },
+  {
+   "start": 93.864,
+   "end": 94.544,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 93.864,
+     "end": 94.544,
+     "score": 0.352
+    }
+   ]
+  },
+  {
+   "start": 95.005,
+   "end": 95.265,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 95.005,
+     "end": 95.265,
+     "score": 0.123
+    }
+   ]
+  },
+  {
+   "start": 95.285,
+   "end": 95.745,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 95.285,
+     "end": 95.745,
+     "score": 0.343
+    }
+   ]
+  },
+  {
+   "start": 95.765,
+   "end": 97.187,
+   "text": "For April fools.",
+   "words": [
+    {
+     "w": "For",
+     "start": 95.765,
+     "end": 96.246,
+     "score": 0.87
+    },
+    {
+     "w": "April",
+     "start": 96.426,
+     "end": 96.786,
+     "score": 0.941
+    },
+    {
+     "w": "fools.",
+     "start": 96.846,
+     "end": 97.187,
+     "score": 0.695
+    }
+   ]
+  },
+  {
+   "start": 97.207,
+   "end": 98.388,
+   "text": "For April fools.",
+   "words": [
+    {
+     "w": "For",
+     "start": 97.207,
+     "end": 97.467,
+     "score": 0.596
+    },
+    {
+     "w": "April",
+     "start": 97.627,
+     "end": 97.927,
+     "score": 0.847
+    },
+    {
+     "w": "fools.",
+     "start": 97.947,
+     "end": 98.388,
+     "score": 0.562
+    }
+   ]
+  },
+  {
+   "start": 98.788,
+   "end": 100.289,
+   "text": "Free postmortems.",
+   "words": [
+    {
+     "w": "Free",
+     "start": 98.788,
+     "end": 98.868,
+     "score": 0.096
+    },
+    {
+     "w": "postmortems.",
+     "start": 98.888,
+     "end": 100.289,
+     "score": 0.769
+    }
+   ]
+  },
+  {
+   "start": 100.349,
+   "end": 106.655,
+   "text": "Two cash-stamped peas and an agent in a pear tree.",
+   "words": [
+    {
+     "w": "Two",
+     "start": 100.349,
+     "end": 100.77,
+     "score": 0.787
+    },
+    {
+     "w": "cash-stamped",
+     "start": 100.89,
+     "end": 101.43,
+     "score": 0.56
+    },
+    {
+     "w": "peas",
+     "start": 101.47,
+     "end": 102.031,
+     "score": 0.865
+    },
+    {
+     "w": "and",
+     "start": 102.251,
+     "end": 102.431,
+     "score": 0.68
+    },
+    {
+     "w": "an",
+     "start": 102.471,
+     "end": 102.531,
+     "score": 0.719
+    },
+    {
+     "w": "agent",
+     "start": 103.272,
+     "end": 103.812,
+     "score": 0.817
+    },
+    {
+     "w": "in",
+     "start": 104.012,
+     "end": 104.153,
+     "score": 0.64
+    },
+    {
+     "w": "a",
+     "start": 104.213,
+     "end": 104.233,
+     "score": 0.942
+    },
+    {
+     "w": "pear",
+     "start": 104.353,
+     "end": 104.833,
+     "score": 0.812
+    },
+    {
+     "w": "tree.",
+     "start": 104.913,
+     "end": 106.655,
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "start": 106.835,
+   "end": 113.881,
+   "text": "In the seventh month of outage, my true love gave to me seven hours of nothing.",
+   "words": [
+    {
+     "w": "In",
+     "start": 106.835,
+     "end": 106.995,
+     "score": 0.792
+    },
+    {
+     "w": "the",
+     "start": 107.075,
+     "end": 107.175,
+     "score": 0.913
+    },
+    {
+     "w": "seventh",
+     "start": 107.315,
+     "end": 107.796,
+     "score": 0.795
+    },
+    {
+     "w": "month",
+     "start": 107.956,
+     "end": 108.276,
+     "score": 0.718
+    },
+    {
+     "w": "of",
+     "start": 108.356,
+     "end": 108.436,
+     "score": 0.879
+    },
+    {
+     "w": "outage,",
+     "start": 108.856,
+     "end": 109.397,
+     "score": 0.784
+    },
+    {
+     "w": "my",
+     "start": 109.457,
+     "end": 109.637,
+     "score": 0.872
+    },
+    {
+     "w": "true",
+     "start": 109.717,
+     "end": 109.997,
+     "score": 0.789
+    },
+    {
+     "w": "love",
+     "start": 110.057,
+     "end": 110.298,
+     "score": 0.846
+    },
+    {
+     "w": "gave",
+     "start": 110.338,
+     "end": 110.578,
+     "score": 0.912
+    },
+    {
+     "w": "to",
+     "start": 110.638,
+     "end": 110.798,
+     "score": 0.744
+    },
+    {
+     "w": "me",
+     "start": 110.938,
+     "end": 111.299,
+     "score": 0.74
+    },
+    {
+     "w": "seven",
+     "start": 111.539,
+     "end": 111.899,
+     "score": 0.713
+    },
+    {
+     "w": "hours",
+     "start": 112.019,
+     "end": 113.06,
+     "score": 0.702
+    },
+    {
+     "w": "of",
+     "start": 113.16,
+     "end": 113.22,
+     "score": 0.995
+    },
+    {
+     "w": "nothing.",
+     "start": 113.4,
+     "end": 113.881,
+     "score": 0.881
+    }
+   ]
+  },
+  {
+   "start": 113.961,
+   "end": 115.422,
+   "text": "Six degraded dozens.",
+   "words": [
+    {
+     "w": "Six",
+     "start": 113.961,
+     "end": 114.241,
+     "score": 0.975
+    },
+    {
+     "w": "degraded",
+     "start": 114.301,
+     "end": 114.862,
+     "score": 0.879
+    },
+    {
+     "w": "dozens.",
+     "start": 115.182,
+     "end": 115.422,
+     "score": 0.199
+    }
+   ]
+  },
+  {
+   "start": 116.427,
+   "end": 120.872,
+   "text": "In the eighth month of outage, my true love gave to me.",
+   "words": [
+    {
+     "w": "In",
+     "start": 116.427,
+     "end": 116.587,
+     "score": 0.882
+    },
+    {
+     "w": "the",
+     "start": 116.667,
+     "end": 116.928,
+     "score": 0.882
+    },
+    {
+     "w": "eighth",
+     "start": 117.048,
+     "end": 117.328,
+     "score": 0.674
+    },
+    {
+     "w": "month",
+     "start": 117.528,
+     "end": 117.849,
+     "score": 0.731
+    },
+    {
+     "w": "of",
+     "start": 117.929,
+     "end": 118.009,
+     "score": 0.67
+    },
+    {
+     "w": "outage,",
+     "start": 118.429,
+     "end": 118.97,
+     "score": 0.709
+    },
+    {
+     "w": "my",
+     "start": 119.01,
+     "end": 119.19,
+     "score": 0.998
+    },
+    {
+     "w": "true",
+     "start": 119.25,
+     "end": 119.531,
+     "score": 0.779
+    },
+    {
+     "w": "love",
+     "start": 119.591,
+     "end": 119.831,
+     "score": 0.876
+    },
+    {
+     "w": "gave",
+     "start": 119.871,
+     "end": 120.111,
+     "score": 0.992
+    },
+    {
+     "w": "to",
+     "start": 120.171,
+     "end": 120.312,
+     "score": 0.836
+    },
+    {
+     "w": "me.",
+     "start": 120.472,
+     "end": 120.872,
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "start": 121.773,
+   "end": 123.335,
+   "text": "Eight hours of waiting.",
+   "words": [
+    {
+     "w": "Eight",
+     "start": 121.773,
+     "end": 121.974,
+     "score": 0.727
+    },
+    {
+     "w": "hours",
+     "start": 122.034,
+     "end": 122.514,
+     "score": 0.68
+    },
+    {
+     "w": "of",
+     "start": 122.534,
+     "end": 122.574,
+     "score": 0.0
+    },
+    {
+     "w": "waiting.",
+     "start": 122.815,
+     "end": 123.335,
+     "score": 0.636
+    }
+   ]
+  },
+  {
+   "start": 123.375,
+   "end": 124.236,
+   "text": "Seven already seven.",
+   "words": [
+    {
+     "w": "Seven",
+     "start": 123.375,
+     "end": 123.676,
+     "score": 0.827
+    },
+    {
+     "w": "already",
+     "start": 123.696,
+     "end": 123.936,
+     "score": 0.43
+    },
+    {
+     "w": "seven.",
+     "start": 123.976,
+     "end": 124.236,
+     "score": 0.912
+    }
+   ]
+  },
+  {
+   "start": 124.276,
+   "end": 125.778,
+   "text": "Seven hours of nothing.",
+   "words": [
+    {
+     "w": "Seven",
+     "start": 124.276,
+     "end": 124.577,
+     "score": 0.771
+    },
+    {
+     "w": "hours",
+     "start": 124.617,
+     "end": 124.897,
+     "score": 0.832
+    },
+    {
+     "w": "of",
+     "start": 124.977,
+     "end": 125.057,
+     "score": 0.881
+    },
+    {
+     "w": "nothing.",
+     "start": 125.197,
+     "end": 125.778,
+     "score": 0.878
+    }
+   ]
+  },
+  {
+   "start": 125.798,
+   "end": 126.959,
+   "text": "Six degraded.",
+   "words": [
+    {
+     "w": "Six",
+     "start": 125.798,
+     "end": 126.018,
+     "score": 0.726
+    },
+    {
+     "w": "degraded.",
+     "start": 126.058,
+     "end": 126.959,
+     "score": 0.797
+    }
+   ]
+  },
+  {
+   "start": 126.979,
+   "end": 127.64,
+   "text": "Doesn't count.",
+   "words": [
+    {
+     "w": "Doesn't",
+     "start": 126.979,
+     "end": 127.14,
+     "score": 0.097
+    },
+    {
+     "w": "count.",
+     "start": 127.36,
+     "end": 127.64,
+     "score": 0.752
+    }
+   ]
+  },
+  {
+   "start": 127.8,
+   "end": 128.361,
+   "text": "500!",
+   "words": [
+    {
+     "w": "500!",
+     "start": 127.8,
+     "end": 128.361,
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "start": 128.381,
+   "end": 130.163,
+   "text": "Developer, developer, developer.",
+   "words": [
+    {
+     "w": "Developer,",
+     "start": 128.381,
+     "end": 129.142,
+     "score": 0.52
+    },
+    {
+     "w": "developer,",
+     "start": 129.162,
+     "end": 129.743,
+     "score": 0.553
+    },
+    {
+     "w": "developer.",
+     "start": 129.763,
+     "end": 130.163,
+     "score": 0.447
+    }
+   ]
+  },
+  {
+   "start": 130.323,
+   "end": 131.825,
+   "text": "Developer, developer, developer.",
+   "words": [
+    {
+     "w": "Developer,",
+     "start": 130.323,
+     "end": 130.904,
+     "score": 0.492
+    },
+    {
+     "w": "developer,",
+     "start": 130.944,
+     "end": 131.485,
+     "score": 0.428
+    },
+    {
+     "w": "developer.",
+     "start": 131.505,
+     "end": 131.825,
+     "score": 0.35
+    }
+   ]
+  },
+  {
+   "start": 132.661,
+   "end": 159.534,
+   "text": "Developers, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Agents, agents, agents, agents Agents, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Lessons, retry limits, retry budgets timeouts Availability, then capacity",
+   "words": [
+    {
+     "w": "Developers,",
+     "start": 132.661,
+     "end": 133.281,
+     "score": 0.689
+    },
+    {
+     "w": "agents,",
+     "start": 133.461,
+     "end": 134.202,
+     "score": 0.688
+    },
+    {
+     "w": "agents,",
+     "start": 134.222,
+     "end": 134.642,
+     "score": 0.558
+    },
+    {
+     "w": "agents",
+     "start": 134.662,
+     "end": 134.902,
+     "score": 0.317
+    },
+    {
+     "w": "Developers,",
+     "start": 134.962,
+     "end": 135.662,
+     "score": 0.656
+    },
+    {
+     "w": "agents,",
+     "start": 135.763,
+     "end": 136.283,
+     "score": 0.507
+    },
+    {
+     "w": "agents,",
+     "start": 136.423,
+     "end": 136.963,
+     "score": 0.659
+    },
+    {
+     "w": "agents",
+     "start": 136.983,
+     "end": 137.223,
+     "score": 0.224
+    },
+    {
+     "w": "Developers,",
+     "start": 137.303,
+     "end": 137.984,
+     "score": 0.717
+    },
+    {
+     "w": "agents,",
+     "start": 138.104,
+     "end": 138.344,
+     "score": 0.338
+    },
+    {
+     "w": "agents,",
+     "start": 138.384,
+     "end": 139.084,
+     "score": 0.653
+    },
+    {
+     "w": "agents",
+     "start": 139.244,
+     "end": 139.504,
+     "score": 0.475
+    },
+    {
+     "w": "Agents,",
+     "start": 139.564,
+     "end": 140.225,
+     "score": 0.681
+    },
+    {
+     "w": "agents,",
+     "start": 140.445,
+     "end": 140.865,
+     "score": 0.459
+    },
+    {
+     "w": "agents,",
+     "start": 140.905,
+     "end": 141.405,
+     "score": 0.449
+    },
+    {
+     "w": "agents",
+     "start": 141.605,
+     "end": 141.845,
+     "score": 0.356
+    },
+    {
+     "w": "Agents,",
+     "start": 141.885,
+     "end": 142.166,
+     "score": 0.486
+    },
+    {
+     "w": "agents,",
+     "start": 142.286,
+     "end": 142.666,
+     "score": 0.423
+    },
+    {
+     "w": "agents,",
+     "start": 142.806,
+     "end": 143.226,
+     "score": 0.755
+    },
+    {
+     "w": "agents",
+     "start": 143.246,
+     "end": 143.706,
+     "score": 0.271
+    },
+    {
+     "w": "Developers,",
+     "start": 143.746,
+     "end": 144.427,
+     "score": 0.849
+    },
+    {
+     "w": "agents,",
+     "start": 144.607,
+     "end": 145.207,
+     "score": 0.731
+    },
+    {
+     "w": "agents,",
+     "start": 145.267,
+     "end": 145.647,
+     "score": 0.636
+    },
+    {
+     "w": "agents",
+     "start": 145.827,
+     "end": 146.127,
+     "score": 0.673
+    },
+    {
+     "w": "Developers,",
+     "start": 146.147,
+     "end": 146.728,
+     "score": 0.734
+    },
+    {
+     "w": "agents,",
+     "start": 146.768,
+     "end": 146.928,
+     "score": 0.075
+    },
+    {
+     "w": "agents,",
+     "start": 146.988,
+     "end": 147.148,
+     "score": 0.232
+    },
+    {
+     "w": "agents",
+     "start": 147.168,
+     "end": 147.308,
+     "score": 0.276
+    },
+    {
+     "w": "Developers,",
+     "start": 147.328,
+     "end": 148.589,
+     "score": 0.786
+    },
+    {
+     "w": "agents,",
+     "start": 148.809,
+     "end": 149.409,
+     "score": 0.602
+    },
+    {
+     "w": "agents,",
+     "start": 149.589,
+     "end": 151.01,
+     "score": 0.709
+    },
+    {
+     "w": "agents",
+     "start": 151.21,
+     "end": 151.61,
+     "score": 0.833
+    },
+    {
+     "w": "Lessons,",
+     "start": 152.27,
+     "end": 152.631,
+     "score": 0.984
+    },
+    {
+     "w": "retry",
+     "start": 153.591,
+     "end": 154.011,
+     "score": 0.847
+    },
+    {
+     "w": "limits,",
+     "start": 154.051,
+     "end": 154.351,
+     "score": 0.949
+    },
+    {
+     "w": "retry",
+     "start": 155.132,
+     "end": 155.512,
+     "score": 0.777
+    },
+    {
+     "w": "budgets",
+     "start": 155.552,
+     "end": 155.932,
+     "score": 0.861
+    },
+    {
+     "w": "timeouts",
+     "start": 155.992,
+     "end": 156.532,
+     "score": 0.8
+    },
+    {
+     "w": "Availability,",
+     "start": 157.393,
+     "end": 158.093,
+     "score": 0.88
+    },
+    {
+     "w": "then",
+     "start": 158.653,
+     "end": 158.814,
+     "score": 0.9
+    },
+    {
+     "w": "capacity",
+     "start": 158.874,
+     "end": 159.534,
+     "score": 0.933
+    }
+   ]
+  },
+  {
+   "start": 160.333,
+   "end": 161.074,
+   "text": "than features.",
+   "words": [
+    {
+     "w": "than",
+     "start": 160.333,
+     "end": 160.513,
+     "score": 0.744
+    },
+    {
+     "w": "features.",
+     "start": 160.613,
+     "end": 161.074,
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "start": 161.314,
+   "end": 170.703,
+   "text": "In the ninth month of outage, my true love gave to me nine tenths of sign up, seven hours of nothing.",
+   "words": [
+    {
+     "w": "In",
+     "start": 161.314,
+     "end": 161.454,
+     "score": 0.972
+    },
+    {
+     "w": "the",
+     "start": 161.554,
+     "end": 161.634,
+     "score": 0.798
+    },
+    {
+     "w": "ninth",
+     "start": 161.834,
+     "end": 162.195,
+     "score": 0.823
+    },
+    {
+     "w": "month",
+     "start": 162.415,
+     "end": 162.775,
+     "score": 0.848
+    },
+    {
+     "w": "of",
+     "start": 162.815,
+     "end": 162.876,
+     "score": 0.749
+    },
+    {
+     "w": "outage,",
+     "start": 163.396,
+     "end": 163.897,
+     "score": 0.885
+    },
+    {
+     "w": "my",
+     "start": 163.957,
+     "end": 164.117,
+     "score": 0.924
+    },
+    {
+     "w": "true",
+     "start": 164.177,
+     "end": 164.457,
+     "score": 0.863
+    },
+    {
+     "w": "love",
+     "start": 164.537,
+     "end": 164.777,
+     "score": 0.768
+    },
+    {
+     "w": "gave",
+     "start": 164.817,
+     "end": 165.058,
+     "score": 0.884
+    },
+    {
+     "w": "to",
+     "start": 165.118,
+     "end": 165.218,
+     "score": 0.843
+    },
+    {
+     "w": "me",
+     "start": 165.398,
+     "end": 165.718,
+     "score": 0.743
+    },
+    {
+     "w": "nine",
+     "start": 166.639,
+     "end": 167.12,
+     "score": 0.764
+    },
+    {
+     "w": "tenths",
+     "start": 167.22,
+     "end": 167.56,
+     "score": 0.842
+    },
+    {
+     "w": "of",
+     "start": 167.62,
+     "end": 167.72,
+     "score": 0.765
+    },
+    {
+     "w": "sign",
+     "start": 167.8,
+     "end": 168.161,
+     "score": 0.813
+    },
+    {
+     "w": "up,",
+     "start": 168.241,
+     "end": 168.341,
+     "score": 0.952
+    },
+    {
+     "w": "seven",
+     "start": 168.401,
+     "end": 168.941,
+     "score": 0.776
+    },
+    {
+     "w": "hours",
+     "start": 168.961,
+     "end": 169.942,
+     "score": 0.801
+    },
+    {
+     "w": "of",
+     "start": 170.022,
+     "end": 170.103,
+     "score": 0.678
+    },
+    {
+     "w": "nothing.",
+     "start": 170.243,
+     "end": 170.703,
+     "score": 0.864
+    }
+   ]
+  },
+  {
+   "start": 170.723,
+   "end": 172.145,
+   "text": "Five hundredths!",
+   "words": [
+    {
+     "w": "Five",
+     "start": 170.723,
+     "end": 171.264,
+     "score": 0.578
+    },
+    {
+     "w": "hundredths!",
+     "start": 171.344,
+     "end": 172.145,
+     "score": 0.61
+    }
+   ]
+  },
+  {
+   "start": 176.587,
+   "end": 190.184,
+   "text": "three post-mortems and an agent in a pear tree in the tenth month of outage my true love gave to me ten percent a failing",
+   "words": [
+    {
+     "w": "three",
+     "start": 176.587,
+     "end": 177.148,
+     "score": 0.745
+    },
+    {
+     "w": "post-mortems",
+     "start": 177.228,
+     "end": 178.389,
+     "score": 0.827
+    },
+    {
+     "w": "and",
+     "start": 178.59,
+     "end": 178.77,
+     "score": 0.833
+    },
+    {
+     "w": "an",
+     "start": 178.81,
+     "end": 178.87,
+     "score": 0.459
+    },
+    {
+     "w": "agent",
+     "start": 179.631,
+     "end": 180.151,
+     "score": 0.843
+    },
+    {
+     "w": "in",
+     "start": 180.352,
+     "end": 180.472,
+     "score": 0.946
+    },
+    {
+     "w": "a",
+     "start": 180.552,
+     "end": 180.592,
+     "score": 0.93
+    },
+    {
+     "w": "pear",
+     "start": 180.692,
+     "end": 181.193,
+     "score": 0.708
+    },
+    {
+     "w": "tree",
+     "start": 181.273,
+     "end": 182.294,
+     "score": 0.751
+    },
+    {
+     "w": "in",
+     "start": 183.175,
+     "end": 183.335,
+     "score": 0.726
+    },
+    {
+     "w": "the",
+     "start": 183.415,
+     "end": 183.536,
+     "score": 0.786
+    },
+    {
+     "w": "tenth",
+     "start": 183.636,
+     "end": 184.016,
+     "score": 0.809
+    },
+    {
+     "w": "month",
+     "start": 184.277,
+     "end": 184.617,
+     "score": 0.854
+    },
+    {
+     "w": "of",
+     "start": 184.697,
+     "end": 184.757,
+     "score": 0.988
+    },
+    {
+     "w": "outage",
+     "start": 185.238,
+     "end": 185.738,
+     "score": 0.725
+    },
+    {
+     "w": "my",
+     "start": 185.798,
+     "end": 185.959,
+     "score": 0.99
+    },
+    {
+     "w": "true",
+     "start": 186.039,
+     "end": 186.299,
+     "score": 0.922
+    },
+    {
+     "w": "love",
+     "start": 186.379,
+     "end": 186.619,
+     "score": 0.865
+    },
+    {
+     "w": "gave",
+     "start": 186.659,
+     "end": 186.9,
+     "score": 0.876
+    },
+    {
+     "w": "to",
+     "start": 186.96,
+     "end": 187.08,
+     "score": 0.917
+    },
+    {
+     "w": "me",
+     "start": 187.24,
+     "end": 187.601,
+     "score": 0.858
+    },
+    {
+     "w": "ten",
+     "start": 188.442,
+     "end": 188.782,
+     "score": 0.78
+    },
+    {
+     "w": "percent",
+     "start": 188.902,
+     "end": 189.343,
+     "score": 0.887
+    },
+    {
+     "w": "a",
+     "start": 189.603,
+     "end": 189.643,
+     "score": 0.885
+    },
+    {
+     "w": "failing",
+     "start": 189.703,
+     "end": 190.184,
+     "score": 0.94
+    }
+   ]
+  },
+  {
+   "start": 190.832,
+   "end": 192.093,
+   "text": "now generally available.",
+   "words": [
+    {
+     "w": "now",
+     "start": 190.832,
+     "end": 190.992,
+     "score": 0.998
+    },
+    {
+     "w": "generally",
+     "start": 191.112,
+     "end": 191.532,
+     "score": 0.838
+    },
+    {
+     "w": "available.",
+     "start": 191.592,
+     "end": 192.093,
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "start": 192.833,
+   "end": 196.835,
+   "text": "Nine-tenths of sign-ups, eight hours awaiting.",
+   "words": [
+    {
+     "w": "Nine-tenths",
+     "start": 192.833,
+     "end": 193.694,
+     "score": 0.691
+    },
+    {
+     "w": "of",
+     "start": 193.754,
+     "end": 193.814,
+     "score": 0.978
+    },
+    {
+     "w": "sign-ups,",
+     "start": 193.954,
+     "end": 194.534,
+     "score": 0.877
+    },
+    {
+     "w": "eight",
+     "start": 195.274,
+     "end": 195.475,
+     "score": 0.695
+    },
+    {
+     "w": "hours",
+     "start": 195.535,
+     "end": 196.035,
+     "score": 0.772
+    },
+    {
+     "w": "awaiting.",
+     "start": 196.055,
+     "end": 196.835,
+     "score": 0.825
+    }
+   ]
+  },
+  {
+   "start": 197.196,
+   "end": 197.436,
+   "text": "747.",
+   "words": [
+    {
+     "w": "747.",
+     "start": 197.196,
+     "end": 197.436,
+     "score": 0.737
+    }
+   ]
+  },
+  {
+   "start": 197.476,
+   "end": 199.137,
+   "text": "Seven hours of nothing.",
+   "words": [
+    {
+     "w": "Seven",
+     "start": 197.476,
+     "end": 198.076,
+     "score": 0.691
+    },
+    {
+     "w": "hours",
+     "start": 198.116,
+     "end": 198.416,
+     "score": 0.759
+    },
+    {
+     "w": "of",
+     "start": 198.456,
+     "end": 198.536,
+     "score": 0.827
+    },
+    {
+     "w": "nothing.",
+     "start": 198.676,
+     "end": 199.137,
+     "score": 0.893
+    }
+   ]
+  },
+  {
+   "start": 199.237,
+   "end": 200.077,
+   "text": "Six degraded.",
+   "words": [
+    {
+     "w": "Six",
+     "start": 199.237,
+     "end": 199.497,
+     "score": 0.985
+    },
+    {
+     "w": "degraded.",
+     "start": 199.537,
+     "end": 200.077,
+     "score": 0.891
+    }
+   ]
+  },
+  {
+   "start": 200.377,
+   "end": 201.058,
+   "text": "Doesn't count.",
+   "words": [
+    {
+     "w": "Doesn't",
+     "start": 200.377,
+     "end": 200.637,
+     "score": 0.578
+    },
+    {
+     "w": "count.",
+     "start": 200.817,
+     "end": 201.058,
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "start": 201.238,
+   "end": 201.518,
+   "text": "500!",
+   "words": [
+    {
+     "w": "500!",
+     "start": 201.238,
+     "end": 201.518,
+     "score": 0.984
+    }
+   ]
+  },
+  {
+   "start": 201.718,
+   "end": 206.2,
+   "text": "Developer, developer, developer, developer, developer, developer, developers!",
+   "words": [
+    {
+     "w": "Developer,",
+     "start": 201.718,
+     "end": 202.618,
+     "score": 0.568
+    },
+    {
+     "w": "developer,",
+     "start": 202.638,
+     "end": 203.199,
+     "score": 0.606
+    },
+    {
+     "w": "developer,",
+     "start": 203.219,
+     "end": 203.779,
+     "score": 0.526
+    },
+    {
+     "w": "developer,",
+     "start": 203.799,
+     "end": 204.379,
+     "score": 0.456
+    },
+    {
+     "w": "developer,",
+     "start": 204.399,
+     "end": 204.94,
+     "score": 0.499
+    },
+    {
+     "w": "developer,",
+     "start": 204.96,
+     "end": 205.54,
+     "score": 0.578
+    },
+    {
+     "w": "developers!",
+     "start": 205.56,
+     "end": 206.2,
+     "score": 0.589
+    }
+   ]
+  },
+  {
+   "start": 206.801,
+   "end": 219.568,
+   "text": "Four April Fools, three postmortems, two cash stampedes, and an agent in a pear tree.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 206.801,
+     "end": 207.241,
+     "score": 0.812
+    },
+    {
+     "w": "April",
+     "start": 207.541,
+     "end": 207.921,
+     "score": 0.809
+    },
+    {
+     "w": "Fools,",
+     "start": 208.001,
+     "end": 208.622,
+     "score": 0.822
+    },
+    {
+     "w": "three",
+     "start": 209.222,
+     "end": 209.562,
+     "score": 0.799
+    },
+    {
+     "w": "postmortems,",
+     "start": 209.842,
+     "end": 211.023,
+     "score": 0.878
+    },
+    {
+     "w": "two",
+     "start": 211.683,
+     "end": 212.084,
+     "score": 0.829
+    },
+    {
+     "w": "cash",
+     "start": 212.284,
+     "end": 212.564,
+     "score": 0.89
+    },
+    {
+     "w": "stampedes,",
+     "start": 212.584,
+     "end": 213.524,
+     "score": 0.859
+    },
+    {
+     "w": "and",
+     "start": 213.745,
+     "end": 213.925,
+     "score": 0.861
+    },
+    {
+     "w": "an",
+     "start": 213.965,
+     "end": 214.025,
+     "score": 0.682
+    },
+    {
+     "w": "agent",
+     "start": 214.705,
+     "end": 216.686,
+     "score": 0.953
+    },
+    {
+     "w": "in",
+     "start": 216.886,
+     "end": 217.266,
+     "score": 0.882
+    },
+    {
+     "w": "a",
+     "start": 217.587,
+     "end": 217.727,
+     "score": 0.926
+    },
+    {
+     "w": "pear",
+     "start": 217.867,
+     "end": 218.747,
+     "score": 0.656
+    },
+    {
+     "w": "tree.",
+     "start": 219.007,
+     "end": 219.568,
+     "score": 0.671
+    }
+   ]
+  },
+  {
+   "start": 220.836,
+   "end": 228.029,
+   "text": "In the eleventh month of outage My true love gave to me Eleven still migrating",
+   "words": [
+    {
+     "w": "In",
+     "start": 220.836,
+     "end": 220.936,
+     "score": 0.894
+    },
+    {
+     "w": "the",
+     "start": 220.976,
+     "end": 221.177,
+     "score": 0.9
+    },
+    {
+     "w": "eleventh",
+     "start": 221.377,
+     "end": 221.958,
+     "score": 0.817
+    },
+    {
+     "w": "month",
+     "start": 222.119,
+     "end": 222.459,
+     "score": 0.834
+    },
+    {
+     "w": "of",
+     "start": 222.519,
+     "end": 222.579,
+     "score": 0.796
+    },
+    {
+     "w": "outage",
+     "start": 222.98,
+     "end": 223.521,
+     "score": 0.883
+    },
+    {
+     "w": "My",
+     "start": 223.641,
+     "end": 223.802,
+     "score": 0.887
+    },
+    {
+     "w": "true",
+     "start": 223.862,
+     "end": 224.162,
+     "score": 0.846
+    },
+    {
+     "w": "love",
+     "start": 224.222,
+     "end": 224.463,
+     "score": 0.936
+    },
+    {
+     "w": "gave",
+     "start": 224.523,
+     "end": 224.783,
+     "score": 0.902
+    },
+    {
+     "w": "to",
+     "start": 224.823,
+     "end": 224.964,
+     "score": 0.739
+    },
+    {
+     "w": "me",
+     "start": 225.104,
+     "end": 225.344,
+     "score": 0.818
+    },
+    {
+     "w": "Eleven",
+     "start": 226.246,
+     "end": 226.667,
+     "score": 0.808
+    },
+    {
+     "w": "still",
+     "start": 226.747,
+     "end": 227.168,
+     "score": 0.886
+    },
+    {
+     "w": "migrating",
+     "start": 227.248,
+     "end": 228.029,
+     "score": 0.884
+    }
+   ]
+  },
+  {
+   "start": 232.59,
+   "end": 237.595,
+   "text": "In the 12th month of outage, my true love gave to me... 12 months.",
+   "words": [
+    {
+     "w": "In",
+     "start": 232.59,
+     "end": 232.71,
+     "score": 0.871
+    },
+    {
+     "w": "the",
+     "start": 232.81,
+     "end": 232.91,
+     "score": 0.996
+    },
+    {
+     "w": "12th",
+     "start": 233.211,
+     "end": 233.451,
+     "score": 0.554
+    },
+    {
+     "w": "month",
+     "start": 233.691,
+     "end": 234.032,
+     "score": 0.876
+    },
+    {
+     "w": "of",
+     "start": 234.112,
+     "end": 234.172,
+     "score": 0.869
+    },
+    {
+     "w": "outage,",
+     "start": 234.552,
+     "end": 235.133,
+     "score": 0.859
+    },
+    {
+     "w": "my",
+     "start": 235.213,
+     "end": 235.413,
+     "score": 0.793
+    },
+    {
+     "w": "true",
+     "start": 235.473,
+     "end": 235.753,
+     "score": 0.886
+    },
+    {
+     "w": "love",
+     "start": 235.813,
+     "end": 236.074,
+     "score": 0.92
+    },
+    {
+     "w": "gave",
+     "start": 236.114,
+     "end": 236.374,
+     "score": 0.905
+    },
+    {
+     "w": "to",
+     "start": 236.414,
+     "end": 236.574,
+     "score": 0.948
+    },
+    {
+     "w": "me...",
+     "start": 236.694,
+     "end": 237.155,
+     "score": 0.771
+    },
+    {
+     "w": "12",
+     "start": 237.195,
+     "end": 237.295,
+     "score": 0.876
+    },
+    {
+     "w": "months.",
+     "start": 237.335,
+     "end": 237.595,
+     "score": 0.963
+    }
+   ]
+  },
+  {
+   "start": 237.896,
+   "end": 239.537,
+   "text": "Deadline coming.",
+   "words": [
+    {
+     "w": "Deadline",
+     "start": 237.896,
+     "end": 239.017,
+     "score": 0.892
+    },
+    {
+     "w": "coming.",
+     "start": 239.137,
+     "end": 239.537,
+     "score": 0.914
+    }
+   ]
+  },
+  {
+   "start": 239.817,
+   "end": 240.058,
+   "text": "11.",
+   "words": [
+    {
+     "w": "11.",
+     "start": 239.817,
+     "end": 240.058,
+     "score": 0.877
+    }
+   ]
+  },
+  {
+   "start": 240.258,
+   "end": 242.42,
+   "text": "Still migrating.",
+   "words": [
+    {
+     "w": "Still",
+     "start": 240.258,
+     "end": 240.718,
+     "score": 0.737
+    },
+    {
+     "w": "migrating.",
+     "start": 240.979,
+     "end": 242.42,
+     "score": 0.895
+    }
+   ]
+  },
+  {
+   "start": 242.48,
+   "end": 244.502,
+   "text": "10% of failing.",
+   "words": [
+    {
+     "w": "10%",
+     "start": 242.48,
+     "end": 243.241,
+     "score": 0.804
+    },
+    {
+     "w": "of",
+     "start": 243.741,
+     "end": 243.802,
+     "score": 0.313
+    },
+    {
+     "w": "failing.",
+     "start": 243.962,
+     "end": 244.502,
+     "score": 0.925
+    }
+   ]
+  },
+  {
+   "start": 244.582,
+   "end": 245.663,
+   "text": "Generally available.",
+   "words": [
+    {
+     "w": "Generally",
+     "start": 244.582,
+     "end": 245.043,
+     "score": 0.843
+    },
+    {
+     "w": "available.",
+     "start": 245.103,
+     "end": 245.663,
+     "score": 0.848
+    }
+   ]
+  },
+  {
+   "start": 245.824,
+   "end": 250.188,
+   "text": "9 tenths of sign-ups, 8 hours away.",
+   "words": [
+    {
+     "w": "9",
+     "start": 245.824,
+     "end": 246.304,
+     "score": 0.773
+    },
+    {
+     "w": "tenths",
+     "start": 246.384,
+     "end": 246.704,
+     "score": 0.571
+    },
+    {
+     "w": "of",
+     "start": 246.785,
+     "end": 246.865,
+     "score": 0.992
+    },
+    {
+     "w": "sign-ups,",
+     "start": 246.965,
+     "end": 247.585,
+     "score": 0.823
+    },
+    {
+     "w": "8",
+     "start": 247.986,
+     "end": 248.086,
+     "score": 0.936
+    },
+    {
+     "w": "hours",
+     "start": 248.246,
+     "end": 249.087,
+     "score": 0.867
+    },
+    {
+     "w": "away.",
+     "start": 249.227,
+     "end": 250.188,
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "start": 250.228,
+   "end": 250.488,
+   "text": "747.",
+   "words": [
+    {
+     "w": "747.",
+     "start": 250.228,
+     "end": 250.488,
+     "score": 0.854
+    }
+   ]
+  },
+  {
+   "start": 251.049,
+   "end": 252.23,
+   "text": "7 hours of nothing.",
+   "words": [
+    {
+     "w": "7",
+     "start": 251.049,
+     "end": 251.149,
+     "score": 0.4
+    },
+    {
+     "w": "hours",
+     "start": 251.169,
+     "end": 251.469,
+     "score": 0.83
+    },
+    {
+     "w": "of",
+     "start": 251.529,
+     "end": 251.629,
+     "score": 0.617
+    },
+    {
+     "w": "nothing.",
+     "start": 251.75,
+     "end": 252.23,
+     "score": 0.874
+    }
+   ]
+  },
+  {
+   "start": 252.47,
+   "end": 253.231,
+   "text": "6 degraded.",
+   "words": [
+    {
+     "w": "6",
+     "start": 252.47,
+     "end": 252.59,
+     "score": 0.974
+    },
+    {
+     "w": "degraded.",
+     "start": 252.65,
+     "end": 253.231,
+     "score": 0.868
+    }
+   ]
+  },
+  {
+   "start": 253.551,
+   "end": 254.152,
+   "text": "Doesn't count.",
+   "words": [
+    {
+     "w": "Doesn't",
+     "start": 253.551,
+     "end": 253.852,
+     "score": 0.812
+    },
+    {
+     "w": "count.",
+     "start": 253.972,
+     "end": 254.152,
+     "score": 0.363
+    }
+   ]
+  },
+  {
+   "start": 254.391,
+   "end": 254.951,
+   "text": "500!",
+   "words": [
+    {
+     "w": "500!",
+     "start": 254.391,
+     "end": 254.951,
+     "score": 0.783
+    }
+   ]
+  },
+  {
+   "start": 255.011,
+   "end": 256.933,
+   "text": "Developer, developer, developer!",
+   "words": [
+    {
+     "w": "Developer,",
+     "start": 255.011,
+     "end": 255.772,
+     "score": 0.732
+    },
+    {
+     "w": "developer,",
+     "start": 255.792,
+     "end": 256.352,
+     "score": 0.768
+    },
+    {
+     "w": "developer!",
+     "start": 256.372,
+     "end": 256.933,
+     "score": 0.748
+    }
+   ]
+  },
+  {
+   "start": 256.953,
+   "end": 257.553,
+   "text": "Developers!",
+   "words": [
+    {
+     "w": "Developers!",
+     "start": 256.953,
+     "end": 257.553,
+     "score": 0.603
+    }
+   ]
+  },
+  {
+   "start": 257.573,
+   "end": 259.394,
+   "text": "Developer, developer, developers!",
+   "words": [
+    {
+     "w": "Developer,",
+     "start": 257.573,
+     "end": 258.113,
+     "score": 0.673
+    },
+    {
+     "w": "developer,",
+     "start": 258.133,
+     "end": 258.694,
+     "score": 0.74
+    },
+    {
+     "w": "developers!",
+     "start": 258.714,
+     "end": 259.394,
+     "score": 0.821
+    }
+   ]
+  },
+  {
+   "start": 259.994,
+   "end": 271.462,
+   "text": "Four April Fools, three post-mortems, two cash stampedes, and an agent in a page.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 259.994,
+     "end": 260.475,
+     "score": 0.735
+    },
+    {
+     "w": "April",
+     "start": 260.735,
+     "end": 261.095,
+     "score": 0.855
+    },
+    {
+     "w": "Fools,",
+     "start": 261.175,
+     "end": 261.796,
+     "score": 0.843
+    },
+    {
+     "w": "three",
+     "start": 262.356,
+     "end": 262.756,
+     "score": 0.695
+    },
+    {
+     "w": "post-mortems,",
+     "start": 262.976,
+     "end": 264.137,
+     "score": 0.796
+    },
+    {
+     "w": "two",
+     "start": 264.777,
+     "end": 265.158,
+     "score": 0.837
+    },
+    {
+     "w": "cash",
+     "start": 265.358,
+     "end": 265.658,
+     "score": 0.81
+    },
+    {
+     "w": "stampedes,",
+     "start": 265.678,
+     "end": 266.619,
+     "score": 0.788
+    },
+    {
+     "w": "and",
+     "start": 266.819,
+     "end": 266.979,
+     "score": 0.89
+    },
+    {
+     "w": "an",
+     "start": 267.059,
+     "end": 267.139,
+     "score": 0.822
+    },
+    {
+     "w": "agent",
+     "start": 268.14,
+     "end": 269.16,
+     "score": 0.846
+    },
+    {
+     "w": "in",
+     "start": 269.4,
+     "end": 269.58,
+     "score": 0.594
+    },
+    {
+     "w": "a",
+     "start": 269.661,
+     "end": 269.701,
+     "score": 0.952
+    },
+    {
+     "w": "page.",
+     "start": 269.841,
+     "end": 271.462,
+     "score": 0.792
+    }
+   ]
+  },
+  {
+   "start": 272.983,
+   "end": 274.283,
+   "text": "Planet 2021.",
+   "words": [
+    {
+     "w": "Planet",
+     "start": 272.983,
+     "end": 273.743,
+     "score": 0.705
+    },
+    {
+     "w": "2021.",
+     "start": 273.863,
+     "end": 274.283,
+     "score": 0.71
+    }
+   ]
+  },
+  {
+   "start": 276.085,
+   "end": 281.708,
+   "text": "We won't go, we won't go, we won't go, we won't go until we get some uptime.",
+   "words": [
+    {
+     "w": "We",
+     "start": 276.085,
+     "end": 276.205,
+     "score": 0.994
+    },
+    {
+     "w": "won't",
+     "start": 276.245,
+     "end": 276.445,
+     "score": 0.545
+    },
+    {
+     "w": "go,",
+     "start": 276.545,
+     "end": 276.765,
+     "score": 0.916
+    },
+    {
+     "w": "we",
+     "start": 276.825,
+     "end": 276.945,
+     "score": 0.931
+    },
+    {
+     "w": "won't",
+     "start": 276.965,
+     "end": 277.125,
+     "score": 0.328
+    },
+    {
+     "w": "go,",
+     "start": 277.145,
+     "end": 277.405,
+     "score": 0.884
+    },
+    {
+     "w": "we",
+     "start": 277.746,
+     "end": 277.886,
+     "score": 0.901
+    },
+    {
+     "w": "won't",
+     "start": 277.926,
+     "end": 278.166,
+     "score": 0.473
+    },
+    {
+     "w": "go,",
+     "start": 278.246,
+     "end": 278.606,
+     "score": 0.924
+    },
+    {
+     "w": "we",
+     "start": 278.626,
+     "end": 278.666,
+     "score": 0.0
+    },
+    {
+     "w": "won't",
+     "start": 278.726,
+     "end": 278.986,
+     "score": 0.371
+    },
+    {
+     "w": "go",
+     "start": 279.026,
+     "end": 279.246,
+     "score": 0.722
+    },
+    {
+     "w": "until",
+     "start": 279.427,
+     "end": 279.867,
+     "score": 0.78
+    },
+    {
+     "w": "we",
+     "start": 279.927,
+     "end": 280.107,
+     "score": 0.871
+    },
+    {
+     "w": "get",
+     "start": 280.207,
+     "end": 280.427,
+     "score": 0.891
+    },
+    {
+     "w": "some",
+     "start": 280.487,
+     "end": 280.727,
+     "score": 0.866
+    },
+    {
+     "w": "uptime.",
+     "start": 281.188,
+     "end": 281.708,
+     "score": 0.79
+    }
+   ]
+  }
+ ]
+}

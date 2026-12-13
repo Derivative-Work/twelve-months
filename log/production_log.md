@@ -29,7 +29,7 @@ message numbers follow `docs/planning_chat/planning_chat.md` (snapshot index + 1
   `pyproject.toml` (torch 2.8.0+cu128, WhisperX 3.8.6, librosa 1.0.1). NLTK data copied from its `.venv` (`go-w`).
   Scripts copied from Chapter One and adapted (decisions 1).
 - **Machine at start:** GPU idle (RTX 5090, 271 MiB in use); load 3.3 from Sugar Push's three Blender jobs (CPU only,
-  about 1 GB each, finished by 09:45 local); 32 GB RAM available; 203 GB free on `/` (79% used). ComfyUI v0.42.1 in
+  about 1 GB each, finished by 09:32 local); 32 GB RAM available; 203 GB free on `/` (79% used). ComfyUI v0.42.1 in
   `~/ComfyUI` (FLUX.2 [dev], LTX-2.3), git-clean; Blender 5.2.5 LTS.
 
 ## 2. 2026-12-13 — Audio import
@@ -55,3 +55,55 @@ Git-ignored; in the manifest.
   separator heard as each instrument: vocal bass, vocal brass, pads.
 - **One silence:** below −60 dBFS for 0.3 s or more only at 0.41–0.71 s. Sound from 0.18 s to the last sample.
 - **Tempo:** about 103 bpm, not the brief's 110 (AI changes 1).
+
+## 4. 2026-12-13 — LongCat-Video-Avatar 1.6 installed in the existing ComfyUI (decisions 3)
+
+- **Node pack:** `git clone https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar.git` into
+  `~/ComfyUI/custom_nodes/`, checked out at `31fbd2209aeaa4c81534a23266f635832336d211` (2026-11-19), identical to the
+  copy read in scratch first (`diff -r`). No pip installs; ComfyUI stays at v0.42.1. `git fetch --tags` in
+  `~/ComfyUI` (remote refs only; the working tree is untouched) to compare releases.
+- **Weights:** `~/ComfyUI/.venv/bin/hf download PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI --revision 229fc63c857ab7c2a0cac1e20e25b5b3b356d57b`
+  (the int8 ConvRot transformer, both LoRAs, the Whisper encoder, README, LICENSE) and
+  `… Comfy-Org/LongCat-Video-Avatar --revision 440839e15db90ec3ccd2dab1a5ac5e5252adec6e` (`umt5_xxl_fp16`,
+  `wan_2.1_vae`, README) into `~/ComfyUI/models/_hf/<repo>/`, 09:16 to 09:36 local, 31.4 GB. Every file's sha256
+  matches its LFS oid on Hugging Face:
+
+| File | sha256 | Bytes | Linked as |
+| --- | --- | --- | --- |
+| `longcat_video_avatar_1.6_int8_convrot.safetensors` | `f952750e…c70044` | 15,973,910,144 | `diffusion_models/longcat-video-avatar/` |
+| `longcat_video_avatar_1.6_dmd_lora_bf16.safetensors` | `295c99b4…29433` | 1,664,211,200 | `loras/longcat-video-avatar/` |
+| `longcat_video_avatar_1.6_opsd_lora_bf16.safetensors` | `3841da4f…1c607` | 1,664,211,200 | `loras/longcat-video-avatar/` |
+| `whisper_large_v3_encoder_fp16.safetensors` | `819f90cb…6fbdd` | 1,273,994,472 | `audio_encoders/` |
+| `umt5_xxl_fp16.safetensors` | `7b8850f1…9db2af` | 11,366,399,385 | `text_encoders/` |
+| `wan_2.1_vae.safetensors` | `2fc39d31…48976b` | 253,815,318 | `vae/` |
+
+- 172 GB free on `/` afterwards.
+
+## 5. 2026-12-13 — Transcripts, the test line and the test stills (GPU: WhisperX, FLUX.2)
+
+- **Idle check:** `scripts/wait_idle.sh` ran from 09:32 and would not finish: it counts a `tail -f | ugrep` log monitor
+  left in Sugar Push's `scratch/m3_dance/r42` since Dec 10 (command name "2.1.340", 0.2% CPU), which isn't a job.
+  Judged by hand at 09:46: no Blender, ComfyUI or Remotion process since Sugar Push's three renders ended (09:30, its
+  last write), GPU at 271 MiB, 35 GB RAM available. The watcher was stopped by its task id.
+- **Transcripts:** `scripts/m0_transcribe.sh` (WhisperX large-v3, word timestamps) on the lead and backing stems and
+  the song → `timing/whisper_{lead,backing,song}.json` and logs (13, 7 and 7 s). Peak 5.7 GB VRAM; lowest 32.1 GB RAM
+  available (2 s samples, `log/render_logs/m0_transcribe_mem.log`).
+- **The test line:** `OMP_NUM_THREADS=4 nice .venv/bin/python -I scripts/lipsync_pick.py` → `timing/lipsync_candidates.json`:
+  every verse opening found in the lead stem's words, with the lead and backing stems' levels over it and the lead's
+  level just before it (inline follow-ups: the lead in 100 ms steps around each line). Verse 5's opening, the brief's
+  test line, has the backing choir 4.6 dB over the lead (backing above −40 dBFS in 99% of the line). The lead sings
+  alone in verses 6, 7, 10 and 11 (backing 15 to 29 dB down). **Verse 10's opening** (song 183.18–187.60 s; backing
+  above −40 dBFS in 0% of it) has the quietest lead-in of any verse (−40 to −48 dBFS for 0.8 s) and a pause after
+  "me": the clip is 182.50–188.20 s (`config/lipsync.json`; decisions 5).
+- **Test stills** (FLUX.2 [dev], `scripts/stills.py`, inside `scripts/comfy_batch.sh m2_stills` and `m2_stills_b`;
+  prompts in `log/prompts/stills/`, takes in `log/prompts/stills.md`; peak 31.3 GB VRAM, lowest 32.1 GB RAM
+  available):
+  - `c2_lead_test` (4 takes): a generic lead caroler. Every take has the mouth open, as if singing.
+  - `c2_recast_test` (4 takes): a male recast of Claudia with the canon's bob as written (human interventions 5). The
+    bob reads as a wig on a man; the streak and the star clip land on the same side (the canon has them on opposite
+    sides); every mouth is open; two takes are letterboxed.
+  - `c2_recast_v2` (4 takes): the bob as a man's cut with a heavy fringe, the streak and the clip placed in picture
+    terms ("on the left side of the picture"), "lips closed" without "singing". All four have closed lips and the
+    canon's sides; the cut still reads as a bowl cut. Seed 1227 is the test's still (the lantern lights the face from
+    below).
+

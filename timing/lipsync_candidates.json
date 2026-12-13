@@ -1,0 +1,218 @@
+[
+ {
+  "verse": 1,
+  "text": "In the first month of outage my true love gave to me",
+  "start": 10.293,
+  "end": 14.577,
+  "dur": 4.28,
+  "min_score": 0.739,
+  "mean_score": 0.837,
+  "m_onsets": {
+   "month": 11.394,
+   "my": 12.875,
+   "me": 14.316
+  },
+  "lead_db": -27.0,
+  "backing_db": -27.9,
+  "lead_minus_backing_db": 0.9,
+  "lead_db_before": -28.6
+ },
+ {
+  "verse": 2,
+  "text": "In the second month of outage my true love gave to me",
+  "start": 19.66,
+  "end": 24.004,
+  "dur": 4.34,
+  "min_score": 0.737,
+  "mean_score": 0.898,
+  "m_onsets": {
+   "month": 20.761,
+   "my": 22.242,
+   "me": 23.664
+  },
+  "lead_db": -25.6,
+  "backing_db": -22.9,
+  "lead_minus_backing_db": -2.7,
+  "lead_db_before": -33.2
+ },
+ {
+  "verse": 3,
+  "text": "In the third month of outage, my true love gave to me",
+  "start": 31.309,
+  "end": 35.592,
+  "dur": 4.28,
+  "min_score": 0.588,
+  "mean_score": 0.824,
+  "m_onsets": {
+   "month": 32.41,
+   "my": 33.891,
+   "me": 35.312
+  },
+  "lead_db": -26.1,
+  "backing_db": -23.5,
+  "lead_minus_backing_db": -2.6,
+  "lead_db_before": -31.3
+ },
+ {
+  "verse": 4,
+  "text": "In the fourth month of outage, my true love gave to me",
+  "start": 45.359,
+  "end": 49.642,
+  "dur": 4.28,
+  "min_score": 0.845,
+  "mean_score": 0.903,
+  "m_onsets": {
+   "month": 46.42,
+   "my": 47.921,
+   "me": 49.342
+  },
+  "lead_db": -25.7,
+  "backing_db": -24.8,
+  "lead_minus_backing_db": -0.9,
+  "lead_db_before": -28.1
+ },
+ {
+  "verse": 5,
+  "text": "In the fifth month of outage, my true love gave to me",
+  "start": 61.691,
+  "end": 65.874,
+  "dur": 4.18,
+  "min_score": 0.701,
+  "mean_score": 0.853,
+  "m_onsets": {
+   "month": 62.752,
+   "my": 64.213,
+   "me": 65.633
+  },
+  "lead_db": -27.5,
+  "backing_db": -22.9,
+  "lead_minus_backing_db": -4.6,
+  "lead_db_before": -25.2
+ },
+ {
+  "verse": 6,
+  "text": "In the sixth month of outage, my true love gave to me",
+  "start": 82.523,
+  "end": 86.965,
+  "dur": 4.44,
+  "min_score": 0.71,
+  "mean_score": 0.821,
+  "m_onsets": {
+   "month": 83.603,
+   "my": 85.064,
+   "me": 86.525
+  },
+  "lead_db": -25.8,
+  "backing_db": -43.8,
+  "lead_minus_backing_db": 18.0,
+  "lead_db_before": -26.3
+ },
+ {
+  "verse": 7,
+  "text": "In the seventh month of outage, my true love gave to me",
+  "start": 106.835,
+  "end": 111.299,
+  "dur": 4.46,
+  "min_score": 0.718,
+  "mean_score": 0.815,
+  "m_onsets": {
+   "month": 107.956,
+   "my": 109.457,
+   "me": 110.938
+  },
+  "lead_db": -24.2,
+  "backing_db": -39.6,
+  "lead_minus_backing_db": 15.4,
+  "lead_db_before": -28.5
+ },
+ {
+  "verse": 8,
+  "text": "In the eighth month of outage, my true love gave to me.",
+  "start": 116.427,
+  "end": 120.872,
+  "dur": 4.44,
+  "min_score": 0.67,
+  "mean_score": 0.823,
+  "m_onsets": {
+   "month": 117.528,
+   "my": 119.01,
+   "me": 120.472
+  },
+  "lead_db": -25.2,
+  "backing_db": -22.7,
+  "lead_minus_backing_db": -2.5,
+  "lead_db_before": -35.0
+ },
+ {
+  "verse": 9,
+  "text": "In the ninth month of outage, my true love gave to me",
+  "start": 161.314,
+  "end": 165.718,
+  "dur": 4.4,
+  "min_score": 0.743,
+  "mean_score": 0.842,
+  "m_onsets": {
+   "month": 162.415,
+   "my": 163.957,
+   "me": 165.398
+  },
+  "lead_db": -24.6,
+  "backing_db": -30.9,
+  "lead_minus_backing_db": 6.3,
+  "lead_db_before": -29.4
+ },
+ {
+  "verse": 10,
+  "text": "in the tenth month of outage my true love gave to me",
+  "start": 183.175,
+  "end": 187.601,
+  "dur": 4.43,
+  "min_score": 0.725,
+  "mean_score": 0.86,
+  "m_onsets": {
+   "month": 184.277,
+   "my": 185.798,
+   "me": 187.24
+  },
+  "lead_db": -26.0,
+  "backing_db": -55.1,
+  "lead_minus_backing_db": 29.1,
+  "lead_db_before": -27.8
+ },
+ {
+  "verse": 11,
+  "text": "In the eleventh month of outage My true love gave to me",
+  "start": 220.836,
+  "end": 225.344,
+  "dur": 4.51,
+  "min_score": 0.739,
+  "mean_score": 0.854,
+  "m_onsets": {
+   "month": 222.119,
+   "my": 223.641,
+   "me": 225.104
+  },
+  "lead_db": -25.1,
+  "backing_db": -46.1,
+  "lead_minus_backing_db": 21.0,
+  "lead_db_before": -31.2
+ },
+ {
+  "verse": null,
+  "text": "month of outage, my true love gave to me...",
+  "start": 233.691,
+  "end": 237.155,
+  "dur": 3.46,
+  "min_score": 0.771,
+  "mean_score": 0.87,
+  "m_onsets": {
+   "month": 233.691,
+   "my": 235.213,
+   "me": 236.694
+  },
+  "lead_db": -28.5,
+  "backing_db": -27.8,
+  "lead_minus_backing_db": -0.7,
+  "lead_db_before": -32.7
+ }
+]

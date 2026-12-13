@@ -1,0 +1,97 @@
+/home/antiai-aiclub/Projects/twelve-months/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:50: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6 and 7.
+          2. The PyTorch version (2.8.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 7: libavutil.so.59: cannot open shared object file: No such file or directory
+FFmpeg version 6: libavutil.so.58: cannot open shared object file: No such file or directory
+FFmpeg version 5: libavutil.so.57: cannot open shared object file: No such file or directory
+FFmpeg version 4: libavutil.so.56: cannot open shared object file: No such file or directory
+[end of libtorchcodec loading traceback].
+  warnings.warn(
+2026-12-13 09:46:22 - whisperx.vads.pyannote - INFO - Performing voice activity detection using Pyannote...
+Lightning automatically upgraded your loaded checkpoint from v1.5.4 to v2.6.6. To apply the upgrade to your files permanently, run `python -m lightning.pytorch.utilities.upgrade_checkpoint .venv/lib/python3.12/site-packages/whisperx/assets/pytorch_model.bin`
+/home/antiai-aiclub/Projects/twelve-months/.venv/lib/python3.12/site-packages/pyannote/audio/utils/reproducibility.py:72: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+[   0.76 -    5.20] We all went home for Christmas and left the agents on
+[  10.29 -   18.92] In the first month of outage my true love gave to me an agent in a pear tree.
+[  19.66 -   29.89] In the second month of outage my true love gave to me two cash stampies and an agent in a pear tree.
+[  31.31 -   44.68] In the third month of outage, my true love gave to me three postmortems, two cash stampedes and an agent in a pear tree.
+[  45.36 -   60.21] In the fourth month of outage, my true love gave to me four April fools, three postmortems, two cash stampedes and an agent in a pear tree.
+[  61.69 -   66.79] In the fifth month of outage, my true love gave to me 500!
+[  67.07 -   88.51] Developers, developers, developers, developers Four April Fools, three postmortems Two cash stampedes and an agent in a pear tree In the sixth month of outage, my true love gave to me Six degraded doesn't count
+[  89.40 -   90.70] Five hundreds!
+[  90.80 -   91.54] Developers!
+[  91.56 -   92.10] Developers!
+[  92.12 -   92.84] Developers!
+[  92.86 -   93.38] Developers!
+[  93.40 -   93.84] Developers!
+[  93.86 -   94.54] Developers!
+[  95.00 -   95.27] Developers!
+[  95.28 -   95.75] Developers!
+[  95.77 -   97.19] For April fools.
+[  97.21 -   98.39] For April fools.
+[  98.79 -  100.29] Free postmortems.
+[ 100.35 -  106.66] Two cash-stamped peas and an agent in a pear tree.
+[ 106.83 -  113.88] In the seventh month of outage, my true love gave to me seven hours of nothing.
+[ 113.96 -  115.42] Six degraded dozens.
+[ 116.43 -  120.87] In the eighth month of outage, my true love gave to me.
+[ 121.77 -  123.33] Eight hours of waiting.
+[ 123.38 -  124.24] Seven already seven.
+[ 124.28 -  125.78] Seven hours of nothing.
+[ 125.80 -  126.96] Six degraded.
+[ 126.98 -  127.64] Doesn't count.
+[ 127.80 -  128.36] 500!
+[ 128.38 -  130.16] Developer, developer, developer.
+[ 130.32 -  131.82] Developer, developer, developer.
+[ 132.66 -  159.53] Developers, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Agents, agents, agents, agents Agents, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Developers, agents, agents, agents Lessons, retry limits, retry budgets timeouts Availability, then capacity
+[ 160.33 -  161.07] than features.
+[ 161.31 -  170.70] In the ninth month of outage, my true love gave to me nine tenths of sign up, seven hours of nothing.
+[ 170.72 -  172.15] Five hundredths!
+[ 176.59 -  190.18] three post-mortems and an agent in a pear tree in the tenth month of outage my true love gave to me ten percent a failing
+[ 190.83 -  192.09] now generally available.
+[ 192.83 -  196.84] Nine-tenths of sign-ups, eight hours awaiting.
+[ 197.20 -  197.44] 747.
+[ 197.48 -  199.14] Seven hours of nothing.
+[ 199.24 -  200.08] Six degraded.
+[ 200.38 -  201.06] Doesn't count.
+[ 201.24 -  201.52] 500!
+[ 201.72 -  206.20] Developer, developer, developer, developer, developer, developer, developers!
+[ 206.80 -  219.57] Four April Fools, three postmortems, two cash stampedes, and an agent in a pear tree.
+[ 220.84 -  228.03] In the eleventh month of outage My true love gave to me Eleven still migrating
+[ 232.59 -  237.59] In the 12th month of outage, my true love gave to me... 12 months.
+[ 237.90 -  239.54] Deadline coming.
+[ 239.82 -  240.06] 11.
+[ 240.26 -  242.42] Still migrating.
+[ 242.48 -  244.50] 10% of failing.
+[ 244.58 -  245.66] Generally available.
+[ 245.82 -  250.19] 9 tenths of sign-ups, 8 hours away.
+[ 250.23 -  250.49] 747.
+[ 251.05 -  252.23] 7 hours of nothing.
+[ 252.47 -  253.23] 6 degraded.
+[ 253.55 -  254.15] Doesn't count.
+[ 254.39 -  254.95] 500!
+[ 255.01 -  256.93] Developer, developer, developer!
+[ 256.95 -  257.55] Developers!
+[ 257.57 -  259.39] Developer, developer, developers!
+[ 259.99 -  271.46] Four April Fools, three post-mortems, two cash stampedes, and an agent in a page.
+[ 272.98 -  274.28] Planet 2021.
+[ 276.08 -  281.71] We won't go, we won't go, we won't go, we won't go until we get some uptime.
+elapsed 13.02 s, peak RSS 4634432 kB

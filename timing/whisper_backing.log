@@ -1,0 +1,76 @@
+/home/antiai-aiclub/Projects/twelve-months/.venv/lib/python3.12/site-packages/pyannote/audio/core/io.py:50: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6 and 7.
+          2. The PyTorch version (2.8.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 7: libavutil.so.59: cannot open shared object file: No such file or directory
+FFmpeg version 6: libavutil.so.58: cannot open shared object file: No such file or directory
+FFmpeg version 5: libavutil.so.57: cannot open shared object file: No such file or directory
+FFmpeg version 4: libavutil.so.56: cannot open shared object file: No such file or directory
+[end of libtorchcodec loading traceback].
+  warnings.warn(
+2026-12-13 09:46:31 - whisperx.vads.pyannote - INFO - Performing voice activity detection using Pyannote...
+Lightning automatically upgraded your loaded checkpoint from v1.5.4 to v2.6.6. To apply the upgrade to your files permanently, run `python -m lightning.pytorch.utilities.upgrade_checkpoint .venv/lib/python3.12/site-packages/whisperx/assets/pytorch_model.bin`
+/home/antiai-aiclub/Projects/twelve-months/.venv/lib/python3.12/site-packages/pyannote/audio/utils/reproducibility.py:72: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+[   6.93 -   20.02] True love gave to me In the second month of outage My true love gave to me Agent in a pear tree
+[  31.82 -   35.65] Third month of outage, my true love gave to me.
+[  36.47 -   37.59] Three.
+[  41.79 -   44.63] Agent in a pear tree.
+[  45.81 -   49.61] For a month of outage, my true love gave to me.
+[  49.63 -   50.43] Two.
+[  50.51 -   54.84] Two beats and an agent in a pear tree.
+[  61.70 -   80.88] in the fifth month of outage my true love gave to me developers developers developers developers for april fools three post-mortems two cash stampedes and an agent in a pear tree
+[  90.79 -   92.75] Developers, developers, developers.
+[  93.28 -   95.06] Developers, developers, developers.
+[  95.70 -   97.32] Four April fools.
+[  98.00 -   99.74] Three post-mortems.
+[ 100.30 -  105.20] Two cash-down peas and an agent in a pear tree.
+[ 116.43 -  120.70] In the eighth month of outage my true love gave to me
+[ 123.36 -  130.37] 787 6 degraded Developer, developer, developer!
+[ 130.87 -  132.69] Developer, developer, developer!
+[ 133.51 -  134.39] Agents!
+[ 134.41 -  135.01] Disabled!
+[ 135.83 -  136.25] Agents!
+[ 136.43 -  136.73] Agents!
+[ 136.75 -  137.35] Disabled!
+[ 138.15 -  138.63] Agents!
+[ 139.33 -  139.71] Agents!
+[ 140.51 -  140.99] Agents!
+[ 141.67 -  142.03] Agents!
+[ 142.83 -  143.27] Agents!
+[ 144.57 -  144.93] Agents!
+[ 144.95 -  145.65] Developers!
+[ 146.97 -  147.39] Agents!
+[ 148.77 -  149.29] Agents!
+[ 161.30 -  171.43] In the ninth month of outage my true love gave to me 500!
+[ 172.41 -  181.75] Developer, developer, developer, developer, developer, developer Free postmortems and an agent in a pear tree
+[ 192.81 -  194.53] Nine tenths of psyops.
+[ 197.76 -  199.68] Seven hours of nothing.
+[ 201.98 -  206.21] Developer, developer, developer, developer, developer, developer, developers.
+[ 206.81 -  208.61] Four April fools.
+[ 209.21 -  211.03] Three postmortems.
+[ 211.69 -  217.53] Two cash stampedes and an agent in a
+[ 232.57 -  252.48] In the 12th month of outage, my true love gave to me 10% of failing, 9 tenths of signups, 7 hours of nothing, 60.
+[ 255.17 -  257.03] DEVELOPER, DEVELOPER, DEVELOPERS!
+[ 257.51 -  259.39] DEVELOPER, DEVELOPER, DEVELOPERS!
+[ 259.99 -  271.56] Four April Fools, three postmortems, two cash stampedes, and an agent in a pear tree.
+[ 276.08 -  280.97] We won't go, we won't go, we won't go, we won't go until we get some more uptime.
+elapsed 6.97 s, peak RSS 4612000 kB

@@ -1,0 +1,49 @@
+{
+  "_doc": "FLUX.2 [dev] stills (scripts/stills.py). Prompt = subject + style. The lip-sync test's C2 stills are stand-ins: a generic lead caroler, and a male recast of Claudia (claudia.gallery's open character, after the canon's identity text; the human is considering it: human interventions 5). Their look is not the video's, which M3 settles.",
+  "model": {
+    "unet": "flux2_dev_fp8mixed.safetensors",
+    "clip": "mistral_3_small_flux2_fp4_mixed.safetensors",
+    "vae": "flux2-vae.safetensors",
+    "steps": 28,
+    "guidance": 4.0,
+    "sampler": "euler"
+  },
+  "styles": {
+    "film": "cinematic film still, photographed at night on 35mm film with a fast lens, shallow depth of field, natural skin texture, warm lantern light against cool blue snow light, gentle film grain, no text, no lettering, no logos"
+  },
+  "items": {
+    "c2_lead_test": {
+      "stage": "lipsync",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "subject": "A close-up of a caroler in his early thirties singing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, mouth gently closed between phrases, relaxed neutral expression, short dark beard, rosy cheeks from the cold, a grey knit beanie dusted with snow, a dark green wool coat, a thick red knit scarf loosened below his chin so his mouth and jaw are uncovered, warm light from a paper lantern held below the frame lighting his face from below, snowflakes falling, softly blurred warm windows of a house behind him"
+    },
+    "c2_recast_test": {
+      "stage": "lipsync",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "subject": "A close-up of a 28-year-old Caucasian American man singing carols outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, mouth gently closed between phrases, calm deadpan expression, a grown-up angular face with defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair cut in a blunt jaw-length bob with heavy straight bangs to his brows and one clay-orange streak through the bangs on his right side, a small flat clay-orange eight-pointed star hair clip above his left ear, a few snowflakes caught in his hair, a charcoal wool overcoat, a thick dark green knit scarf loosened below his chin so his mouth and jaw are uncovered, warm light from a paper lantern held below the frame lighting his face from below, snowflakes falling, softly blurred warm windows of a house behind him",
+      "v": 1,
+      "_note": "v1: the canon's bob, literally; reads as a wig on a man (production log 5)."
+    },
+    "c2_recast_v2": {
+      "stage": "lipsync",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "v2: the bob translated into a man's cut, the streak and the clip on the canon's sides (in picture terms), lips closed.",
+      "subject": "A close-up portrait of a 28-year-old Caucasian American man standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, calm deadpan expression, a grown-up angular face with defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy straight black hair in a short men's cut with a heavy straight fringe falling to his brows, one clay-orange streak through the fringe on the left side of the picture, a small flat clay-orange eight-pointed star clip in his hair above his ear on the right side of the picture, a few snowflakes caught in his hair, a charcoal wool overcoat, a thick dark green knit scarf loosened below his chin so his mouth and jaw are uncovered, warm light from a paper lantern below the frame lighting his face from below, snowflakes falling, softly blurred warm windows of a house behind him"
+    }
+  }
+}

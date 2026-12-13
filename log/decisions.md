@@ -50,3 +50,15 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - The human asked for the test right after setup (human interventions 4), so the brief's M2 runs before M1. The take
   is the draft straight from Suno; the test uses its own lead stem, which the human's edits are expected not to change
   within a verse.
+
+## 5. 2026-12-13 — The test line is verse 10's opening; the test still is a male recast (agent)
+
+- **Verse 10, not verse 5.** The brief chose verse 5's opening for its three lip closures; every verse opening has the
+  same three ("month", "my", "me"). In the take, verse 5's opening has the backing choir over the lead, so the lead
+  stem there carries the choir's bleed, and a one-singer close-up would be driven by more than one voice. Verse 10's
+  opening is sung by the lead alone, from a near-silent lead-in (production log 5). The C2 shots stay where the brief
+  puts them (TM15, TM46, TM66); only the test moves.
+- **The recast's still.** The human is weighing a Claudia video with a male recast (human interventions 5), so the
+  test's start image is a recast (v2, seed 1227): if the look is chosen, the test is on the face that will sing; if
+  not, the lip sync is judged the same way on any close face. Both stills are local and free; the generic caroler's
+  takes are kept.

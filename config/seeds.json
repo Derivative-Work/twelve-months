@@ -1,6 +1,6 @@
 {
-  "_doc": "Every random process reads its seed here (CLAUDE.md). main: the project's seed (December 25); lipsync_test: the M2 lip-sync test's takes, seed + take index.",
+  "_doc": "Every random process reads its seed here (CLAUDE.md). main: the project's seed (December 25). stills: FLUX.2 takes, one seed a take. lipsync_test: LongCat takes; segment n of a take draws its noise from seed + n.",
   "main": 1225,
-  "lipsync_still": 1225,
-  "lipsync_test": 1225
+  "stills": [1225, 1226, 1227, 1228],
+  "lipsync_test": [1225, 1226, 1227]
 }
