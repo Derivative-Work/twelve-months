@@ -163,3 +163,23 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   - Verse 2 uses the group plate already made (`cast_front_v3_s1226_fp`, the timber frame across the street).
   - The clips cover only what the human's audio edits should leave alone: the verse openings and the shouts
     (`config/verse_clips.json`). The verse 9 "Shh!" and the coda wait for the edit.
+
+## 12. 2026-12-13 — A fifth caroler, the maintainer: open-source agents, the vocal percussion (human, with the agent's design)
+
+- **The human's call** (human interventions 14 to 16): a fifth member sings the vocal percussion. She stands in for
+  the open-source agents, and her accessory is an open padlock: of twelve takes the human picked the lapel pin
+  (`cast_oss_pin_v3_s1227`), the only one where the lock reads open.
+- **Deviations from the brief:**
+  - Five carolers, not four. The style prompt already asked for "five-part close harmony… crisp beatbox percussion",
+    so the picture now has a face for each part Suno's separator found: the lead, the backing harmony (the prim one and
+    the twin), the bass (the pilot, if the experiments hold) and the percussion.
+  - The guardrail "no beatboxer at a mic" holds: no microphone, and she stands with the others at the door, not in a
+    line.
+  - The disclosure card's list of stand-ins gains "open-source agents", which names no maker.
+- **The agent's design** (`docs/cast.md` draft 3, for the human at M3): a South Asian woman in her early sixties, so
+  that the five are visibly different in age, build and background, and two of them women; no maker's colour (open
+  source has no single maker), but a scarf knitted from mismatched wool and a jacket darned in different wools; her
+  beat is keeping time.
+- **Effect:** the verse plates are made again with five people (version 2; production log 15 kept version 1's seven
+  takes), and every group clip gains her face, driven by the percussion in whatever form the experiments find LongCat
+  can follow.
