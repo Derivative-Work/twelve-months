@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-13T10:43:58-05:00	2026-12-13T10:53:23-05:00	.venv/bin/python -I scripts/stills.py cast_claude cast_copilot cast_chatgpt cast_gemini cast_c1

@@ -200,3 +200,25 @@ in) for listening.
   89% of the rating, 3.8 min of battery runtime estimated at the lowest). 9 of 571 UPS readings timed out.
 - **The gated batch, the first through the new wrapper:** 386 s of work, GPU 56.5 Wh (mean 527 W, peak 583 W), UPS
   76.1 Wh (mean 723 W, peak 765 W); 5 readings timed out. Idle before it: GPU 19.5 W, UPS 135–153 W.
+
+## 9. 2026-12-13 — Cast draft 1: the four stand-ins and the four from the front (GPU: FLUX.2)
+
+- **The cast** is drafted in `docs/cast.md` (decisions 7): identity text per caroler, written into each prompt word for
+  word. Items `cast_claude`, `cast_copilot`, `cast_chatgpt`, `cast_gemini` (portraits at night with a lantern) and
+  `cast_c1` (the four from behind at the old house's door) in `config/stills.json`.
+- **Run:** `scripts/comfy_batch.sh m3_cast1 '.venv/bin/python -I scripts/stills.py cast_claude cast_copilot
+  cast_chatgpt cast_gemini cast_c1'` → 20 takes, about 27 s each; lowest 32.0 GB RAM available, peak 31.3 GB VRAM;
+  GPU 69.0 Wh, UPS 96.4 Wh (`m3_cast1_power.json`). Sheet: `review/m3/cast1.jpg` (`scripts/contact_sheet.py`).
+- **What came back:**
+  - Every accent reads, from the front and from behind (`cast_c1`): the aviator cap and goggles, the streak and the
+    star clip, the braid and the ombre scarf, the teal beanie. The speech-bubble pin is clear in three ChatGPT takes.
+  - The lead's cut still reads as a bowl cut in all four. All four Gemini takes smile with the mouth open ("lively,
+    open face and laugh lines" outweighs "lips closed"). ChatGPT's "rimless glasses" came back wire-rimmed.
+  - Provisional picks for the group test, the agent's (`config/picks.json`): Claude s1225, Copilot s1227, ChatGPT s1226,
+    Gemini s1226.
+- **The four from the front** (human interventions 9): `cast_front`, conditioned on the four picks in order (FLUX.2
+  reference latents), `scripts/comfy_batch.sh m3_cast_front '.venv/bin/python -I scripts/stills.py cast_front'` → 4
+  takes, about 162 s each with four references; peak 29.4 GB VRAM; GPU 95.1 Wh, UPS 127.3 Wh, 18 UPS readings timed
+  out. s1226 lost the ChatGPT stand-in; s1227 has him small at the back; s1225 has all four; **s1228** has all four
+  large, with the half-built house in its frame behind them, and is the group test's still. In it Gemini's head hides
+  the ChatGPT stand-in's mouth: the next group still asks for every face clear.

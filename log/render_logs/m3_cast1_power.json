@@ -1,0 +1,56 @@
+{
+  "name": "m3_cast1",
+  "run": {
+    "window": [
+      "2026-12-13T10:43:49-05:00",
+      "2026-12-13T10:53:31-05:00"
+    ],
+    "seconds": 582.5,
+    "gpu": {
+      "energy_wh": 69.352,
+      "samples": 583,
+      "peak_power_w": 506.66,
+      "mean_power_w": 427.9,
+      "peak_mem_mib": 32049.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 97.233,
+      "samples": 361,
+      "failed_samples": 1,
+      "peak_power_w": 729.0,
+      "mean_power_w": 597.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T10:43:58-05:00",
+        "2026-12-13T10:53:23-05:00"
+      ],
+      "seconds": 565.0,
+      "gpu": {
+        "energy_wh": 68.986,
+        "samples": 565,
+        "peak_power_w": 506.66,
+        "mean_power_w": 439.6,
+        "peak_mem_mib": 32049.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 96.438,
+        "samples": 350,
+        "failed_samples": 0,
+        "peak_power_w": 729.0,
+        "mean_power_w": 609.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py cast_claude cast_copilot cast_chatgpt cast_gemini cast_c1"
+    }
+  ]
+}

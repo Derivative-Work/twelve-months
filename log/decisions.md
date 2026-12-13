@@ -71,3 +71,24 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **Ungated:** the human judged the ungated takes good on playback, where the agent's frame sheets had failed them for
   the mouth moving in the rests (production log 7). The close-ups are driven by the lead stem as it is; the gate stays
   in `lipsync_test.py` as an option (`"gate": true`), not the default.
+
+## 7. 2026-12-13 — The four carolers are the makers' agents (human, with the agent's design)
+
+- **The human's call** (human interventions 7 and 8): the lead stays a Claude stand-in, a male recast of Claudia, and
+  the other three stand in for Copilot, ChatGPT and Gemini. The carolers are the agents, left on when the developers
+  went home. This answers open question 2: the Claude colour is no longer one-sided, because every maker at the door
+  wears its own.
+- **Deviations from the brief:**
+  - Narrator: four agents, not "four carolers (developers)". The lyric is unchanged.
+  - Guardrails: the makers' colours are allowed on the four carolers' accents only (clay orange, black and white, teal
+    green, a blue-to-violet ombre), with one accessory each in a generic shape. Logos and marks stay banned everywhere, no
+    maker's name or lettering is generated in the picture, and the sets get none of the makers' colours.
+  - Disclosure: the card names the four stand-ins as fan personifications not affiliated with or endorsed by Anthropic,
+    GitHub, Microsoft, OpenAI or Google, and credits Claudia ("Claudia is an open character by anabology
+    (claudia.gallery)"). The M6 auditors are told; Microsoft Copilot among them sees its own stand-in.
+- **The agent's design choices** (`docs/cast.md`, for the human at M3): who sings which part (the lead tenor for
+  Claude; the bass for Copilot, the eldest, whose house it is; the prim tenor, with the creator's asides and the
+  stopwatch, for ChatGPT, which powered Copilot's 2021 preview; the harmony for Gemini); the colours (black and white for
+  Copilot, GitHub's own palette, because a purple would clash with Gemini's ombre); the accessories (Claudia's star clip,
+  aviator goggles, a speech-bubble pin, twin bead earrings); four visibly different adults, of different ages, builds
+  and backgrounds, none cast to echo a maker's executive.

@@ -1,0 +1,56 @@
+{
+  "name": "m3_cast_front",
+  "run": {
+    "window": [
+      "2026-12-13T10:54:03-05:00",
+      "2026-12-13T11:05:17-05:00"
+    ],
+    "seconds": 674.7,
+    "gpu": {
+      "energy_wh": 95.529,
+      "samples": 675,
+      "peak_power_w": 562.85,
+      "mean_power_w": 509.1,
+      "peak_mem_mib": 30065.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 129.24,
+      "samples": 293,
+      "failed_samples": 18,
+      "peak_power_w": 747.0,
+      "mean_power_w": 691.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T10:54:12-05:00",
+        "2026-12-13T11:05:09-05:00"
+      ],
+      "seconds": 657.0,
+      "gpu": {
+        "energy_wh": 95.073,
+        "samples": 657,
+        "peak_power_w": 562.85,
+        "mean_power_w": 520.9,
+        "peak_mem_mib": 30065.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 127.315,
+        "samples": 287,
+        "failed_samples": 18,
+        "peak_power_w": 747.0,
+        "mean_power_w": 699.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py cast_front"
+    }
+  ]
+}

@@ -44,6 +44,78 @@
       "takes": 4,
       "_note": "v2: the bob translated into a man's cut, the streak and the clip on the canon's sides (in picture terms), lips closed.",
       "subject": "A close-up portrait of a 28-year-old Caucasian American man standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, calm deadpan expression, a grown-up angular face with defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy straight black hair in a short men's cut with a heavy straight fringe falling to his brows, one clay-orange streak through the fringe on the left side of the picture, a small flat clay-orange eight-pointed star clip in his hair above his ear on the right side of the picture, a few snowflakes caught in his hair, a charcoal wool overcoat, a thick dark green knit scarf loosened below his chin so his mouth and jaw are uncovered, warm light from a paper lantern below the frame lighting his face from below, snowflakes falling, softly blurred warm windows of a house behind him"
+    },
+    "cast_claude": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "Cast draft 1 (docs/cast.md; decisions 7).",
+      "subject": "A portrait of a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on the left side of the picture, a small flat clay-orange eight-pointed star clip in his hair above his ear on the right side of the picture, a charcoal wool overcoat and a thick oatmeal knit scarf loosened below his chin, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_copilot": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "Cast draft 1 (docs/cast.md; decisions 7).",
+      "subject": "A portrait of a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps, round vintage aviator goggles pushed up on the cap, a long black wool overcoat and a plain white knit scarf, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_chatgpt": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "Cast draft 1 (docs/cast.md; decisions 7).",
+      "subject": "A portrait of a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, rimless glasses, a teal-green knit beanie, a buttoned-up camel overcoat and a small teal-green enamel speech-bubble pin on its lapel, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_gemini": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "Cast draft 1 (docs/cast.md; decisions 7).",
+      "subject": "A portrait of an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over one shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, two matching blue-violet glass bead earrings and a dove-grey wool coat, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_c1": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "Cast draft 1: the four from behind (C1), to see whether the accents read without faces.",
+      "subject": "Four carolers seen from behind, over their shoulders, standing at the front door of an old two-storey clapboard house at night, the door closed and warm light in its small windows, deep snow on the porch steps, each caroler holding a glowing paper lantern; from left to right: a broad-shouldered man in a vintage brown leather aviator cap with sheepskin ear flaps and round aviator goggles pushed up on it, a long black wool overcoat and a white knit scarf; a man with glossy black hair, short at the sides, with one clay-orange streak and a small clay-orange star clip, a charcoal overcoat and an oatmeal scarf; a woman with a long black braid down her back and a long knit scarf dyed from bright blue to violet, in a dove-grey wool coat; a trim man in a teal-green knit beanie and a camel overcoat; snow falling, their breath visible in the cold air"
+    },
+    "cast_front": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "cast_claude",
+        "cast_copilot",
+        "cast_chatgpt",
+        "cast_gemini"
+      ],
+      "_note": "The four from the front, for a LongCat group test (human interventions 9): the picked portraits as references, in order.",
+      "subject": "The four people from images 1 to 4 together as a group of carolers, seen from the doorway of a house at night, a medium shot from the waist up, all four facing the camera and looking just past the lens, lips closed, standing close together on the snowy front path at slightly different depths, not in a line: in front on the left, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings; a step behind them, on the left, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; a step behind them, on the right, the trim man from image 3, in his teal-green beanie, rimless glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; behind them a snowy cul-de-sac, a half-built house in its timber frame across the street, snow falling, their breath visible in the cold air"
     }
   }
 }

@@ -86,3 +86,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Decided:** the lip-sync tool is LongCat-Video-Avatar 1.6, driven by the lead stem as it is, without the gate
   (decisions 6). The Claude-coloured lead stays, and the other carolers become stand-ins for Claude's competitors
   (open question 2; production log 9).
+
+## 8. 2026-12-13 — The stand-ins: roster, narrator, accents
+
+- **What:** the human's answers to the agent's three questions:
+  - The other three carolers stand in for "OpenAI, Google, Copilot" (the agent's recommendation; the other options
+    were OpenAI, Google and xAI, with Copilot as the pear tree only, or OpenAI, Cursor and Kimi, the makers the facts
+    name).
+  - The carolers are "the agents themselves" (recommended), not developers in their agents' colours.
+  - Each evokes its maker with "colour + one accessory" (recommended): the maker's colour and one small accessory in a
+    generic shape, never a logo's shape. The ban on logos, names and lettering stays.
+- **Done:** `docs/cast.md` (draft 1) and its first look tests (decisions 7; production log 9).
+

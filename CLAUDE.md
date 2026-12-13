@@ -21,13 +21,14 @@ mirror (`scripts/mirror_brief.py`). The planning chat is captured in `docs/plann
   the song describes (Claude Code's share of public GitHub commits; Claude models' own Copilot incidents; Anthropic
   competes with Copilot: brief, Disclosure). The creator worked on Outlook and Word at Microsoft from 2014 to 2017. The
   cross-lab audit (M6) includes Microsoft Copilot; any audit finding Claude rejects goes to the human.
-- **Guardrails (brief):** Ballmer never appears: no lookalike, no real footage of him, no recreation of the stage or
-  the event. The sweat-darkened dress shirt hangs on its hook and is never worn (a take where anyone wears it is
-  rejected, not fixed), and it is never cast as the buyer. No Microsoft, GitHub, npm, Linux Foundation, Azure, AWS or
-  Anthropic logos, colours or marks; no Octocat, penguin, unicorn error page or copy of GitHub's interface. No "All
-  Systems Operational" text anywhere. The four carolers are visibly different people, never a studio a cappella group
-  in a line on a plain backdrop, no beatboxer at a mic; style tags only, no group's name in any prompt. Secular
-  imagery: no church interior. Reject any face that resembles a real person, Ballmer above all.
+- **Guardrails (brief):** Ballmer never appears: no lookalike, no real footage of him, no recreation of the stage or the
+  event. The sweat-darkened dress shirt hangs on its hook and is never worn (a take where anyone wears it is rejected,
+  not fixed), and it is never cast as the buyer. No Microsoft, GitHub, npm, Linux Foundation, Azure, AWS, Anthropic,
+  OpenAI or Google logos or marks, and none of their colours except the four carolers' accents (`docs/cast.md`;
+  decisions 7); no Octocat, penguin, unicorn error page or copy of GitHub's interface. No "All Systems Operational" text
+  anywhere. The four carolers are the makers' agents (`docs/cast.md`), visibly different people, never a studio a
+  cappella group in a line on a plain backdrop, no beatboxer at a mic; style tags only, no group's name in any prompt.
+  Secular imagery: no church interior. Reject any face that resembles a real person, Ballmer above all.
 - **Words on screen come from code** (verse cards, captions, ghost text, the stacked status updates, the stopwatch,
   the banner, the calendar date, end cards, credits): prompt every sign, card and page blank.
 - **Audio:** the take is `audio/song/twelve-months-suno.wav` (283.60 s; Suno v6, a cover of Suno's public-domain
