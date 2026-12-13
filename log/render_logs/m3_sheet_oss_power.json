@@ -1,0 +1,108 @@
+{
+  "name": "m3_sheet_oss",
+  "run": {
+    "window": [
+      "2026-12-13T17:09:25-05:00",
+      "2026-12-13T17:30:44-05:00"
+    ],
+    "seconds": 1279.8,
+    "gpu": {
+      "energy_wh": 167.094,
+      "samples": 1280,
+      "peak_power_w": 585.68,
+      "mean_power_w": 469.7,
+      "peak_mem_mib": 32091.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 235.448,
+      "samples": 1218,
+      "failed_samples": 32,
+      "peak_power_w": 765.0,
+      "mean_power_w": 692.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T17:09:34-05:00",
+        "2026-12-13T17:23:21-05:00"
+      ],
+      "seconds": 827.0,
+      "gpu": {
+        "energy_wh": 109.956,
+        "samples": 827,
+        "peak_power_w": 585.68,
+        "mean_power_w": 478.7,
+        "peak_mem_mib": 32049.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 158.064,
+        "samples": 759,
+        "failed_samples": 11,
+        "peak_power_w": 765.0,
+        "mean_power_w": 689.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "OMP_NUM_THREADS=4 .venv/bin/python -I scripts/stills.py sheet_oss_q_left sheet_oss_q_right sheet_oss_p_left sheet_oss_p_right sheet_oss_back sheet_oss_x_smile sheet_oss_x_ah sheet_oss_x_oo sheet_oss_x_beat sheet_oss_full_front sheet_oss_full_q sheet_oss_full_back cast_oss_v2"
+    },
+    {
+      "window": [
+        "2026-12-13T17:23:24-05:00",
+        "2026-12-13T17:27:17-05:00"
+      ],
+      "seconds": 233.0,
+      "gpu": {
+        "energy_wh": 31.869,
+        "samples": 233,
+        "peak_power_w": 581.79,
+        "mean_power_w": 492.4,
+        "peak_mem_mib": 31987.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 42.313,
+        "samples": 272,
+        "failed_samples": 11,
+        "peak_power_w": 756.0,
+        "mean_power_w": 708.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_b8va.json"
+    },
+    {
+      "window": [
+        "2026-12-13T17:27:20-05:00",
+        "2026-12-13T17:30:35-05:00"
+      ],
+      "seconds": 195.0,
+      "gpu": {
+        "energy_wh": 24.912,
+        "samples": 195,
+        "peak_power_w": 578.37,
+        "mean_power_w": 459.8,
+        "peak_mem_mib": 32091.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 33.046,
+        "samples": 185,
+        "failed_samples": 8,
+        "peak_power_w": 765.0,
+        "mean_power_w": 688.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_pvoice.json"
+    }
+  ]
+}

@@ -489,3 +489,30 @@ in) for listening.
     the singers' against it (−0.6).
   - Both point the same way: LongCat moves a mouth for a voice. Round 2 gives each part a drive that sounds like one
     and keeps the part's timing (`scripts/proxy_drives.py`).
+
+## 17. 2026-12-13 — The maintainer's sheet; experiments, round 2 (GPU: FLUX.2, ComfyUI)
+
+- **Her hero** (`sheet_oss_hero`, from `cast_oss_pin_v3_s1227`): `scripts/comfy_batch.sh m3_sheet_oss_hero
+  '.venv/bin/python -I scripts/stills.py sheet_oss_hero'` → 4 takes, 54–64 s; 247 s, GPU 31.4 Wh, UPS 42.2 Wh. All four
+  hold the face, the silver crop, the scarf and the jacket, and every pin shows the open shackle. Pick: s1227, the
+  closest to the human's pick (the same warm closed-lip smile). Review: `review/m3/sheet_oss_heroes.jpg`.
+- **Her panels** (12, s1225) and `cast_oss_v2` (2 takes), stage 1 of `scripts/comfy_batch.sh m3_sheet_oss`: 827 s,
+  GPU 110.0 Wh, UPS 158.1 Wh. Sheets: `.venv/bin/python -I scripts/sheets.py compose oss` →
+  `assets/gen/sheets/oss_face_sheet.png`, `oss_reference_sheet.png`, `review/m3/sheet_oss.jpg`.
+  - Nine of twelve right first time: the angles hold her, and the expressions too (the open "ah" among them).
+  - To retake: the right profile puts the pin on her right lapel (the model copies an accessory onto the side that
+    shows, as with the lead's clip); the back puts it on her jacket's back; the full-length back came out face-on.
+- **Experiments, round 2** (stages 2 and 3; `scripts/proxy_drives.py`, new): each part a drive that sounds like a voice
+  and keeps the part's timing.
+  - `audio/stems/derived/bass_8va.wav`: the bass stem an octave up (librosa's pitch shift); in the window its notes
+    run C4, F3, A3 at the bass's own times.
+  - `audio/stems/derived/perc_voice.wav`: the drums and percussion summed, split into kick, snare and hat bands, each
+    band's envelope shaping a 140 Hz buzz through the formants of "oo" or "ah", or noise above 5 kHz; its loudness
+    follows the drums' at 0.90 (20 ms).
+  - Takes `copilot_b8va` (198.9 s) and `gemini_pvoice` (155.1 s); composites `comp_b8va`, `comp_pvoice` in
+    `assets/gen/lipsync/faces/v02_open/`; 195 + 233 s, GPU 56.8 Wh, UPS 75.4 Wh.
+  - **Neither opens a mouth.** The pilot's mouth darkness varies by 1.7 to 1.8 levels (his lips part slightly once,
+    mid-clip), the twin's by 2.5, against 17 to 24 for the singers on the vocal stems. LongCat moves a mouth for speech:
+    pitch, timing and formants are not enough. Review: `review/m4/v02_open_comp_{b8va,pvoice}_s1225_mouths.jpg`,
+    `review/m4/x_v02_experiments2.mp4` (sent to the human).
+- The whole batch: 1280 s, GPU 167.1 Wh, UPS 235.4 Wh (peak 765 W); lowest 27.4 GB RAM available.

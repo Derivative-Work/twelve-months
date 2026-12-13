@@ -181,3 +181,21 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | cast_oss_pin_v3 | 1226 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1226.png` | 27.1 | 2026-12-13T16:34:23-05:00 |
 | cast_oss_pin_v3 | 1227 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1227.png` | 27.0 | 2026-12-13T16:34:50-05:00 |
 | cast_oss_pin_v3 | 1228 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1228.png` | 27.2 | 2026-12-13T16:35:18-05:00 |
+| sheet_oss_hero (refs: cast_oss_pin) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1225.png` | 64.1 | 2026-12-13T17:05:58-05:00 |
+| sheet_oss_hero (refs: cast_oss_pin) | 1226 | 896×1120 | `assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1226.png` | 55.1 | 2026-12-13T17:06:54-05:00 |
+| sheet_oss_hero (refs: cast_oss_pin) | 1227 | 896×1120 | `assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1227.png` | 55.1 | 2026-12-13T17:07:49-05:00 |
+| sheet_oss_hero (refs: cast_oss_pin) | 1228 | 896×1120 | `assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1228.png` | 55.1 | 2026-12-13T17:08:44-05:00 |
+| sheet_oss_q_left (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_q_left/sheet_oss_q_left_s1225.png` | 71.0 | 2026-12-13T17:10:45-05:00 |
+| sheet_oss_q_right (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_q_right/sheet_oss_q_right_s1225.png` | 62.2 | 2026-12-13T17:11:47-05:00 |
+| sheet_oss_p_left (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_p_left/sheet_oss_p_left_s1225.png` | 58.2 | 2026-12-13T17:12:45-05:00 |
+| sheet_oss_p_right (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_p_right/sheet_oss_p_right_s1225.png` | 58.1 | 2026-12-13T17:13:43-05:00 |
+| sheet_oss_back (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_back/sheet_oss_back_s1225.png` | 58.1 | 2026-12-13T17:14:41-05:00 |
+| sheet_oss_x_smile (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_x_smile/sheet_oss_x_smile_s1225.png` | 58.1 | 2026-12-13T17:15:39-05:00 |
+| sheet_oss_x_ah (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_x_ah/sheet_oss_x_ah_s1225.png` | 58.1 | 2026-12-13T17:16:38-05:00 |
+| sheet_oss_x_oo (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_x_oo/sheet_oss_x_oo_s1225.png` | 58.1 | 2026-12-13T17:17:36-05:00 |
+| sheet_oss_x_beat (refs: sheet_oss_hero) | 1225 | 896×1120 | `assets/gen/stills/sheet_oss_x_beat/sheet_oss_x_beat_s1225.png` | 58.1 | 2026-12-13T17:18:34-05:00 |
+| sheet_oss_full_front (refs: sheet_oss_hero) | 1225 | 832×1248 | `assets/gen/stills/sheet_oss_full_front/sheet_oss_full_front_s1225.png` | 59.1 | 2026-12-13T17:19:33-05:00 |
+| sheet_oss_full_q (refs: sheet_oss_hero) | 1225 | 832×1248 | `assets/gen/stills/sheet_oss_full_q/sheet_oss_full_q_s1225.png` | 59.1 | 2026-12-13T17:20:32-05:00 |
+| sheet_oss_full_back (refs: sheet_oss_hero) | 1225 | 832×1248 | `assets/gen/stills/sheet_oss_full_back/sheet_oss_full_back_s1225.png` | 59.1 | 2026-12-13T17:21:31-05:00 |
+| cast_oss_v2 (refs: sheet_oss_hero) | 1225 | 1280×720 | `assets/gen/stills/cast_oss_v2/cast_oss_v2_s1225.png` | 56.1 | 2026-12-13T17:22:27-05:00 |
+| cast_oss_v2 (refs: sheet_oss_hero) | 1226 | 1280×720 | `assets/gen/stills/cast_oss_v2/cast_oss_v2_s1226.png` | 53.1 | 2026-12-13T17:23:20-05:00 |

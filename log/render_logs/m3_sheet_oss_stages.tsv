@@ -1,0 +1,4 @@
+start	end	stage
+2026-12-13T17:09:34-05:00	2026-12-13T17:23:21-05:00	OMP_NUM_THREADS=4 .venv/bin/python -I scripts/stills.py sheet_oss_q_left sheet_oss_q_right sheet_oss_p_left sheet_oss_p_right sheet_oss_back sheet_oss_x_smile sheet_oss_x_ah sheet_oss_x_oo sheet_oss_x_beat sheet_oss_full_front sheet_oss_full_q sheet_oss_full_back cast_oss_v2
+2026-12-13T17:23:24-05:00	2026-12-13T17:27:17-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_b8va.json
+2026-12-13T17:27:20-05:00	2026-12-13T17:30:35-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_pvoice.json

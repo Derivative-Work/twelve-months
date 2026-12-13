@@ -1,0 +1,9 @@
+=== 17:04:54 .venv/bin/python -I scripts/stills.py sheet_oss_hero
+sheet_oss_hero seed 1225: assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1225.png (64.1 s)
+sheet_oss_hero seed 1226: assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1226.png (55.1 s)
+sheet_oss_hero seed 1227: assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1227.png (55.1 s)
+sheet_oss_hero seed 1228: assets/gen/stills/sheet_oss_hero/sheet_oss_hero_s1228.png (55.1 s)
+Memory: lowest available 30.0 GB, peak swap 2.4 GB, peak VRAM 31.3 GB
+After stop: 36248 MB available
+Power, whole run: 247 s; GPU 31.414 Wh, mean 455.9 W, peak 585.03 W, peak 32081.0 MiB; UPS 42.202 Wh, mean 662.4 W, peak 783.0 W, ONLINE, 5 failed
+  stage 1: 230 s; GPU 30.983 Wh, mean 486.1 W, peak 585.03 W, peak 32081.0 MiB; UPS 41.809 Wh, mean 674.8 W, peak 783.0 W, ONLINE, 3 failed
