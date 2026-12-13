@@ -1,0 +1,175 @@
+[Intro - solo tenor, unaccompanied, slow]
+We all went home for Christmas
+and left the agents on.
+
+[Hum - all four voices, opening chord]
+
+[Verse 1 - January - choir]
+In the first month of outage
+my true love gave to me
+an agent in a pear tree.
+
+[Verse 2 - February]
+In the second month of outage
+my true love gave to me
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 3 - March]
+In the third month of outage
+my true love gave to me
+three post-mortems,
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 4 - April]
+In the fourth month of outage
+my true love gave to me
+four April fools,
+three post-mortems,
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 5 - May - full choir, broad]
+In the fifth month of outage
+my true love gave to me
+FIVE HUN-DREDS!
+[Shouted - breathless male baritone, conference-stage energy]
+Developers! Developers! Developers! Developers!
+[Choir]
+Four April fools,
+three post-mortems,
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 6 - June]
+In the sixth month of outage
+my true love gave to me
+six degraded
+[Whispered] (doesn't count)
+[Choir]
+FIVE HUN-DREDS!
+[Shouted - two voices, overlapping]
+Developers! Developers! Developers! Developers!
+Developers! Developers! Developers! Developers!
+[Choir]
+Four April fools,
+three post-mortems,
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 7 - July - partial outage, counts 30%]
+In the seventh month of outage
+my true love gave to me
+seven hours of nothing,
+six degraded
+[Whispered] (doesn't co-
+[Hard cut]
+
+[Verse 8 - August - choir pushing ahead of the beat]
+In the eighth month of outage
+my true love gave to me
+eight hours a-waiting
+[Spoken - prim tenor, aside] (seven forty-seven)
+[Choir]
+seven hours of nothing,
+six degraded
+[Whispered] (doesn't count)
+FIVE HUN-DREDS!
+[Shouted - many voices, accelerating, overlapping]
+Developers! Developers! Developers! Developers!
+Developers! Developers! Developers! Developers!
+[Echo choir - flat, robotic, multiplying]
+(Agents! Agents! Agents! Agents!)
+Developers! (Agents!) Developers! (Agents!)
+Developers! (Agents!) Developers! (Agents!)
+Develo- (Agents!) Deve- (Agents!) De- (Agents!) (Agents!) (Agents!)
+[Everything cuts out]
+[Silence - 3 seconds]
+
+[Interlude - spoken, one flat voice]
+Lessons.
+Retry limits. Retry budgets. Timeouts.
+Availability, then capacity, then features.
+
+[Verse 9 - September - limited functionality, every other gift]
+In the ninth month of outage
+my true love gave to me
+nine-tenths of signups,
+seven hours of nothing,
+FIVE HUN-DREDS!
+[Shouted - one voice, spaced]
+Developers! [rest 1 beat]
+Developers! [rest 2 beats]
+Developers! [rest half a beat]
+Developers!
+[Choir - sharply] Shh!
+Three post-mortems
+and an agent in a pear tree.
+
+[Verse 10 - October]
+In the tenth month of outage
+my true love gave to me
+ten percent a-failing
+[Backing - bright, announcer] (Now generally available!)
+[Choir]
+nine-tenths of signups,
+eight hours a-waiting
+[Spoken aside] (seven forty-seven)
+[Choir]
+seven hours of nothing,
+six degraded
+[Whispered] (doesn't count)
+FIVE HUN-DREDS!
+[Shouted - one voice, spaced]
+Developers! [rest 1 beat]
+Developers! [rest 2 beats]
+Developers! [rest 4 beats]
+[Choir]
+Four April fools,
+three post-mortems,
+two cache stampedes
+and an agent in a pear tree.
+
+[Verse 11 - November]
+In the eleventh month of outage
+my true love gave to me
+eleven still migrating,
+ten percent a-fail-
+[Cut mid-word]
+[Silence - 3 seconds]
+
+[Verse 12 - December - all voices, maestoso]
+In the twelfth month of outage
+my true love gave to me
+twelve months, deadline coming,
+eleven still migrating,
+ten percent a-failing
+[Backing] (generally available!)
+nine-tenths of signups,
+eight hours a-waiting
+[Spoken aside] (seven forty-seven)
+[Choir]
+seven hours of nothing,
+six degraded
+[Whispered] (doesn't count)
+FIVE HUN-DREDS!
+[Shouted - one voice, spaced, losing confidence]
+Developers! [rest 1 beat]
+Developers! [rest 2 beats]
+Developers?
+[Whispered - one small voice] agents
+[Choir - broad ritardando]
+Four April fools,
+three post-mortems,
+two cache stampedes
+and an agent in a pear-
+[Hard cut]
+
+[Silence - 2 seconds]
+[Spoken - prim tenor, aside] planted twenty twenty-one
+
+[Coda - four voices, quiet; the copies drop out one per line]
+We won't go, we won't go,
+we won't go until we get some.
+[Spoken, small] uptime

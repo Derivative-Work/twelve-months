@@ -1,0 +1,62 @@
+# Human interventions
+
+Append-only. Every human action: when, what, and why. Planning-chat message numbers follow
+`docs/planning_chat/planning_chat.md`.
+
+## 1. 2026-11-25 to 2026-12-13 UTC (logged retroactively) — Planning chat and brief
+
+- **What:** "GitHub is down, again. Look at what's known about their uptime history over the past year to see if this
+  could fit as a song along the others in the project, along with genre suggestions. I already know I want to include
+  a shot evoking the Microsoft "DEVELOPERS DEVELOPERS DEVELOPERS DEVELOPERS" meme" (message 1). They chose the carol,
+  "Draft the Christmas carol" (3; the brief, 4).
+- **Microsoft's holdings:** "I feel like there could be something in here about how Microsoft bought up all of the
+  developer infra (GitHub, NPM, them being the first platinum-level sponsor of the Linux Foundation (IIRC)), and how
+  they literally helped brought this about in the first place via GitHub Copilot" (5); "Yes roll it in" (7: the one
+  owner, the nursery tag, the "Platinum Member, 2016" plaque, "(planted twenty twenty-one)").
+- **The tune:** the generators wouldn't use the public-domain tune, and the human considered singing it themselves
+  with Tuna Fish (9, 11); "also make the full shot/cut list, as this is going to influence how I write the arrangement"
+  (13); the Nov 25 outage, with the human's screenshot of the status page (15, 17: verse 11's card, the four identical
+  updates, the longer silence).
+- **Suno's holiday seeds:** "Suno ended up releasing remixable versions of common carols for the holiday season, 12
+  Days of Christmas one of them. It works well" (19: two takes, a modern a cappella one and an operatic one); "give me a
+  style prompt that leans even more into the sound" (21); "yes, wrap it in, including a ready-to-paste lyrics block"
+  (23).
+- **Lip sync:** "I get the distinct feeling that this one is going to need better lip-synced visuals than what I'm able
+  to achieve with local models (unless there have been advancements since the plan was written)" (25); "yes include
+  the plan. promisingly, LongCat 1.6's int8 safetensors for the base model is roughly 16 GB total" (27; the video
+  generation plan and the lip-sync test, 28).
+- **Evidence:** `docs/planning_chat/` (28 messages, snapshot taken 2026-12-13T14:15:58Z); the brief at rev 79
+  (`docs/brief.md`).
+
+## 2. 2026-12-13T02:59:48Z (Suno's created_at; logged retroactively) — Suno take
+
+- **What:** The human generated the song in Suno as a cover (remix) of Suno's public-domain seed "The Twelve Days of
+  Christmas" and chose this take.
+- **Take:** clip `f6f18945-fb02-407d-be18-349db9aaa961`, shared as https://suno.com/s/fPalGrY80AwQdbp7, titled "The
+  Twelve Months of (GitHub) Outage" under the series' Suno profile. Model v6 (`chirp-hawk`), 283.6 s, task `cover`,
+  `batch_index` 0, slider `aug_creativity` 1, not public.
+- **Style prompt and lyrics:** `log/prompts/m0_suno.md`. The lyrics pasted are an earlier wording of the brief's full
+  script (overdub lines included), not its paste-ready block; the style prompt is a rewording of the brief's v1.0.
+- **Why:** The agent has no access to Suno.
+
+## 3. 2026-12-13 local (file times and Suno's export stamps; logged retroactively) — Song and stems
+
+- **What:** The human exported the take as WAV (`~/Downloads/The Twelve Months of (GitHub) Outage.wav`, file time
+  08:16 local; Suno's stamp 2026-12-13T13:16:48Z) and its 12 stems from Suno Studio (`… Stems.zip`, 08:22 local; Suno
+  Studio's stamp 13:20:59Z).
+- **Not yet:** the post-filter, the edits and the overdubs (human interventions 4).
+- **Imported by the agent:** production log 2.
+
+## 4. 2026-12-13 — Production started
+
+- **What:** "Let's get started with the brief at https://claude.ai/artifact/GQB2eTzmScy9mzKQAoyemq#cefd7c89-1e98. The
+  planning chat, which you'll need to archive, is at https://claude.ai/share/4ec9f565-183d-4337-b720-4bc9a1b9954c. The
+  Suno share link, which you'll need to archive, is at https://suno.com/s/fPalGrY80AwQdbp7. See the previous projects,
+  which you can look but not touch, for how to get started. The initial audio (straight from Suno, none of my edits
+  yet) is at ~/Downloads/The Twelve Months of (GitHub) Outage.*. As the edits are not yet done the high-level timing is
+  not yet final (but I expect individual verses to mostly stay the same). The first step after setting up the
+  repository is to get the new video model installed, preferably in the existing ComfyUI install. I have asked the
+  other running project (Sugar Push) to pause its production once it's done with its current work. Wait for it, then
+  you can go ahead and analyze the track to find a suitable part for the test and run it."
+- **Why:** Start of production. The lip-sync test (the brief's M2) runs before M1, on the draft take (decisions 4).
+  The session's model is Opus 5.5.
