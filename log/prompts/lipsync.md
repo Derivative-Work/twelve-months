@@ -15,3 +15,5 @@ Append-only: every take, kept or rejected. LongCat-Video-Avatar 1.6 through the 
 | front_apr_720p_s1225 | 206.30–211.50 | 1225 | 1280×720 | `assets/gen/stills/cast_front/cast_front_s1228.png` | `assets/gen/lipsync/longcat/front_apr_720p_s1225.mp4` | 520.1 | 2026-12-13T11:14:19-05:00 |
 | faces_v11_base_s1225 (base) | 217.40–223.60 | 1225 | 1280×720 | `assets/gen/stills/cast_front_v2/cast_front_v2_s1228.png` | `assets/gen/lipsync/faces/faces_v11/base_s1225.mp4` | 514.6 | 2026-12-13T12:15:22-05:00 |
 | faces_v11_claude_s1225 (claude) | 217.40–223.60 | 1225 | 640×704 | `assets/gen/lipsync/faces/faces_v11/claude_crop.png` | `assets/gen/lipsync/faces/faces_v11/claude_s1225.mp4` | 155.4 | 2026-12-13T12:17:58-05:00 |
+| faces_v11b_base_s1225 (base) | 217.40–223.60 | 1225 | 1280×720 | `assets/gen/stills/cast_front_v3/cast_front_v3_s1226_fp.png` | `assets/gen/lipsync/faces/faces_v11b/base_s1225.mp4` | 518.4 | 2026-12-13T15:45:21-05:00 |
+| faces_v11b_claude_s1225 (claude) | 217.40–223.60 | 1225 | 672×864 | `assets/gen/lipsync/faces/faces_v11b/claude_crop.png` | `assets/gen/lipsync/faces/faces_v11b/claude_s1225.mp4` | 232.4 | 2026-12-13T15:49:14-05:00 |

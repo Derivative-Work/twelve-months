@@ -381,3 +381,41 @@ in) for listening.
   - Gemini now has her hero's age and laugh lines, Copilot his face. Claude and ChatGPT change little (Claude's
     freckles only faint at this size and light).
   - At 2× no seam, halo or extra lantern shows.
+
+## 14. 2026-12-13 — The group shot again, matted with SAM 3.1 (GPU: ComfyUI)
+
+- **Why:** human interventions 12. On a bigger screen, faces_v11's composite showed the base take's lead under his
+  own take, through the ellipse's soft edge. This is decisions 9, on the sheets' group plate (production log 13).
+- **Config:** `config/lipsync_faces_v11b.json`, faces_v11's clip, drives, onsets and rests, with these changes:
+  - The plate is `cast_front_v3_s1226_fp`.
+  - The lead's crop is 96,144–544,720, his whole figure down to the frame's bottom edge, scaled 1.5× to 672x864. The
+    script now rounds a fractional scale to whole pixels.
+  - `"point"` 295,300 (his face's centre) and `"matte"` (dilate 6, feather 1.5) replace the ellipse.
+  - The prompts gain the doorway, the wire-rimmed glasses and "Medium shot".
+  - The mouths are measured on the new plate.
+- **Run:** `scripts/comfy_batch.sh m3_faces_v11b '.venv/bin/python -I scripts/lipsync_faces.py --config
+  config/lipsync_faces_v11b.json --seed 1225'` wrote these to `assets/gen/lipsync/faces/faces_v11b/`:
+  - `base_s1225.mp4` (518.4 s at 1280x720) and `claude_s1225.mp4` (232.4 s at 672x864).
+  - SAM 3.1 mattes of both (`SAM3_VideoTrack`, "person"): 18.3 s for the base, which found all four, and 13.0 s for
+    the lead's take, which found him and the edge of the pilot's coat.
+  - `comp_s1225.mp4`, `comp_s1225_song.mp4` and `comp_s1225_claude_alpha.npz`, 155 frames.
+  - The run took 815 s, GPU 117.8 Wh, UPS 156.7 Wh (peak 819 W); lowest 28.3 GB RAM available, peak swap 5.7 GB,
+    peak VRAM 31.2 GB.
+- **Matte report:** the lead's two mattes agree closely: IoU mean 0.967, lowest 0.948. None of him falls outside the
+  crop or at an inner crop edge.
+- **Seam check:** `scripts/lipsync_seam.py`, new. It measures how much the base and the lead's take disagree where the
+  weight is between 0 and 1, the only place both show, and writes `review/m3/faces_v11b_s1225_seam_claude.jpg`
+  (every 30 frames and the three worst, at 2×, with the soft band's edges drawn).
+  - The matte's soft band averages 8,953 px a frame, with a disagreement of 7.4 levels (worst 9.8, frames 115–117).
+  - The same measure on faces_v11's ellipse gives a band of 34,186 px at 18.2 levels (worst 25.1).
+  - The band runs a few pixels outside his hair and down his coat's edge to the frame's bottom; no edge crosses his
+    face, hair, scarf or coat.
+  - At frames 115–117 his own take has his eyes shut and the base has them open; the composite shows only the shut
+    eyes.
+- **Lip sync** (`review/m2/faces_v11b_comp_s1225.jpg` and `faces_v11b_comp_s1225_mouth_<face>.jpg`, made from a copy
+  named for the clip, so faces_v11's reviews stay):
+  - On "pear" all four close and open together; the lead shuts before the m of "month", as before.
+  - The pilot and the prim one keep their lips shut and still through the lead's solo line.
+  - The twin keeps hers shut until frame 136, then breaks into a broad, still smile with teeth from frame 137 to the
+    end. The backing stem is digital silence from frame 135, so this is the model's choice, not the song's: in
+    character for her (her beat is laughing), and the human's call.

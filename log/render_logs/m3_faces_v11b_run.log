@@ -1,0 +1,11 @@
+=== 15:36:42 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_faces_v11b.json --seed 1225
+faces_v11b base_s1225: assets/gen/lipsync/faces/faces_v11b/base_s1225.mp4 (518.4 s)
+faces_v11b claude_s1225: assets/gen/lipsync/faces/faces_v11b/claude_s1225.mp4 (232.4 s)
+mattes base: assets/gen/lipsync/faces/faces_v11b/base_s1225_mattes.npz (4, 155, 720, 1280), people found: 4 (18.3 s)
+mattes claude: assets/gen/lipsync/faces/faces_v11b/claude_s1225_mattes.npz (3, 155, 864, 672), people found: 2 (13.0 s)
+matte claude: {"object base": 3, "object face": 0, "people in base": 4, "mean IoU base/face": 0.967, "min IoU": 0.948, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+composite: assets/gen/lipsync/faces/faces_v11b/comp_s1225.mp4 (155 frames)
+Memory: lowest available 28.3 GB, peak swap 5.7 GB, peak VRAM 31.2 GB
+After stop: 35932 MB available
+Power, whole run: 815 s; GPU 117.822 Wh, mean 519.6 W, peak 585.08 W, peak 31917.0 MiB; UPS 156.704 Wh, mean 715.9 W, peak 819.0 W, ONLINE, 4 failed
+  stage 1: 798 s; GPU 117.565 Wh, mean 530.8 W, peak 585.08 W, peak 31917.0 MiB; UPS 156.082 Wh, mean 722.5 W, peak 819.0 W, ONLINE, 3 failed

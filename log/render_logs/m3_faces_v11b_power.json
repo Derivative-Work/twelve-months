@@ -1,0 +1,56 @@
+{
+  "name": "m3_faces_v11b",
+  "run": {
+    "window": [
+      "2026-12-13T15:36:33-05:00",
+      "2026-12-13T15:50:09-05:00"
+    ],
+    "seconds": 815.4,
+    "gpu": {
+      "energy_wh": 117.822,
+      "samples": 816,
+      "peak_power_w": 585.08,
+      "mean_power_w": 519.6,
+      "peak_mem_mib": 31917.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 156.704,
+      "samples": 778,
+      "failed_samples": 4,
+      "peak_power_w": 819.0,
+      "mean_power_w": 715.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T15:36:42-05:00",
+        "2026-12-13T15:50:00-05:00"
+      ],
+      "seconds": 798.0,
+      "gpu": {
+        "energy_wh": 117.565,
+        "samples": 797,
+        "peak_power_w": 585.08,
+        "mean_power_w": 530.8,
+        "peak_mem_mib": 31917.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 156.082,
+        "samples": 769,
+        "failed_samples": 3,
+        "peak_power_w": 819.0,
+        "mean_power_w": 722.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_faces_v11b.json --seed 1225"
+    }
+  ]
+}

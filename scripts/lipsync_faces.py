@@ -5,8 +5,15 @@ plate is made of several LongCat takes composited.
    backing part sing with it, and rest when it rests).
 2. A take per face in "faces": a crop of the plate around that face (in plate pixels, scaled up by "scale" for the
    model), driven by that face's own stems (the lead's face by the lead vocal).
-3. The composite: each face take is scaled back to its crop and laid over the base inside a feathered ellipse (plate
-   pixels: centre x, centre y, radius x, radius y), so outside the ellipse everything is the base take's.
+3. The composite: each face take is scaled back to its crop and laid over the base.
+   - With "matte" (production log 13): SAM 3.1 tracks every person in the base take and in the face take (ComfyUI's
+     SAM3_VideoTrack, text prompt "person"); the face's own person is the one under its "point" (plate pixels). The
+     face take is laid inside the union of that person's two mattes, base and face take, frame by frame, widened by
+     "dilate" pixels into the background (never into the other people) and feathered outside that: so neither take's
+     version of the person shows through the other, and the other carolers are always the base take's. The crop
+     should hold the whole person, down to the frame's edge, so no seam crosses the body.
+   - Without (faces_v11): a feathered ellipse (plate pixels: centre x, centre y, radius x, radius y). Where the
+     ellipse cut the hair and the scarf, the base take's head showed through its soft edge (human interventions 12).
 
 Takes go to assets/gen/lipsync/faces/<clip id>/ (base_s<seed>.mp4, <face>_s<seed>.mp4, the crops as PNG, and the
 composite comp_s<seed>.mp4 with comp_s<seed>_song.mp4, the song muxed in); prompts verbatim in log/prompts/lipsync/,
@@ -22,9 +29,12 @@ import subprocess
 import sys
 from pathlib import Path
 
+import tempfile
+
 import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter
+from scipy import ndimage
 
 sys.path.insert(0, str(Path(__file__).parent))
 import comfy_client as cc  # noqa: E402
@@ -32,6 +42,7 @@ import lipsync_test as lt  # noqa: E402
 
 CLIPS = Path("audio/test")
 FPS = 25
+SAM3 = "sam3.1_multiplex_fp16.safetensors"  # Comfy-Org/sam3.1 @7bb8374 (SAM License), in ComfyUI's checkpoints
 
 
 def cut(stems, c, dest):
@@ -75,6 +86,111 @@ def take(cfg, image_path, audio_path, prompt, size, seed, dest, label):
     print(f"{c['id']} {stem}: {dest} ({secs:.1f} s)", flush=True)
 
 
+def matte_graph(video, prefix, n_obj):
+    """SAM 3.1 tracks up to n_obj people through the take; each object's mask is saved, frame by frame, as PNG."""
+    g = {
+        "ckpt": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": SAM3}},
+        "text": {"class_type": "CLIPTextEncode", "inputs": {"text": "person", "clip": ["ckpt", 1]}},
+        "load": {"class_type": "LoadVideo", "inputs": {"file": video}},
+        "parts": {"class_type": "GetVideoComponents", "inputs": {"video": ["load", 0]}},
+        "track": {"class_type": "SAM3_VideoTrack",
+                  "inputs": {"images": ["parts", 0], "model": ["ckpt", 0], "conditioning": ["text", 0],
+                             "detection_threshold": 0.5, "max_objects": n_obj, "detect_interval": 1}},
+    }
+    for k in range(n_obj):
+        g[f"m{k}"] = {"class_type": "SAM3_TrackToMask", "inputs": {"track_data": ["track", 0], "object_indices": str(k)}}
+        g[f"i{k}"] = {"class_type": "MaskToImage", "inputs": {"mask": [f"m{k}", 0]}}
+        g[f"s{k}"] = {"class_type": "SaveImage", "inputs": {"images": [f"i{k}", 0], "filename_prefix": f"{prefix}_obj{k}"}}
+    return g
+
+
+def mattes(out_dir, name, seed, n_obj):
+    """<name>_s<seed>_mattes.npz: bool [object, frame, height, width], bit-packed along the width."""
+    dest = out_dir / f"{name}_s{seed}_mattes.npz"
+    if dest.exists():
+        return dest
+    video = lt.stage_input(out_dir / f"{name}_s{seed}.mp4", f"{out_dir.name}_{name}_s{seed}.mp4")
+    outputs, secs = cc.run(matte_graph(video, f"tm/mattes/{out_dir.name}_{name}_s{seed}", n_obj), timeout=3600)
+    objs = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for k in range(n_obj):
+            objs.append(np.stack([np.asarray(Image.open(cc.download(im, Path(tmp) / f"{k}_{j}.png")).convert("L")) > 127
+                                  for j, im in enumerate(outputs[f"s{k}"]["images"])]))
+    m = np.stack(objs)
+    np.savez_compressed(dest, masks=np.packbits(m, axis=-1), shape=np.array(m.shape))
+    print(f"mattes {name}: {dest} {m.shape}, people found: {int((m.reshape(n_obj, -1).any(1)).sum())} ({secs:.1f} s)",
+          flush=True)
+    return dest
+
+
+def load_mattes(path):
+    z = np.load(path)
+    shape = tuple(int(v) for v in z["shape"])
+    return np.unpackbits(z["masks"], axis=-1, count=shape[-1]).astype(bool).reshape(shape)
+
+
+def person_at(m, x, y, r=6):
+    """The tracked object under the point (x, y) in its first frames."""
+    cover = [m[k, :5, max(0, y - r):y + r + 1, max(0, x - r):x + r + 1].mean() for k in range(len(m))]
+    k = int(np.argmax(cover))
+    if cover[k] < 0.5:
+        raise SystemExit(f"no person under ({x}, {y}): cover {cover}")
+    return k
+
+
+def disk(r):
+    y, x = np.ogrid[-r:r + 1, -r:r + 1]
+    return x * x + y * y <= r * r
+
+
+def matte_alphas(cfg, out_dir, seed, face, n):
+    """Per frame, the face take's weight inside its crop (float32, plate pixels), and a report."""
+    x0, y0, x1, y1 = face["crop"]
+    s, (px, py) = face.get("scale", 2), face["point"]
+    m = face["matte"]
+    r, sigma = m.get("dilate", 6), m.get("feather", 1.5)
+    hold = int(np.ceil(2 * sigma))
+    mb = load_mattes(out_dir / f"base_s{seed}_mattes.npz")
+    mc = load_mattes(out_dir / f"{face['name']}_s{seed}_mattes.npz")
+    kb, kc = person_at(mb, px, py), person_at(mc, round((px - x0) * s), round((py - y0) * s))
+    others = np.delete(mb, kb, axis=0).any(axis=0)
+    H, W = mb.shape[2:]
+    ramp = np.ones((y1 - y0, x1 - x0), np.float32)  # fade to nothing at a crop edge that is not the frame's edge
+    edge = 8
+    for side, at_frame in (("top", y0 == 0), ("bottom", y1 == H), ("left", x0 == 0), ("right", x1 == W)):
+        if not at_frame:
+            v = np.clip(np.arange(edge, dtype=np.float32) / edge, 0, 1)
+            if side == "top":
+                ramp[:edge] *= v[:, None]
+            elif side == "bottom":
+                ramp[-edge:] *= v[::-1, None]
+            elif side == "left":
+                ramp[:, :edge] *= v[None, :]
+            else:
+                ramp[:, -edge:] *= v[None, ::-1]
+    hard, unions, ious, cut = [], [], [], 0
+    for i in range(n):
+        c = np.asarray(Image.fromarray(mc[kc, i].astype(np.uint8) * 255).resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 127
+        b = mb[kb, i, y0:y1, x0:x1]
+        u = b | c
+        cut += int(mb[kb, i].sum() - b.sum())
+        ious.append((b & c).sum() / max(1, u.sum()))
+        wide = ndimage.binary_dilation(u, structure=disk(r))
+        hard.append((u | (wide & ~others[i, y0:y1, x0:x1])).astype(np.float32))
+        unions.append(ndimage.binary_dilation(u, structure=disk(hold)))
+    alphas = []
+    for i in range(n):  # a light temporal smoothing, then a spatial feather; the person's own pixels stay at 1
+        t = 0.5 * hard[i] + 0.25 * hard[max(0, i - 1)] + 0.25 * hard[min(n - 1, i + 1)]
+        a = np.maximum(ndimage.gaussian_filter(t, sigma), unions[i].astype(np.float32)) * ramp
+        alphas.append(a)
+    near_edge = sum(int((u_[:edge].sum() if y0 else 0) + (u_[-edge:].sum() if y1 < H else 0) +
+                        (u_[:, :edge].sum() if x0 else 0) + (u_[:, -edge:].sum() if x1 < W else 0)) for u_ in unions)
+    report = {"object base": kb, "object face": kc, "people in base": int(mb.reshape(len(mb), -1).any(1).sum()),
+              "mean IoU base/face": round(float(np.mean(ious)), 3), "min IoU": round(float(np.min(ious)), 3),
+              "person pixels outside the crop (all frames)": cut, "person pixels at an inner crop edge": near_edge}
+    return alphas, report
+
+
 def mask(shape, ellipse, feather):
     h, w = shape
     cx, cy, rx, ry = ellipse
@@ -90,9 +206,17 @@ def composite(cfg, out_dir, seed):
     for face in cfg["faces"]:
         ft = frames(out_dir / f"{face['name']}_s{seed}.mp4")
         x0, y0, x1, y1 = face["crop"]
-        a = mask((H, W), face["ellipse"], face.get("feather", 10))[y0:y1, x0:x1]
         n = min(n, len(ft))
+        if "matte" in face:
+            alphas, report = matte_alphas(cfg, out_dir, seed, face, n)
+            print(f"matte {face['name']}: {json.dumps(report)}", flush=True)
+            np.savez_compressed(out_dir / f"comp_s{seed}_{face['name']}_alpha.npz",
+                                alpha=np.stack(alphas).astype(np.float16), crop=np.array(face["crop"]))
+        else:
+            a = mask((H, W), face["ellipse"], face.get("feather", 10))[y0:y1, x0:x1]
+            alphas = [a[..., 0]] * n
         for i in range(n):
+            a = alphas[i][..., None]
             f = np.asarray(Image.fromarray(ft[i]).resize((x1 - x0, y1 - y0), Image.LANCZOS), np.float32)
             region = base[i, y0:y1, x0:x1].astype(np.float32) * (1 - a) + f * a
             base[i, y0:y1, x0:x1] = np.clip(region + 0.5, 0, 255).astype(np.uint8)
@@ -129,11 +253,18 @@ def main():
         for face in cfg["faces"]:
             x0, y0, x1, y1 = face["crop"]
             s = face.get("scale", 2)
+            size = [int(round((x1 - x0) * s)), int(round((y1 - y0) * s))]  # a fractional scale gives whole pixels
             crop_path = out_dir / f"{face['name']}_crop.png"
-            plate.crop((x0, y0, x1, y1)).resize(((x1 - x0) * s, (y1 - y0) * s), Image.LANCZOS).save(crop_path)
+            plate.crop((x0, y0, x1, y1)).resize(tuple(size), Image.LANCZOS).save(crop_path)
             audio = cut(face["drive"], c, CLIPS / f"lipsync_{c['id']}_{face['name']}.wav")
-            take(cfg, crop_path, audio, face["prompt"], [(x1 - x0) * s, (y1 - y0) * s], a.seed,
-                 out_dir / f"{face['name']}_s{a.seed}.mp4", face["name"])
+            take(cfg, crop_path, audio, face["prompt"], size, a.seed, out_dir / f"{face['name']}_s{a.seed}.mp4",
+                 face["name"])
+        if any("matte" in f for f in cfg["faces"]):
+            cc.free()
+            mattes(out_dir, "base", a.seed, cfg.get("people", 4))
+            for face in cfg["faces"]:
+                if "matte" in face:
+                    mattes(out_dir, face["name"], a.seed, face["matte"].get("people", 3))
     composite(cfg, out_dir, a.seed)
 
 

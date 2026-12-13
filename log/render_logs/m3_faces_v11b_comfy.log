@@ -1,0 +1,124 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'int8_linear', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'na3d', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 32111 MB, total RAM 39077 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 5090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 5090 (VRAM: 32110 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]
+[32m[INFO][0m ComfyUI version: 0.42.1
+[32m[INFO][0m comfy-aimdo version: 0.5.6
+[32m[INFO][0m comfy-kitchen version: 0.2.39
+[32m[INFO][0m comfyui-frontend-package version: 1.55.18
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.89
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.14
+[32m[INFO][0m comfy-kitchen version: 0.2.39
+[32m[INFO][0m comfy-aimdo version: 0.5.6
+[32m[INFO][0m [Prompt Server] web root: /home/antiai-aiclub/ComfyUI/.venv/lib/python3.13/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+/home/antiai-aiclub/ComfyUI/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/comfyui-flux2fun-controlnet
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-LongCat-Avatar
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m    0.7 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-LTXVideo
+[32m[INFO][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/LongCat-Video-Avatar/vae/wan_2.1_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: w6a8_int8, convrot_w4a4, mxfp8, asym_w4a8_int8, nvfp4, float8_e5m2, int8_tensorwise, float8_e4m3fn 
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors']
+[32m[INFO][0m LongCat Avatar: /home/antiai-aiclub/ComfyUI/models/diffusion_models/longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors, quantized
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI/audio_encoders/whisper_large_v3_encoder_fp16.safetensors']
+[1m[33m[WARNING][0m missing audio encoder: ['feature_extractor.mel_spectrogram.spectrogram.window', 'feature_extractor.mel_spectrogram.mel_scale.fb']
+[32m[INFO][0m Requested to load WhisperLargeV3
+[32m[INFO][0m Model WhisperLargeV3 prepared for dynamic VRAM loading. 1214MB Staged. 0 patches attached. Force pre-loaded 130 weights: 427 KB.
+[32m[INFO][0m LongCat Avatar: 6.2 s of speech, 155 frames at 25 fps: 2 segments
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/LongCat-Video-Avatar/text_encoders/umt5_xxl_fp16.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load WanTEModel
+[32m[INFO][0m Model WanTEModel prepared for dynamic VRAM loading. 10835MB Staged. 0 patches attached. Force pre-loaded 73 weights: 488 KB.
+[32m[INFO][0m LongCat Avatar: 2 segments at 1280x720, 8 steps for the first, 8 for each next, 16 in all
+[32m[INFO][0m LongCat Avatar: encoding 1280x720 with hevc nvenc
+LongCat Avatar:   0%|          | 0/16 [00:00<?, ?step/s]LongCat Avatar:   0%|          | 0/16 [00:00<?, ?step/s, segment 1/2][32m[INFO][0m Requested to load WanVAE
+[32m[INFO][0m Model WanVAE prepared for dynamic VRAM loading. 241MB Staged. 0 patches attached. Force pre-loaded 60 weights: 61 KB.
+[32m[INFO][0m Requested to load LongCatAvatarModel
+[32m[INFO][0m Model LongCatAvatarModel prepared for dynamic VRAM loading. 15231MB Staged. 336 patches attached. Force pre-loaded 482 weights: 1614 KB.
+LongCat Avatar:   6%|▋         | 1/16 [00:33<08:26, 33.79s/step, segment 1/2]LongCat Avatar:  12%|█▎        | 2/16 [01:04<07:26, 31.89s/step, segment 1/2]LongCat Avatar:  19%|█▉        | 3/16 [01:35<06:48, 31.41s/step, segment 1/2]LongCat Avatar:  25%|██▌       | 4/16 [02:06<06:14, 31.20s/step, segment 1/2][32m[INFO][0m Requested to load LongCatAvatarModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model LongCatAvatarModel prepared for dynamic VRAM loading. 15231MB Staged. 336 patches attached. Force pre-loaded 482 weights: 1614 KB.
+LongCat Avatar:  31%|███▏      | 5/16 [02:39<05:53, 32.17s/step, segment 1/2]LongCat Avatar:  38%|███▊      | 6/16 [03:10<05:17, 31.74s/step, segment 1/2]LongCat Avatar:  44%|████▍     | 7/16 [03:41<04:43, 31.47s/step, segment 1/2]LongCat Avatar:  50%|█████     | 8/16 [04:12<04:10, 31.29s/step, segment 1/2][32m[INFO][0m 0 models unloaded.
+LongCat Avatar:  50%|█████     | 8/16 [04:20<04:10, 31.29s/step, segment 2/2][32m[INFO][0m Requested to load LongCatAvatarModel
+LongCat Avatar:  56%|█████▋    | 9/16 [04:55<04:04, 34.92s/step, segment 2/2]LongCat Avatar:  62%|██████▎   | 10/16 [05:24<03:18, 33.03s/step, segment 2/2]LongCat Avatar:  69%|██████▉   | 11/16 [05:53<02:38, 31.68s/step, segment 2/2]LongCat Avatar:  75%|███████▌  | 12/16 [06:21<02:02, 30.70s/step, segment 2/2][32m[INFO][0m Requested to load LongCatAvatarModel
+LongCat Avatar:  81%|████████▏ | 13/16 [06:53<01:33, 31.06s/step, segment 2/2]LongCat Avatar:  88%|████████▊ | 14/16 [07:21<01:00, 30.32s/step, segment 2/2]LongCat Avatar:  94%|█████████▍| 15/16 [07:50<00:29, 29.79s/step, segment 2/2]LongCat Avatar: 100%|██████████| 16/16 [08:19<00:00, 29.48s/step, segment 2/2]LongCat Avatar: 100%|██████████| 16/16 [08:27<00:00, 31.74s/step, segment 2/2]
+[32m[INFO][0m LongCat Avatar: 155 frames (6.2 s of video) in 508 s, 254 s per segment
+[32m[INFO][0m Comfy model compiler graph breaks: 4, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 511.83 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model WhisperLargeV3 prepared for dynamic VRAM loading. 1214MB Staged. 0 patches attached. Force pre-loaded 130 weights: 427 KB.
+[32m[INFO][0m LongCat Avatar: 6.2 s of speech, 155 frames at 25 fps: 2 segments
+[32m[INFO][0m Model WanTEModel prepared for dynamic VRAM loading. 10835MB Staged. 0 patches attached. Force pre-loaded 73 weights: 488 KB.
+[32m[INFO][0m LongCat Avatar: 2 segments at 672x864, 8 steps for the first, 8 for each next, 16 in all
+[32m[INFO][0m LongCat Avatar: encoding 672x864 with hevc nvenc
+LongCat Avatar:   0%|          | 0/16 [00:00<?, ?step/s]LongCat Avatar:   0%|          | 0/16 [00:00<?, ?step/s, segment 1/2][32m[INFO][0m Requested to load LongCatAvatarModel
+[32m[INFO][0m Model LongCatAvatarModel prepared for dynamic VRAM loading. 15231MB Staged. 336 patches attached. Force pre-loaded 482 weights: 1614 KB.
+LongCat Avatar:   6%|▋         | 1/16 [00:16<04:09, 16.63s/step, segment 1/2]LongCat Avatar:  12%|█▎        | 2/16 [00:30<03:26, 14.77s/step, segment 1/2]LongCat Avatar:  19%|█▉        | 3/16 [00:43<03:04, 14.19s/step, segment 1/2]LongCat Avatar:  25%|██▌       | 4/16 [00:57<02:47, 13.93s/step, segment 1/2][32m[INFO][0m Requested to load LongCatAvatarModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model LongCatAvatarModel prepared for dynamic VRAM loading. 15231MB Staged. 336 patches attached. Force pre-loaded 482 weights: 1614 KB.
+LongCat Avatar:  31%|███▏      | 5/16 [01:13<02:42, 14.79s/step, segment 1/2]LongCat Avatar:  38%|███▊      | 6/16 [01:26<02:23, 14.34s/step, segment 1/2]LongCat Avatar:  44%|████▍     | 7/16 [01:40<02:06, 14.07s/step, segment 1/2]LongCat Avatar:  50%|█████     | 8/16 [01:53<01:51, 13.88s/step, segment 1/2][32m[INFO][0m 0 models unloaded.
+LongCat Avatar:  50%|█████     | 8/16 [01:59<01:51, 13.88s/step, segment 2/2][32m[INFO][0m Requested to load LongCatAvatarModel
+LongCat Avatar:  56%|█████▋    | 9/16 [02:15<01:54, 16.30s/step, segment 2/2]LongCat Avatar:  62%|██████▎   | 10/16 [02:27<01:29, 15.00s/step, segment 2/2]LongCat Avatar:  69%|██████▉   | 11/16 [02:39<01:10, 14.11s/step, segment 2/2]LongCat Avatar:  75%|███████▌  | 12/16 [02:51<00:54, 13.51s/step, segment 2/2][32m[INFO][0m Requested to load LongCatAvatarModel
+LongCat Avatar:  81%|████████▏ | 13/16 [03:07<00:42, 14.13s/step, segment 2/2]LongCat Avatar:  88%|████████▊ | 14/16 [03:19<00:27, 13.52s/step, segment 2/2]LongCat Avatar:  94%|█████████▍| 15/16 [03:31<00:13, 13.09s/step, segment 2/2]LongCat Avatar: 100%|██████████| 16/16 [03:43<00:00, 12.80s/step, segment 2/2]LongCat Avatar: 100%|██████████| 16/16 [03:48<00:00, 14.31s/step, segment 2/2]
+[32m[INFO][0m LongCat Avatar: 155 frames (6.2 s of video) in 229 s, 114 s per segment
+[32m[INFO][0m Comfy model compiler graph breaks: 3, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 232.05 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/sam3.1/checkpoints/sam3.1_multiplex_fp16.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=False paths=[]
+[1m[33m[WARNING][0m WARNING: No VAE weights detected, VAE not initalized.
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/sam3.1/checkpoints/sam3.1_multiplex_fp16.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SAM3ClipModelWrapper
+[32m[INFO][0m Model SAM3ClipModelWrapper prepared for dynamic VRAM loading. 674MB Staged. 0 patches attached. Force pre-loaded 98 weights: 196 KB.
+[32m[INFO][0m Requested to load SAM3
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+tracking:   0%|          | 0/155 [00:00<?, ?it/s]tracking:   1%|          | 1/155 [00:00<01:29,  1.73it/s]tracking:   1%|▏         | 2/155 [00:00<00:46,  3.29it/s]tracking:   3%|▎         | 5/155 [00:00<00:16,  8.93it/s]tracking:   5%|▌         | 8/155 [00:00<00:11, 13.35it/s]tracking:   7%|▋         | 11/155 [00:01<00:08, 16.43it/s]tracking:   9%|▉         | 14/155 [00:01<00:07, 18.70it/s]tracking:  11%|█         | 17/155 [00:01<00:06, 20.57it/s]tracking:  13%|█▎        | 20/155 [00:01<00:06, 21.60it/s]tracking:  15%|█▍        | 23/155 [00:01<00:05, 22.60it/s]tracking:  17%|█▋        | 26/155 [00:01<00:05, 23.17it/s]tracking:  19%|█▊        | 29/155 [00:01<00:05, 23.28it/s]tracking:  21%|██        | 32/155 [00:01<00:05, 23.84it/s]tracking:  23%|██▎       | 35/155 [00:02<00:04, 24.07it/s]tracking:  25%|██▍       | 38/155 [00:02<00:04, 24.33it/s]tracking:  26%|██▋       | 41/155 [00:02<00:04, 24.45it/s]tracking:  28%|██▊       | 44/155 [00:02<00:04, 24.57it/s]tracking:  30%|███       | 47/155 [00:02<00:04, 24.64it/s]tracking:  32%|███▏      | 50/155 [00:02<00:04, 24.39it/s]tracking:  34%|███▍      | 53/155 [00:02<00:04, 24.56it/s]tracking:  36%|███▌      | 56/155 [00:02<00:04, 24.14it/s]tracking:  38%|███▊      | 59/155 [00:02<00:03, 24.30it/s]tracking:  40%|████      | 62/155 [00:03<00:03, 24.47it/s]tracking:  42%|████▏     | 65/155 [00:03<00:03, 24.44it/s]tracking:  44%|████▍     | 68/155 [00:03<00:03, 24.56it/s]tracking:  46%|████▌     | 71/155 [00:03<00:03, 24.67it/s]tracking:  48%|████▊     | 74/155 [00:03<00:03, 24.72it/s]tracking:  50%|████▉     | 77/155 [00:03<00:03, 24.76it/s]tracking:  52%|█████▏    | 80/155 [00:03<00:03, 24.80it/s]tracking:  54%|█████▎    | 83/155 [00:03<00:02, 24.83it/s]tracking:  55%|█████▌    | 86/155 [00:04<00:02, 24.78it/s]tracking:  57%|█████▋    | 89/155 [00:04<00:02, 24.81it/s]tracking:  59%|█████▉    | 92/155 [00:04<00:02, 24.82it/s]tracking:  61%|██████▏   | 95/155 [00:04<00:02, 24.83it/s]tracking:  63%|██████▎   | 98/155 [00:04<00:02, 24.86it/s]tracking:  65%|██████▌   | 101/155 [00:04<00:02, 24.77it/s]tracking:  67%|██████▋   | 104/155 [00:04<00:02, 24.82it/s]tracking:  69%|██████▉   | 107/155 [00:04<00:01, 24.85it/s]tracking:  71%|███████   | 110/155 [00:05<00:01, 24.87it/s]tracking:  73%|███████▎  | 113/155 [00:05<00:01, 24.90it/s]tracking:  75%|███████▍  | 116/155 [00:05<00:01, 24.91it/s]tracking:  77%|███████▋  | 119/155 [00:05<00:01, 24.92it/s]tracking:  79%|███████▊  | 122/155 [00:05<00:01, 24.91it/s]tracking:  81%|████████  | 125/155 [00:05<00:01, 24.91it/s]tracking:  83%|████████▎ | 128/155 [00:05<00:01, 24.88it/s]tracking:  85%|████████▍ | 131/155 [00:05<00:00, 24.87it/s]tracking:  86%|████████▋ | 134/155 [00:06<00:00, 24.82it/s]tracking:  88%|████████▊ | 137/155 [00:06<00:00, 24.80it/s]tracking:  90%|█████████ | 140/155 [00:06<00:00, 24.66it/s]tracking:  92%|█████████▏| 143/155 [00:06<00:00, 24.71it/s]tracking:  94%|█████████▍| 146/155 [00:06<00:00, 24.75it/s]tracking:  96%|█████████▌| 149/155 [00:06<00:00, 24.77it/s]tracking:  98%|█████████▊| 152/155 [00:06<00:00, 24.48it/s]tracking: 100%|██████████| 155/155 [00:06<00:00, 22.65it/s]
+[32m[INFO][0m [32mPrompt executed in 17.33 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+tracking:   0%|          | 0/155 [00:00<?, ?it/s]tracking:   1%|▏         | 2/155 [00:00<00:09, 16.25it/s]tracking:   3%|▎         | 4/155 [00:00<00:08, 17.77it/s]tracking:   4%|▍         | 6/155 [00:00<00:08, 18.18it/s]tracking:   5%|▌         | 8/155 [00:00<00:13, 10.82it/s]tracking:   6%|▋         | 10/155 [00:00<00:11, 12.69it/s]tracking:   8%|▊         | 12/155 [00:00<00:10, 14.18it/s]tracking:   9%|▉         | 14/155 [00:00<00:09, 15.24it/s]tracking:  10%|█         | 16/155 [00:01<00:08, 16.09it/s]tracking:  12%|█▏        | 18/155 [00:01<00:08, 16.29it/s]tracking:  13%|█▎        | 20/155 [00:01<00:07, 16.88it/s]tracking:  14%|█▍        | 22/155 [00:01<00:07, 17.30it/s]tracking:  15%|█▌        | 24/155 [00:01<00:07, 17.55it/s]tracking:  17%|█▋        | 26/155 [00:01<00:07, 17.30it/s]tracking:  18%|█▊        | 28/155 [00:01<00:07, 17.52it/s]tracking:  19%|█▉        | 30/155 [00:01<00:07, 17.71it/s]tracking:  21%|██        | 32/155 [00:01<00:06, 17.72it/s]tracking:  22%|██▏       | 34/155 [00:02<00:06, 17.79it/s]tracking:  23%|██▎       | 36/155 [00:02<00:06, 17.87it/s]tracking:  25%|██▍       | 38/155 [00:02<00:06, 17.76it/s]tracking:  26%|██▌       | 40/155 [00:02<00:06, 17.52it/s]tracking:  27%|██▋       | 42/155 [00:02<00:06, 17.65it/s]tracking:  28%|██▊       | 44/155 [00:02<00:06, 17.78it/s]tracking:  30%|██▉       | 46/155 [00:02<00:06, 17.92it/s]tracking:  31%|███       | 48/155 [00:02<00:05, 18.04it/s]tracking:  32%|███▏      | 50/155 [00:02<00:05, 18.12it/s]tracking:  34%|███▎      | 52/155 [00:03<00:05, 18.19it/s]tracking:  35%|███▍      | 54/155 [00:03<00:05, 18.21it/s]tracking:  36%|███▌      | 56/155 [00:03<00:05, 18.20it/s]tracking:  37%|███▋      | 58/155 [00:03<00:05, 18.23it/s]tracking:  39%|███▊      | 60/155 [00:03<00:05, 18.30it/s]tracking:  40%|████      | 62/155 [00:03<00:05, 18.32it/s]tracking:  41%|████▏     | 64/155 [00:03<00:04, 18.32it/s]tracking:  43%|████▎     | 66/155 [00:03<00:04, 18.29it/s]tracking:  44%|████▍     | 68/155 [00:03<00:04, 18.15it/s]tracking:  45%|████▌     | 70/155 [00:04<00:04, 18.17it/s]tracking:  46%|████▋     | 72/155 [00:04<00:04, 18.20it/s]tracking:  48%|████▊     | 74/155 [00:04<00:04, 17.83it/s]tracking:  49%|████▉     | 76/155 [00:04<00:04, 17.96it/s]tracking:  50%|█████     | 78/155 [00:04<00:04, 17.98it/s]tracking:  52%|█████▏    | 80/155 [00:04<00:04, 17.99it/s]tracking:  53%|█████▎    | 82/155 [00:04<00:04, 18.06it/s]tracking:  54%|█████▍    | 84/155 [00:04<00:03, 18.10it/s]tracking:  55%|█████▌    | 86/155 [00:04<00:03, 18.16it/s]tracking:  57%|█████▋    | 88/155 [00:05<00:03, 18.17it/s]tracking:  58%|█████▊    | 90/155 [00:05<00:03, 18.19it/s]tracking:  59%|█████▉    | 92/155 [00:05<00:03, 18.06it/s]tracking:  61%|██████    | 94/155 [00:05<00:03, 18.05it/s]tracking:  62%|██████▏   | 96/155 [00:05<00:03, 17.94it/s]tracking:  63%|██████▎   | 98/155 [00:05<00:03, 17.97it/s]tracking:  65%|██████▍   | 100/155 [00:05<00:03, 18.03it/s]tracking:  66%|██████▌   | 102/155 [00:05<00:02, 18.12it/s]tracking:  67%|██████▋   | 104/155 [00:05<00:02, 18.20it/s]tracking:  68%|██████▊   | 106/155 [00:06<00:02, 18.28it/s]tracking:  70%|██████▉   | 108/155 [00:06<00:02, 17.80it/s]tracking:  71%|███████   | 110/155 [00:06<00:02, 17.97it/s]tracking:  72%|███████▏  | 112/155 [00:06<00:02, 17.48it/s]tracking:  74%|███████▎  | 114/155 [00:06<00:02, 17.71it/s]tracking:  75%|███████▍  | 116/155 [00:06<00:02, 17.78it/s]tracking:  76%|███████▌  | 118/155 [00:06<00:02, 17.47it/s]tracking:  77%|███████▋  | 120/155 [00:06<00:01, 17.70it/s]tracking:  79%|███████▊  | 122/155 [00:06<00:01, 17.77it/s]tracking:  80%|████████  | 124/155 [00:07<00:01, 17.92it/s]tracking:  81%|████████▏ | 126/155 [00:07<00:01, 17.84it/s]tracking:  83%|████████▎ | 128/155 [00:07<00:01, 17.43it/s]tracking:  84%|████████▍ | 130/155 [00:07<00:01, 17.68it/s]tracking:  85%|████████▌ | 132/155 [00:07<00:01, 17.84it/s]tracking:  86%|████████▋ | 134/155 [00:07<00:01, 17.98it/s]tracking:  88%|████████▊ | 136/155 [00:07<00:01, 18.06it/s]tracking:  89%|████████▉ | 138/155 [00:07<00:00, 18.13it/s]tracking:  90%|█████████ | 140/155 [00:07<00:00, 18.18it/s]tracking:  92%|█████████▏| 142/155 [00:08<00:00, 18.23it/s]tracking:  93%|█████████▎| 144/155 [00:08<00:00, 18.23it/s]tracking:  94%|█████████▍| 146/155 [00:08<00:00, 18.30it/s]tracking:  95%|█████████▌| 148/155 [00:08<00:00, 18.27it/s]tracking:  97%|█████████▋| 150/155 [00:08<00:00, 18.21it/s]tracking:  98%|█████████▊| 152/155 [00:08<00:00, 18.23it/s]tracking:  99%|█████████▉| 154/155 [00:08<00:00, 18.26it/s]tracking: 100%|██████████| 155/155 [00:08<00:00, 17.67it/s]
+[32m[INFO][0m [32mPrompt executed in 12.68 seconds[0m
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m Using RAM pressure cache.
