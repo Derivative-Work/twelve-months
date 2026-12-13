@@ -169,3 +169,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** the agent stopped the verse-plate batch it had started (7 of 32 takes made, kept) and drafted the fifth
   caroler (production log 15; `docs/cast.md` draft 3). The plates wait for the fifth caroler's sheet and are made again
   with five.
+
+## 16. 2026-12-13 — The maintainer's take: the padlock pin
+
+- **What:** "of the bunch I'd actually go with v3 s1227 -- it's the only one that has an open padlock. your pick has the
+  collar go through it instead".
+- **Why:** the agent had picked `cast_oss_lock_v2_s1227` for a plain lock body and an open shackle; in it the jacket's
+  collar runs through the shackle, so the lock doesn't read as open.
+- **Effect:** `cast_oss_pin_v3_s1227` is the reference for her sheet's hero (`config/picks.json`; `config/sheets.json`'s
+  `pick` is now `cast_oss_pin`). Her identity text takes the pin's wording: "a small plain brass lapel pin on her left
+  lapel in the shape of an open padlock, its shackle raised and swung open" (`docs/cast.md`). Her sheet's items are
+  written (`scripts/sheets.py expand`: 13 sheet items and `cast_oss_v2`); they run when the experiments free the GPU.

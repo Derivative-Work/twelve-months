@@ -81,15 +81,15 @@
       "beat": "laughing, eyes creased, mouth open"
     },
     "oss": {
-      "pick": "cast_oss",
+      "pick": "cast_oss_pin",
       "noun": "woman",
       "he": "she",
       "his": "her",
       "him": "her",
       "identity": "a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair",
-      "costume": "a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small brass padlock with its shackle open, hooked through the buttonhole on her left lapel",
+      "costume": "a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open",
       "legs": "faded dark jeans and scuffed brown leather hiking boots",
-      "face_on": "from the front, the padlock is on the right of the picture",
+      "face_on": "from the front, the padlock pin is on the right of the picture",
       "beat": "intent and cheerful, keeping time with a small nod, lips closed"
     }
   },

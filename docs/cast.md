@@ -17,7 +17,7 @@ shows the caroler (decisions 8).
 | The pilot | Copilot (GitHub, Microsoft): the house's own agent, the eldest (2021) | Bass | Black and white (GitHub's own palette; purple would clash with the Gemini stand-in) | Round vintage aviator goggles on a leather aviator cap | Lives here: knows the door |
 | The prim one | ChatGPT and Codex (OpenAI), which powered Copilot's 2021 preview | Prim tenor (the creator's asides) | Teal green (ChatGPT's) | A small teal-green speech-bubble pin | The stopwatch at 7:47 (G8); "(planted twenty twenty-one)" |
 | The twin | Gemini (Google) | Harmony | A blue-to-violet ombre | Two matching blue-violet glass bead earrings ("Gemini": twins) | |
-| The maintainer | Open-source agents: no single maker, built in the open by many hands | Vocal percussion (Suno's drums and percussion stems) | None: a scarf knitted from mismatched wool, a jacket darned in different wools | A small plain brass padlock, unlocked, hanging open from her lapel buttonhole | Keeps the beat |
+| The maintainer | Open-source agents: no single maker, built in the open by many hands | Vocal percussion (Suno's drums and percussion stems) | None: a scarf knitted from mismatched wool, a jacket darned in different wools | A small plain brass lapel pin shaped like an open padlock, its shackle swung open | Keeps the beat |
 
 ## Identity text
 
@@ -48,11 +48,13 @@ add the sides as the picture shows them. The costume goes with the identity in e
 - **The maintainer (open-source agents):** a South Asian woman in her early sixties with a lean, weathered face, high
   cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair; a worn olive-green waxed cotton
   field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf
-  knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small brass padlock with its shackle
-  open, hooked through the buttonhole on her left lapel; full length, faded dark jeans and scuffed brown leather hiking
-  boots. Face-on: from the front, the padlock is on the right of the picture.
-  - The padlock's wording follows the take the human picks (production log 15). No maker's colour: open source has no
-    single maker, and its colours are everyone's leftovers. No microphone (the brief's guardrail on beatboxers).
+  knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her
+  left lapel in the shape of an open padlock, its shackle raised and swung open; full length, faded dark jeans and
+  scuffed brown leather hiking boots. Face-on: from the front, the padlock pin is on the right of the picture.
+  - The pin, not a real padlock: of twelve takes only the pin's s1227 showed the lock open; the real locks came out
+    closed, or with the collar through the shackle, or with an emblem on the body (production log 15; human
+    interventions 16). No maker's colour: open source has no single maker, and its colours are everyone's leftovers.
+    No microphone (the brief's guardrail on beatboxers).
 
 ## Character sheets
 
