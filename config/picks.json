@@ -5,6 +5,8 @@
   "cast_claude": "cast_claude_s1225",
   "cast_copilot": "cast_copilot_s1227",
   "cast_chatgpt": "cast_chatgpt_s1226",
-  "cast_gemini": "cast_gemini_s1226"
+  "cast_gemini": "cast_gemini_s1226",
+  "cast_front_v2": "cast_front_v2_s1228",
+  "cast_front": "cast_front_s1228"
  }
 }

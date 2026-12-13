@@ -1,0 +1,78 @@
+{
+  "_doc": "Per-face lip sync on the four from the front (human interventions 10; scripts/lipsync_faces.py): the base take is the whole plate driven by the backing vocals; the lead's face is a take of its own, on a crop, driven by the lead vocal, laid back over the base inside a feathered ellipse. The clip runs from the end of verse 10, which all four sing (\"…a pear tree\", backing until about 220.5 s), into verse 11's opening, which the lead sings alone (backing below −50 dBFS from 221.25 s). m_onsets: the p of \"pear\" (all four) and the m of \"month\" (the lead alone). Rests: moments for the other three, who should be still while the lead sings alone. Ungated (decisions 6). Plate pixels for crop and ellipse are measured on the plate.",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "faces_v11",
+    "line": "…a pear tree. In the eleventh month of outage",
+    "start": 217.4,
+    "end": 223.6,
+    "m_onsets": {
+      "pear (p, all)": 217.87,
+      "month (m, lead)": 222.12
+    },
+    "rests": {
+      "backing out": 221.8,
+      "lead alone": 222.8
+    }
+  },
+  "plate": "assets/gen/stills/cast_front_v2/cast_front_v2_s1228.png",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "Four carolers stand together on a snowy front path at night and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and glasses; a woman with a long black braid and a blue-to-violet scarf. Paper lanterns light their faces warmly from below, snow is falling, and a house is softly blurred behind them. Medium shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        120,
+        80,
+        440,
+        432
+      ],
+      "scale": 2,
+      "ellipse": [
+        272,
+        265,
+        118,
+        165
+      ],
+      "feather": 10,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, sings a Christmas carol outdoors on a snowy street at night. His face is lit warmly from below by a paper lantern, and snow is falling. Close-up, still camera."
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.205,
+      0.493
+    ],
+    "copilot": [
+      0.39,
+      0.34
+    ],
+    "chatgpt": [
+      0.613,
+      0.326
+    ],
+    "gemini": [
+      0.77,
+      0.525
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

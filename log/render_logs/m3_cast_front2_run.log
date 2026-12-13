@@ -1,0 +1,9 @@
+=== 11:55:00 .venv/bin/python -I scripts/stills.py cast_front_v2
+cast_front_v2 seed 1225: assets/gen/stills/cast_front_v2/cast_front_v2_s1225.png (167.3 s)
+cast_front_v2 seed 1226: assets/gen/stills/cast_front_v2/cast_front_v2_s1226.png (162.2 s)
+cast_front_v2 seed 1227: assets/gen/stills/cast_front_v2/cast_front_v2_s1227.png (162.2 s)
+cast_front_v2 seed 1228: assets/gen/stills/cast_front_v2/cast_front_v2_s1228.png (162.2 s)
+Memory: lowest available 31.0 GB, peak swap 2.2 GB, peak VRAM 30.8 GB
+After stop: 36107 MB available
+Power, whole run: 672 s; GPU 94.881 Wh, mean 508.0 W, peak 560.14 W, peak 31537.0 MiB; UPS 126.618 Wh, mean 691.3 W, peak 837.0 W, ONLINE, 4 failed
+  stage 1: 654 s; GPU 94.351 Wh, mean 520.2 W, peak 560.14 W, peak 31537.0 MiB; UPS 126.013 Wh, mean 699.3 W, peak 837.0 W, ONLINE, 3 failed

@@ -1,0 +1,8 @@
+=== 12:06:48 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_faces_v11.json --seed 1225
+faces_v11 base_s1225: assets/gen/lipsync/faces/faces_v11/base_s1225.mp4 (514.6 s)
+faces_v11 claude_s1225: assets/gen/lipsync/faces/faces_v11/claude_s1225.mp4 (155.4 s)
+composite: assets/gen/lipsync/faces/faces_v11/comp_s1225.mp4 (155 frames)
+Memory: lowest available 30.7 GB, peak swap 2.2 GB, peak VRAM 31.3 GB
+After stop: 36075 MB available
+Power, whole run: 692 s; GPU 102.957 Wh, mean 535.3 W, peak 583.51 W, peak 31855.0 MiB; UPS 136.504 Wh, mean 721.9 W, peak 765.0 W, ONLINE, 4 failed
+  stage 1: 674 s; GPU 102.649 Wh, mean 548.0 W, peak 583.51 W, peak 31855.0 MiB; UPS 136.106 Wh, mean 729.4 W, peak 765.0 W, ONLINE, 3 failed

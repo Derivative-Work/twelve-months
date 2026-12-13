@@ -246,3 +246,32 @@ in) for listening.
   unison (lead and backing on the same words, as in the cumulative lists) and wrong where the lead sings alone (verse
   10's opening, for one). For those lines a group shot needs the lead's face driven alone: a take per face on a crop of
   the plate, composited back, not tried yet.
+
+## 11. 2026-12-13 — Per-face lip sync: a base take and the lead's own take, composited (GPU: FLUX.2, ComfyUI)
+
+- **A plate with every face clear:** `cast_front_v2`, `cast_front`'s prompt asking the four to stand a little apart
+  with no head in front of a face. `scripts/comfy_batch.sh m3_cast_front2 '.venv/bin/python -I scripts/stills.py
+  cast_front_v2'` → 4 takes, about 162 s each; peak 30.8 GB VRAM; GPU 94.4 Wh, UPS 126.0 Wh, UPS peak 837 W (93% of
+  its rating). s1225 lost the lead's streak and the twin's face; s1226 lost the streak too; s1227 has all four,
+  the ChatGPT stand-in small at the back; **s1228** has all four faces clear and large, the half-built house's frame
+  behind, and is the plate.
+- **The method** (`scripts/lipsync_faces.py`, new; config `config/lipsync_faces_v11.json`): the base take is the whole
+  plate driven by the backing stem, so the three who sing backing sing when it does and rest when it rests; the lead's
+  face is a take of its own on a 320x352 crop of the plate, scaled 2x to 640x704 for the model, driven by the lead stem,
+  then scaled back and laid over the base inside a feathered ellipse (centre 272,265, radii 118x165, blur 10 px) that
+  covers his head and stops short of the pilot's ear flap. The compositing was checked first on an existing take laid
+  over itself (mean difference 1.8 levels, from the re-encode).
+- **The clip:** 217.40–223.60 s, from the end of verse 10, which all four sing ("…a pear tree"; backing until about
+  220.5 s), into verse 11's opening, which the lead sings alone (backing below −50 dBFS from 221.25 s): the p of "pear"
+  for all four, the m of "month" for the lead alone.
+- **Run:** `scripts/comfy_batch.sh m3_faces_v11 '.venv/bin/python -I scripts/lipsync_faces.py --config
+  config/lipsync_faces_v11.json --seed 1225'` → in `assets/gen/lipsync/faces/faces_v11/`: `base_s1225.mp4` (514.6 s at
+  1280x720), `claude_s1225.mp4` (155.4 s at 640x704), and `comp_s1225.mp4` (+ `_song.mp4`), 155 frames; lowest 30.7 GB
+  RAM available, peak 31.3 GB VRAM; GPU 102.6 Wh, UPS 136.1 Wh (peak 765 W).
+- **Review:** `review/m2/comp_s1225.jpg`, mouth strips per face (`comp_s1225_mouth_<face>.jpg`, with the crops in the
+  config's `"mouths"`), and `comp_s1225_seam.jpg` (the lead's region every 30 frames, the composite over the base take).
+  - On "pear" all four close their lips (shut from 8 to 3 frames before the WhisperX onset) and open together.
+  - From the backing's end, the pilot, the prim one and the twin keep their lips shut and still through the lead's
+    "In the eleventh month of outage"; the lead alone sings it, shut before the m of "month", as at M2.
+  - The seam: the lead's head in his own take stays where the base take has it, within a few pixels at every sampled
+    frame, and the scarf runs on across the ellipse's edge. No step shows on the sheets; the human judges it moving.

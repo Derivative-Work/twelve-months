@@ -105,3 +105,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   because lip sync was planned for one face in three close-ups. With LongCat chosen (decisions 6), a group shot from
   the front may sing too.
 - **Done:** production log 10: one take sings all the faces to one track.
+
+## 10. 2026-12-13 — Per-face lip sync for the group
+
+- **What:** "Yes keep going with the per-face approach", in answer to the agent's question (after production log 10):
+  try the per-face approach next, with only the lead's face singing on a lead-alone line, or work on the cast's looks
+  first?
+- **Done:** production log 11: the others rest while the lead sings alone.

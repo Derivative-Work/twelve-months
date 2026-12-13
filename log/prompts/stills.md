@@ -42,3 +42,7 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | cast_front (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1226 | 1280×720 | `assets/gen/stills/cast_front/cast_front_s1226.png` | 162.2 | 2026-12-13T10:59:44-05:00 |
 | cast_front (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1227 | 1280×720 | `assets/gen/stills/cast_front/cast_front_s1227.png` | 162.4 | 2026-12-13T11:02:27-05:00 |
 | cast_front (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1228 | 1280×720 | `assets/gen/stills/cast_front/cast_front_s1228.png` | 162.3 | 2026-12-13T11:05:09-05:00 |
+| cast_front_v2 (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1225 | 1280×720 | `assets/gen/stills/cast_front_v2/cast_front_v2_s1225.png` | 167.3 | 2026-12-13T11:57:47-05:00 |
+| cast_front_v2 (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1226 | 1280×720 | `assets/gen/stills/cast_front_v2/cast_front_v2_s1226.png` | 162.2 | 2026-12-13T12:00:30-05:00 |
+| cast_front_v2 (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1227 | 1280×720 | `assets/gen/stills/cast_front_v2/cast_front_v2_s1227.png` | 162.2 | 2026-12-13T12:03:12-05:00 |
+| cast_front_v2 (refs: cast_claude, cast_copilot, cast_chatgpt, cast_gemini) | 1228 | 1280×720 | `assets/gen/stills/cast_front_v2/cast_front_v2_s1228.png` | 162.2 | 2026-12-13T12:05:54-05:00 |
