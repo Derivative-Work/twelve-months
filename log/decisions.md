@@ -139,3 +139,27 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   - `scripts/stills.py` gains img2img for this (an item's `"init"` and `"denoise"`); every other item is unchanged.
 - **Applies to:** every group plate with more than one face, before lip sync. A plate keeps its pre-pass take, and
   both are logged.
+
+## 11. 2026-12-13 — The singing carolers from the front, in nine verses (human, with the agent's placement)
+
+- **The human's call** (human interventions 13): the visibly singing carolers get more of the cut than the brief gave
+  them, and the FIVE HUNDREDS stays Suno's shout.
+- **Deviations from the brief:**
+  - The brief kept the front angles wide with scarves up, and lip sync to the three C2 close-ups (TM15, TM46, TM66),
+    about 16 s. Now the four are seen from the door, lip-synced, in nine of twelve verse openings (2, 4, 5, 6, 8, 9, 10,
+    11, 12) and on the six FIVE HUNDREDS; verses 1, 3 and 7 stay over the shoulders (C1): the arrival, one verse with
+    the house in view, and July's hard cut. About 60 to 70 s of lip sync.
+  - A recurring shot joins the brief's: **C3**, the carolers from the door, one plate per verse, snow building on them
+    and the new house across the street in its state for the month (N). Its shots keep their IDs: TM08, TM13, TM15–16,
+    TM20 and TM22, TM30, TM35, TM46, TM49, TM54, TM58, TM62 and TM64 (verse 11's freeze is the lead mid-"a-fail-"
+    instead of G10), TM66, TM68. The FIVE HUNDREDS shots are about 1 s, not the brief's 4 s push-ins.
+  - The gift lines, the door's "Developers!", the lanterns' "Agents!" and "(agents)", and the interlude's reader stay
+    as the brief has them.
+- **The agent's placement:**
+  - A caroler only visibly sings what their stem sings: the lead the lead stem, the others the backing stem (until
+    the experiments of human interventions 14 say otherwise); whoever has nothing keeps their lips shut.
+  - Every plate is a different angle and depth (high, close, from either end of the porch, wide through the door
+    frame, huddled, low and wide), never a line of singers on a backdrop.
+  - Verse 2 uses the group plate already made (`cast_front_v3_s1226_fp`, the timber frame across the street).
+  - The clips cover only what the human's audio edits should leave alone: the verse openings and the shouts
+    (`config/verse_clips.json`). The verse 9 "Shh!" and the coda wait for the edit.

@@ -143,3 +143,18 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   each, not 4–5 s. The agent proposes where else lip sync could go, for the human to choose.
 - **Correction:** human interventions 12's "Done" names production log 13. That work is production log 14; the face
   pass took 13.
+
+## 14. 2026-12-13 — Experiments: the pilot on the bass, a vocal percussionist, a fifth member
+
+- **What:** "after you do the plates, I also want some experiments driving Copilot off the "bass" stem (potentially plus
+  the sibilance from the lead and backing stems since it's missing it completely). I also want experiments driving one
+  of the singers as a vocal percussionist off the drums and percussion stems -- we'll need a fifth member".
+- **Why:** the style prompt asks for "five-part close harmony… deep sub-bass vocal bass, crisp beatbox percussion",
+  and Suno's separator put the vocal bass and the mouth percussion in its Bass, Drums and Percussion stems (production
+  log 3). The group shots so far drive the three behind the lead from the backing stem alone. The bass stem has
+  nothing above 5 kHz (57 dB under its own level; the vocal stems 12 dB under), so a face driven by it makes no s or t.
+- **Effect:** after the verse plates, on verse 2's window (the plate already face-passed and matted): the pilot on the
+  bass stem, then on the bass plus the vocal stems' sibilance (`scripts/sibilance.py`); one singer, the twin (her
+  cast row already lists vocal percussion), on the drums and percussion stems, with a singing and a beatboxing prompt.
+  Who the fifth member stands in for, and so how they look, is the human's call (decisions 7). The brief's guardrail
+  stands: no beatboxer at a mic.
