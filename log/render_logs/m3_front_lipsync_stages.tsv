@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-13T11:05:39-05:00	2026-12-13T11:14:19-05:00	.venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225 --config config/lipsync_front.json

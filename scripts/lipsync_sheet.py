@@ -3,7 +3,7 @@
 time and frame number. The agent checks closures from these; the human judges motion and timing by playing the takes.
 Times come from config/lipsync.json's clip (the WhisperX onsets of the m words, and the rests), relative to the clip's start.
 Writes review/m2/<take>.jpg.
-Usage: .venv/bin/python -I scripts/lipsync_sheet.py [take.mp4 ...]   (default: every take in assets/gen/lipsync/longcat)
+Usage: .venv/bin/python -I scripts/lipsync_sheet.py [--config config/lipsync.json] [take.mp4 ...]   (default: every take in assets/gen/lipsync/longcat)
 """
 import json
 import subprocess
@@ -12,7 +12,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-CFG = json.load(open("config/lipsync.json"))
+CONFIG = sys.argv[sys.argv.index("--config") + 1] if "--config" in sys.argv else "config/lipsync.json"
+CFG = json.load(open(CONFIG))
 FPS = 25
 OUT = Path("review/m2")
 FONT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 18)
@@ -56,7 +57,8 @@ def sheet(video):
 
 
 if __name__ == "__main__":
-    vids = [Path(v) for v in sys.argv[1:]] or sorted(p for p in Path("assets/gen/lipsync/longcat").glob("*.mp4")
+    args = [a for i, a in enumerate(sys.argv[1:]) if a != "--config" and (i == 0 or sys.argv[i] != "--config")]
+    vids = [Path(v) for v in args] or sorted(p for p in Path("assets/gen/lipsync/longcat").glob("*.mp4")
                                                      if not p.stem.endswith("_song"))
     for v in vids:
         sheet(v)

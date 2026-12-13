@@ -3,7 +3,7 @@ to 3 after) and around each rest (4 either side), cropped to the mouth and enlar
 that lands a frame or two off the onset still shows. The agent reads closures from these; the human judges by playing.
 Times come from config/lipsync.json's clip; the crop is fractions of the frame (centre x, centre y, width, height),
 measured on the test still. Writes review/m2/<take>_mouth.jpg.
-Usage: .venv/bin/python -I scripts/lipsync_mouth.py [--crop cx,cy,w,h] [take.mp4 ...]
+Usage: .venv/bin/python -I scripts/lipsync_mouth.py [--config <json>] [--crop cx,cy,w,h] [--tag <face>] [take.mp4 ...]
 """
 import json
 import subprocess
@@ -13,7 +13,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-CFG = json.load(open("config/lipsync.json"))
+CONFIG = sys.argv[sys.argv.index("--config") + 1] if "--config" in sys.argv else "config/lipsync.json"
+CFG = json.load(open(CONFIG))
 FPS = 25
 OUT = Path("review/m2")
 FONT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 14)
@@ -30,7 +31,7 @@ def frames(video):
     return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
 
 
-def strip(video, crop):
+def strip(video, crop, tag=""):
     c = CFG["clip"]
     fr = frames(video)
     n, h, w, _ = fr.shape
@@ -56,18 +57,20 @@ def strip(video, crop):
             out.paste(im, (lw + i * TILE, y + 16))
             d.text((lw + i * TILE + 4, y), f"{o:+d}", font=FONT, fill=(255, 220, 120) if o == 0 else (200, 200, 200))
     OUT.mkdir(parents=True, exist_ok=True)
-    dest = OUT / f"{Path(video).stem}_mouth.jpg"
+    dest = OUT / f"{Path(video).stem}_mouth{tag}.jpg"
     out.save(dest, quality=90)
     print(dest)
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    crop = CROP
+    args = [a for i, a in enumerate(sys.argv[1:]) if a != "--config" and (i == 0 or sys.argv[i] != "--config")]
+    crop, tag = CROP, ""
     if args[:1] == ["--crop"]:
         crop = tuple(float(x) for x in args[1].split(","))
         args = args[2:]
+    if args[:1] == ["--tag"]:
+        tag, args = "_" + args[1], args[2:]
     vids = [Path(v) for v in args] or sorted(p for p in Path("assets/gen/lipsync/longcat").glob("*.mp4")
                                              if not p.stem.endswith("_song"))
     for v in vids:
-        strip(v, crop)
+        strip(v, crop, tag)

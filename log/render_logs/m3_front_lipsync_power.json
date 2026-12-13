@@ -1,0 +1,56 @@
+{
+  "name": "m3_front_lipsync",
+  "run": {
+    "window": [
+      "2026-12-13T11:05:30-05:00",
+      "2026-12-13T11:14:28-05:00"
+    ],
+    "seconds": 538.4,
+    "gpu": {
+      "energy_wh": 79.875,
+      "samples": 539,
+      "peak_power_w": 581.32,
+      "mean_power_w": 533.1,
+      "peak_mem_mib": 31885.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 105.467,
+      "samples": 504,
+      "failed_samples": 27,
+      "peak_power_w": 765.0,
+      "mean_power_w": 730.6,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T11:05:39-05:00",
+        "2026-12-13T11:14:19-05:00"
+      ],
+      "seconds": 520.0,
+      "gpu": {
+        "energy_wh": 79.485,
+        "samples": 520,
+        "peak_power_w": 581.32,
+        "mean_power_w": 550.3,
+        "peak_mem_mib": 31885.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 104.11,
+        "samples": 500,
+        "failed_samples": 25,
+        "peak_power_w": 765.0,
+        "mean_power_w": 734.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225 --config config/lipsync_front.json"
+    }
+  ]
+}

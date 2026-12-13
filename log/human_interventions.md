@@ -98,3 +98,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
     generic shape, never a logo's shape. The ban on logos, names and lettering stays.
 - **Done:** `docs/cast.md` (draft 1) and its first look tests (decisions 7; production log 9).
 
+## 9. 2026-12-13 — The four from the front
+
+- **What:** "With longcat in place, it should be possible to do the four from the front too - try it once you're done"
+- **Why:** The brief keeps the carolers' faces out of the wide shots (C1 from behind, breath clouds for who's singing)
+  because lip sync was planned for one face in three close-ups. With LongCat chosen (decisions 6), a group shot from
+  the front may sing too.
+- **Done:** production log 10: one take sings all the faces to one track.

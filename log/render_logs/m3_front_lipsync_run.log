@@ -1,0 +1,6 @@
+=== 11:05:39 .venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225 --config config/lipsync_front.json
+front_apr_720p_s1225: assets/gen/lipsync/longcat/front_apr_720p_s1225.mp4 (520.1 s)
+Memory: lowest available 30.5 GB, peak swap 4.2 GB, peak VRAM 31.1 GB
+After stop: 36019 MB available
+Power, whole run: 538 s; GPU 79.875 Wh, mean 533.1 W, peak 581.32 W, peak 31885.0 MiB; UPS 105.467 Wh, mean 730.6 W, peak 765.0 W, ONLINE, 27 failed
+  stage 1: 520 s; GPU 79.485 Wh, mean 550.3 W, peak 581.32 W, peak 31885.0 MiB; UPS 104.11 Wh, mean 734.8 W, peak 765.0 W, ONLINE, 25 failed

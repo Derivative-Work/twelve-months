@@ -9,7 +9,9 @@ per take in log/prompts/lipsync.md. Existing takes are skipped, so the same comm
 A run with "gate": true drives the mouth from the lead clip silenced outside the clip's "voice" span (song seconds, read
 off the stem's level), with 20 ms fades, as the Claudia recipe cuts its sung takes' vocal: the stem's breaths and tails
 between lines are not left to the model.
-Usage: .venv/bin/python -I scripts/lipsync_test.py [run ...] [--seeds 1225,1226]
+A config with "drive" (a list of stems) drives the mouth from their sum instead of "lead_stem": the group take of the
+four from the front (config/lipsync_front.json) is driven by the lead and backing vocals together.
+Usage: .venv/bin/python -I scripts/lipsync_test.py [run ...] [--seeds 1225,1226] [--config config/lipsync.json]
        (run inside scripts/comfy_batch.sh: one process, one job at a time)
 """
 import argparse
@@ -26,7 +28,8 @@ import soundfile as sf
 sys.path.insert(0, str(Path(__file__).parent))
 import comfy_client as cc  # noqa: E402
 
-CFG = json.load(open("config/lipsync.json"))
+CONFIG = sys.argv[sys.argv.index("--config") + 1] if "--config" in sys.argv else "config/lipsync.json"
+CFG = json.load(open(CONFIG))
 SEEDS = json.load(open("config/seeds.json"))["lipsync_test"]
 OUT, PROMPTS, LOG = Path("assets/gen/lipsync/longcat"), Path("log/prompts/lipsync"), Path("log/prompts/lipsync.md")
 CLIPS = Path("audio/test")
@@ -38,13 +41,16 @@ def cut_clips():
     c = CFG["clip"]
     CLIPS.mkdir(parents=True, exist_ok=True)
     out = {}
-    for name, src in (("lead", CFG["lead_stem"]), ("song", CFG["song"])):
+    for name, srcs in (("lead", CFG.get("drive", [CFG.get("lead_stem")])), ("song", [CFG["song"]])):
         dest = CLIPS / f"lipsync_{c['id']}_{name}.wav"
         if not dest.exists():
-            info = sf.info(src)
-            x, sr = sf.read(src, start=round(c["start"] * info.samplerate), stop=round(c["end"] * info.samplerate),
-                            dtype="float32", always_2d=True)
-            sf.write(dest, x, sr, subtype="PCM_24")
+            x = None
+            for src in srcs:
+                info = sf.info(src)
+                y, sr = sf.read(src, start=round(c["start"] * info.samplerate), stop=round(c["end"] * info.samplerate),
+                                dtype="float32", always_2d=True)
+                x = y if x is None else x + y
+            sf.write(dest, np.clip(x, -1, 1), sr, subtype="PCM_24")
         out[name] = dest
     if "voice" in c:
         dest = CLIPS / f"lipsync_{c['id']}_lead_gated.wav"
@@ -101,6 +107,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("runs", nargs="*")
     ap.add_argument("--seeds")
+    ap.add_argument("--config")
     a = ap.parse_args()
     runs = [r for r in CFG["runs"] if not a.runs or r["name"] in a.runs]
     seeds = [int(s) for s in a.seeds.split(",")] if a.seeds else SEEDS

@@ -1,0 +1,27 @@
+{
+  "_doc": "The four from the front, lip-synced (human interventions 9): one LongCat take of the group still, its mouths driven by the lead and backing vocals summed (the pack drives one voice track; the release's two-speaker mode isn't ported). A line all four sing in unison, verse 10's \"Four April Fools, three postmortems\": lead and backing start each word within 0.02 s of each other (WhisperX). m_onsets here are the bilabials: the p of \"April\" (inside the word), the p of \"post\" and the m of \"mortems\" (inside the word), estimated from the word times. Ungated (decisions 6).",
+  "lead_stem": "audio/stems/suno/0 Lead Vocals.wav",
+  "drive": ["audio/stems/suno/0 Lead Vocals.wav", "audio/stems/suno/1 Backing Vocals.wav"],
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "front_apr",
+    "line": "Four April Fools, three postmortems",
+    "start": 206.30,
+    "end": 211.50,
+    "m_onsets": {"April (p)": 207.70, "post (p)": 209.84, "mortems (m)": 210.22},
+    "rests": {"before \"Four\"": 206.45, "after \"Fools\"": 208.95}
+  },
+  "still": "assets/gen/stills/cast_front/cast_front_s1228.png",
+  "prompt": "Four carolers stand close together on a snowy front path at night and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and glasses; a woman with a long black braid and a blue-to-violet scarf. Paper lanterns light their faces warmly from below, snow is falling, and a house is softly blurred behind them. Medium shot, still camera.",
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  },
+  "runs": [
+    {"name": "720p", "size": [1280, 720]}
+  ]
+}

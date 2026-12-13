@@ -222,3 +222,27 @@ in) for listening.
   out. s1226 lost the ChatGPT stand-in; s1227 has him small at the back; s1225 has all four; **s1228** has all four
   large, with the half-built house in its frame behind them, and is the group test's still. In it Gemini's head hides
   the ChatGPT stand-in's mouth: the next group still asks for every face clear.
+
+## 10. 2026-12-13 — The four from the front, lip-synced in one LongCat take (GPU: ComfyUI)
+
+- **How:** the node pack drives one voice track per take, and the release's two-speaker mode isn't ported (its
+  README), so the test gives the group still one track: the lead and backing stems summed. `lipsync_test.py`,
+  `lipsync_sheet.py` and `lipsync_mouth.py` take `--config`; a config's `"drive"` lists stems to sum.
+  `config/lipsync_front.json`: verse 10's "Four April Fools, three postmortems" (song 206.30–211.50 s), which lead and
+  backing sing in unison (each word's WhisperX start within 0.02 s), ungated; the still is `cast_front` s1228.
+- **Run:** `scripts/comfy_batch.sh m3_front_lipsync '.venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225
+  --config config/lipsync_front.json'` → `assets/gen/lipsync/longcat/front_apr_720p_s1225.mp4` (+ `_song.mp4`), 520.1 s
+  at 1280x720; lowest 30.5 GB RAM available, peak swap 4.2 GB (2.1 before), peak 31.1 GB VRAM; GPU 79.5 Wh, UPS 104.1 Wh
+  (peak 765 W); 25 of about 540 UPS readings timed out.
+- **Review:** `review/m2/front_apr_720p_s1225.jpg` and mouth strips per face (`_mouth_claude`, `_mouth_copilot`,
+  `_mouth_gemini`; crops measured on the still).
+  - **Every visible face sings the track, together:** the lead, the pilot and the twin open and close in step. Their
+    lips shut 2 to 6 frames before the p of "post", and for the p of "April" and the m of "mortems", whose times the
+    config estimates inside the words, a few frames before the estimate.
+  - Faces, accents and the half-built house behind them hold for 5.2 s. In the rests the mouths stay open (ungated, as
+    the human chose: decisions 6).
+  - The ChatGPT stand-in's mouth is behind the twin's head for the whole take, so he can't be judged here.
+- **What it means for the cut:** one take moves every face to the same track, which is right where the four sing in
+  unison (lead and backing on the same words, as in the cumulative lists) and wrong where the lead sings alone (verse
+  10's opening, for one). For those lines a group shot needs the lead's face driven alone: a take per face on a crop of
+  the plate, composited back, not tried yet.
