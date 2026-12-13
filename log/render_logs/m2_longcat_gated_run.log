@@ -1,0 +1,8 @@
+=== 10:10:28 .venv/bin/python -I scripts/lipsync_test.py 480p_gated
+v10_open_480p_gated_s1225: assets/gen/lipsync/longcat/v10_open_480p_gated_s1225.mp4 (130.6 s)
+v10_open_480p_gated_s1226: assets/gen/lipsync/longcat/v10_open_480p_gated_s1226.mp4 (127.5 s)
+v10_open_480p_gated_s1227: assets/gen/lipsync/longcat/v10_open_480p_gated_s1227.mp4 (127.4 s)
+Memory: lowest available 31.7 GB, peak swap 2.1 GB, peak VRAM 31.1 GB
+After stop: 35486 MB available
+Power, whole run: 403 s; GPU 56.86 Wh, mean 506.4 W, peak 583.22 W, peak 31861.0 MiB; UPS 76.997 Wh, mean 716.3 W, peak 765.0 W, ONLINE, 5 failed
+  stage 1: 386 s; GPU 56.492 Wh, mean 527.1 W, peak 583.22 W, peak 31861.0 MiB; UPS 76.054 Wh, mean 723.2 W, peak 765.0 W, ONLINE, 5 failed

@@ -1,0 +1,8 @@
+=== 09:54:45 .venv/bin/python -I scripts/lipsync_test.py 480p
+v10_open_480p_s1225: assets/gen/lipsync/longcat/v10_open_480p_s1225.mp4 (131.0 s)
+v10_open_480p_s1226: assets/gen/lipsync/longcat/v10_open_480p_s1226.mp4 (127.3 s)
+v10_open_480p_s1227: assets/gen/lipsync/longcat/v10_open_480p_s1227.mp4 (127.5 s)
+=== 10:01:14 .venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225
+v10_open_720p_s1225: assets/gen/lipsync/longcat/v10_open_720p_s1225.mp4 (512.0 s)
+Memory: lowest available 29.2 GB, peak swap 2.1 GB, peak VRAM 31.1 GB
+After stop: 35541 MB available

@@ -1,0 +1,6 @@
+=== 10:17:16 .venv/bin/python -I scripts/lipsync_test.py 720p_gated --seeds 1225
+v10_open_720p_gated_s1225: assets/gen/lipsync/longcat/v10_open_720p_gated_s1225.mp4 (511.6 s)
+Memory: lowest available 30.7 GB, peak swap 2.1 GB, peak VRAM 31.1 GB
+After stop: 36026 MB available
+Power, whole run: 529 s; GPU 79.776 Wh, mean 541.6 W, peak 582.05 W, peak 31853.0 MiB; UPS 105.262 Wh, mean 733.2 W, peak 756.0 W, ONLINE, 6 failed
+  stage 1: 512 s; GPU 79.41 Wh, mean 558.4 W, peak 582.05 W, peak 31853.0 MiB; UPS 104.084 Wh, mean 737.4 W, peak 756.0 W, ONLINE, 4 failed

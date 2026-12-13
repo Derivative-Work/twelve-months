@@ -137,3 +137,47 @@ test stills of production log 5 put the canon on a man.
   sheet, on Higgsfield; the wiki's list prices from October 2026, to be checked on the day). C2 alone, 16 s with as
   many again for re-rolls: about $15. The whole song as sung takes: about $260. Seedance would join M2 as a cloud
   candidate, named on the disclosure card if it wins; it needs an account and the human's spend approval first.
+
+## 7. 2026-12-13 — The lip-sync test, candidate 1: LongCat-Video-Avatar 1.6 (GPU: ComfyUI)
+
+The test clip is verse 10's opening, song 182.50–188.20 s (decisions 5); the still is `c2_recast_v2` seed 1227; the
+prompt describes the look and the place, with "sings a Christmas carol", and asks for a still camera
+(`log/prompts/lipsync/v10_open.txt`). The node pack's distilled path: 8 steps per segment, two 93-frame segments for
+5.7 s (142 frames at 25 fps). Every take is in `log/prompts/lipsync.md`, each with a `_song.mp4` copy (the song muxed
+in) for listening.
+
+- **Runs:**
+  - `scripts/comfy_batch.sh m2_longcat '.venv/bin/python -I scripts/lipsync_test.py 480p' '.venv/bin/python -I scripts/lipsync_test.py 720p --seeds 1225'`
+    → `assets/gen/lipsync/longcat/v10_open_480p_s{1225,1226,1227}.mp4` (131.0, 127.3, 127.5 s: about 8 s a step)
+    and `v10_open_720p_s1225.mp4` (512.0 s: 31.8 s a step). Lowest 29.2 GB RAM available, peak 31.1 GB VRAM.
+  - `scripts/comfy_batch.sh m2_longcat_gated '.venv/bin/python -I scripts/lipsync_test.py 480p_gated'`
+    → `v10_open_480p_gated_s{1225,1226,1227}.mp4` (130.6, 127.5, 127.4 s). Lowest 31.7 GB available.
+- **The gate.** In the first four takes the mouth hangs open in both rests: wide at 0.35 s, before the line, and open
+  after "me", in every take, often with the eyes shut, as if still singing. The lead clip isn't silent there: breaths
+  and tails at −39 to −50 dBFS. So `lipsync_test.py` got runs with `"gate": true`, which drive the mouth from the clip
+  silenced outside the line's sung span: 183.06–187.78 s, read off the stem's level in 20 ms windows, with 20 ms fades
+  (`audio/test/lipsync_v10_open_lead_gated.wav`: digital silence outside, identical inside). The Claudia recipe cuts
+  its sung takes' vocal the same way.
+- **Review** (`scripts/lipsync_sheet.py`: frames at the three m onsets ±2 frames, the start and the rests;
+  `scripts/lipsync_mouth.py`, new: the mouth every frame from 8 before each onset to 3 after, and 4 either side of each
+  rest; `review/m2/<take>.jpg` and `<take>_mouth.jpg`). Against the brief's pass test:
+  - **The lips close on all three m sounds** in all seven takes: shut for 2 to 6 frames, opening 1 or 2 frames before
+    the WhisperX onset ("In" itself starts 0.08 s before its WhisperX time on the stem's level).
+  - **The same person for 5.7 s:** the face, the streak, the clip and the scarf hold on the sheets, across the segment
+    seam at frame 93. Motion and the seam are the human's to judge by playing the takes.
+  - **The mouth still in the rests:** fails without the gate (all four takes). With it, all three takes keep the lips
+    shut after "me", and shut before the line until 3 to 5 frames before the first word, a breath in.
+  - **720p or better:** the ungated 720p take behaves like the 480p ones. `scripts/comfy_batch.sh m2_longcat_gated720
+    '.venv/bin/python -I scripts/lipsync_test.py 720p_gated --seeds 1225'` → `v10_open_720p_gated_s1225.mp4` (511.6 s;
+    lowest 30.7 GB available; GPU 79.4 Wh, UPS 104.1 Wh, peak 756 W) passes on the sheets: the three closures, the lips
+    shut after "me", and parted about 5 frames before the first word.
+- **Where M2 stands:** on the sheets, LongCat with the gated lead passes the brief's test at 480p and 720p, on the
+  first candidate. The human plays the takes (motion, the seam, the timing against the song) and picks the tool;
+  the other candidates (LTX-2.3, InfiniteTalk, a cloud model) wait on that.
+- **The script edit during a batch.** Adding the power logging (production log 8), `scripts/comfy_batch.sh` was
+  rewritten in place while the first batch was running it; bash reads a script as it goes, so the batch could have
+  read shifted bytes when its stage loop ended. The original was written back into the same file within about a
+  minute, before the loop ended, and the new version moved in as a new file (a rename), which the running batch never
+  saw. Its stages and clean-up ran as written. A running script is never edited in place again: write a new file and
+  rename it over.
+

@@ -1,0 +1,14 @@
+# Lip-sync test: prompts and takes
+
+Append-only: every take, kept or rejected. LongCat-Video-Avatar 1.6 through the ComfyUI node pack ComfyUI-LongCat-Avatar (decisions 3): transformer `longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors`, LoRAs `longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors` and `longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors`, text encoder `umt5_xxl_fp16.safetensors`, VAE `wan_2.1_vae.safetensors`, audio encoder `whisper_large_v3_encoder_fp16.safetensors`; the distilled node: 8 steps, euler, cfg 1, mix_steps 4, mix_alpha 1.0, ref_img_index 10; 25 fps, 93-frame segments continuing from 13. Prompts verbatim in `log/prompts/lipsync/<clip>.txt`; seeds from `config/seeds.json`.
+
+| Take | Clip (song s) | Seed | Size | Still | Output | Seconds | When |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| v10_open_480p_s1225 | 182.50–188.20 | 1225 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_s1225.mp4` | 131.0 | 2026-12-13T09:56:56-05:00 |
+| v10_open_480p_s1226 | 182.50–188.20 | 1226 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_s1226.mp4` | 127.3 | 2026-12-13T09:59:04-05:00 |
+| v10_open_480p_s1227 | 182.50–188.20 | 1227 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_s1227.mp4` | 127.5 | 2026-12-13T10:01:11-05:00 |
+| v10_open_720p_s1225 | 182.50–188.20 | 1225 | 1280×720 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_720p_s1225.mp4` | 512.0 | 2026-12-13T10:09:46-05:00 |
+| v10_open_480p_gated_s1225 | 182.50–188.20 (gated) | 1225 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_gated_s1225.mp4` | 130.6 | 2026-12-13T10:12:39-05:00 |
+| v10_open_480p_gated_s1226 | 182.50–188.20 (gated) | 1226 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_gated_s1226.mp4` | 127.5 | 2026-12-13T10:14:46-05:00 |
+| v10_open_480p_gated_s1227 | 182.50–188.20 (gated) | 1227 | 832×480 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_480p_gated_s1227.mp4` | 127.4 | 2026-12-13T10:16:54-05:00 |
+| v10_open_720p_gated_s1225 | 182.50–188.20 (gated) | 1225 | 1280×720 | `assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png` | `assets/gen/lipsync/longcat/v10_open_720p_gated_s1225.mp4` | 511.6 | 2026-12-13T10:25:48-05:00 |

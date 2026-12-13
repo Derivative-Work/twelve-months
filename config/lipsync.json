@@ -1,0 +1,66 @@
+{
+  "_doc": "M2 lip-sync test (scripts/lipsync_test.py). clip: song seconds, cut from the lead stem (drives the mouth) and the song (for review). Verse 10's opening, not the brief's verse 5: the lead sings it alone and starts from the quietest lead-in of any verse (timing/lipsync_candidates.json; decisions 5). m_onsets: WhisperX word starts of the three lip closures; rests: moments with no lead voice, for the review sheets. voice: the line's sung span from the lead stem's level (20 ms windows: up from −49 to −21 dBFS at 183.08–183.10, down to −47 by 187.76); runs with gate: true silence the lead clip outside it (production log 7).",
+  "lead_stem": "audio/stems/suno/0 Lead Vocals.wav",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v10_open",
+    "line": "In the tenth month of outage, my true love gave to me",
+    "start": 182.5,
+    "end": 188.2,
+    "m_onsets": {
+      "month": 184.277,
+      "my": 185.798,
+      "me": 187.24
+    },
+    "rests": {
+      "before the line": 182.85,
+      "after \"me\"": 187.95
+    },
+    "voice": [
+      183.06,
+      187.78
+    ]
+  },
+  "still": "assets/gen/stills/c2_recast_v2/c2_recast_v2_s1227.png",
+  "prompt": "A man in his late twenties with glossy straight black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and a dark green knit scarf, sings a Christmas carol outdoors on a snowy suburban street at night. His face is lit warmly from below by a paper lantern, snow is falling, and the warm windows of a house are softly blurred behind him. Close-up, still camera.",
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  },
+  "runs": [
+    {
+      "name": "480p",
+      "size": [
+        832,
+        480
+      ]
+    },
+    {
+      "name": "720p",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "name": "480p_gated",
+      "size": [
+        832,
+        480
+      ],
+      "gate": true
+    },
+    {
+      "name": "720p_gated",
+      "size": [
+        1280,
+        720
+      ],
+      "gate": true
+    }
+  ]
+}
