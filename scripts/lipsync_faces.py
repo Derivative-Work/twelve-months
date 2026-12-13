@@ -16,7 +16,9 @@ plate is made of several LongCat takes composited.
      ellipse cut the hair and the scarf, the base take's head showed through its soft edge (human interventions 12).
 
 Takes go to assets/gen/lipsync/faces/<clip id>/ (base_s<seed>.mp4, <face>_s<seed>.mp4, the crops as PNG, and the
-composite comp_s<seed>.mp4 with comp_s<seed>_song.mp4, the song muxed in); prompts verbatim in log/prompts/lipsync/,
+composite comp_s<seed>.mp4 with comp_s<seed>_song.mp4, the song muxed in; a config's "comp" renames the composite, so
+configs of one clip that differ only in their faces share the base take and every face take they have in common);
+faces are laid in the config's order, so a face further back goes first; prompts verbatim in log/prompts/lipsync/,
 one row per take in log/prompts/lipsync.md. Existing takes are skipped, so the same command resumes a stopped batch;
 the composite is CPU-only and is redone with --composite-only.
 Usage: .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_faces.json [--seed 1225] [--composite-only]
@@ -210,7 +212,7 @@ def composite(cfg, out_dir, seed):
         if "matte" in face:
             alphas, report = matte_alphas(cfg, out_dir, seed, face, n)
             print(f"matte {face['name']}: {json.dumps(report)}", flush=True)
-            np.savez_compressed(out_dir / f"comp_s{seed}_{face['name']}_alpha.npz",
+            np.savez_compressed(out_dir / f"{cfg.get('comp', 'comp')}_s{seed}_{face['name']}_alpha.npz",
                                 alpha=np.stack(alphas).astype(np.float16), crop=np.array(face["crop"]))
         else:
             a = mask((H, W), face["ellipse"], face.get("feather", 10))[y0:y1, x0:x1]
@@ -220,7 +222,7 @@ def composite(cfg, out_dir, seed):
             f = np.asarray(Image.fromarray(ft[i]).resize((x1 - x0, y1 - y0), Image.LANCZOS), np.float32)
             region = base[i, y0:y1, x0:x1].astype(np.float32) * (1 - a) + f * a
             base[i, y0:y1, x0:x1] = np.clip(region + 0.5, 0, 255).astype(np.uint8)
-    dest = out_dir / f"comp_s{seed}.mp4"
+    dest = out_dir / f"{cfg.get('comp', 'comp')}_s{seed}.mp4"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "14", "-preset", "slow",
                           "-pix_fmt", "yuv420p", str(dest)], stdin=subprocess.PIPE)
@@ -228,7 +230,7 @@ def composite(cfg, out_dir, seed):
     p.stdin.close()
     p.wait()
     song = cut([cfg["song"]], c, CLIPS / f"lipsync_{c['id']}_song.wav")
-    lt.with_song(dest, song, out_dir / f"comp_s{seed}_song.mp4")
+    lt.with_song(dest, song, out_dir / f"{cfg.get('comp', 'comp')}_s{seed}_song.mp4")
     print(f"composite: {dest} ({n} frames)")
 
 

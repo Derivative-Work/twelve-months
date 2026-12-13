@@ -1,0 +1,417 @@
+{
+  "_doc": "The singing carolers from the front (human interventions 13; decisions 11): the lip-synced verse openings and FIVE HUNDREDS shouts that the human's audio edits should leave alone. scripts/verse_clips.py writes one scripts/lipsync_faces.py config per clip into config/lipsync_verse/, from its plate (the face-passed take; the lead's crop from his SAM 3.1 matte, the mouths from SAM 3.1's faces). Song seconds. LongCat renders 93-frame segments (3.72 s), each further one adding 80 frames (3.2 s), so a clip is 3.68, 6.88 or 10.08 s: an opening starts about 0.35 s before its first word and runs on into the gifts, which the edit cuts away from; a shout clip holds the line before it, the shout and the first Developers. 'sings': who sings, by the stems (all: lead and backing; lead: the backing stem is only the lead's leakage, below -45 dB on average). The base take is always driven by the backing stem and the lead's take by the lead stem, as in faces_v11b. A clip's or experiment's \"faces\" (default: the lead on the lead stem) each get a take of their own on a crop, driven by one of \"drives\" and prompted with their \"cast\" description and one of \"actions\". \"experiments\" (human interventions 14) reuse a clip's window, on the four-person test plate (\"plate\", front_test), and its base take: the pilot on the bass stem, with and without the vocal stems' sibilance (scripts/sibilance.py), and the twin as a vocal percussionist on the drums and percussion stems, with a singing and a beatboxing prompt.",
+  "base_cast": {
+    "4": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf",
+    "5": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool"
+  },
+  "face_prompt": "{desc} holds a glowing paper lantern and {action}, outdoors on a snowy street at night. {His} face is lit warmly from below by the lantern, and {snow}. {shot}, still camera.",
+  "cast": {
+    "claude": {
+      "desc": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf,",
+      "his": "His"
+    },
+    "copilot": {
+      "desc": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf,",
+      "his": "His"
+    },
+    "chatgpt": {
+      "desc": "A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat,",
+      "his": "His"
+    },
+    "gemini": {
+      "desc": "A woman in her mid-forties with a long black braid, blue-violet bead earrings, a dove-grey coat and a blue-to-violet ombre scarf,",
+      "his": "Her"
+    },
+    "oss": {
+      "desc": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel,",
+      "his": "Her"
+    }
+  },
+  "actions": {
+    "sing": "sings a Christmas carol",
+    "bass": "sings the low bass part of a Christmas carol",
+    "beatbox": "beatboxes for a Christmas carol, making drum and percussion sounds with {his} mouth"
+  },
+  "drives": {
+    "lead": [
+      "audio/stems/suno/0 Lead Vocals.wav"
+    ],
+    "backing": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "bass": [
+      "audio/stems/suno/3 Bass.wav"
+    ],
+    "bsib": [
+      "audio/stems/suno/3 Bass.wav",
+      "audio/stems/derived/sibilance_lead_backing.wav"
+    ],
+    "perc": [
+      "audio/stems/suno/2 Drums.wav",
+      "audio/stems/suno/6 Percussion.wav"
+    ],
+    "bass8va": [
+      "audio/stems/derived/bass_8va.wav"
+    ],
+    "pvoice": [
+      "audio/stems/derived/perc_voice.wav"
+    ]
+  },
+  "default_faces": [
+    {
+      "caroler": "claude",
+      "drive": "lead",
+      "action": "sing",
+      "name": "claude"
+    }
+  ],
+  "plates": {
+    "front_test": {
+      "image": "assets/gen/stills/cast_front_v3/cast_front_v3_s1226_fp.png",
+      "work": "cast_front_v3_s1226",
+      "face_pass": "config/face_pass.json",
+      "where": "on a snowy front path, seen through an open front door",
+      "snow": "snow is falling",
+      "behind": "a half-built house in its timber frame stands across the street",
+      "shot": "Medium shot",
+      "mouths": {
+        "claude": [
+          0.227,
+          0.475
+        ],
+        "copilot": [
+          0.466,
+          0.354
+        ],
+        "chatgpt": [
+          0.678,
+          0.39
+        ],
+        "gemini": [
+          0.805,
+          0.614
+        ]
+      },
+      "note": "The first group plate (cast_front_v3_s1226 after its face pass), four people: the experiments of human interventions 14 run on it."
+    },
+    "verse_02": {
+      "where": "on a snowy front path, seen from an open front door",
+      "snow": "a few snowflakes lie on their shoulders",
+      "behind": "a half-built house in its bare timber frame stands across the street",
+      "shot": "Medium shot"
+    },
+    "verse_04": {
+      "where": "on the snowy porch steps of a house, seen from its open front door",
+      "snow": "snow lies lightly on their shoulders and hats",
+      "behind": "a half-built house with plywood walls and no roof stands across the street",
+      "shot": "Medium shot"
+    },
+    "verse_05": {
+      "where": "close together outside a house's open front door",
+      "snow": "snow lies on their shoulders and in their hair",
+      "behind": "a half-built house with plywood walls stands across the street",
+      "shot": "Medium close shot"
+    },
+    "verse_06": {
+      "where": "on a snowy front path, turned toward an open front door",
+      "snow": "snow lies on their shoulders and hats",
+      "behind": "a half-built house with plywood walls stands across the street",
+      "shot": "Medium shot from the side"
+    },
+    "verse_08": {
+      "where": "huddled together outside a house's open front door in a hard wind",
+      "snow": "wind drives the snow sideways",
+      "behind": "a roofed new house stands dark across the street",
+      "shot": "Medium shot"
+    },
+    "verse_09": {
+      "where": "on a snowy front path, seen through an open front door",
+      "snow": "snow lies thick on their shoulders and hats",
+      "behind": "a roofed new house stands dark across the street",
+      "shot": "Medium wide shot"
+    },
+    "verse_10": {
+      "where": "on snowy front steps, turned toward an open front door",
+      "snow": "snow lies thick on their shoulders and hats",
+      "behind": "a new house with a few lit windows stands across the street",
+      "shot": "Medium shot from the side"
+    },
+    "verse_11": {
+      "where": "crowded together under a porch light, seen from an open front door",
+      "snow": "snow is piled on their shoulders and hats",
+      "behind": "a new house with a few lit windows stands across the street",
+      "shot": "Medium close shot"
+    },
+    "verse_12": {
+      "where": "on the deep snow of a front path, seen through an open front door",
+      "snow": "heavy snow is falling and piled on their hats and shoulders",
+      "behind": "a lit new house and a white moving van stand across the street",
+      "shot": "Medium wide shot"
+    }
+  },
+  "clips": [
+    {
+      "id": "v02_open",
+      "shot": "TM08",
+      "plate": "verse_02",
+      "start": 19.3,
+      "end": 26.18,
+      "sings": "all",
+      "line": "In the second month of outage, my true love gave to me"
+    },
+    {
+      "id": "v04_open",
+      "shot": "TM13",
+      "plate": "verse_04",
+      "start": 45.0,
+      "end": 51.88,
+      "sings": "all",
+      "line": "In the fourth month of outage, my true love gave to me"
+    },
+    {
+      "id": "v05_open",
+      "shot": "TM15, TM16",
+      "plate": "verse_05",
+      "start": 61.3,
+      "end": 68.18,
+      "sings": "all",
+      "line": "In the fifth month of outage, my true love gave to me: FIVE HUNDREDS!"
+    },
+    {
+      "id": "v06_open",
+      "shot": "TM20, TM22",
+      "plate": "verse_06",
+      "start": 82.2,
+      "end": 92.28,
+      "sings": "lead",
+      "line": "In the sixth month of outage, my true love gave to me: six degraded (doesn't count), FIVE HUNDREDS!"
+    },
+    {
+      "id": "v08_open",
+      "shot": "TM30",
+      "plate": "verse_08",
+      "start": 116.1,
+      "end": 122.98,
+      "sings": "all",
+      "line": "In the eighth month of outage, my true love gave to me"
+    },
+    {
+      "id": "v08_shout",
+      "shot": "TM35",
+      "plate": "verse_08",
+      "start": 126.5,
+      "end": 130.18,
+      "sings": "lead",
+      "line": "(doesn't count) FIVE HUNDREDS!"
+    },
+    {
+      "id": "v09_open",
+      "shot": "TM46",
+      "plate": "verse_09",
+      "start": 160.9,
+      "end": 167.78,
+      "sings": "all",
+      "line": "In the ninth month of outage, my true love gave to me"
+    },
+    {
+      "id": "v09_shout",
+      "shot": "TM49",
+      "plate": "verse_09",
+      "start": 169.6,
+      "end": 173.28,
+      "sings": "all",
+      "line": "seven hours of nothing, FIVE HUNDREDS!"
+    },
+    {
+      "id": "v10_open",
+      "shot": "TM54",
+      "plate": "verse_10",
+      "start": 182.8,
+      "end": 189.68,
+      "sings": "lead",
+      "line": "In the tenth month of outage, my true love gave to me"
+    },
+    {
+      "id": "v10_shout",
+      "shot": "TM58",
+      "plate": "verse_10",
+      "start": 199.3,
+      "end": 202.98,
+      "sings": "lead",
+      "line": "six degraded (doesn't count), FIVE HUNDREDS!"
+    },
+    {
+      "id": "v11_open",
+      "shot": "TM62, TM64",
+      "plate": "verse_11",
+      "start": 220.5,
+      "end": 230.58,
+      "sings": "lead",
+      "line": "In the eleventh month of outage, my true love gave to me: eleven still migrating, ten percent a-fail-"
+    },
+    {
+      "id": "v12_open",
+      "shot": "TM66",
+      "plate": "verse_12",
+      "start": 232.2,
+      "end": 239.08,
+      "sings": "all",
+      "line": "In the twelfth month of outage, my true love gave to me"
+    },
+    {
+      "id": "v12_shout",
+      "shot": "TM68",
+      "plate": "verse_12",
+      "start": 252.9,
+      "end": 256.58,
+      "sings": "lead",
+      "line": "six degraded (doesn't count), FIVE HUNDREDS!"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "x_v02_bass",
+      "clip": "v02_open",
+      "comp": "comp_bass",
+      "note": "the pilot on the bass stem alone",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "bass",
+          "name": "copilot_bass"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "plate": "front_test"
+    },
+    {
+      "id": "x_v02_bsib",
+      "clip": "v02_open",
+      "comp": "comp_bsib",
+      "note": "the pilot on the bass stem plus the vocal stems' sibilance",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bsib",
+          "action": "bass",
+          "name": "copilot_bsib"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "plate": "front_test"
+    },
+    {
+      "id": "x_v02_perc",
+      "clip": "v02_open",
+      "comp": "comp_perc",
+      "note": "the pilot on bass plus sibilance, the twin on the drums and percussion stems, prompted to sing",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bsib",
+          "action": "bass",
+          "name": "copilot_bsib"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "gemini",
+          "drive": "perc",
+          "action": "sing",
+          "name": "gemini_perc"
+        }
+      ],
+      "plate": "front_test"
+    },
+    {
+      "id": "x_v02_beatbox",
+      "clip": "v02_open",
+      "comp": "comp_beatbox",
+      "note": "as x_v02_perc, the twin prompted to beatbox",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bsib",
+          "action": "bass",
+          "name": "copilot_bsib"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "gemini",
+          "drive": "perc",
+          "action": "beatbox",
+          "name": "gemini_perc_bb"
+        }
+      ],
+      "plate": "front_test"
+    },
+    {
+      "id": "x_v02_b8va",
+      "clip": "v02_open",
+      "plate": "front_test",
+      "comp": "comp_b8va",
+      "note": "round 2: the pilot on the bass stem an octave up (scripts/proxy_drives.py): on the bass itself he kept his lips shut",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bass8va",
+          "action": "bass",
+          "name": "copilot_b8va"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ]
+    },
+    {
+      "id": "x_v02_pvoice",
+      "clip": "v02_open",
+      "plate": "front_test",
+      "comp": "comp_pvoice",
+      "note": "round 2: as x_v02_b8va, and the twin on a beatbox voice made from the drums and percussion (scripts/proxy_drives.py): on the stems themselves she kept her lips shut",
+      "faces": [
+        {
+          "caroler": "copilot",
+          "drive": "bass8va",
+          "action": "bass",
+          "name": "copilot_b8va"
+        },
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "gemini",
+          "drive": "pvoice",
+          "action": "beatbox",
+          "name": "gemini_pvoice"
+        }
+      ]
+    }
+  ]
+}

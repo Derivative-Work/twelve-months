@@ -1,0 +1,7 @@
+start	end	stage
+2026-12-13T16:36:06-05:00	2026-12-13T16:36:08-05:00	.venv/bin/python -I scripts/face_pass.py measure
+2026-12-13T16:36:11-05:00	2026-12-13T16:36:11-05:00	.venv/bin/python -I scripts/verse_clips.py v02_open x_v02_bass x_v02_bsib x_v02_perc x_v02_beatbox
+2026-12-13T16:36:14-05:00	2026-12-13T16:53:41-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bass.json
+2026-12-13T16:53:44-05:00	2026-12-13T16:57:49-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bsib.json
+2026-12-13T16:57:52-05:00	2026-12-13T17:01:11-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_perc.json
+2026-12-13T17:01:14-05:00	2026-12-13T17:04:28-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_beatbox.json

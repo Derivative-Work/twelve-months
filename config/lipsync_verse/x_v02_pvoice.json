@@ -1,0 +1,130 @@
+{
+  "_doc": "x_v02_pvoice: round 2: as x_v02_b8va, and the twin on a beatbox voice made from the drums and percussion (scripts/proxy_drives.py): on the stems themselves she kept her lips shut (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v02_open",
+    "shot": "TM08",
+    "line": "In the second month of outage, my true love gave to me",
+    "start": 19.3,
+    "end": 26.18,
+    "sings": "all",
+    "m_onsets": {
+      "month (m)": 20.76,
+      "my (m)": 22.24,
+      "me (m)": 23.66
+    }
+  },
+  "comp": "comp_pvoice",
+  "plate": "assets/gen/stills/cast_front_v3/cast_front_v3_s1226_fp.png",
+  "people": 4,
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, four carolers stand together on a snowy front path, seen through an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf. Paper lanterns light their faces warmly from below, snow is falling, and a half-built house in its timber frame stands across the street. Medium shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_b8va",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/derived/bass_8va.wav"
+      ],
+      "crop": [
+        408,
+        112,
+        792,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and sings the low bass part of a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow is falling. Medium shot, still camera.",
+      "point": [
+        600,
+        240
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        84,
+        144,
+        564,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow is falling. Medium shot, still camera.",
+      "point": [
+        295,
+        300
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3
+      }
+    },
+    {
+      "name": "gemini_pvoice",
+      "caroler": "gemini",
+      "drive": [
+        "audio/stems/derived/perc_voice.wav"
+      ],
+      "crop": [
+        810,
+        240,
+        1226,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A woman in her mid-forties with a long black braid, blue-violet bead earrings, a dove-grey coat and a blue-to-violet ombre scarf, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow is falling. Medium shot, still camera.",
+      "point": [
+        1035,
+        400
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3
+      }
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.227,
+      0.475
+    ],
+    "copilot": [
+      0.466,
+      0.354
+    ],
+    "chatgpt": [
+      0.678,
+      0.39
+    ],
+    "gemini": [
+      0.805,
+      0.614
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

@@ -445,3 +445,47 @@ in) for listening.
   - Review: `review/m3/cast_oss.jpg`, `review/m3/cast_oss2.jpg`, and `review/m3/cast_oss_all.jpg` (all 12 with
     close-ups of the lock), sent to the human. The agent's pick for the hero's reference: `cast_oss_lock_v2_s1227`,
     for the human to confirm.
+
+## 16. 2026-12-13 — Experiments, round 1: the pilot on the bass, the twin on the percussion (GPU: ComfyUI, SAM 3.1)
+
+- **Why:** human interventions 14. The window is verse 2's opening (`v02_open`, song 19.30–26.18 s, two LongCat
+  segments), on the four-person test plate `cast_front_v3_s1226_fp`: there the bass is active about half the time, the
+  drums 61%, the percussion 40%.
+- **New:**
+  - `config/verse_clips.json` (the verse clips, the drives, the cast's LongCat prompts, the experiments) and
+    `scripts/verse_clips.py`, which writes a `scripts/lipsync_faces.py` config per clip or experiment into
+    `config/lipsync_verse/`: each face's crop from its SAM 3.1 person matte, down to the frame's edge, at the largest
+    scale within 0.7 MP; faces laid back to front.
+  - `scripts/lipsync_faces.py`: a config's `"comp"` names its composite, so the experiments share the base and lead
+    takes.
+  - `scripts/sibilance.py` → `audio/stems/derived/sibilance_lead_backing.wav`: the lead and backing summed,
+    high-passed at 4 kHz, gated where that band is within 10 to 4 dB of the whole (the consonants; vowels sit near
+    −19 dB); open in 17% of 10 ms frames. The bass stem's own content above 5 kHz is 57 dB under its level.
+  - `scripts/face_pass.py measure`: SAM 3.1's people ("person:8") and faces ("face:8") on a plate, each face's box,
+    centre and mouth, and a draft of its face-pass entry; `--config` for a plate's own config. On the test plate it
+    found the four faces in 2.0 s. Its first mouth estimate (78% down the face mask) fell on the chins; the
+    hand-measured mouths sat at 57–74%, so it now uses 62%, and the drafted fade rows now match the hand-set ones
+    within about 10 px.
+  - `scripts/mouth_drive.py`: per face, the mouth's openness per frame (the darkness of the darkest tenth of its
+    centre), correlated with each stem's loudness at the best lag; a sheet of every second frame's mouth with both
+    curves. On faces_v11b each face matched its own drive best: the three on the backing +0.63 to +0.69.
+- **Run:** `scripts/comfy_batch.sh m4_x_v02` with six stages: `face_pass.py measure`, `verse_clips.py`, and
+  `lipsync_faces.py` for `x_v02_bass`, `x_v02_bsib`, `x_v02_perc` and `x_v02_beatbox`, writing to
+  `assets/gen/lipsync/faces/v02_open/`. 1720 s; GPU 236.5 Wh, UPS 318.5 Wh (peak 783 W); lowest 26.4 GB RAM available,
+  peak swap 5.1 GB.
+  - Takes: the base (514.6 s, on the backing) and the lead (259.8 s, 720x864), both also verse 2's own clip.
+    `copilot_bass` (199.0 s) and `copilot_bsib` (207.1 s), both 576x912. `gemini_perc` (158.7 s, the singing prompt)
+    and `gemini_perc_bb` (151.3 s, the beatboxing prompt), both 624x720.
+  - Mattes: IoU base/face 0.946 to 0.964, none of anyone outside a crop or at an inner edge. Composites
+    `comp_bass`, `comp_bsib`, `comp_perc`, `comp_beatbox` (172 frames each).
+- **What came back** (`review/m4/v02_open_comp_*_s1225_mouths.jpg`, and `review/m4/x_v02_experiments.mp4`, the four
+  composites in a grid with the song, sent to the human):
+  - **The pilot:** on the backing (the base take) his mouth opens wide on the vowels. On the bass stem, with or
+    without the sibilance, his lips stay shut for all 6.9 s: the darkness of his mouth varies by 0.7 to 0.8 levels,
+    against 2.1 in the base take and 17 to 24 for the singers. The bass in this window is long low notes, F2 to C3,
+    about a second each. LongCat reads them, and the added consonants, as no voice at all.
+  - **The twin:** on the drums and percussion her lips stay closed through nearly every hit, under either prompt, with
+    small twitches and one opening at the start. Her openness follows the percussion's loudness weakly (+0.35) and
+    the singers' against it (−0.6).
+  - Both point the same way: LongCat moves a mouth for a voice. Round 2 gives each part a drive that sounds like one
+    and keeps the part's timing (`scripts/proxy_drives.py`).

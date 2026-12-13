@@ -1,0 +1,182 @@
+{
+  "name": "m4_x_v02",
+  "run": {
+    "window": [
+      "2026-12-13T16:35:57-05:00",
+      "2026-12-13T17:04:37-05:00"
+    ],
+    "seconds": 1719.9,
+    "gpu": {
+      "energy_wh": 236.49,
+      "samples": 1720,
+      "peak_power_w": 583.54,
+      "mean_power_w": 494.7,
+      "peak_mem_mib": 32087.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 318.486,
+      "samples": 1649,
+      "failed_samples": 39,
+      "peak_power_w": 783.0,
+      "mean_power_w": 711.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T16:36:06-05:00",
+        "2026-12-13T16:36:08-05:00"
+      ],
+      "seconds": 2.0,
+      "gpu": {
+        "energy_wh": 0.022,
+        "samples": 2,
+        "peak_power_w": 80.81,
+        "mean_power_w": 78.2,
+        "peak_mem_mib": 2607.0,
+        "peak_util_pct": 1.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 0,
+        "failed_samples": 0,
+        "peak_power_w": null,
+        "mean_power_w": null,
+        "statuses": []
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py measure"
+    },
+    {
+      "window": [
+        "2026-12-13T16:36:11-05:00",
+        "2026-12-13T16:36:11-05:00"
+      ],
+      "seconds": 0.0,
+      "gpu": {
+        "energy_wh": 0.0,
+        "samples": 0,
+        "peak_power_w": null,
+        "mean_power_w": null,
+        "peak_mem_mib": null,
+        "peak_util_pct": null
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 0,
+        "failed_samples": 0,
+        "peak_power_w": null,
+        "mean_power_w": null,
+        "statuses": []
+      },
+      "stage": ".venv/bin/python -I scripts/verse_clips.py v02_open x_v02_bass x_v02_bsib x_v02_perc x_v02_beatbox"
+    },
+    {
+      "window": [
+        "2026-12-13T16:36:14-05:00",
+        "2026-12-13T16:53:41-05:00"
+      ],
+      "seconds": 1047.0,
+      "gpu": {
+        "energy_wh": 154.248,
+        "samples": 1047,
+        "peak_power_w": 582.15,
+        "mean_power_w": 530.2,
+        "peak_mem_mib": 32087.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 204.597,
+        "samples": 1001,
+        "failed_samples": 15,
+        "peak_power_w": 783.0,
+        "mean_power_w": 727.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bass.json"
+    },
+    {
+      "window": [
+        "2026-12-13T16:53:44-05:00",
+        "2026-12-13T16:57:49-05:00"
+      ],
+      "seconds": 245.0,
+      "gpu": {
+        "energy_wh": 31.967,
+        "samples": 245,
+        "peak_power_w": 580.84,
+        "mean_power_w": 469.5,
+        "peak_mem_mib": 31929.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 43.462,
+        "samples": 260,
+        "failed_samples": 9,
+        "peak_power_w": 747.0,
+        "mean_power_w": 694.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bsib.json"
+    },
+    {
+      "window": [
+        "2026-12-13T16:57:52-05:00",
+        "2026-12-13T17:01:11-05:00"
+      ],
+      "seconds": 199.0,
+      "gpu": {
+        "energy_wh": 25.001,
+        "samples": 199,
+        "peak_power_w": 581.54,
+        "mean_power_w": 452.1,
+        "peak_mem_mib": 32057.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 34.52,
+        "samples": 191,
+        "failed_samples": 4,
+        "peak_power_w": 756.0,
+        "mean_power_w": 689.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_perc.json"
+    },
+    {
+      "window": [
+        "2026-12-13T17:01:14-05:00",
+        "2026-12-13T17:04:28-05:00"
+      ],
+      "seconds": 194.0,
+      "gpu": {
+        "energy_wh": 24.807,
+        "samples": 193,
+        "peak_power_w": 583.54,
+        "mean_power_w": 462.6,
+        "peak_mem_mib": 31993.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 33.534,
+        "samples": 190,
+        "failed_samples": 9,
+        "peak_power_w": 756.0,
+        "mean_power_w": 692.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_beatbox.json"
+    }
+  ]
+}

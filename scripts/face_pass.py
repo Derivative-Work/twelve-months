@@ -2,10 +2,17 @@
 sheet hero as the reference, then laid back inside that person's SAM 3.1 matte (config/face_pass.json; human
 interventions 11).
 
+measure  (new plates) SAM 3.1 through ComfyUI, run inside scripts/comfy_batch.sh: the plate take's people ("person:8")
+         and faces ("face:8"), saved as assets/gen/face_pass/<take>/mattes.npz (the people, as `matte` writes) and
+         faces.npz. measure.json holds each face's box, centre and mouth, its person's box, and a draft of the config's
+         person entry (box, point, fade); review/m3/<take>_measure.jpg numbers the faces left to right. --take names
+         the plate take when there is no config yet; with --draft it also writes the config (--config), people keyed
+         face0, face1, ... for renaming to the carolers.
 crops    cuts each person's box from the plate take into assets/gen/face_pass/<take>/<caroler>_crop.png and writes
-         the stills items fp_<plate>_<caroler>_<pass> (stage face_pass2) into config/stills.json, one per "passes"
-         denoise strength: init the crop, refs [the caroler's sheet hero], the box's aspect at about 1 MP. stills.py
-         makes them like any other still: `scripts/stills.py --stage face_pass2`.
+         the stills items fp_<plate>_<caroler>_<pass> (the config's "stage", by default face_pass2) into
+         config/stills.json, one per pass: the person's "passes" (names), or else every one of the config's "passes"
+         (denoise strengths). Each has init the crop, refs [the caroler's sheet hero], the box's aspect at about 1 MP.
+         stills.py makes them like any other still: `scripts/stills.py --stage face_pass2`.
 matte    SAM 3.1 person mattes of the plate take, through ComfyUI (run inside scripts/comfy_batch.sh):
          assets/gen/face_pass/<take>/mattes.npz, bool [person, height, width].
 compose  lays each person's picked pass back (config/picks.json: the first of the person's pass items with a pick;
@@ -15,7 +22,8 @@ compose  lays each person's picked pass back (config/picks.json: the first of th
          the person's "fade" rows (plate pixels, just below the chin: the pass is for the head). Writes
          assets/gen/stills/<plate>/<out>.png and review/m3/<out>.jpg (before and after, then each caroler's hero,
          before and after). Prints each person's shift and matte size.
-Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | compose
+Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] | compose [--config C]
+       (the default config is the first group plate's, config/face_pass.json; verse plates: config/face_pass/<plate>.json)
 """
 import json
 import sys
@@ -28,14 +36,23 @@ from scipy import ndimage
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-CFG = json.load(open("config/face_pass.json"))
+CFG_PATH = Path(sys.argv[sys.argv.index("--config") + 1]) if "--config" in sys.argv else Path("config/face_pass.json")
+CFG = json.load(open(CFG_PATH)) if CFG_PATH.exists() else None
 SHEETS = json.load(open("config/sheets.json"))
 STILLS_PATH = Path("config/stills.json")
 GEN = Path("assets/gen/stills")
 SAM3 = "sam3.1_multiplex_fp16.safetensors"
-PLATE = GEN / CFG["plate"] / f"{CFG['take']}.png"
-WORK = Path("assets/gen/face_pass") / CFG["take"]
-MATTES = WORK / "mattes.npz"
+
+
+def paths(cfg):
+    global PLATE, WORK, MATTES
+    PLATE = GEN / cfg["plate"] / f"{cfg['take']}.png"
+    WORK = Path("assets/gen/face_pass") / cfg["take"]
+    MATTES = WORK / "mattes.npz"
+
+
+if CFG:
+    paths(CFG)
 
 
 def item(name, ps):
@@ -60,13 +77,14 @@ def crops():
         crop = WORK / f"{name}_crop.png"
         plate.crop(tuple(p["box"])).save(crop)
         x0, y0, x1, y1 = p["box"]
-        for ps, denoise in CFG["passes"].items():
+        for ps in p.get("passes", list(CFG["passes"])):
+            denoise = CFG["passes"][ps]
             cfg["items"][item(name, ps)] = {
-                "stage": "face_pass2", "style": "film", "size": gen_size(x1 - x0, y1 - y0), "takes": 1,
+                "stage": CFG.get("stage", "face_pass2"), "style": "film", "size": gen_size(x1 - x0, y1 - y0), "takes": 1,
                 "v": CFG.get("v", 1),
                 "init": str(crop), "denoise": denoise, "refs": [f"sheet_{name}_hero"],
                 "_note": (f"Face pass on {CFG['take']}, box {p['box']}, img2img at denoise {denoise} "
-                          "(config/face_pass.json; scripts/face_pass.py crops)."),
+                          f"({CFG_PATH}; scripts/face_pass.py crops)."),
                 "subject": (fill(CFG["preface"], c) + " " + fill(CFG["subject"], c) + ": " + c["identity"] + ", "
                             + c["costume"])}
             print(f"{item(name, ps)}: {crop} {x1 - x0}x{y1 - y0} -> {cfg['items'][item(name, ps)]['size']}, "
@@ -95,6 +113,97 @@ def matte():
                       for k, im in enumerate(outputs["save"]["images"])])
     np.savez_compressed(MATTES, masks=m)
     print(f"mattes: {MATTES} {m.shape}, people found: {len(m)}, pixels {[int(v.sum()) for v in m]} ({secs:.1f} s)")
+
+
+def detect_graph(image, prompts):
+    g = {"ckpt": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": SAM3}},
+         "image": {"class_type": "LoadImage", "inputs": {"image": image}}}
+    for key, text in prompts.items():
+        g[f"{key}_text"] = {"class_type": "CLIPTextEncode", "inputs": {"text": text, "clip": ["ckpt", 1]}}
+        g[f"{key}_detect"] = {"class_type": "SAM3_Detect",
+                              "inputs": {"model": ["ckpt", 0], "image": ["image", 0], "conditioning": [f"{key}_text", 0],
+                                         "threshold": 0.5, "refine_iterations": 2, "individual_masks": True}}
+        g[f"{key}_img"] = {"class_type": "MaskToImage", "inputs": {"mask": [f"{key}_detect", 0]}}
+        g[key] = {"class_type": "SaveImage", "inputs": {"images": [f"{key}_img", 0],
+                                                        "filename_prefix": f"tm/mattes/{WORK.name}_{key}"}}
+    return g
+
+
+def bbox(mask):
+    ys, xs = np.nonzero(mask)
+    return [int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1]
+
+
+def measure():
+    """People and faces on a plate take, numbered left to right by face, with a draft person entry for each face."""
+    import comfy_client as cc
+    take = sys.argv[sys.argv.index("--take") + 1] if "--take" in sys.argv else CFG["take"]
+    plate_name = take.rsplit("_s", 1)[0]
+    paths({"plate": plate_name, "take": take})
+    WORK.mkdir(parents=True, exist_ok=True)
+    faces_path = WORK / "faces.npz"
+    todo = {key: text for key, text, path in (("people", "person:8", MATTES), ("faces", "face:8", faces_path))
+            if not path.exists()}  # an existing person matte (a plate already face-passed) is kept as it is
+    if todo:
+        image = cc.upload_image(PLATE)
+        outputs, secs = cc.run(detect_graph(image, todo))
+        with tempfile.TemporaryDirectory() as tmp:
+            got = {key: np.stack([np.asarray(Image.open(cc.download(im, Path(tmp) / f"{key}{k}.png")).convert("L")) > 127
+                                  for k, im in enumerate(outputs[key]["images"])]) for key in todo}
+        for key, path in (("people", MATTES), ("faces", faces_path)):
+            if key in got:
+                np.savez_compressed(path, masks=got[key])
+        print(f"SAM 3.1: {', '.join(f'{len(v)} {k}' for k, v in got.items())} ({secs:.1f} s)")
+    people, faces = np.load(MATTES)["masks"], np.load(faces_path)["masks"]
+    H, W = people.shape[1:]
+    found = []
+    for f in faces:
+        fx0, fy0, fx1, fy1 = bbox(f)
+        cx, cy = (fx0 + fx1) // 2, (fy0 + fy1) // 2
+        cover = [float(p[f].mean()) for p in people]
+        k = int(np.argmax(cover))
+        w, h = fx1 - fx0, fy1 - fy0
+        # SAM 3.1's face mask starts under the hair or the hat and runs a little below the chin: on the first group
+        # plate the hand-measured mouths sat at 57-74% of its height (0.62 here) and the hand-set fade rows at about
+        # -5% to +25% of it from its bottom edge
+        box = [max(0, round(fx0 - 0.85 * w)), max(0, round(fy0 - 0.85 * h)), min(W, round(fx1 + 0.85 * w)),
+               min(H, round(fy1 + 0.75 * h))]
+        found.append({"face": [fx0, fy0, fx1, fy1], "centre": [cx, cy], "size": [w, h],
+                      "mouth": [round(cx / W, 3), round((fy0 + 0.62 * h) / H, 3)],
+                      "person": k, "person cover": round(cover[k], 2), "person box": bbox(people[k]),
+                      "draft": {"box": box, "point": [cx, cy], "fade": [round(fy1 - 0.05 * h), round(fy1 + 0.25 * h)]}})
+    found.sort(key=lambda d: d["centre"][0])
+    (WORK / "measure.json").write_text(json.dumps({"take": take, "size": [W, H], "people": len(people),
+                                                    "faces": found}, indent=1) + "\n")
+    over = np.asarray(Image.open(PLATE).convert("RGB")).astype(np.float32)
+    tint = np.array([[255, 80, 80], [80, 255, 80], [80, 160, 255], [255, 220, 60], [255, 80, 255], [80, 255, 255],
+                     [255, 160, 60], [200, 200, 200]], np.float32)
+    for k, p in enumerate(people):
+        over[p] = over[p] * 0.7 + tint[k % len(tint)] * 0.3
+    im = Image.fromarray(over.astype(np.uint8))
+    d = ImageDraw.Draw(im)
+    F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 22)
+    for n, f in enumerate(found):
+        d.rectangle(f["face"], outline=(255, 255, 0), width=2)
+        d.rectangle(f["draft"]["box"], outline=(255, 255, 255), width=1)
+        d.text((f["face"][0], max(0, f["face"][1] - 26)), f"face{n} p{f['person']}", fill=(255, 255, 0), font=F)
+    dest = Path("review/m3") / f"{take}_measure.jpg"
+    im.save(dest, quality=90)
+    for n, f in enumerate(found):
+        print(f"face{n}: face {f['face']} ({f['size'][0]}x{f['size'][1]}), person {f['person']} "
+              f"(cover {f['person cover']}), person box {f['person box']}, draft {f['draft']}")
+    print(f"review: {dest}")
+    if "--draft" in sys.argv and not CFG_PATH.exists():
+        base = json.load(open("config/face_pass.json"))
+        cfg = {"_doc": (f"Face pass on the verse plate {take} (scripts/face_pass.py; decisions 10 and 11): boxes, points "
+                        "and fade rows drafted from SAM 3.1's faces (measure), checked on the plate, and the people "
+                        "renamed from face<n> to the carolers."),
+               "plate": plate_name, "take": take, "out": f"{take}_fp", "stage": "face_pass_verse",
+               **{k: base[k] for k in ("megapixels", "preface", "passes", "subject", "matte")},
+               "people": {f"face{n}": f["draft"] for n, f in enumerate(found)}}
+        CFG_PATH.parent.mkdir(parents=True, exist_ok=True)
+        CFG_PATH.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
+        print(f"draft: {CFG_PATH}")
 
 
 def person_at(m, x, y, r=6):
@@ -133,7 +242,7 @@ def compose():
     for name, p in CFG["people"].items():
         x0, y0, x1, y1 = p["box"]
         bw, bh = x1 - x0, y1 - y0
-        its = [item(name, ps) for ps in CFG["passes"]]
+        its = [item(name, ps) for ps in p.get("passes", list(CFG["passes"]))]
         it = next((i for i in its if i in picks), its[0])
         stem = picks.get(it, f"{it}_s1225" if CFG.get("v", 1) == 1 else f"{it}_v{CFG['v']}_s1225")
         new = Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((bw, bh), Image.LANCZOS)
@@ -215,4 +324,4 @@ def review(before, after):
 
 
 if __name__ == "__main__":
-    {"crops": crops, "matte": matte, "compose": compose}[sys.argv[1]]()
+    {"crops": crops, "matte": matte, "measure": measure, "compose": compose}[sys.argv[1]]()

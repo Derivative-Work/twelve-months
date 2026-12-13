@@ -1,0 +1,52 @@
+=== 16:36:06 .venv/bin/python -I scripts/face_pass.py measure
+SAM 3.1: 4 faces (2.0 s)
+face0: face [225, 263, 371, 402] (146x139), person 3 (cover 1.0), person box [122, 180, 526, 720], draft {'box': [101, 180, 495, 506], 'point': [298, 332], 'fade': [416, 465]}
+face1: face [558, 197, 644, 309] (86x112), person 1 (cover 1.0), person box [444, 149, 756, 720], draft {'box': [485, 130, 717, 393], 'point': [601, 253], 'fade': [320, 359]}
+face2: face [823, 205, 920, 320] (97x115), person 2 (cover 1.0), person box [700, 155, 967, 720], draft {'box': [741, 136, 1002, 406], 'point': [871, 262], 'fade': [332, 372]}
+face3: face [972, 327, 1105, 482] (133x155), person 0 (cover 1.0), person box [842, 295, 1193, 720], draft {'box': [859, 234, 1218, 598], 'point': [1038, 404], 'fade': [498, 552]}
+review: review/m3/cast_front_v3_s1226_measure.jpg
+=== 16:36:11 .venv/bin/python -I scripts/verse_clips.py v02_open x_v02_bass x_v02_bsib x_v02_perc x_v02_beatbox
+config/lipsync_verse/v02_open.json: 6.88 s (2 segments); claude crop [84, 144, 564, 720] x1.5 -> 720x864
+config/lipsync_verse/x_v02_bass.json: 6.88 s (2 segments); copilot_bass crop [408, 112, 792, 720] x1.5 -> 576x912; claude crop [84, 144, 564, 720] x1.5 -> 720x864
+config/lipsync_verse/x_v02_bsib.json: 6.88 s (2 segments); copilot_bsib crop [408, 112, 792, 720] x1.5 -> 576x912; claude crop [84, 144, 564, 720] x1.5 -> 720x864
+config/lipsync_verse/x_v02_perc.json: 6.88 s (2 segments); copilot_bsib crop [408, 112, 792, 720] x1.5 -> 576x912; claude crop [84, 144, 564, 720] x1.5 -> 720x864; gemini_perc crop [810, 240, 1226, 720] x1.5 -> 624x720
+config/lipsync_verse/x_v02_beatbox.json: 6.88 s (2 segments); copilot_bsib crop [408, 112, 792, 720] x1.5 -> 576x912; claude crop [84, 144, 564, 720] x1.5 -> 720x864; gemini_perc_bb crop [810, 240, 1226, 720] x1.5 -> 624x720
+=== 16:36:14 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bass.json
+v02_open base_s1225: assets/gen/lipsync/faces/v02_open/base_s1225.mp4 (514.6 s)
+v02_open copilot_bass_s1225: assets/gen/lipsync/faces/v02_open/copilot_bass_s1225.mp4 (199.0 s)
+v02_open claude_s1225: assets/gen/lipsync/faces/v02_open/claude_s1225.mp4 (259.8 s)
+mattes base: assets/gen/lipsync/faces/v02_open/base_s1225_mattes.npz (4, 172, 720, 1280), people found: 4 (21.0 s)
+mattes copilot_bass: assets/gen/lipsync/faces/v02_open/copilot_bass_s1225_mattes.npz (3, 172, 912, 576), people found: 3 (13.0 s)
+mattes claude: assets/gen/lipsync/faces/v02_open/claude_s1225_mattes.npz (3, 172, 864, 720), people found: 2 (15.0 s)
+matte copilot_bass: {"object base": 1, "object face": 0, "people in base": 4, "mean IoU base/face": 0.946, "min IoU": 0.914, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte claude: {"object base": 3, "object face": 0, "people in base": 4, "mean IoU base/face": 0.964, "min IoU": 0.952, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+composite: assets/gen/lipsync/faces/v02_open/comp_bass_s1225.mp4 (172 frames)
+=== 16:53:44 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_bsib.json
+v02_open copilot_bsib_s1225: assets/gen/lipsync/faces/v02_open/copilot_bsib_s1225.mp4 (207.1 s)
+mattes copilot_bsib: assets/gen/lipsync/faces/v02_open/copilot_bsib_s1225_mattes.npz (3, 172, 912, 576), people found: 2 (16.2 s)
+matte copilot_bsib: {"object base": 1, "object face": 0, "people in base": 4, "mean IoU base/face": 0.946, "min IoU": 0.914, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte claude: {"object base": 3, "object face": 0, "people in base": 4, "mean IoU base/face": 0.964, "min IoU": 0.952, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+composite: assets/gen/lipsync/faces/v02_open/comp_bsib_s1225.mp4 (172 frames)
+=== 16:57:52 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_perc.json
+v02_open gemini_perc_s1225: assets/gen/lipsync/faces/v02_open/gemini_perc_s1225.mp4 (158.7 s)
+mattes gemini_perc: assets/gen/lipsync/faces/v02_open/gemini_perc_s1225_mattes.npz (3, 172, 720, 624), people found: 2 (16.1 s)
+matte copilot_bsib: {"object base": 1, "object face": 0, "people in base": 4, "mean IoU base/face": 0.946, "min IoU": 0.914, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte claude: {"object base": 3, "object face": 0, "people in base": 4, "mean IoU base/face": 0.964, "min IoU": 0.952, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte gemini_perc: {"object base": 0, "object face": 0, "people in base": 4, "mean IoU base/face": 0.956, "min IoU": 0.923, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+composite: assets/gen/lipsync/faces/v02_open/comp_perc_s1225.mp4 (172 frames)
+=== 17:01:14 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v02_beatbox.json
+v02_open gemini_perc_bb_s1225: assets/gen/lipsync/faces/v02_open/gemini_perc_bb_s1225.mp4 (151.3 s)
+mattes gemini_perc_bb: assets/gen/lipsync/faces/v02_open/gemini_perc_bb_s1225_mattes.npz (3, 172, 720, 624), people found: 2 (15.2 s)
+matte copilot_bsib: {"object base": 1, "object face": 0, "people in base": 4, "mean IoU base/face": 0.946, "min IoU": 0.914, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte claude: {"object base": 3, "object face": 0, "people in base": 4, "mean IoU base/face": 0.964, "min IoU": 0.952, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte gemini_perc_bb: {"object base": 0, "object face": 0, "people in base": 4, "mean IoU base/face": 0.96, "min IoU": 0.926, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+composite: assets/gen/lipsync/faces/v02_open/comp_beatbox_s1225.mp4 (172 frames)
+Memory: lowest available 26.4 GB, peak swap 5.1 GB, peak VRAM 31.3 GB
+After stop: 36152 MB available
+Power, whole run: 1720 s; GPU 236.49 Wh, mean 494.7 W, peak 583.54 W, peak 32087.0 MiB; UPS 318.486 Wh, mean 711.7 W, peak 783.0 W, ONLINE, 39 failed
+  stage 1: 2 s; GPU 0.022 Wh, mean 78.2 W, peak 80.81 W, peak 2607.0 MiB; UPS 0.0 Wh, mean None W, peak None W, no readings
+  stage 2: 0 s; GPU 0.0 Wh, mean None W, peak None W, peak None MiB; UPS 0.0 Wh, mean None W, peak None W, no readings
+  stage 3: 1047 s; GPU 154.248 Wh, mean 530.2 W, peak 582.15 W, peak 32087.0 MiB; UPS 204.597 Wh, mean 727.4 W, peak 783.0 W, ONLINE, 15 failed
+  stage 4: 245 s; GPU 31.967 Wh, mean 469.5 W, peak 580.84 W, peak 31929.0 MiB; UPS 43.462 Wh, mean 694.3 W, peak 747.0 W, ONLINE, 9 failed
+  stage 5: 199 s; GPU 25.001 Wh, mean 452.1 W, peak 581.54 W, peak 32057.0 MiB; UPS 34.52 Wh, mean 689.1 W, peak 756.0 W, ONLINE, 4 failed
+  stage 6: 194 s; GPU 24.807 Wh, mean 462.6 W, peak 583.54 W, peak 31993.0 MiB; UPS 33.534 Wh, mean 692.7 W, peak 756.0 W, ONLINE, 9 failed
