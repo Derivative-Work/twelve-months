@@ -1,0 +1,9 @@
+=== 16:28:46 .venv/bin/python -I scripts/stills.py cast_oss
+cast_oss seed 1225: assets/gen/stills/cast_oss/cast_oss_s1225.png (35.1 s)
+cast_oss seed 1226: assets/gen/stills/cast_oss/cast_oss_s1226.png (27.0 s)
+cast_oss seed 1227: assets/gen/stills/cast_oss/cast_oss_s1227.png (27.0 s)
+cast_oss seed 1228: assets/gen/stills/cast_oss/cast_oss_s1228.png (27.1 s)
+Memory: lowest available 32.3 GB, peak swap 2.4 GB, peak VRAM 31.3 GB
+After stop: 36227 MB available
+Power, whole run: 134 s; GPU 14.083 Wh, mean 375.6 W, peak 495.97 W, peak 32049.0 MiB; UPS 20.064 Wh, mean 547.5 W, peak 720.0 W, ONLINE, 1 failed
+  stage 1: 117 s; GPU 13.574 Wh, mean 423.4 W, peak 495.97 W, peak 32049.0 MiB; UPS 19.227 Wh, mean 564.8 W, peak 720.0 W, ONLINE

@@ -1,0 +1,56 @@
+{
+  "name": "m3_verse_plates",
+  "run": {
+    "window": [
+      "2026-12-13T16:08:40-05:00",
+      "2026-12-13T16:27:55-05:00"
+    ],
+    "seconds": 1154.7,
+    "gpu": {
+      "energy_wh": 167.044,
+      "samples": 1155,
+      "peak_power_w": 563.73,
+      "mean_power_w": 520.4,
+      "peak_mem_mib": 32081.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 224.777,
+      "samples": 1141,
+      "failed_samples": 3,
+      "peak_power_w": 756.0,
+      "mean_power_w": 704.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T16:08:49-05:00",
+        "2026-12-13T16:27:49-05:00"
+      ],
+      "seconds": 1140.0,
+      "gpu": {
+        "energy_wh": 166.511,
+        "samples": 1139,
+        "peak_power_w": 563.73,
+        "mean_power_w": 526.3,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 223.656,
+        "samples": 1130,
+        "failed_samples": 3,
+        "peak_power_w": 756.0,
+        "mean_power_w": 709.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage verse_plate"
+    }
+  ]
+}

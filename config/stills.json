@@ -1134,6 +1134,177 @@
       ],
       "_note": "Face pass on cast_front_v3_s1226, box [920, 270, 1170, 560], img2img at denoise 0.75 (config/face_pass.json; scripts/face_pass.py crops).",
       "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "verse_04": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. April: the new house has walls (N). Variety: a high angle from the doorway, the four on the porch steps.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from the open front doorway of a house at night, looking down a little at them as they stand on the snowy porch steps below the door, a medium shot from the waist up, all four facing the camera and looking just past the lens, lips closed, at different depths and heights, not in a line, a little apart from one another so that every face is fully visible and no one's head is in front of anyone's face: on the top step in front, right of centre, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; a step lower on the left, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; on the path behind them, left of centre, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; behind them on the right, his face clear between the others' heads, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; a light dusting of snow on their shoulders and hats; behind them a snowy cul-de-sac and, across the street, a half-built house with its walls up in bare plywood sheathing and no roof yet, snow falling, their breath visible in the cold air"
+    },
+    "verse_05": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. May: walls. One shot from the opening through the first FIVE HUNDREDS. Variety: closer, two rows, the lead on the right.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers outdoors at night, seen from the open front doorway of a house at eye level, a closer medium shot from the chest up, all four facing the camera and looking just past the lens, lips closed, in two rows at different depths, not in a line, every face fully visible and no one's head in front of anyone's face: close to the camera on the right, large in the frame, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; close beside him on the left, a little further back, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; a step behind them and higher in the frame, in the gaps between and above the two in front, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf on the left and the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat on the right, both faces fully visible; each holds a glowing paper lantern at chest height that lights the faces warmly from below; snow settled on their shoulders and hats and in their hair; behind them, softly out of focus, the snowy street and, across it, a half-built house with its walls up in bare plywood sheathing and no roof yet, snow falling, their breath visible in the cold air"
+    },
+    "verse_06": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. June: walls. The lead sings the opening alone; the other three listen. Variety: from the porch's end, three-quarter view, facing right.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers at night, seen from the far end of a snowy porch, off to the side of the front door, a medium shot from the waist up: the four stand in a loose diagonal on the snowy front path, turned three-quarters toward an open front door just out of the picture on the right and singing to it, every face fully visible in three-quarter view, lips closed, a little apart so no one's head is in front of anyone's face: nearest the camera on the left, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; beside him and a little behind, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; further back, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; furthest back on the right, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; warm light from the open door falls across them from the right; each holds a glowing paper lantern at chest height that lights the faces warmly from below; a layer of snow on their shoulders and hats; behind them the snowy street and, across it, a half-built house with its walls up in bare plywood sheathing and no roof yet, snow falling, their breath visible in the cold air"
+    },
+    "verse_08": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. August: the storm verse; the new house has its roof (N). Variety: wind, the four huddled closer.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from the open front doorway of a house at night at eye level, a medium shot from the waist up, the four huddled closer together against a hard wind that drives the snow sideways across the picture, all four facing the camera and looking just past the lens, lips closed, at slightly different depths, not in a line, every face fully visible and no one's head in front of anyone's face: in front on the left, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; in front, right of centre, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; behind them between their heads, left of centre, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; behind them on the right, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; the ends of their scarves blowing to one side, wind-driven snow caked on one side of their coats and hats; each holds a glowing paper lantern at chest height that lights the faces warmly from below; behind them, across the snowy street, a new house with its walls and roof on, no siding yet, its windows dark"
+    },
+    "verse_09": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. September: roof. The lead sings the opening alone. Variety: wider, through the door frame, the four on the path below the porch.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from inside a house through its open front doorway at night, a medium-wide shot from the knees up, the edges of the door frame at both sides of the picture: the four stand on the snowy front path below the porch, at different depths, not in a line, a little apart so that every face is fully visible and no one's head is in front of anyone's face, all four looking just past the lens, lips closed: in front, left of centre, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; behind them on the left, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; behind them, right of centre, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; snow thick on their shoulders and hats; behind them, across the snowy street, a new house with its walls and roof on, no siding yet, its windows dark, snow falling, their breath visible in the cold air"
+    },
+    "verse_10": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. October: some rooms lit in the new house (N). The lead sings the opening alone. Variety: from the other end of the porch, three-quarter view, facing left.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers at night, seen from the near end of a snowy porch, off to the side of the front door, a medium shot from the waist up: the four stand in a loose diagonal on the snowy front steps, turned three-quarters toward an open front door just out of the picture on the left and singing to it, every face fully visible in three-quarter view, lips closed, a little apart so no one's head is in front of anyone's face: nearest the camera on the right, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; beside him and a little behind, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; further back, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; furthest back on the left, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; warm light from the open door falls across them from the left; each holds a glowing paper lantern at chest height that lights the faces warmly from below; snow thick on their shoulders and hats; behind them, across the snowy street, the new house, roofed and sided, with a few of its windows lit warmly, snow falling, their breath visible in the cold air"
+    },
+    "verse_11": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. November: some rooms lit. The lead sings the opening alone, then the freeze mid-word (TM64). Variety: close, the four crowded under the porch light.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from the open front doorway of a house at night, a close group shot from the chest up, the four crowded together under a warm porch light, cold, at slightly different depths, all four facing the camera and looking just past the lens, lips closed, every face fully visible and no one's head in front of anyone's face: in front on the left, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; behind them, left of centre, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; behind them on the right, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; snow piled on their shoulders and hats and frosting their scarves; behind them, softly out of focus, the snowy street and the new house, roofed and sided, with a few of its windows lit warmly, snow falling, their breath visible in the cold air"
+    },
+    "verse_12": {
+      "stage": "verse_plate",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero"
+      ],
+      "_note": "Verse plate (human interventions 13; decisions 11): the four from the front, for lip sync, snow building through the year. December: the new house mostly lit, the moving van at the curb (N, G12), heavy snow. All four sing the opening. Variety: low and medium-wide, the grandest.",
+      "subject": "Images 1 to 4 are studio photographs, only references for who the four people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. The four people from images 1 to 4 together as a group of carolers, seen from the open front doorway of a house at night, a low medium-wide shot from the thighs up, the edges of the door frame at both sides of the picture, heavy snow falling: the four stand close together on the deep snow of the front path, at different depths, not in a line, every face fully visible and no one's head in front of anyone's face, all four looking just past the lens, lips closed: in front, left of centre, the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; in front on the right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; behind them on the left, the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; behind them, right of centre, the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each holds a glowing paper lantern at chest height that lights the faces warmly from below; heavy snow piled on their hats and shoulders, their coats white with it; behind them, across the snowy street, the new house, finished, most of its windows lit warmly, and a plain white moving van parked at the curb in front of it, their breath visible in the cold air"
+    },
+    "cast_oss": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "The fifth caroler, the maintainer: open-source agents, the vocal percussionist (human interventions 15; docs/cast.md draft 3). The night portrait, as the four's draft 1, for the human to see before the sheet.",
+      "subject": "A portrait of a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, in a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small brass padlock with its shackle open, hooked through the buttonhole on her left lapel, from the front, the padlock is on the right of the picture, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind"
+    },
+    "cast_oss_lock": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "cast_oss again, the padlock reworded: in v1 the shackle was closed in all four takes and three lock bodies carried an embossed emblem or letters.",
+      "subject": "A portrait of a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, in a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass padlock hanging open from the buttonhole on her left lapel: unlocked, its curved steel shackle swung open to one side with one end free, its smooth brass body unmarked, from the front, the padlock is on the right of the picture, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind",
+      "v": 2
+    },
+    "cast_oss_pin": {
+      "stage": "cast",
+      "style": "film",
+      "size": [
+        1280,
+        720
+      ],
+      "takes": 4,
+      "_note": "cast_oss again, the padlock as a lapel pin shaped like an open padlock, as the prim one's speech-bubble pin.",
+      "subject": "A portrait of a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, in a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open, plain and unmarked, from the front, the padlock is on the right of the picture, a caroler standing outdoors on a snowy suburban street at night, head and shoulders, facing the camera, looking just past the lens, lips closed, holding a paper lantern below the frame that lights the face warmly from below, a few snowflakes caught in the hair and on the shoulders, snowflakes falling, softly blurred warm windows of a house behind",
+      "v": 3
     }
   }
 }

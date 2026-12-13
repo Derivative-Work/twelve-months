@@ -1,0 +1,14 @@
+=== 16:08:49 .venv/bin/python -I scripts/stills.py --stage verse_plate
+verse_04 seed 1225: assets/gen/stills/verse_04/verse_04_s1225.png (165.4 s)
+verse_04 seed 1226: assets/gen/stills/verse_04/verse_04_s1226.png (160.2 s)
+verse_04 seed 1227: assets/gen/stills/verse_04/verse_04_s1227.png (160.2 s)
+verse_04 seed 1228: assets/gen/stills/verse_04/verse_04_s1228.png (160.2 s)
+verse_05 seed 1225: assets/gen/stills/verse_05/verse_05_s1225.png (163.2 s)
+verse_05 seed 1226: assets/gen/stills/verse_05/verse_05_s1226.png (160.2 s)
+verse_05 seed 1227: assets/gen/stills/verse_05/verse_05_s1227.png (160.2 s)
+Terminated                 bash -c "$stage"
+Stopped at this stage (exit 143)
+Memory: lowest available 30.9 GB, peak swap 2.4 GB, peak VRAM 30.1 GB
+After stop: 36190 MB available
+Power, whole run: 1155 s; GPU 167.044 Wh, mean 520.4 W, peak 563.73 W, peak 32081.0 MiB; UPS 224.777 Wh, mean 704.7 W, peak 756.0 W, ONLINE, 3 failed
+  stage 1: 1140 s; GPU 166.511 Wh, mean 526.3 W, peak 563.73 W, peak 32081.0 MiB; UPS 223.656 Wh, mean 709.5 W, peak 756.0 W, ONLINE, 3 failed

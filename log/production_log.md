@@ -419,3 +419,29 @@ in) for listening.
   - The twin keeps hers shut until frame 136, then breaks into a broad, still smile with teeth from frame 137 to the
     end. The backing stem is digital silence from frame 135, so this is the model's choice, not the song's: in
     character for her (her beat is laughing), and the human's call.
+
+## 15. 2026-12-13 — Verse plates, started and paused; the fifth caroler's night portraits (GPU: FLUX.2)
+
+- **Verse plates** (decisions 11): `scripts/comfy_batch.sh m3_verse_plates '.venv/bin/python -I scripts/stills.py
+  --stage verse_plate'`, items `verse_04` to `verse_12` in `config/stills.json` (stage `verse_plate`, the four
+  sheets' heroes as references, 4 takes each): the four from the door, each plate a different angle, the snow
+  building through the year and the new house across the street in its state for the month (N). Verse 2 keeps
+  `cast_front_v3_s1226_fp`.
+  - Stopped by the agent after 7 takes (`verse_04` s1225–s1228, `verse_05` s1225–s1227, 160 s each), when a fifth
+    member joined (human interventions 15): 1155 s, GPU 167.0 Wh, UPS 224.8 Wh (peak 756 W); lowest 30.9 GB RAM
+    available. The takes are kept; the plates are made again with five people once the fifth caroler's sheet exists.
+  - `verse_04`'s takes held the high angle, the plywood walls across the street and every face clear; s1225 swapped
+    the paper lanterns for glass ones.
+- **The fifth caroler, the maintainer** (open-source agents; `docs/cast.md` draft 3): identity text in
+  `config/sheets.json` (caroler `oss`) and item `cast_oss`, the night portrait as the four's draft 1.
+  - `scripts/comfy_batch.sh m3_cast_oss '.venv/bin/python -I scripts/stills.py cast_oss'` → 4 takes, 27–35 s each;
+    134 s, GPU 14.1 Wh, UPS 20.1 Wh. The face, the silver crop, the patchwork scarf and the darned jacket held in all
+    four; the padlock's shackle was closed in all four, and three lock bodies carried an embossed emblem or letters.
+  - `scripts/comfy_batch.sh m3_cast_oss2 '.venv/bin/python -I scripts/stills.py cast_oss_lock cast_oss_pin'` → 8
+    takes: `cast_oss_lock` (v2: unlocked, the shackle swung open with one end free, the body plain and unmarked) and
+    `cast_oss_pin` (v3: a lapel pin shaped like an open padlock); 245 s, GPU 28.1 Wh, UPS 39.6 Wh. Every lock body is
+    now plain. Open: lock v2 s1227 and s1228, pin v3 s1227 and (just) s1228; the pins read as flat icons with a
+    keyhole.
+  - Review: `review/m3/cast_oss.jpg`, `review/m3/cast_oss2.jpg`, and `review/m3/cast_oss_all.jpg` (all 12 with
+    close-ups of the lock), sent to the human. The agent's pick for the hero's reference: `cast_oss_lock_v2_s1227`,
+    for the human to confirm.

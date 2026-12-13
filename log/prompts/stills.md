@@ -162,3 +162,22 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | fp_cast_front_v3_chatgpt_d75_v2 (refs: sheet_chatgpt_hero) (from assets/gen/face_pass/cast_front_v3_s1226/chatgpt_crop.png, denoise 0.75) | 1225 | 912×1104 | `assets/gen/stills/fp_cast_front_v3_chatgpt_d75/fp_cast_front_v3_chatgpt_d75_v2_s1225.png` | 41.4 | 2026-12-13T15:31:32-05:00 |
 | fp_cast_front_v3_gemini_d60_v2 (refs: sheet_gemini_hero) (from assets/gen/face_pass/cast_front_v3_s1226/gemini_crop.png, denoise 0.6) | 1225 | 928×1072 | `assets/gen/stills/fp_cast_front_v3_gemini_d60/fp_cast_front_v3_gemini_d60_v2_s1225.png` | 38.1 | 2026-12-13T15:32:10-05:00 |
 | fp_cast_front_v3_gemini_d75_v2 (refs: sheet_gemini_hero) (from assets/gen/face_pass/cast_front_v3_s1226/gemini_crop.png, denoise 0.75) | 1225 | 928×1072 | `assets/gen/stills/fp_cast_front_v3_gemini_d75/fp_cast_front_v3_gemini_d75_v2_s1225.png` | 43.2 | 2026-12-13T15:32:53-05:00 |
+| verse_04 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1225 | 1280×720 | `assets/gen/stills/verse_04/verse_04_s1225.png` | 165.4 | 2026-12-13T16:11:35-05:00 |
+| verse_04 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1226 | 1280×720 | `assets/gen/stills/verse_04/verse_04_s1226.png` | 160.2 | 2026-12-13T16:14:15-05:00 |
+| verse_04 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1227 | 1280×720 | `assets/gen/stills/verse_04/verse_04_s1227.png` | 160.2 | 2026-12-13T16:16:55-05:00 |
+| verse_04 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1228 | 1280×720 | `assets/gen/stills/verse_04/verse_04_s1228.png` | 160.2 | 2026-12-13T16:19:35-05:00 |
+| verse_05 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1225 | 1280×720 | `assets/gen/stills/verse_05/verse_05_s1225.png` | 163.2 | 2026-12-13T16:22:19-05:00 |
+| verse_05 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1226 | 1280×720 | `assets/gen/stills/verse_05/verse_05_s1226.png` | 160.2 | 2026-12-13T16:24:59-05:00 |
+| verse_05 (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero) | 1227 | 1280×720 | `assets/gen/stills/verse_05/verse_05_s1227.png` | 160.2 | 2026-12-13T16:27:39-05:00 |
+| cast_oss | 1225 | 1280×720 | `assets/gen/stills/cast_oss/cast_oss_s1225.png` | 35.1 | 2026-12-13T16:29:22-05:00 |
+| cast_oss | 1226 | 1280×720 | `assets/gen/stills/cast_oss/cast_oss_s1226.png` | 27.0 | 2026-12-13T16:29:49-05:00 |
+| cast_oss | 1227 | 1280×720 | `assets/gen/stills/cast_oss/cast_oss_s1227.png` | 27.0 | 2026-12-13T16:30:16-05:00 |
+| cast_oss | 1228 | 1280×720 | `assets/gen/stills/cast_oss/cast_oss_s1228.png` | 27.1 | 2026-12-13T16:30:43-05:00 |
+| cast_oss_lock_v2 | 1225 | 1280×720 | `assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1225.png` | 34.3 | 2026-12-13T16:32:05-05:00 |
+| cast_oss_lock_v2 | 1226 | 1280×720 | `assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1226.png` | 27.0 | 2026-12-13T16:32:32-05:00 |
+| cast_oss_lock_v2 | 1227 | 1280×720 | `assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1227.png` | 27.1 | 2026-12-13T16:32:59-05:00 |
+| cast_oss_lock_v2 | 1228 | 1280×720 | `assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1228.png` | 27.0 | 2026-12-13T16:33:26-05:00 |
+| cast_oss_pin_v3 | 1225 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1225.png` | 30.1 | 2026-12-13T16:33:56-05:00 |
+| cast_oss_pin_v3 | 1226 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1226.png` | 27.1 | 2026-12-13T16:34:23-05:00 |
+| cast_oss_pin_v3 | 1227 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1227.png` | 27.0 | 2026-12-13T16:34:50-05:00 |
+| cast_oss_pin_v3 | 1228 | 1280×720 | `assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1228.png` | 27.2 | 2026-12-13T16:35:18-05:00 |

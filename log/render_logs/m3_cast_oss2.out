@@ -1,0 +1,13 @@
+=== 16:31:31 .venv/bin/python -I scripts/stills.py cast_oss_lock cast_oss_pin
+cast_oss_lock seed 1225: assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1225.png (34.3 s)
+cast_oss_lock seed 1226: assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1226.png (27.0 s)
+cast_oss_lock seed 1227: assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1227.png (27.1 s)
+cast_oss_lock seed 1228: assets/gen/stills/cast_oss_lock/cast_oss_lock_v2_s1228.png (27.0 s)
+cast_oss_pin seed 1225: assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1225.png (30.1 s)
+cast_oss_pin seed 1226: assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1226.png (27.1 s)
+cast_oss_pin seed 1227: assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1227.png (27.0 s)
+cast_oss_pin seed 1228: assets/gen/stills/cast_oss_pin/cast_oss_pin_v3_s1228.png (27.2 s)
+Memory: lowest available 32.2 GB, peak swap 2.4 GB, peak VRAM 31.3 GB
+After stop: 36212 MB available
+Power, whole run: 245 s; GPU 28.139 Wh, mean 411.6 W, peak 499.28 W, peak 32049.0 MiB; UPS 39.57 Wh, mean 607.9 W, peak 720.0 W, ONLINE, 4 failed
+  stage 1: 227 s; GPU 27.642 Wh, mean 439.2 W, peak 499.28 W, peak 32049.0 MiB; UPS 38.7 Wh, mean 618.0 W, peak 720.0 W, ONLINE, 3 failed

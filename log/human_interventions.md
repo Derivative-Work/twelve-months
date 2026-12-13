@@ -158,3 +158,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   cast row already lists vocal percussion), on the drums and percussion stems, with a singing and a beatboxing prompt.
   Who the fifth member stands in for, and so how they look, is the human's call (decisions 7). The brief's guardrail
   stands: no beatboxer at a mic.
+
+## 15. 2026-12-13 — The fifth member stands in for open-source agents; their sheet before the plates
+
+- **What:** to the agent's question of who the percussionist stands in for: "Let's do the open source agents -- the
+  accessory could be something along the lines of an open padlock", then "probably best to go ahead and make the
+  contact sheet for it first before the plates...".
+- **Why:** a vocal percussionist joins the four (human interventions 14), and the verse plates would otherwise be made
+  with four people.
+- **Effect:** the agent stopped the verse-plate batch it had started (7 of 32 takes made, kept) and drafted the fifth
+  caroler (production log 15; `docs/cast.md` draft 3). The plates wait for the fifth caroler's sheet and are made again
+  with five.

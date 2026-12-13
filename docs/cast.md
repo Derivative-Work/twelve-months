@@ -1,8 +1,8 @@
-# The cast: four agents at the door
+# The cast: five agents at the door
 
-Draft 2, 2026-12-13, for the human's approval at M3 (human interventions 7, 8 and 11; decisions 7 and 8). The developers "went
-home for Christmas and left the agents on", and the agents went carolling at GitHub's door. The four carolers are
-stand-ins for four makers' coding agents. The lantern each one carries, and the lanterns they hang in the pear tree,
+Draft 3, 2026-12-13, for the human's approval at M3 (human interventions 7, 8, 11, 14 and 15; decisions 7 and 8). The developers "went
+home for Christmas and left the agents on", and the agents went carolling at GitHub's door. Four of the carolers are
+stand-ins for four makers' coding agents; the fifth, the percussionist, for the open-source agents no single maker owns. The lantern each one carries, and the lanterns they hang in the pear tree,
 are their running instances. Each stand-in wears its maker's colour and has one accessory in a generic shape: no logo,
 mark, name or lettering on any of them. They are visibly different people, adults with grown-up faces, and none may
 resemble a real person: not the makers' executives, and Ballmer above all.
@@ -16,7 +16,8 @@ shows the caroler (decisions 8).
 | The lead | Claude (Anthropic): a male recast of Claudia | Lead tenor (Suno's lead) | Clay orange (#D97757), the canon's streak | The canon's clay eight-pointed star clip | C2, the lip-synced close-ups |
 | The pilot | Copilot (GitHub, Microsoft): the house's own agent, the eldest (2021) | Bass | Black and white (GitHub's own palette; purple would clash with the Gemini stand-in) | Round vintage aviator goggles on a leather aviator cap | Lives here: knows the door |
 | The prim one | ChatGPT and Codex (OpenAI), which powered Copilot's 2021 preview | Prim tenor (the creator's asides) | Teal green (ChatGPT's) | A small teal-green speech-bubble pin | The stopwatch at 7:47 (G8); "(planted twenty twenty-one)" |
-| The twin | Gemini (Google) | Harmony, vocal percussion | A blue-to-violet ombre | Two matching blue-violet glass bead earrings ("Gemini": twins) | |
+| The twin | Gemini (Google) | Harmony | A blue-to-violet ombre | Two matching blue-violet glass bead earrings ("Gemini": twins) | |
+| The maintainer | Open-source agents: no single maker, built in the open by many hands | Vocal percussion (Suno's drums and percussion stems) | None: a scarf knitted from mismatched wool, a jacket darned in different wools | A small plain brass padlock, unlocked, hanging open from her lapel buttonhole | Keeps the beat |
 
 ## Identity text
 
@@ -44,6 +45,14 @@ add the sides as the picture shows them. The costume goes with the identity in e
   braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of
   earrings, each one round blue-violet glass bead on a short drop; a dove-grey wool coat; full length, dark trousers and
   black snow boots. Face-on: from the front, the braid hangs on the left of the picture.
+- **The maintainer (open-source agents):** a South Asian woman in her early sixties with a lean, weathered face, high
+  cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair; a worn olive-green waxed cotton
+  field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf
+  knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small brass padlock with its shackle
+  open, hooked through the buttonhole on her left lapel; full length, faded dark jeans and scuffed brown leather hiking
+  boots. Face-on: from the front, the padlock is on the right of the picture.
+  - The padlock's wording follows the take the human picks (production log 15). No maker's colour: open source has no
+    single maker, and its colours are everyone's leftovers. No microphone (the brief's guardrail on beatboxers).
 
 ## Character sheets
 
