@@ -138,7 +138,7 @@ def crops():
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
             mk = np.maximum(np.asarray(shapes(r.get("mask", []), r["box"])), np.asarray(shapes(r.get("clear", []), r["box"])))
-            mk = ndimage.gaussian_filter(mk.astype(np.float32), CFG.get("mask_feather", 6))
+            mk = ndimage.gaussian_filter(mk.astype(np.float32), r.get("mask_feather", CFG.get("mask_feather", 6)))
             mask_path = WORK / f"{name}_mask.png"
             Image.fromarray(np.clip(mk, 0, 255).astype(np.uint8)).convert("RGB").save(mask_path)
         for ps, denoise in (r.get("passes") or CFG.get("passes") or {None: 1.0}).items():

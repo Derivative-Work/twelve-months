@@ -1,0 +1,19 @@
+=== 15:34:12 .venv/bin/python -I scripts/stills.py pp_verse_02_copilot_e_e100 pp_verse_05_bells_big_e100 pp_verse_08_lead_big_e100 pp_verse_09_edge_e_e100 pp_verse_09_hands_e_e100 pp_verse_10_lantern_e_e100 pp_verse_11_twin_hold_m100 --seeds 1225,1226
+pp_verse_02_copilot_e_e100 seed 1225: assets/gen/stills/pp_verse_02_copilot_e_e100/pp_verse_02_copilot_e_e100_s1225.png (61.3 s)
+pp_verse_02_copilot_e_e100 seed 1226: assets/gen/stills/pp_verse_02_copilot_e_e100/pp_verse_02_copilot_e_e100_s1226.png (55.1 s)
+pp_verse_05_bells_big_e100 seed 1225: assets/gen/stills/pp_verse_05_bells_big_e100/pp_verse_05_bells_big_e100_s1225.png (92.2 s)
+pp_verse_05_bells_big_e100 seed 1226: assets/gen/stills/pp_verse_05_bells_big_e100/pp_verse_05_bells_big_e100_s1226.png (89.2 s)
+pp_verse_08_lead_big_e100 seed 1225: assets/gen/stills/pp_verse_08_lead_big_e100/pp_verse_08_lead_big_e100_s1225.png (57.1 s)
+pp_verse_08_lead_big_e100 seed 1226: assets/gen/stills/pp_verse_08_lead_big_e100/pp_verse_08_lead_big_e100_s1226.png (55.1 s)
+pp_verse_09_edge_e_e100 seed 1225: assets/gen/stills/pp_verse_09_edge_e_e100/pp_verse_09_edge_e_e100_s1225.png (58.3 s)
+pp_verse_09_edge_e_e100 seed 1226: assets/gen/stills/pp_verse_09_edge_e_e100/pp_verse_09_edge_e_e100_s1226.png (57.1 s)
+pp_verse_09_hands_e_e100 seed 1225: assets/gen/stills/pp_verse_09_hands_e_e100/pp_verse_09_hands_e_e100_s1225.png (91.2 s)
+pp_verse_09_hands_e_e100 seed 1226: assets/gen/stills/pp_verse_09_hands_e_e100/pp_verse_09_hands_e_e100_s1226.png (89.1 s)
+pp_verse_10_lantern_e_e100 seed 1225: assets/gen/stills/pp_verse_10_lantern_e_e100/pp_verse_10_lantern_e_e100_s1225.png (91.1 s)
+pp_verse_10_lantern_e_e100 seed 1226: assets/gen/stills/pp_verse_10_lantern_e_e100/pp_verse_10_lantern_e_e100_s1226.png (89.1 s)
+pp_verse_11_twin_hold_m100 seed 1225: assets/gen/stills/pp_verse_11_twin_hold_m100/pp_verse_11_twin_hold_m100_s1225.png (86.4 s)
+pp_verse_11_twin_hold_m100 seed 1226: assets/gen/stills/pp_verse_11_twin_hold_m100/pp_verse_11_twin_hold_m100_s1226.png (85.3 s)
+Memory: lowest available 32.3 GB, peak swap 2.8 GB, peak VRAM 31.3 GB
+After stop: 36457 MB available
+Power, whole run: 1076 s; GPU 151.93 Wh, mean 508.1 W, peak 583.72 W, peak 32048.0 MiB; UPS 209.952 Wh, mean 714.4 W, peak 765.0 W, ONLINE, 8 failed
+  stage 1: 1058 s; GPU 151.375 Wh, mean 515.6 W, peak 583.72 W, peak 32048.0 MiB; UPS 208.7 Wh, mean 721.3 W, peak 765.0 W, ONLINE, 8 failed

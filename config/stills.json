@@ -4142,6 +4142,22 @@
       "denoise": 1.0,
       "v": 1,
       "mask": "assets/gen/prop_pass/verse_11_v3_s1225/twin_hold_mask.png"
+    },
+    "pp_verse_02_copilot_e2_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_02_v3_s1225/copilot_e2_crop.png"
+      ],
+      "_note": "Prop pass on verse_02_v3_s1225, box [150, 60, 610, 720] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The young man in the charcoal overcoat, on the left, still holds his one glowing paper lantern low in his pale hand, just as it is. The older man in the leather aviator cap, behind him on the right, holds nothing: his dark hand and the second, smaller lantern hanging from it, just to the right of the young man's lantern, are gone, and the black wool of the two men's overcoats shows there, lit warmly by the young man's lantern. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_e2_mask.png"
     }
   }
 }

@@ -814,3 +814,26 @@ in) for listening.
   02's gap, 05's bells, 08's second lantern, 09's door edge and hands, 10's fourth lantern); where an edit should keep
   the fixes already made, image 1 is the plate as composed so far ("ref_out"). Verse 11's floating lantern gets a hand
   instead (`twin_hold`, an add).
+
+## 27. 2026-12-14 — The big-box edits; verse 05, 08, 09, 10, 11 fixed (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_prop_pass8` (1076 s; GPU 151.9 Wh; UPS 210.0 Wh, peak 765 W): six edits with boxes that
+  take in the faces above, and verse 11's hand, at seeds 1225 and 1226 (14 takes).
+- With a face in the box the edits kept the framing every time:
+  - verse 05 (`bells_big`): s1226 has her hold up the prop's strap of bells in one raised hand and her one lantern in
+    the other, the hand bells and her second lantern gone (s1225 had the twin holding the strap's other end). Its
+    rectangle showed as a block of another tone, and a ghost of the old lantern at its left edge: the mask is now
+    narrower, feathered 14 px (a region's own "mask_feather"), with a second rectangle over the old lantern.
+  - verse 08 (`lead_big`, from the plate as composed): s1225, the young man holds one lantern, his coat where the
+    second was.
+  - verse 09: the door-edge hand gone (`edge_e`; s1226 leaves a faint dark fleck, s1225 a pale one); the maintainer's
+    ghosted hands redrawn whole, both on the strap's loop at her waist, her one lantern below (`hands_e` s1225).
+  - verse 10 (`lantern_e`, from the plate as composed): s1226, the fourth lantern whole again, its handle up into the
+    ringed hand, the strap of bells beside it. The earlier edit of the middle lantern had drawn its one hand higher than
+    the plate's lower hand, which still showed: its mask now covers both.
+  - verse 11 (`twin_hold`, an add): s1226, the twin behind holds her lantern up by its handle (s1225 drew a small face
+    in the hand: rejected).
+  - verse 02 (`copilot_e`): s1225 removed nothing; s1226 took away the young man's lantern and kept the pilot's. A
+    wider feather on the texture pass's dark gap only let a ghost of the old lantern through (reverted). Running
+    (`m3_prop_pass9`): the edit again, the box to the frame's foot and the wording naming which lantern goes, at four
+    seeds.

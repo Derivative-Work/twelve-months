@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass8",
+  "run": {
+    "window": [
+      "2026-12-14T15:34:03-05:00",
+      "2026-12-14T15:51:59-05:00"
+    ],
+    "seconds": 1075.6,
+    "gpu": {
+      "energy_wh": 151.93,
+      "samples": 1076,
+      "peak_power_w": 583.72,
+      "mean_power_w": 508.1,
+      "peak_mem_mib": 32048.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 209.952,
+      "samples": 873,
+      "failed_samples": 8,
+      "peak_power_w": 765.0,
+      "mean_power_w": 714.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T15:34:12-05:00",
+        "2026-12-14T15:51:50-05:00"
+      ],
+      "seconds": 1058.0,
+      "gpu": {
+        "energy_wh": 151.375,
+        "samples": 1057,
+        "peak_power_w": 583.72,
+        "mean_power_w": 515.6,
+        "peak_mem_mib": 32048.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 208.7,
+        "samples": 861,
+        "failed_samples": 8,
+        "peak_power_w": 765.0,
+        "mean_power_w": 721.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_02_copilot_e_e100 pp_verse_05_bells_big_e100 pp_verse_08_lead_big_e100 pp_verse_09_edge_e_e100 pp_verse_09_hands_e_e100 pp_verse_10_lantern_e_e100 pp_verse_11_twin_hold_m100 --seeds 1225,1226"
+    }
+  ]
+}

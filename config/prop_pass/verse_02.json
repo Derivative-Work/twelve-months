@@ -114,8 +114,7 @@
         "t70": 0.7
       },
       "tex": "the black wool overcoats of two men standing close together, in deep shadow, a few flakes of snow on the cloth",
-      "_why": "the pilot's hand and lantern sat right over the lead's hand, so the pilot read as having two right arms (human interventions 22); the pilot's lantern goes, the lead keeps his",
-      "skip": "replaced by copilot_e: the dark fill stayed a hard black block (production log 26)"
+      "_why": "the pilot's hand and lantern sat right over the lead's hand, so the pilot read as having two right arms (human interventions 22); the pilot's lantern goes, the lead keeps his"
     },
     "copilot_e": {
       "box": [
@@ -150,7 +149,43 @@
       "passes": {
         "e100": 1.0
       },
-      "edit_e": "The older man in the leather aviator cap holds no lantern: his hand and the glowing lantern hanging from it, between him and the young man, are gone, and the black wool of their two overcoats shows there, lit warmly by the young man's lantern. The young man still holds his one lantern. Nothing else changes."
+      "edit_e": "The older man in the leather aviator cap holds no lantern: his hand and the glowing lantern hanging from it, between him and the young man, are gone, and the black wool of their two overcoats shows there, lit warmly by the young man's lantern. The young man still holds his one lantern. Nothing else changes.",
+      "skip": "s1225 removed nothing; s1226 took away the young man's lantern instead (production log 27)"
+    },
+    "copilot_e2": {
+      "box": [
+        150,
+        60,
+        610,
+        720
+      ],
+      "mask": [
+        [
+          "ellipse",
+          372,
+          392,
+          452,
+          456
+        ],
+        [
+          "rect",
+          388,
+          448,
+          482,
+          545
+        ],
+        [
+          "rect",
+          410,
+          540,
+          482,
+          636
+        ]
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The young man in the charcoal overcoat, on the left, still holds his one glowing paper lantern low in his pale hand, just as it is. The older man in the leather aviator cap, behind him on the right, holds nothing: his dark hand and the second, smaller lantern hanging from it, just to the right of the young man's lantern, are gone, and the black wool of the two men's overcoats shows there, lit warmly by the young man's lantern. Nothing else changes."
     }
   },
   "passes": {

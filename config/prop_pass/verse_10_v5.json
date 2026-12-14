@@ -14,20 +14,21 @@
         540,
         560
       ],
-      "clear": [
-        [
-          "ellipse",
-          422,
-          428,
-          500,
-          478
-        ]
-      ],
+      "clear": [],
       "passes": {
         "e100": 1.0
       },
       "tex": "a woman's dark grey wool coat in shadow and the violet end of her knitted scarf",
-      "edit_e": "Only one hand holds the middle lantern's handle: the upper of the two hands on it is gone, and the dark grey coat and the violet end of the scarf show where it was. Nothing else changes."
+      "edit_e": "Only one hand holds the middle lantern's handle: the upper of the two hands on it is gone, and the dark grey coat and the violet end of the scarf show where it was. Nothing else changes.",
+      "mask": [
+        [
+          "ellipse",
+          412,
+          422,
+          525,
+          535
+        ]
+      ]
     },
     "base": {
       "box": [

@@ -171,9 +171,16 @@
       "mask": [
         [
           "rect",
-          500,
-          480,
-          805,
+          505,
+          348,
+          815,
+          720
+        ],
+        [
+          "rect",
+          462,
+          595,
+          560,
           720
         ]
       ],
@@ -183,7 +190,8 @@
       "passes": {
         "e100": 1.0
       },
-      "edit_e": "Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket holds her one glowing paper lantern by its wire handle in her right hand, and in her left hand holds up the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down from her fist in front of her jacket. Nothing else changes."
+      "edit_e": "Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket holds her one glowing paper lantern by its wire handle in her right hand, and in her left hand holds up the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down from her fist in front of her jacket. Nothing else changes.",
+      "mask_feather": 14
     }
   }
 }

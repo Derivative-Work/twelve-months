@@ -63,6 +63,12 @@
     "pp_verse_09_oss2_chest_e100": "pp_verse_09_oss2_chest_e100_s1226",
     "pp_verse_10_upper_hand_e100": "pp_verse_10_upper_hand_e100_s1225",
     "pp_verse_10_bells_c100": "pp_verse_10_bells_c100_s1226",
-    "pp_verse_09_edge_hand_t55": "pp_verse_09_edge_hand_t55_s1225"
+    "pp_verse_09_edge_hand_t55": "pp_verse_09_edge_hand_t55_s1225",
+    "pp_verse_05_bells_big_e100": "pp_verse_05_bells_big_e100_s1226",
+    "pp_verse_08_lead_big_e100": "pp_verse_08_lead_big_e100_s1225",
+    "pp_verse_09_edge_e_e100": "pp_verse_09_edge_e_e100_s1226",
+    "pp_verse_09_hands_e_e100": "pp_verse_09_hands_e_e100_s1225",
+    "pp_verse_10_lantern_e_e100": "pp_verse_10_lantern_e_e100_s1226",
+    "pp_verse_11_twin_hold_m100": "pp_verse_11_twin_hold_m100_s1226"
   }
 }
