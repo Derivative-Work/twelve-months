@@ -253,3 +253,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   hanging (verse 02's twin, verse 04's twin and lead, verse 08's twin, verse 09's lead, verse 11's twin and ChatGPT)
   and two with no arm of their own (verse 05's lantern hand; verse 10's hand on the bells, whose arm is the one raised
   to the middle lantern). Each gets an edit region whose mask runs from the shoulder to the hand (production log 29).
+
+## 24. 2026-12-14 — Hands in implausible places; the blending
+
+- **What:** on the plates after the arm fixes (production log 29): "Better, but check the hands some more - some are
+  in implausible locations, and some of the blending between takes is not very good".
+- **Why:** the fixes checked that each hand had an arm, not where a person could hold a lantern from where they stand;
+  and each region was looked at by itself, at the size of its crop, not for its seams in the plate.
+- **Effect:** every hand judged against the body it belongs to, and every region's edge looked at in the plate at
+  full size (production log 30).
