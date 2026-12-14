@@ -8,7 +8,7 @@ y1] in plate pixels, "props": [prop items, images 2...], "edit": what changes}}.
 edges. "passes" {name: denoise}: img2img from the crop at that strength, one item a pass (pp_<plate>_<region>_<pass>);
 without "passes", one item pp_<plate>_<region> at full strength from noise (the first test: hands and bells came out
 right, but the crop's background, light and people were redrawn, production log 23). A region's "mask", a list of
-["rect" | "ellipse", x0, y0, x1, y1] in plate pixels, limits the redraw to those shapes (feathered by "mask_feather"
+["rect" | "ellipse", x0, y0, x1, y1] or ["poly", [[x, y], ...]] in plate pixels, limits the redraw to those shapes (feathered by "mask_feather"
 px): crops writes <region>_mask.png and the items inpaint (scripts/stills.py "mask"). A pass whose name starts with
 "n" leaves the crop out of the references (the props are images 1...). An edit names a prop's image as {prop_bells},
 {prop_lantern}. A region's own "passes" replace the config's. A region's "clear" (shapes as "mask") is filled from
@@ -83,11 +83,16 @@ def gen_size(w, h, mp=1.0):
 
 
 def shapes(spec, box):
-    """An L image the size of the box: white inside each ["rect" | "ellipse", x0, y0, x1, y1] (plate pixels)."""
+    """An L image the size of the box: white inside each ["rect" | "ellipse", x0, y0, x1, y1] or ["poly", [[x, y],
+    ...]] (plate pixels)."""
     x0, y0, x1, y1 = box
     mk = Image.new("L", (x1 - x0, y1 - y0), 0)
     d = ImageDraw.Draw(mk)
-    for shape, a0, b0, a1, b1, *_ in spec:
+    for sh in spec:
+        if sh[0] == "poly":  # an arm's path, shoulder to hand
+            d.polygon([(x - x0, y - y0) for x, y in sh[1]], fill=255)
+            continue
+        shape, a0, b0, a1, b1 = sh[:5]
         (d.rectangle if shape == "rect" else d.ellipse)((a0 - x0, b0 - y0, a1 - x0, b1 - y0), fill=255)
     return mk
 
@@ -131,9 +136,11 @@ def crops():
                     filled = filled * (1 - a) + tile * a
             Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
         orig = WORK / f"{name}_crop.png"
-        if r.get("ref_out"):  # image 1 of an edit is the plate as composed so far (the earlier regions' fixes in it)
-            orig = WORK / f"{name}_out.png"
-            Image.open(GEN / CFG["plate"] / f"{CFG['out']}.png").convert("RGB").crop((x0, y0, x1, y1)).save(orig)
+        if r.get("ref_out"):  # image 1 of an edit is the plate as the regions before this one compose it; written
+            orig = WORK / f"{name}_out.png"  # once, as its takes were made from it (a rerun would put the fix in it)
+            if not orig.exists():
+                ref = layered(upto=name)[y0:y1, x0:x1]
+                Image.fromarray(np.clip(ref + 0.5, 0, 255).astype(np.uint8)).save(orig)
         mask_path = None
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
@@ -170,14 +177,22 @@ def crops():
     STILLS_PATH.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
 
 
-def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05):
+def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05, boxes=(), highlights=None):
     """The take's colours mapped to the plate's by an affine RGB transform (3x3 and an offset), fitted by least squares
     on the pixels of a ring around the mask, where the take and the plate show the same thing; pulled towards no change
     by a small ridge. The edits come back cooler and bluer than the plate (production log 26), and a mean shift alone
-    turned a violet scarf orange."""
+    turned a violet scarf orange. With boxes (box pixels; a region's "match_boxes"), the fit uses only the ring inside
+    them: where the ring is mostly other things (a wall, a scarf, someone else's coat), the person's own coat beside
+    the mask. The fit, learnt on mid-tones, turns a lantern's light orange: with highlights [lo, hi] (a region's
+    "keep_highlights"), the take's own colours come back where its brightest channel passes lo, wholly by hi."""
     from scipy import ndimage
     m = np.asarray(Image.open(mask_path).convert("L"), np.float32) / 255
     ring = ndimage.binary_dilation(m > 0.05, iterations=ring_px) & (m <= 0.05)
+    if boxes:
+        inb = np.zeros_like(ring)
+        for a0, b0, a1, b1 in boxes:
+            inb[max(0, b0):b1, max(0, a0):a1] = True
+        ring &= inb
     ring_new = np.roll(ring, (-dy, -dx), (0, 1))  # the take moves by (dy, dx) onto the plate
     if ring.sum() < 200:
         return new
@@ -187,23 +202,33 @@ def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05):
     lam = ridge * len(X)
     M = np.linalg.solve(X.T @ X + lam * np.eye(4), X.T @ Y + lam * eye)
     flat = np.concatenate([new.reshape(-1, 3) / 255, np.ones((new.shape[0] * new.shape[1], 1), np.float32)], 1)
-    return np.clip(flat @ M * 255, 0, 255).reshape(new.shape).astype(np.float32)
+    fitted = np.clip(flat @ M * 255, 0, 255).reshape(new.shape).astype(np.float32)
+    if highlights:
+        lo, hi = highlights
+        w = np.clip((new.max(2, keepdims=True) - lo) / (hi - lo), 0, 1)
+        fitted = fitted * (1 - w) + new * w
+    return fitted
 
 
-def compose():
+def layered(upto=None, cells=None):
+    """The plate with each region's picked take laid back, in order; with upto, only the regions before that one."""
     from face_pass import phase_shift
     plate = np.asarray(Image.open(PLATE).convert("RGB")).astype(np.float32)
     H, W = plate.shape[:2]
     out = plate.copy()
     rr = CFG.get("ramp", 24)
-    cells = []
     for name, r in CFG["regions"].items():
+        if name == upto:
+            break
         if r.get("skip"):  # superseded (the note says why): its takes stay, compose leaves it out
-            print(f"{name}: skipped ({r['skip']})")
+            if cells is not None:
+                print(f"{name}: skipped ({r['skip']})")
             continue
         x0, y0, x1, y1 = r["box"]
         bw, bh = x1 - x0, y1 - y0
         it, stem = picked(name)
+        if upto and not (GEN / it / f"{stem}.png").exists():  # a region not made yet, building another's image 1
+            continue
         new = np.asarray(Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((bw, bh), Image.LANCZOS))
         new = new.astype(np.float32)
         spec = json.load(open(STILLS_PATH))["items"][it]
@@ -212,7 +237,9 @@ def compose():
         else:
             dy, dx = phase_shift(out[y0:y1, x0:x1].mean(2), new.mean(2), CFG.get("max_shift", 16))
         if spec.get("compose_mask"):  # an edit from noise: its colours mapped to the plate's around the mask
-            new = colour_match(new, out[y0:y1, x0:x1], spec["compose_mask"], dy, dx)
+            new = colour_match(new, out[y0:y1, x0:x1], spec["compose_mask"], dy, dx,
+                               boxes=[[a - x0, b - y0, c - x0, d - y0] for a, b, c, d in r.get("match_boxes", [])],
+                               highlights=r.get("keep_highlights"))
         placed = np.zeros_like(plate)
         ya, yb, xa, xb = max(0, y0 + dy), min(H, y0 + dy + bh), max(0, x0 + dx), min(W, x0 + dx + bw)
         placed[ya:yb, xa:xb] = new[ya - y0 - dy:yb - y0 - dy, xa - x0 - dx:xb - x0 - dx]
@@ -227,9 +254,16 @@ def compose():
             a[y0:y1, x0:x1, 0] = np.asarray(Image.open(spec.get("mask") or spec["compose_mask"]).convert("L"),
                                             np.float32) / 255
         out = out * (1 - a) + placed * a
-        print(f"{name}: {stem}, box {r['box']}, shift dx {dx} dy {dy}")
-        cells.append((name, Image.fromarray(plate[y0:y1, x0:x1].astype(np.uint8)),
-                      Image.fromarray(np.clip(out[y0:y1, x0:x1] + 0.5, 0, 255).astype(np.uint8))))
+        if cells is not None:
+            print(f"{name}: {stem}, box {r['box']}, shift dx {dx} dy {dy}")
+            cells.append((name, Image.fromarray(plate[y0:y1, x0:x1].astype(np.uint8)),
+                          Image.fromarray(np.clip(out[y0:y1, x0:x1] + 0.5, 0, 255).astype(np.uint8))))
+    return out
+
+
+def compose():
+    cells = []
+    out = layered(cells=cells)
     dest = GEN / CFG["plate"] / f"{CFG['out']}.png"
     Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).save(dest)
     print(f"plate: {dest}")

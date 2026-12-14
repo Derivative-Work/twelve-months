@@ -110,6 +110,51 @@
         "e100": 1.0
       },
       "edit_e": "The young man in the charcoal overcoat holds only one lantern, the one on the left of the picture: the lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his other arm hanging at his side. Nothing else changes."
+    },
+    "twin_arm": {
+      "box": [
+        140,
+        220,
+        620,
+        720
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              200,
+              520
+            ],
+            [
+              300,
+              482
+            ],
+            [
+              420,
+              462
+            ],
+            [
+              472,
+              560
+            ],
+            [
+              472,
+              720
+            ],
+            [
+              200,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The woman in the grey coat and blue scarf holds her one glowing paper lantern by its wire handle in her left hand, at the end of her scarf: her left arm is bent at the elbow, the grey coat sleeve running from her shoulder down her side to the elbow and up again to the wrist, its grey cuff at her wrist, so the hand is plainly at the end of her own grey sleeve, not the young man's beside her. Her face, scarf and the lantern stay just as they are. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "_note": "every seed drew her right arm, across her front, not the left the first mask was for (ghosted hands): the mask follows s1225's arm, her body below the scarf"
     }
   }
 }

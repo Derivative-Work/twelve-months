@@ -146,6 +146,76 @@
         "e100": 1.0
       },
       "edit_e": "The lantern at the bottom right, held by the ringed hand of the man behind, is a whole glowing square paper lantern like the one in {prop_lantern}, on a thin dark wire frame, its arched wire handle rising into his hand; the silver-haired woman's strap of sleigh bells hangs in front of her olive-green jacket beside it. Nothing else changes."
+    },
+    "strap_arm": {
+      "box": [
+        380,
+        150,
+        800,
+        720
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              566,
+              528
+            ],
+            [
+              650,
+              522
+            ],
+            [
+              662,
+              560
+            ],
+            [
+              660,
+              604
+            ],
+            [
+              592,
+              606
+            ],
+            [
+              566,
+              590
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds the top of the leather strap of round brass bells ({prop_bells}) in her left hand at her waist: her left forearm comes across her front from her left side, its olive sleeve and cuff passing just under the young man's ringed hand, so her hand on the strap is plainly at the end of her own left sleeve. Her right hand holds the middle lantern just as it does, and the young man's ringed hand holds the handle of the lantern in front of him just as it does. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
+    },
+    "back_lantern": {
+      "box": [
+        300,
+        200,
+        700,
+        720
+      ],
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "mask_feather": 8,
+      "mask": [
+        [
+          "rect",
+          386,
+          496,
+          484,
+          552
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds one glowing paper lantern by its wire handle in her right hand. There is no second lantern behind it: the top of the lantern just behind hers is gone, and the dark grey wool of the coat beside her shows there, in shadow. Every face, hand and lantern else stays just as it is. Nothing else changes."
     }
   }
 }

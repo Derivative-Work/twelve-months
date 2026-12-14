@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass10",
+  "run": {
+    "window": [
+      "2026-12-14T16:20:11-05:00",
+      "2026-12-14T16:58:55-05:00"
+    ],
+    "seconds": 2323.5,
+    "gpu": {
+      "energy_wh": 325.782,
+      "samples": 2323,
+      "peak_power_w": 585.28,
+      "mean_power_w": 504.6,
+      "peak_mem_mib": 32098.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 488.017,
+      "samples": 2258,
+      "failed_samples": 11,
+      "peak_power_w": 864.0,
+      "mean_power_w": 757.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T16:20:21-05:00",
+        "2026-12-14T16:58:46-05:00"
+      ],
+      "seconds": 2305.0,
+      "gpu": {
+        "energy_wh": 325.276,
+        "samples": 2304,
+        "peak_power_w": 585.28,
+        "mean_power_w": 508.0,
+        "peak_mem_mib": 32098.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 486.211,
+        "samples": 2243,
+        "failed_samples": 11,
+        "peak_power_w": 864.0,
+        "mean_power_w": 760.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_02_twin_arm_e100 pp_verse_04_twin_arm_e100 pp_verse_04_lead_arm_e100 pp_verse_05_lantern_arm_e100 pp_verse_08_twin_arm_e100 pp_verse_09_lead_arm_e100 pp_verse_10_strap_arm_e100 pp_verse_11_twin_arm_e100 pp_verse_11_chatgpt_arm_e100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

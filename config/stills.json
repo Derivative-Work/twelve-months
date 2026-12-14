@@ -4158,6 +4158,168 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The young man in the charcoal overcoat, on the left, still holds his one glowing paper lantern low in his pale hand, just as it is. The older man in the leather aviator cap, behind him on the right, holds nothing: his dark hand and the second, smaller lantern hanging from it, just to the right of the young man's lantern, are gone, and the black wool of the two men's overcoats shows there, lit warmly by the young man's lantern. Nothing else changes",
       "v": 1,
       "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_e2_mask.png"
+    },
+    "pp_verse_02_twin_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_02_v3_s1225/twin_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_02_v3_s1225, box [420, 200, 860, 720] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The woman in the grey wool coat and blue scarf holds her one glowing paper lantern by its wire handle in her right hand, at the foot of her scarf: her right arm is bent at the elbow, the grey coat sleeve running from her shoulder down her side to the elbow and across her front to the wrist, its grey cuff at her wrist, so the hand is plainly at the end of her own sleeve. Her face, scarf, braid and the lantern stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/twin_arm_mask.png"
+    },
+    "pp_verse_05_lantern_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_05_v3_s1225/lantern_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_05_v3_s1225, box [420, 150, 900, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older woman in the olive field jacket holds the leather strap of round brass bells up in her right fist, just as she does, and her one glowing paper lantern by its wire handle in her left hand, raised beside her shoulder: her left arm is bent at the elbow, the olive sleeve of her jacket running from her shoulder down to the elbow at her side and up again to the wrist, its cuff at her wrist, so the hand on the lantern's handle is plainly at the end of her own olive sleeve, in front of the young man's camel coat. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_05_v3_s1225/lantern_arm_mask.png"
+    },
+    "pp_verse_08_twin_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        976,
+        1024
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/twin_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [140, 220, 620, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The woman in the grey coat and blue scarf holds her one glowing paper lantern by its wire handle in her left hand, at the end of her scarf: her left arm is bent at the elbow, the grey coat sleeve running from her shoulder down her side to the elbow and up again to the wrist, its grey cuff at her wrist, so the hand is plainly at the end of her own grey sleeve, not the young man's beside her. Her face, scarf and the lantern stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v3_s1227/twin_arm_mask.png"
+    },
+    "pp_verse_09_lead_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        816,
+        1232
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_09_v3_s1225/lead_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_09_v3_s1225, box [200, 180, 560, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The young man in the black overcoat and knit scarf holds his one glowing paper lantern by its wire handle in his right hand in front of his chest: his right arm is bent at the elbow, the black coat sleeve running from his shoulder down his side to the elbow and up again to the wrist, its cuff at his wrist, so the hand is plainly at the end of his own sleeve. His left hand hangs at his side. His face, scarf and the lantern stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_09_v3_s1225/lead_arm_mask.png"
+    },
+    "pp_verse_10_strap_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_10_v5_s1225/strap_arm_out.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_10_v5_s1225, box [380, 150, 800, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds the top of the leather strap of round brass bells (image 2) in her left hand at her waist: her left forearm comes across her front from her left side, its olive sleeve and cuff passing just under the young man's ringed hand, so her hand on the strap is plainly at the end of her own left sleeve. Her right hand holds the middle lantern just as it does, and the young man's ringed hand holds the handle of the lantern in front of him just as it does. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_10_v5_s1225/strap_arm_mask.png"
+    },
+    "pp_verse_04_twin_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_04_v3_s1226/twin_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_04_v3_s1226, box [0, 150, 400, 720] (config/prop_pass/verse_04.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The woman in the grey coat and blue scarf holds her one glowing paper lantern by its wire handle in her right hand in front of her chest: her right arm is bent at the elbow, the grey coat sleeve running from her shoulder down her side to the elbow and up again to the wrist, its grey cuff at her wrist, so the hand is plainly at the end of her own sleeve. Her face, scarf and the lantern stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_04_v3_s1226/twin_arm_mask.png"
+    },
+    "pp_verse_04_lead_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_04_v3_s1226/lead_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_04_v3_s1226, box [330, 150, 790, 720] (config/prop_pass/verse_04.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The young man in the black wool overcoat and knit scarf holds his one glowing paper lantern by its wire handle in his right fist in front of his waist: his right arm is bent at the elbow, the black coat sleeve running from his shoulder down his side to the elbow and across to the wrist, its cuff at his wrist, so the fist is plainly at the end of his own sleeve. His face, scarf and the lantern stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_04_v3_s1226/lead_arm_mask.png"
+    },
+    "pp_verse_11_twin_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_11_v3_s1225/twin_arm_out.png"
+      ],
+      "_note": "Prop pass on verse_11_v3_s1225, box [360, 120, 760, 520] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The woman in the blue scarf, standing behind, holds her glowing paper lantern up by its wire handle in her right hand in front of her chest: her right arm is bent, the grey coat sleeve coming up from behind the young man's shoulder to the wrist, its grey cuff at her wrist, and her hand is the same warm skin as her face, closed around the handle, plainly at the end of her own sleeve. Every face stays just as it is. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_11_v3_s1225/twin_arm_mask.png"
+    },
+    "pp_verse_11_chatgpt_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        800,
+        1264
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_11_v3_s1225/chatgpt_arm_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_11_v3_s1225, box [900, 120, 1280, 720] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The young man in the teal beanie, glasses and camel coat holds one glowing paper lantern (image 2) by its wire handle in his left hand: his left arm is bent at the elbow, the camel coat sleeve running from his shoulder down to the elbow and on to the wrist, its cuff at his wrist, so the hand is plainly at the end of his own sleeve, and the lantern hangs from it in front of his coat. He has one lantern, no other. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_11_v3_s1225/chatgpt_arm_mask.png"
+    },
+    "pp_verse_10_back_lantern_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        880,
+        1136
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_10_v5_s1225/back_lantern_out.png"
+      ],
+      "_note": "Prop pass on verse_10_v5_s1225, box [300, 200, 700, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older woman in the olive field jacket holds one glowing paper lantern by its wire handle in her right hand. There is no second lantern behind it: the top of the lantern just behind hers is gone, and the dark grey wool of the coat beside her shows there, in shadow. Every face, hand and lantern else stays just as it is. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_10_v5_s1225/back_lantern_mask.png"
     }
   }
 }

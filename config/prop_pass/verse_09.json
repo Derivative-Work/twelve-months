@@ -313,6 +313,58 @@
         "e100": 1.0
       },
       "edit_e": "The silver-haired woman holds the leather loop of the strap of sleigh bells from {prop_bells} in her two hands at her waist, both hands sharp and whole, its seven round brass bells in one row hanging straight down in front of her jacket, and her one glowing paper lantern hangs just below by its wire handle from the same hands. Nothing else changes."
+    },
+    "lead_arm": {
+      "box": [
+        200,
+        180,
+        560,
+        720
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              248,
+              374
+            ],
+            [
+              300,
+              384
+            ],
+            [
+              342,
+              394
+            ],
+            [
+              342,
+              450
+            ],
+            [
+              294,
+              456
+            ],
+            [
+              290,
+              562
+            ],
+            [
+              262,
+              592
+            ],
+            [
+              246,
+              560
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The young man in the black overcoat and knit scarf holds his one glowing paper lantern by its wire handle in his right hand in front of his chest: his right arm is bent at the elbow, the black coat sleeve running from his shoulder down his side to the elbow and up again to the wrist, its cuff at his wrist, so the hand is plainly at the end of his own sleeve. His left hand hangs at his side. His face, scarf and the lantern stay just as they are. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
     }
   },
   "passes": {

@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass11",
+  "run": {
+    "window": [
+      "2026-12-14T17:06:29-05:00",
+      "2026-12-14T17:10:33-05:00"
+    ],
+    "seconds": 244.1,
+    "gpu": {
+      "energy_wh": 31.072,
+      "samples": 245,
+      "peak_power_w": 584.74,
+      "mean_power_w": 456.5,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 44.537,
+      "samples": 124,
+      "failed_samples": 3,
+      "peak_power_w": 756.0,
+      "mean_power_w": 629.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T17:06:39-05:00",
+        "2026-12-14T17:10:24-05:00"
+      ],
+      "seconds": 225.0,
+      "gpu": {
+        "energy_wh": 30.549,
+        "samples": 225,
+        "peak_power_w": 584.74,
+        "mean_power_w": 489.9,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 43.184,
+        "samples": 112,
+        "failed_samples": 2,
+        "peak_power_w": 756.0,
+        "mean_power_w": 676.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_10_back_lantern_e100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

@@ -125,6 +125,107 @@
         "m100": 1.0
       },
       "edit": "The woman in the blue-violet scarf, standing behind, holds her glowing paper lantern like the one in {prop_lantern} up by the top of its wire handle in her raised hand, her arm coming down out of her grey coat sleeve. Nothing else changes."
+    },
+    "twin_arm": {
+      "box": [
+        360,
+        120,
+        760,
+        520
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              418,
+              284
+            ],
+            [
+              470,
+              278
+            ],
+            [
+              552,
+              292
+            ],
+            [
+              552,
+              346
+            ],
+            [
+              506,
+              352
+            ],
+            [
+              470,
+              366
+            ],
+            [
+              428,
+              370
+            ],
+            [
+              412,
+              330
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The woman in the blue scarf, standing behind, holds her glowing paper lantern up by its wire handle in her right hand in front of her chest: her right arm is bent, the grey coat sleeve coming up from behind the young man's shoulder to the wrist, its grey cuff at her wrist, and her hand is the same warm skin as her face, closed around the handle, plainly at the end of her own sleeve. Every face stays just as it is. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
+    },
+    "chatgpt_arm": {
+      "box": [
+        900,
+        120,
+        1280,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              1060,
+              296
+            ],
+            [
+              1168,
+              296
+            ],
+            [
+              1198,
+              340
+            ],
+            [
+              1202,
+              720
+            ],
+            [
+              1062,
+              720
+            ],
+            [
+              1056,
+              420
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The young man in the teal beanie, glasses and camel coat holds one glowing paper lantern ({prop_lantern}) by its wire handle in his left hand: his left arm is bent at the elbow, the camel coat sleeve running from his shoulder down to the elbow and on to the wrist, its cuff at his wrist, so the hand is plainly at the end of his own sleeve, and the lantern hangs from it in front of his coat. He has one lantern, no other. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "mask_feather": 12,
+      "_note": "the mask runs to the frame's foot: raised to 590, the plate's own sleeve still hung below the new elbow"
     }
   }
 }

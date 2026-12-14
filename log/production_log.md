@@ -853,3 +853,38 @@ in) for listening.
   maintainer's hand on the middle lantern; verse 11, the twin's raised fist reads red in the lantern light; verse 05, a
   dim hand at the frame's foot by the twin (the plate's own). The faces are still the plates' own: the face pass, on
   these, comes next.
+
+## 29. 2026-12-14 — Every added hand gets its arm (GPU: FLUX.2)
+
+- Human interventions 23: seven hands added with the arm left hanging, two with no arm of their own. Each gets an
+  edit region (`e100`, image 1 the plate as the regions before it compose it) whose mask, a polygon ("poly", new in
+  `scripts/prop_pass.py`), runs from the shoulder down the side to the elbow and on to the hand, and whose edit says
+  which sleeve runs to the hand.
+- `scripts/comfy_batch.sh m3_prop_pass10` (2324 s; GPU 325.8 Wh; UPS 488.0 Wh, peak 864 W): the nine regions at seeds
+  1225-1228 (36 takes), each laid into its plate and looked at seed by seed. Picks:
+  - verse 02 twin s1226: her right arm bent, a buttoned grey cuff, the braid kept.
+  - verse 04 twin s1227: the only seed that kept the framing (the others moved her outdoors), and it drew her left
+    arm across her front to the handle: the mask was redrawn to follow that arm. Its colours came back teal and the
+    ring fit (mostly the OSB wall) turned the lantern orange; a region's "match_boxes" now limit the fit to her own
+    coat beside the mask, and its "keep_highlights" keep the take's own colours where it is brightest (lantern light).
+  - verse 04 lead s1226: a sleeve with its button and cuff under the fist (s1227, s1228 blur the fist).
+  - verse 05 lantern hand s1227: the olive sleeve from the hand down past the lantern (s1226 a checked sleeve).
+  - verse 08 twin s1225: every seed drew her right arm across her front, not the left the mask was for (ghosted hands
+    in the compose); the mask redrawn to follow s1225's arm, her body below the scarf.
+  - verse 09 lead s1228: the sleeve's lit edge from the wrist down past the lantern.
+  - verse 10 bells hand s1225: its wrist now runs back under the young man's ringed hand to her own left side, the
+    strap's loop round it (s1226 put a ring on it; s1227 kept the old hand; s1228 a sleeve with no hand).
+  - verse 11 twin s1225: a grey knit sleeve up from behind the young man's shoulder, the skin no longer red.
+  - verse 11 ChatGPT s1228: his camel sleeve from the hand down past the lantern to the elbow. The mask now runs to the
+    frame's foot: raised to 590 to hide a tonal seam, it left the plate's own sleeve hanging below the new elbow.
+- Looking again, verse 10 had a second lantern just behind the middle one, whose hand the earlier fix of that spot had
+  taken. `m3_prop_pass11` (244 s; GPU 31.1 Wh; UPS 44.5 Wh, peak 756 W): `back_lantern`, an edit that removes it, at
+  four seeds; all four did; s1228 (the others lit the cuff's rim).
+- A ref fix: an edit's image 1 ("ref_out") was cut from the latest composite at every crops run, so two of them
+  (verse 09 `hands_e`, verse 10 `lantern_e`) had been rewritten with their own fix in them. Moved to
+  `archive/prop_pass/<take>/<region>_out_rewritten.png`; image 1 is now built from the regions before it alone and
+  written once (rebuilt for those two with today's picks, so not quite what their takes were made from).
+- All nine plates looked at again at full size, every arm traced from the shoulder: each hand at the end of its
+  owner's own sleeve, each arm bending to it, none hanging at the side as well. Sheet: `review/m3/verse_plates_pp.jpg`.
+  Left as small: a faint pale trace where verse 10's back lantern was; verse 04's knit sleeve a little greener than
+  her coat; verse 05's sleeve lit brighter than her jacket.
