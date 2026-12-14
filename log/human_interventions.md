@@ -241,3 +241,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** every plate's hands and arms checked against their people (production log 23): besides verse 02's, two
   where an added hand made three (verse 09's twin, and its lead with a hand at the door edge) and two people with two
   lanterns. Each gets a region in the prop pass; checking every person's hands is now part of reviewing a plate.
+
+## 23. 2026-12-14 — Hands without their arms
+
+- **What:** on the nine prop-passed plates (production log 28): "Check the arms and hands -- there's still a few places
+  where a hand was added without moving the rest of the arm".
+- **Why:** the prop pass added hands at lantern handles inside masks around the hand only, so the person's arm still
+  hangs at their side and the hand comes out of the coat with no sleeve to it. The agent's review checked that each
+  hand had a sleeve near it, not that the arm bent to it.
+- **Effect:** every arm traced from the shoulder, against the original plates: seven added hands with the arm left
+  hanging (verse 02's twin, verse 04's twin and lead, verse 08's twin, verse 09's lead, verse 11's twin and ChatGPT)
+  and two with no arm of their own (verse 05's lantern hand; verse 10's hand on the bells, whose arm is the one raised
+  to the middle lantern). Each gets an edit region whose mask runs from the shoulder to the hand (production log 29).
