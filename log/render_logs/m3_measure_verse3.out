@@ -1,0 +1,37 @@
+=== 19:47:36 for t in verse_02_s1227 verse_04_v2_s1226 verse_08_v2_s1226 verse_11_v2_s1226; do p=${t%_s*}; p=${p%_v2}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 6), 5 faces (of 6) (3.0 s)
+face0: face [230, 416, 380, 533] (150x117), person 3 (cover 1.0), person box [211, 316, 538, 720], draft {'box': [102, 317, 508, 621], 'point': [305, 474], 'fade': [527, 562]}
+face1: face [316, 204, 401, 307] (85x103), person 2 (cover 1.0), person box [221, 190, 493, 555], draft {'box': [244, 116, 473, 384], 'point': [358, 255], 'fade': [302, 333]}
+face2: face [608, 154, 702, 274] (94x120), person 1 (cover 1.0), person box [488, 115, 825, 719], draft {'box': [528, 52, 782, 364], 'point': [655, 214], 'fade': [268, 304]}
+face3: face [892, 164, 968, 254] (76x90), person 4 (cover 1.0), person box [810, 124, 1081, 518], draft {'box': [827, 88, 1033, 322], 'point': [930, 209], 'fade': [250, 276]}
+face4: face [905, 341, 1029, 484] (124x143), person 0 (cover 1.0), person box [796, 305, 1131, 720], draft {'box': [800, 219, 1134, 591], 'point': [967, 412], 'fade': [477, 520]}
+review: review/m3/verse_02_s1227_measure.jpg
+draft: config/face_pass/verse_02.json
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 7) (2.0 s)
+face0: face [150, 326, 271, 472] (121x146), person 4 (cover 1.0), person box [131, 293, 376, 720], draft {'box': [47, 202, 374, 582], 'point': [210, 399], 'fade': [465, 508]}
+face1: face [422, 156, 531, 303] (109x147), person 2 (cover 1.0), person box [270, 131, 574, 602], draft {'box': [329, 31, 624, 413], 'point': [476, 229], 'fade': [296, 340]}
+face2: face [579, 212, 739, 345] (160x133), person 0 (cover 1.0), person box [355, 123, 914, 720], draft {'box': [443, 99, 875, 445], 'point': [659, 278], 'fade': [338, 378]}
+face3: face [827, 202, 925, 315] (98x113), person 3 (cover 1.0), person box [756, 153, 985, 507], draft {'box': [744, 106, 1008, 400], 'point': [876, 258], 'fade': [309, 343]}
+face4: face [983, 321, 1117, 474] (134x153), person 1 (cover 1.0), person box [893, 274, 1193, 720], draft {'box': [869, 191, 1231, 589], 'point': [1050, 397], 'fade': [466, 512]}
+review: review/m3/verse_04_v2_s1226_measure.jpg
+draft: config/face_pass/verse_04.json
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 6) (2.0 s)
+face0: face [194, 340, 316, 499] (122x159), person 4 (cover 1.0), person box [86, 305, 414, 719], draft {'box': [90, 205, 420, 618], 'point': [255, 419], 'fade': [491, 539]}
+face1: face [414, 231, 508, 351] (94x120), person 2 (cover 1.0), person box [317, 179, 568, 516], draft {'box': [334, 129, 588, 441], 'point': [461, 291], 'fade': [345, 381]}
+face2: face [562, 378, 714, 519] (152x141), person 1 (cover 1.0), person box [385, 282, 836, 720], draft {'box': [433, 258, 843, 625], 'point': [638, 448], 'fade': [512, 554]}
+face3: face [826, 193, 933, 342] (107x149), person 3 (cover 1.0), person box [705, 148, 992, 600], draft {'box': [735, 66, 1024, 454], 'point': [879, 267], 'fade': [335, 379]}
+face4: face [989, 350, 1126, 527] (137x177), person 0 (cover 1.0), person box [836, 305, 1193, 720], draft {'box': [873, 200, 1242, 660], 'point': [1057, 438], 'fade': [518, 571]}
+review: review/m3/verse_08_v2_s1226_measure.jpg
+draft: config/face_pass/verse_08.json
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 8) (2.0 s)
+face0: face [124, 309, 289, 457] (165x148), person 4 (cover 1.0), person box [0, 201, 467, 720], draft {'box': [0, 183, 429, 568], 'point': [206, 383], 'fade': [450, 494]}
+face1: face [416, 225, 529, 357] (113x132), person 3 (cover 1.0), person box [327, 188, 581, 620], draft {'box': [320, 113, 625, 456], 'point': [472, 291], 'fade': [350, 390]}
+face2: face [576, 373, 719, 540] (143x167), person 0 (cover 1.0), person box [465, 322, 870, 720], draft {'box': [454, 231, 841, 665], 'point': [647, 456], 'fade': [532, 582]}
+face3: face [812, 200, 920, 329] (108x129), person 2 (cover 1.0), person box [714, 143, 989, 581], draft {'box': [720, 90, 1012, 426], 'point': [866, 264], 'fade': [323, 361]}
+face4: face [1015, 321, 1150, 491] (135x170), person 1 (cover 1.0), person box [848, 247, 1280, 720], draft {'box': [900, 176, 1265, 618], 'point': [1082, 406], 'fade': [482, 534]}
+review: review/m3/verse_11_v2_s1226_measure.jpg
+draft: config/face_pass/verse_11.json
+Memory: lowest available 32.8 GB, peak swap 2.5 GB, peak VRAM 3.8 GB
+After stop: 36090 MB available
+Power, whole run: 27 s; GPU 1.016 Wh, mean 131.8 W, peak 423.43 W, peak 3859.0 MiB; UPS 1.19 Wh, mean 237.0 W, peak 567.0 W, ONLINE, 1 failed
+  stage 1: 11 s; GPU 0.651 Wh, mean 232.4 W, peak 423.43 W, peak 3859.0 MiB; UPS 0.754 Wh, mean 299.2 W, peak 567.0 W, ONLINE

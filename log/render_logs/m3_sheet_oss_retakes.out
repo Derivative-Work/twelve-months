@@ -1,0 +1,11 @@
+=== 19:37:54 .venv/bin/python -I scripts/stills.py sheet_oss_p_right sheet_oss_back sheet_oss_full_back --seeds 1226,1227
+sheet_oss_p_right seed 1226: assets/gen/stills/sheet_oss_p_right/sheet_oss_p_right_v2_s1226.png (62.1 s)
+sheet_oss_p_right seed 1227: assets/gen/stills/sheet_oss_p_right/sheet_oss_p_right_v2_s1227.png (55.1 s)
+sheet_oss_back seed 1226: assets/gen/stills/sheet_oss_back/sheet_oss_back_v2_s1226.png (57.4 s)
+sheet_oss_back seed 1227: assets/gen/stills/sheet_oss_back/sheet_oss_back_v2_s1227.png (55.1 s)
+sheet_oss_full_back seed 1226: assets/gen/stills/sheet_oss_full_back/sheet_oss_full_back_v2_s1226.png (59.1 s)
+sheet_oss_full_back seed 1227: assets/gen/stills/sheet_oss_full_back/sheet_oss_full_back_v2_s1227.png (57.1 s)
+Memory: lowest available 32.2 GB, peak swap 2.5 GB, peak VRAM 31.3 GB
+After stop: 36266 MB available
+Power, whole run: 365 s; GPU 47.582 Wh, mean 467.8 W, peak 584.71 W, peak 32065.0 MiB; UPS 68.639 Wh, mean 695.3 W, peak 765.0 W, ONLINE, 5 failed
+  stage 1: 346 s; GPU 47.125 Wh, mean 490.9 W, peak 584.71 W, peak 32065.0 MiB; UPS 67.283 Wh, mean 705.7 W, peak 765.0 W, ONLINE, 3 failed

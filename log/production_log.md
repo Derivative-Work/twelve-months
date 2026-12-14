@@ -516,3 +516,42 @@ in) for listening.
     pitch, timing and formants are not enough. Review: `review/m4/v02_open_comp_{b8va,pvoice}_s1225_mouths.jpg`,
     `review/m4/x_v02_experiments2.mp4` (sent to the human).
 - The whole batch: 1280 s, GPU 167.1 Wh, UPS 235.4 Wh (peak 765 W); lowest 27.4 GB RAM available.
+
+## 18. 2026-12-13 — Five-person verse plates; their faces measured (GPU: FLUX.2, SAM 3.1)
+
+- **Plates:** `scripts/comfy_batch.sh m3_verse_plates2 '.venv/bin/python -I scripts/stills.py --stage verse_plate'`:
+  verse_02 (v1) and verse_04 to verse_12 (v2, the five carolers, refs the five sheet heroes), 4 takes each, about
+  210 s a take; 7595 s, GPU 1137.8 Wh, UPS 1521.0 Wh (peak 873 W); lowest 25.4 GB RAM available.
+- **Picks** (`config/picks.json`; `review/m3/verse_plates_picks.jpg`): verse_02_s1227, verse_04_v2_s1226,
+  verse_05_v2_s1226, verse_06_v2_s1225, verse_08_v2_s1226, verse_09_v2_s1226, verse_10_v2_s1227, verse_11_v2_s1226,
+  verse_12_v2_s1225. Each holds all five, faces to the camera (6 and 10: in profile, as asked), the pin an open padlock.
+  - Rejected for the cast: verse_02 s1225 and verse_10 s1225 lost a caroler (the lead, the maintainer); verse_02 s1226
+    blended the lead with the twin; verse_06 s1227 has a sixth person (a second pilot); verse_10 s1228 merged the
+    maintainer into the pilot (he wears her pin).
+  - Rejected for the clip: verse_06 s1226 shows the lead's star clip on the side that faces the camera (it is above
+    his left ear; facing right, the camera sees his right side).
+  - Others passed over for smaller or shadowed faces, a lead looking down, or the lead hiding the pilot.
+- **The maintainer's sheet, retakes** (`config/sheets.json` "views" for her; `scripts/comfy_batch.sh
+  m3_sheet_oss_retakes '.venv/bin/python -I scripts/stills.py sheet_oss_p_right sheet_oss_back sheet_oss_full_back
+  --seeds 1226,1227'`; 365 s, GPU 47.6 Wh, UPS 68.6 Wh; `review/m3/sheet_oss_retakes.jpg`):
+  - right profile (v2, an edit of the s1225 take, the pin taken out of her text): both seeds lost the pin; pick s1226;
+  - full-length back (v2, a fresh take, the pin out of her text, "her back to the camera, her face not visible"): both
+    seeds from behind, no pin; pick s1226;
+  - head-and-shoulders back (v2, an edit like the profile): both seeds turned her to face the camera (the edit's
+    preface keeps "her face"). Version 3 is a fresh take like the full-length back; it runs with verse 2's face pass.
+- **Measure** (`scripts/face_pass.py measure --take <pick> --draft --config config/face_pass/<plate>.json`, all nine
+  in `m3_measure_verse`, 37 s, GPU 1.8 Wh): `face_pass.py` now reads a versioned take (`verse_04_v2_s1226`) from its
+  plate's folder (`verse_04/`).
+  - Four plates (02, 04, 08, 11) gave four people and four faces: the leftmost caroler missing from both. At threshold
+    0.3 (`m3_measure_verse2`, a new `--threshold`) still four people on two and four faces on all four.
+  - Diagnosis (`scripts/sam_diag.py`, new; `m3_sam_diag`, 38 s): the node keeps detections over the threshold after
+    squashing the plate to 1008x1008. At 0.1 the missing person is found, with duplicate masks; letterboxed to a square,
+    verse_04's missing face is found too (`log/render_logs/m3_sam_diag.out`).
+  - `measure` gained `--letterbox` (the plate padded to a square), drops a mask that repeats a better one (IoU over
+    0.5), `--people N` (the N best), and one face per person (the best inside it). The four plates again with
+    `--threshold 0.1 --letterbox --people 5` (`m3_measure_verse3`, 27 s, GPU 1.0 Wh): five people and five faces on
+    each. The earlier results are in `archive/face_pass/<take>_t050/` and `_t030/`. All nine checked:
+    `review/m3/<take>_measure.jpg`, a face for every person, no person twice.
+- **Face-pass configs:** the drafts' face0 to face4 renamed to the carolers, left to right as checked on the plates;
+  passes as on the first group plate (the lead and ChatGPT at 0.60, the pilot and the twin at 0.75), the maintainer at
+  both. `face_pass.py crops` wrote 54 stills items, `fp_<plate>_<caroler>_<pass>`, stage `face_pass_verse`.

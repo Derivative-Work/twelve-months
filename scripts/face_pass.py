@@ -4,7 +4,8 @@ interventions 11).
 
 measure  (new plates) SAM 3.1 through ComfyUI, run inside scripts/comfy_batch.sh: the plate take's people ("person:8")
          and faces ("face:8"), saved as assets/gen/face_pass/<take>/mattes.npz (the people, as `matte` writes) and
-         faces.npz. measure.json holds each face's box, centre and mouth, its person's box, and a draft of the config's
+         faces.npz: at a low --threshold, masks that repeat a better one are dropped, --people keeps the N best
+         people, and each person keeps one face, the best inside it. measure.json holds each face's box, centre and mouth, its person's box, and a draft of the config's
          person entry (box, point, fade); review/m3/<take>_measure.jpg numbers the faces left to right. --take names
          the plate take when there is no config yet; with --draft it also writes the config (--config), people keyed
          face0, face1, ... for renaming to the carolers.
@@ -22,10 +23,11 @@ compose  lays each person's picked pass back (config/picks.json: the first of th
          the person's "fade" rows (plate pixels, just below the chin: the pass is for the head). Writes
          assets/gen/stills/<plate>/<out>.png and review/m3/<out>.jpg (before and after, then each caroler's hero,
          before and after). Prints each person's shift and matte size.
-Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] | compose [--config C]
+Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] [--threshold 0.5 --letterbox --people N] | compose [--config C]
        (the default config is the first group plate's, config/face_pass.json; verse plates: config/face_pass/<plate>.json)
 """
 import json
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -42,6 +44,12 @@ SHEETS = json.load(open("config/sheets.json"))
 STILLS_PATH = Path("config/stills.json")
 GEN = Path("assets/gen/stills")
 SAM3 = "sam3.1_multiplex_fp16.safetensors"
+# measure's detection score threshold: at 0.5, four of the nine verse plates lost their leftmost person (the
+# node squashes the plate to 1008x1008); 0.3 did not find them, 0.1 with the plate letterboxed did
+THRESHOLD = float(sys.argv[sys.argv.index("--threshold") + 1]) if "--threshold" in sys.argv else 0.5
+# --letterbox pads the plate to a square before detection; --people N keeps the N best people after duplicates go
+LETTERBOX = "--letterbox" in sys.argv
+KEEP = int(sys.argv[sys.argv.index("--people") + 1]) if "--people" in sys.argv else 0
 
 
 def paths(cfg):
@@ -103,7 +111,7 @@ def matte():
         "image": {"class_type": "LoadImage", "inputs": {"image": image}},
         "detect": {"class_type": "SAM3_Detect",
                    "inputs": {"model": ["ckpt", 0], "image": ["image", 0], "conditioning": ["text", 0],
-                              "threshold": 0.5, "refine_iterations": 2, "individual_masks": True}},
+                              "threshold": THRESHOLD, "refine_iterations": 2, "individual_masks": True}},
         "img": {"class_type": "MaskToImage", "inputs": {"mask": ["detect", 0]}},
         "save": {"class_type": "SaveImage", "inputs": {"images": ["img", 0], "filename_prefix": f"tm/mattes/{CFG['take']}"}},
     }
@@ -122,7 +130,7 @@ def detect_graph(image, prompts):
         g[f"{key}_text"] = {"class_type": "CLIPTextEncode", "inputs": {"text": text, "clip": ["ckpt", 1]}}
         g[f"{key}_detect"] = {"class_type": "SAM3_Detect",
                               "inputs": {"model": ["ckpt", 0], "image": ["image", 0], "conditioning": [f"{key}_text", 0],
-                                         "threshold": 0.5, "refine_iterations": 2, "individual_masks": True}}
+                                         "threshold": THRESHOLD, "refine_iterations": 2, "individual_masks": True}}
         g[f"{key}_img"] = {"class_type": "MaskToImage", "inputs": {"mask": [f"{key}_detect", 0]}}
         g[key] = {"class_type": "SaveImage", "inputs": {"images": [f"{key}_img", 0],
                                                         "filename_prefix": f"tm/mattes/{WORK.name}_{key}"}}
@@ -138,22 +146,53 @@ def measure():
     """People and faces on a plate take, numbered left to right by face, with a draft person entry for each face."""
     import comfy_client as cc
     take = sys.argv[sys.argv.index("--take") + 1] if "--take" in sys.argv else CFG["take"]
-    plate_name = take.rsplit("_s", 1)[0]
+    plate_name = re.sub(r"_v\d+$", "", take.rsplit("_s", 1)[0])  # verse_04_v2_s1226 is in verse_04/
     paths({"plate": plate_name, "take": take})
     WORK.mkdir(parents=True, exist_ok=True)
     faces_path = WORK / "faces.npz"
     todo = {key: text for key, text, path in (("people", "person:8", MATTES), ("faces", "face:8", faces_path))
             if not path.exists()}  # an existing person matte (a plate already face-passed) is kept as it is
     if todo:
-        image = cc.upload_image(PLATE)
+        plate_im = Image.open(PLATE).convert("RGB")
+        pw, ph = plate_im.size
+        if LETTERBOX:  # the node squashes its input to 1008x1008: padded to a square first, the people keep their shape
+            square = Image.new("RGB", (max(pw, ph),) * 2)
+            ox, oy = (square.width - pw) // 2, (square.height - ph) // 2
+            square.paste(plate_im, (ox, oy))
+            tmp_in = WORK / "measure_input.png"
+            square.save(tmp_in)
+            image = cc.upload_image(tmp_in)
+        else:
+            ox, oy = 0, 0
+            image = cc.upload_image(PLATE)
         outputs, secs = cc.run(detect_graph(image, todo))
         with tempfile.TemporaryDirectory() as tmp:
-            got = {key: np.stack([np.asarray(Image.open(cc.download(im, Path(tmp) / f"{key}{k}.png")).convert("L")) > 127
+            got = {key: np.stack([np.asarray(Image.open(cc.download(im, Path(tmp) / f"{key}{k}.png")).convert("L"))[oy:oy + ph, ox:ox + pw] > 127
                                   for k, im in enumerate(outputs[key]["images"])]) for key in todo}
+        raw = {k: len(v) for k, v in got.items()}
+        for key in got:  # in score order: a mask that mostly repeats a better one is dropped (at low thresholds SAM 3.1
+            kept = []    # gives the same face or person twice)
+            for m in got[key]:
+                if m.any() and all((m & k).sum() / (m | k).sum() < 0.5 for k in kept):
+                    kept.append(m)
+            got[key] = np.stack(kept)
+        if "people" in got and KEEP:
+            got["people"] = got["people"][:KEEP]
+        if "faces" in got:  # one face per person: the best-scoring face inside each person
+            ppl = got.get("people", np.load(MATTES)["masks"] if MATTES.exists() else None)
+            owner, kept = set(), []
+            for f in got["faces"]:
+                cover = [float(p[f].mean()) for p in ppl]
+                k = int(np.argmax(cover))
+                if cover[k] > 0.5 and k not in owner:
+                    owner.add(k)
+                    kept.append(f)
+            got["faces"] = np.stack(kept)
+        print(f"SAM 3.1 (threshold {THRESHOLD}{', letterboxed' if LETTERBOX else ''}): "
+              f"{', '.join(f'{len(v)} {k} (of {raw[k]})' for k, v in got.items())} ({secs:.1f} s)")
         for key, path in (("people", MATTES), ("faces", faces_path)):
             if key in got:
                 np.savez_compressed(path, masks=got[key])
-        print(f"SAM 3.1: {', '.join(f'{len(v)} {k}' for k, v in got.items())} ({secs:.1f} s)")
     people, faces = np.load(MATTES)["masks"], np.load(faces_path)["masks"]
     H, W = people.shape[1:]
     found = []

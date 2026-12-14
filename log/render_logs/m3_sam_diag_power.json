@@ -1,0 +1,56 @@
+{
+  "name": "m3_sam_diag",
+  "run": {
+    "window": [
+      "2026-12-13T19:46:15-05:00",
+      "2026-12-13T19:46:53-05:00"
+    ],
+    "seconds": 38.1,
+    "gpu": {
+      "energy_wh": 1.804,
+      "samples": 39,
+      "peak_power_w": 360.8,
+      "mean_power_w": 167.5,
+      "peak_mem_mib": 3795.0,
+      "peak_util_pct": 92.0
+    },
+    "ups": {
+      "energy_wh": 3.031,
+      "samples": 16,
+      "failed_samples": 0,
+      "peak_power_w": 603.0,
+      "mean_power_w": 295.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T19:46:23-05:00",
+        "2026-12-13T19:46:44-05:00"
+      ],
+      "seconds": 21.0,
+      "gpu": {
+        "energy_wh": 1.401,
+        "samples": 21,
+        "peak_power_w": 359.34,
+        "mean_power_w": 247.9,
+        "peak_mem_mib": 3795.0,
+        "peak_util_pct": 92.0
+      },
+      "ups": {
+        "energy_wh": 1.854,
+        "samples": 8,
+        "failed_samples": 0,
+        "peak_power_w": 603.0,
+        "mean_power_w": 390.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I /tmp/claude-1000/s/331102988919/sam/diag.py assets/gen/stills/verse_02/verse_02_s1227.png assets/gen/stills/verse_04/verse_04_v2_s1226.png"
+    }
+  ]
+}

@@ -90,7 +90,32 @@
       "costume": "a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open",
       "legs": "faded dark jeans and scuffed brown leather hiking boots",
       "face_on": "from the front, the padlock pin is on the right of the picture",
-      "beat": "intent and cheerful, keeping time with a small nod, lips closed"
+      "beat": "intent and cheerful, keeping time with a small nod, lips closed",
+      "views": {
+        "p_right": {
+          "v": 2,
+          "drop": [
+            ", and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+          ],
+          "edit": "assets/gen/stills/sheet_oss_p_right/sheet_oss_p_right_s1225.png",
+          "edit_note": "Nothing is pinned on the lapel that shows: no pin, no badge and no padlock on this side of {his} jacket; the lapel there is plain olive-green waxed cotton.",
+          "note": "her right side is toward the camera, her left lapel, with its pin, turned away out of sight"
+        },
+        "back": {
+          "v": 3,
+          "drop": [
+            ", and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+          ],
+          "note": "her back to the camera, her face not visible, the back of her jacket plain"
+        },
+        "full_back": {
+          "v": 2,
+          "drop": [
+            ", and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+          ],
+          "note": "her back to the camera, her face not visible, the back of her jacket plain"
+        }
+      }
     }
   },
   "hero": {

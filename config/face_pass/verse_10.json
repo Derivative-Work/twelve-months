@@ -1,0 +1,118 @@
+{
+  "_doc": "Face pass on the verse plate verse_10_v2_s1227 (scripts/face_pass.py; decisions 10 and 11): boxes, points and fade rows drafted from SAM 3.1's faces (measure), checked on the plate, and the people renamed from face<n> to the carolers (left to right, checked on the plate). Passes as on the first group plate: the lead and ChatGPT at 0.60, the pilot and the twin at 0.75; the maintainer, new, at both.",
+  "plate": "verse_10",
+  "take": "verse_10_v2_s1227",
+  "out": "verse_10_v2_s1227_fp",
+  "stage": "face_pass_verse",
+  "megapixels": 1.0,
+  "preface": "Image 1 is a studio photograph, only a reference for who this {noun} is: keep {his} face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used.",
+  "passes": {
+    "d60": 0.6,
+    "d75": 0.75
+  },
+  "subject": "A night photograph of the same {noun}, head and shoulders, standing outdoors on a snowy street at night, {his} lips closed, lit warmly from below by a paper lantern, snowflakes falling",
+  "matte": {
+    "dilate": -2,
+    "feather": 1.5,
+    "ramp": 12,
+    "max_shift": 24
+  },
+  "people": {
+    "chatgpt": {
+      "box": [
+        271,
+        156,
+        446,
+        340
+      ],
+      "point": [
+        358,
+        251
+      ],
+      "fade": [
+        283,
+        305
+      ],
+      "passes": [
+        "d60"
+      ]
+    },
+    "gemini": {
+      "box": [
+        343,
+        142,
+        540,
+        376
+      ],
+      "point": [
+        441,
+        263
+      ],
+      "fade": [
+        304,
+        330
+      ],
+      "passes": [
+        "d75"
+      ]
+    },
+    "oss": {
+      "box": [
+        452,
+        132,
+        636,
+        402
+      ],
+      "point": [
+        544,
+        272
+      ],
+      "fade": [
+        319,
+        350
+      ],
+      "passes": [
+        "d60",
+        "d75"
+      ]
+    },
+    "copilot": {
+      "box": [
+        520,
+        134,
+        723,
+        420
+      ],
+      "point": [
+        621,
+        283
+      ],
+      "fade": [
+        332,
+        366
+      ],
+      "passes": [
+        "d75"
+      ]
+    },
+    "claude": {
+      "box": [
+        610,
+        44,
+        1074,
+        561
+      ],
+      "point": [
+        842,
+        312
+      ],
+      "fade": [
+        402,
+        462
+      ],
+      "passes": [
+        "d60"
+      ]
+    }
+  }
+}

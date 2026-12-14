@@ -1,0 +1,23 @@
+=== 19:46:23 .venv/bin/python -I /tmp/claude-1000/s/331102988919/sam/diag.py assets/gen/stills/verse_02/verse_02_s1227.png assets/gen/stills/verse_04/verse_04_v2_s1226.png
+verse_02_s1227 orig person:8 thr0.5: 4 [x221-492, x486-824, x796-1131, x810-1080]
+verse_02_s1227 orig person:8 thr0.1: 5 [x211-537, x221-492, x486-824, x796-1131, x810-1080]
+verse_02_s1227 orig face:8 thr0.1: 7 [x230-380, x230-368, x315-398, x605-706, x608-699, x892-967, x905-1026]
+verse_02_s1227 flip person:8 thr0.5: 4 [x199-469, x456-793, x741-1068, x787-1058]
+verse_02_s1227 flip face:8 thr0.1: 6 [x253-375, x312-388, x572-674, x580-671, x880-963, x899-1049]
+verse_02_s1227 lefthalf person:8 thr0.5: 3 [x212-537, x221-491, x484-799]
+verse_02_s1227 lefthalf face:8 thr0.1: 5 [x231-380, x315-401, x604-706, x608-700, x625-676]
+verse_02_s1227 square person:8 thr0.5: 5 [x211-537, x221-492, x488-824, x796-1130, x810-1080]
+verse_02_s1227 square face:8 thr0.1: 6 [x230-379, x316-400, x608-701, x609-700, x892-967, x905-1028]
+verse_04_v2_s1226 orig person:8 thr0.5: 4 [x270-573, x355-912, x756-984, x892-1192]
+verse_04_v2_s1226 orig person:8 thr0.1: 5 [x131-375, x270-573, x355-912, x756-984, x892-1192]
+verse_04_v2_s1226 orig face:8 thr0.1: 6 [x423-530, x427-540, x573-749, x579-738, x827-924, x983-1116]
+verse_04_v2_s1226 flip person:8 thr0.5: 4 [x295-523, x363-924, x706-1009, x905-1147]
+verse_04_v2_s1226 flip face:8 thr0.1: 7 [x355-453, x531-744, x541-701, x742-856, x747-856, x997-1149, x1008-1129]
+verse_04_v2_s1226 lefthalf person:8 thr0.5: 4 [x131-375, x270-572, x355-799, x755-799]
+verse_04_v2_s1226 lefthalf face:8 thr0.1: 6 [x131-280, x150-271, x418-540, x422-531, x575-743, x579-738]
+verse_04_v2_s1226 square person:8 thr0.5: 4 [x270-573, x355-913, x756-984, x893-1192]
+verse_04_v2_s1226 square face:8 thr0.1: 7 [x150-270, x422-530, x426-538, x573-749, x579-738, x827-924, x983-1116]
+Memory: lowest available 32.9 GB, peak swap 2.5 GB, peak VRAM 3.7 GB
+After stop: 36205 MB available
+Power, whole run: 38 s; GPU 1.804 Wh, mean 167.5 W, peak 360.8 W, peak 3795.0 MiB; UPS 3.031 Wh, mean 295.9 W, peak 603.0 W, ONLINE
+  stage 1: 21 s; GPU 1.401 Wh, mean 247.9 W, peak 359.34 W, peak 3795.0 MiB; UPS 1.854 Wh, mean 390.4 W, peak 603.0 W, ONLINE

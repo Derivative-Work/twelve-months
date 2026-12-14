@@ -1,0 +1,56 @@
+{
+  "name": "m3_measure_verse2",
+  "run": {
+    "window": [
+      "2026-12-13T19:45:24-05:00",
+      "2026-12-13T19:45:47-05:00"
+    ],
+    "seconds": 23.3,
+    "gpu": {
+      "energy_wh": 0.81,
+      "samples": 24,
+      "peak_power_w": 429.49,
+      "mean_power_w": 123.0,
+      "peak_mem_mib": 3571.0,
+      "peak_util_pct": 94.0
+    },
+    "ups": {
+      "energy_wh": 1.595,
+      "samples": 12,
+      "failed_samples": 0,
+      "peak_power_w": 585.0,
+      "mean_power_w": 264.0,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T19:45:32-05:00",
+        "2026-12-13T19:45:38-05:00"
+      ],
+      "seconds": 6.0,
+      "gpu": {
+        "energy_wh": 0.345,
+        "samples": 6,
+        "peak_power_w": 429.49,
+        "mean_power_w": 248.7,
+        "peak_mem_mib": 3539.0,
+        "peak_util_pct": 94.0
+      },
+      "ups": {
+        "energy_wh": 0.372,
+        "samples": 3,
+        "failed_samples": 0,
+        "peak_power_w": 585.0,
+        "mean_power_w": 432.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "for t in verse_02_s1227 verse_04_v2_s1226 verse_08_v2_s1226 verse_11_v2_s1226; do p=${t%_s*}; p=${p%_v2}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.3 --config config/face_pass/$p.json || exit 1; done"
+    }
+  ]
+}

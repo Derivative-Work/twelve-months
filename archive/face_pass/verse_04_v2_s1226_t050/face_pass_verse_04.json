@@ -1,0 +1,86 @@
+{
+  "_doc": "Face pass on the verse plate verse_04_v2_s1226 (scripts/face_pass.py; decisions 10 and 11): boxes, points and fade rows drafted from SAM 3.1's faces (measure), checked on the plate, and the people renamed from face<n> to the carolers.",
+  "plate": "verse_04",
+  "take": "verse_04_v2_s1226",
+  "out": "verse_04_v2_s1226_fp",
+  "stage": "face_pass_verse",
+  "megapixels": 1.0,
+  "preface": "Image 1 is a studio photograph, only a reference for who this {noun} is: keep {his} face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used.",
+  "passes": {
+    "d60": 0.6,
+    "d75": 0.75
+  },
+  "subject": "A night photograph of the same {noun}, head and shoulders, standing outdoors on a snowy street at night, {his} lips closed, lit warmly from below by a paper lantern, snowflakes falling",
+  "matte": {
+    "dilate": -2,
+    "feather": 1.5,
+    "ramp": 12,
+    "max_shift": 24
+  },
+  "people": {
+    "face0": {
+      "box": [
+        331,
+        73,
+        623,
+        395
+      ],
+      "point": [
+        477,
+        240
+      ],
+      "fade": [
+        296,
+        333
+      ]
+    },
+    "face1": {
+      "box": [
+        443,
+        100,
+        875,
+        451
+      ],
+      "point": [
+        659,
+        282
+      ],
+      "fade": [
+        343,
+        384
+      ]
+    },
+    "face2": {
+      "box": [
+        744,
+        106,
+        1008,
+        402
+      ],
+      "point": [
+        876,
+        260
+      ],
+      "fade": [
+        311,
+        346
+      ]
+    },
+    "face3": {
+      "box": [
+        869,
+        195,
+        1231,
+        580
+      ],
+      "point": [
+        1050,
+        395
+      ],
+      "fade": [
+        462,
+        506
+      ]
+    }
+  }
+}

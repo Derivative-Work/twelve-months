@@ -1,0 +1,56 @@
+{
+  "name": "m3_sheet_oss_retakes",
+  "run": {
+    "window": [
+      "2026-12-13T19:37:44-05:00",
+      "2026-12-13T19:43:49-05:00"
+    ],
+    "seconds": 365.2,
+    "gpu": {
+      "energy_wh": 47.582,
+      "samples": 366,
+      "peak_power_w": 584.71,
+      "mean_power_w": 467.8,
+      "peak_mem_mib": 32065.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 68.639,
+      "samples": 193,
+      "failed_samples": 5,
+      "peak_power_w": 765.0,
+      "mean_power_w": 695.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T19:37:54-05:00",
+        "2026-12-13T19:43:40-05:00"
+      ],
+      "seconds": 346.0,
+      "gpu": {
+        "energy_wh": 47.125,
+        "samples": 346,
+        "peak_power_w": 584.71,
+        "mean_power_w": 490.9,
+        "peak_mem_mib": 32065.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 67.283,
+        "samples": 189,
+        "failed_samples": 3,
+        "peak_power_w": 765.0,
+        "mean_power_w": 705.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py sheet_oss_p_right sheet_oss_back sheet_oss_full_back --seeds 1226,1227"
+    }
+  ]
+}
