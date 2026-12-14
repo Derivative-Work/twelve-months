@@ -212,3 +212,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **What:** "I mixed the two up; yes give the maintainer the sleigh bells".
 - **Effect:** the bells are hers (human interventions 18): the vocal percussionist holds them, a plain strap of brass
   bells with no marks, in the later plates and takes, shaking with the bells' onsets in the percussion stem.
+
+## 20. 2026-12-13 — The lanterns, one design, from a plate of their own
+
+- **What:** "The lanterns are not the same in the plates (which need to be redone anyway to reflect the sleigh
+  bells...) -- once you're able to start back up, these should probably be in a plate of their own too".
+- **Why:** the nine five-person plates give the carolers square paper bags, round paper lanterns and cylinders, a
+  different set in each.
+- **Effect:** two prop stills, made alone like the sheets' heroes: `prop_lantern` (one handheld paper lantern design,
+  lit) and `prop_bells` (the maintainer's strap of sleigh bells, human interventions 19). The verse plates are redone as
+  version 3 with both as references: every caroler carries the lantern of the prop still, and the maintainer holds the
+  bells in her other hand. The same lantern hangs in the pear tree later. The GPU waits for the other project's renders
+  (production log 20).
