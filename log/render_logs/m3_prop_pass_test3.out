@@ -1,0 +1,19 @@
+=== 13:00:45 .venv/bin/python -I scripts/stills.py --stage prop_pass
+pp_verse_02_twin_m90 seed 1225: assets/gen/stills/pp_verse_02_twin_m90/pp_verse_02_twin_m90_s1225.png (86.1 s)
+pp_verse_02_twin_m100 seed 1225: assets/gen/stills/pp_verse_02_twin_m100/pp_verse_02_twin_m100_s1225.png (89.1 s)
+pp_verse_04_left_m90 seed 1225: assets/gen/stills/pp_verse_04_left_m90/pp_verse_04_left_m90_s1225.png (82.4 s)
+pp_verse_04_left_m100 seed 1225: assets/gen/stills/pp_verse_04_left_m100/pp_verse_04_left_m100_s1225.png (89.3 s)
+pp_verse_04_right_m90 seed 1225: assets/gen/stills/pp_verse_04_right_m90/pp_verse_04_right_m90_s1225.png (112.2 s)
+pp_verse_04_right_m100 seed 1225: assets/gen/stills/pp_verse_04_right_m100/pp_verse_04_right_m100_s1225.png (121.2 s)
+pp_verse_09_lead_m90 seed 1225: assets/gen/stills/pp_verse_09_lead_m90/pp_verse_09_lead_m90_s1225.png (86.7 s)
+pp_verse_09_lead_m100 seed 1225: assets/gen/stills/pp_verse_09_lead_m100/pp_verse_09_lead_m100_s1225.png (86.2 s)
+pp_verse_09_oss_m90 seed 1225: assets/gen/stills/pp_verse_09_oss_m90/pp_verse_09_oss_m90_s1225.png (118.2 s)
+pp_verse_09_oss_m100 seed 1225: assets/gen/stills/pp_verse_09_oss_m100/pp_verse_09_oss_m100_s1225.png (122.5 s)
+pp_verse_09_twin_m90 seed 1225: assets/gen/stills/pp_verse_09_twin_m90/pp_verse_09_twin_m90_s1225.png (79.2 s)
+pp_verse_09_twin_m100 seed 1225: assets/gen/stills/pp_verse_09_twin_m100/pp_verse_09_twin_m100_s1225.png (85.3 s)
+pp_verse_10_lanterns_m90 seed 1225: assets/gen/stills/pp_verse_10_lanterns_m90/pp_verse_10_lanterns_m90_s1225.png (110.4 s)
+pp_verse_10_lanterns_m100 seed 1225: assets/gen/stills/pp_verse_10_lanterns_m100/pp_verse_10_lanterns_m100_s1225.png (122.2 s)
+Memory: lowest available 31.8 GB, peak swap 4.9 GB, peak VRAM 30.8 GB
+After stop: 36431 MB available
+Power, whole run: 1410 s; GPU 203.035 Wh, mean 518.1 W, peak 581.82 W, peak 32080.0 MiB; UPS 277.842 Wh, mean 723.1 W, peak 846.0 W, ONLINE, 11 failed
+  stage 1: 1392 s; GPU 202.641 Wh, mean 524.3 W, peak 581.82 W, peak 32080.0 MiB; UPS 277.194 Wh, mean 726.3 W, peak 846.0 W, ONLINE, 10 failed

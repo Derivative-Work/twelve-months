@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass_test4",
+  "run": {
+    "window": [
+      "2026-12-14T13:25:40-05:00",
+      "2026-12-14T13:33:46-05:00"
+    ],
+    "seconds": 485.4,
+    "gpu": {
+      "energy_wh": 66.916,
+      "samples": 486,
+      "peak_power_w": 582.12,
+      "mean_power_w": 495.4,
+      "peak_mem_mib": 31824.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 94.377,
+      "samples": 401,
+      "failed_samples": 6,
+      "peak_power_w": 774.0,
+      "mean_power_w": 721.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T13:25:49-05:00",
+        "2026-12-14T13:33:37-05:00"
+      ],
+      "seconds": 468.0,
+      "gpu": {
+        "energy_wh": 66.486,
+        "samples": 467,
+        "peak_power_w": 582.12,
+        "mean_power_w": 512.9,
+        "peak_mem_mib": 31824.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 92.691,
+        "samples": 398,
+        "failed_samples": 4,
+        "peak_power_w": 774.0,
+        "mean_power_w": 725.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_04_oss_lantern_n100 pp_verse_09_oss_n100 pp_verse_10_lanterns_n100 --seeds 1225,1226"
+    }
+  ]
+}

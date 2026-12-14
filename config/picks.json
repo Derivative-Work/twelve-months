@@ -24,7 +24,7 @@
     "cast_front_v3": "cast_front_v3_s1226",
     "cast_oss_pin": "cast_oss_pin_v3_s1227",
     "sheet_oss_hero": "sheet_oss_hero_s1227",
-    "verse_02": "verse_02_s1227",
+    "verse_02": "verse_02_v3_s1225",
     "verse_04": "verse_04_v3_s1226",
     "verse_05": "verse_05_v3_s1225",
     "verse_06": "verse_06_v3_s1226",
@@ -38,6 +38,11 @@
     "sheet_oss_back": "sheet_oss_back_v3_s1226",
     "fp_verse_02_oss_d60": "fp_verse_02_oss_d60_s1225",
     "prop_lantern": "prop_lantern_s1225",
-    "prop_bells": "prop_bells_s1227"
+    "prop_bells": "prop_bells_s1227",
+    "pp_verse_04_left_m100": "pp_verse_04_left_m100_s1225",
+    "pp_verse_04_right_m100": "pp_verse_04_right_m100_s1225",
+    "pp_verse_09_lead_m100": "pp_verse_09_lead_m100_s1225",
+    "pp_verse_09_twin_m100": "pp_verse_09_twin_m100_s1225",
+    "pp_verse_02_twin_m100": "pp_verse_02_twin_m100_s1225"
   }
 }

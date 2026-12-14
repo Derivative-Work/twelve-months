@@ -1,0 +1,164 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'na3d', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear']}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'int8_linear', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 32111 MB, total RAM 39077 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 5090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 5090 (VRAM: 32110 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]
+[32m[INFO][0m ComfyUI version: 0.42.1
+[32m[INFO][0m comfy-aimdo version: 0.5.6
+[32m[INFO][0m comfy-kitchen version: 0.2.39
+[32m[INFO][0m comfyui-frontend-package version: 1.55.18
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.89
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.14
+[32m[INFO][0m comfy-kitchen version: 0.2.39
+[32m[INFO][0m comfy-aimdo version: 0.5.6
+[32m[INFO][0m [Prompt Server] web root: /home/antiai-aiclub/ComfyUI/.venv/lib/python3.13/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+/home/antiai-aiclub/ComfyUI/.venv/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/comfyui-flux2fun-controlnet
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-LongCat-Avatar
+[32m[INFO][0m    0.0 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[32m[INFO][0m    0.1 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m    0.8 seconds: /home/antiai-aiclub/ComfyUI/custom_nodes/ComfyUI-LTXVideo
+[32m[INFO][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/flux2-dev/split_files/vae/flux2-vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using MixedPrecisionOps for text encoder
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/flux2-dev/split_files/text_encoders/mistral_3_small_flux2_fp4_mixed.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load Flux2TEModel_
+[32m[INFO][0m Model Flux2TEModel_ prepared for dynamic VRAM loading. 11688MB Staged. 0 patches attached. Force pre-loaded 60 weights: 600 KB.
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: asym_w4a8_int8, w6a8_int8, float8_e4m3fn, convrot_w4a4, mxfp8, float8_e5m2, int8_tensorwise, nvfp4 
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLUX
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/flux2-dev/split_files/diffusion_models/flux2_dev_fp8mixed.safetensors']
+[32m[INFO][0m Requested to load Flux2
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:13<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:13<06:14, 13.85s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:22<06:14, 13.85s/it]                                     7%|▋         | 2/28 [00:22<04:58, 11.49s/it] 11%|█         | 3/28 [00:34<04:49, 11.60s/it] 14%|█▍        | 4/28 [00:46<04:40, 11.68s/it] 18%|█▊        | 5/28 [00:57<04:29, 11.73s/it] 21%|██▏       | 6/28 [01:09<04:19, 11.81s/it] 25%|██▌       | 7/28 [01:21<04:07, 11.80s/it] 29%|██▊       | 8/28 [01:33<03:56, 11.81s/it] 32%|███▏      | 9/28 [01:45<03:44, 11.81s/it] 36%|███▌      | 10/28 [01:57<03:32, 11.83s/it] 39%|███▉      | 11/28 [02:09<03:23, 11.95s/it] 43%|████▎     | 12/28 [02:20<03:11, 11.98s/it] 46%|████▋     | 13/28 [02:32<02:57, 11.83s/it] 50%|█████     | 14/28 [02:44<02:46, 11.87s/it] 54%|█████▎    | 15/28 [02:56<02:34, 11.92s/it] 57%|█████▋    | 16/28 [03:08<02:23, 11.99s/it] 61%|██████    | 17/28 [03:20<02:10, 11.84s/it] 64%|██████▍   | 18/28 [03:32<01:59, 11.97s/it] 68%|██████▊   | 19/28 [03:44<01:47, 11.98s/it] 71%|███████▏  | 20/28 [03:56<01:34, 11.85s/it] 75%|███████▌  | 21/28 [04:08<01:23, 11.96s/it] 79%|███████▊  | 22/28 [04:20<01:11, 11.88s/it] 82%|████████▏ | 23/28 [04:32<00:59, 11.93s/it] 86%|████████▌ | 24/28 [04:43<00:47, 11.83s/it] 89%|████████▉ | 25/28 [04:55<00:35, 11.97s/it] 93%|█████████▎| 26/28 [05:07<00:23, 11.98s/it] 96%|█████████▋| 27/28 [05:19<00:12, 12.05s/it]100%|██████████| 28/28 [05:31<00:00, 11.96s/it]100%|██████████| 28/28 [05:31<00:00, 11.85s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 340.78 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:11<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:11<05:22, 11.93s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:22, 11.93s/it]                                     7%|▋         | 2/28 [00:23<05:06, 11.78s/it] 11%|█         | 3/28 [00:35<04:59, 11.99s/it] 14%|█▍        | 4/28 [00:47<04:43, 11.82s/it] 18%|█▊        | 5/28 [00:59<04:32, 11.83s/it] 21%|██▏       | 6/28 [01:10<04:19, 11.80s/it] 25%|██▌       | 7/28 [01:22<04:11, 11.96s/it] 29%|██▊       | 8/28 [01:34<03:57, 11.87s/it] 32%|███▏      | 9/28 [01:46<03:46, 11.92s/it] 36%|███▌      | 10/28 [01:58<03:32, 11.83s/it] 39%|███▉      | 11/28 [02:10<03:23, 11.97s/it] 43%|████▎     | 12/28 [02:22<03:09, 11.83s/it] 46%|████▋     | 13/28 [02:34<02:59, 11.98s/it] 50%|█████     | 14/28 [02:46<02:48, 12.00s/it] 54%|█████▎    | 15/28 [02:58<02:35, 11.94s/it] 57%|█████▋    | 16/28 [03:10<02:25, 12.13s/it] 61%|██████    | 17/28 [03:22<02:12, 12.01s/it] 64%|██████▍   | 18/28 [03:34<01:59, 11.92s/it] 68%|██████▊   | 19/28 [03:46<01:46, 11.86s/it] 71%|███████▏  | 20/28 [03:58<01:35, 11.94s/it] 75%|███████▌  | 21/28 [04:10<01:23, 11.88s/it] 79%|███████▊  | 22/28 [04:21<01:11, 11.93s/it] 82%|████████▏ | 23/28 [04:33<00:59, 11.84s/it] 86%|████████▌ | 24/28 [04:45<00:47, 11.95s/it] 89%|████████▉ | 25/28 [04:57<00:35, 11.84s/it] 93%|█████████▎| 26/28 [05:09<00:23, 11.96s/it] 96%|█████████▋| 27/28 [05:21<00:11, 11.82s/it]100%|██████████| 28/28 [05:33<00:00, 11.89s/it]100%|██████████| 28/28 [05:33<00:00, 11.90s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 333.82 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:12<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:12<05:24, 12.03s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:24, 12.03s/it]                                     7%|▋         | 2/28 [00:23<05:06, 11.79s/it] 11%|█         | 3/28 [00:35<04:55, 11.84s/it] 14%|█▍        | 4/28 [00:47<04:47, 11.97s/it] 18%|█▊        | 5/28 [00:59<04:32, 11.86s/it] 21%|██▏       | 6/28 [01:11<04:22, 11.95s/it] 25%|██▌       | 7/28 [01:23<04:11, 11.99s/it] 29%|██▊       | 8/28 [01:35<03:57, 11.88s/it] 32%|███▏      | 9/28 [01:47<03:46, 11.93s/it] 36%|███▌      | 10/28 [01:59<03:36, 12.01s/it] 39%|███▉      | 11/28 [02:11<03:24, 12.00s/it] 43%|████▎     | 12/28 [02:23<03:11, 12.00s/it] 46%|████▋     | 13/28 [02:35<03:00, 12.01s/it] 50%|█████     | 14/28 [02:47<02:53, 12.39s/it] 54%|█████▎    | 15/28 [02:59<02:41, 12.40s/it] 57%|█████▋    | 16/28 [03:12<02:30, 12.52s/it] 61%|██████    | 17/28 [03:24<02:16, 12.44s/it] 64%|██████▍   | 18/28 [03:37<02:02, 12.23s/it] 68%|██████▊   | 19/28 [03:50<01:57, 13.08s/it] 71%|███████▏  | 20/28 [04:02<01:42, 12.80s/it] 75%|███████▌  | 21/28 [04:15<01:28, 12.66s/it] 79%|███████▊  | 22/28 [04:30<01:31, 15.29s/it] 82%|████████▏ | 23/28 [04:43<01:02, 12.58s/it] 86%|████████▌ | 24/28 [04:55<00:48, 12.00s/it] 89%|████████▉ | 25/28 [05:07<00:36, 12.00s/it] 93%|█████████▎| 26/28 [05:19<00:23, 11.83s/it] 96%|█████████▋| 27/28 [05:31<00:11, 11.97s/it]100%|██████████| 28/28 [05:43<00:00, 11.99s/it]100%|██████████| 28/28 [05:43<00:00, 12.26s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 344.34 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:11<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:11<05:21, 11.90s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:21, 11.90s/it]                                     7%|▋         | 2/28 [00:23<05:05, 11.76s/it] 11%|█         | 3/28 [00:35<04:55, 11.83s/it] 14%|█▍        | 4/28 [00:47<04:46, 11.94s/it] 18%|█▊        | 5/28 [00:59<04:31, 11.81s/it] 21%|██▏       | 6/28 [01:11<04:23, 11.99s/it] 25%|██▌       | 7/28 [01:22<04:08, 11.82s/it] 29%|██▊       | 8/28 [01:34<03:56, 11.82s/it] 32%|███▏      | 9/28 [01:46<03:47, 11.97s/it] 36%|███▌      | 10/28 [01:58<03:32, 11.82s/it] 39%|███▉      | 11/28 [02:10<03:23, 11.98s/it] 43%|████▎     | 12/28 [02:22<03:12, 12.01s/it] 46%|████▋     | 13/28 [02:34<02:59, 11.95s/it] 50%|█████     | 14/28 [02:46<02:46, 11.87s/it] 54%|█████▎    | 15/28 [02:58<02:35, 11.97s/it] 57%|█████▋    | 16/28 [03:10<02:22, 11.84s/it] 61%|██████    | 17/28 [03:21<02:10, 11.82s/it] 64%|██████▍   | 18/28 [03:33<01:59, 11.96s/it] 68%|██████▊   | 19/28 [03:45<01:47, 11.99s/it] 71%|███████▏  | 20/28 [03:57<01:36, 12.01s/it] 75%|███████▌  | 21/28 [04:09<01:23, 11.87s/it] 79%|███████▊  | 22/28 [04:21<01:11, 11.93s/it] 82%|████████▏ | 23/28 [04:33<01:00, 12.00s/it] 86%|████████▌ | 24/28 [04:45<00:47, 11.84s/it] 89%|████████▉ | 25/28 [04:57<00:35, 11.97s/it] 93%|█████████▎| 26/28 [05:09<00:23, 11.99s/it] 96%|█████████▋| 27/28 [05:21<00:12, 12.40s/it]100%|██████████| 28/28 [05:34<00:00, 12.20s/it]100%|██████████| 28/28 [05:34<00:00, 11.93s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 334.86 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model Flux2TEModel_ prepared for dynamic VRAM loading. 11688MB Staged. 0 patches attached. Force pre-loaded 60 weights: 600 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:12<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:12<05:26, 12.11s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:26, 12.11s/it]                                     7%|▋         | 2/28 [00:23<05:05, 11.77s/it] 11%|█         | 3/28 [00:35<05:11, 12.47s/it] 14%|█▍        | 4/28 [00:48<05:00, 12.54s/it] 18%|█▊        | 5/28 [01:00<04:46, 12.46s/it] 21%|██▏       | 6/28 [01:13<04:35, 12.54s/it] 25%|██▌       | 7/28 [01:26<04:23, 12.55s/it] 29%|██▊       | 8/28 [01:38<04:13, 12.66s/it] 32%|███▏      | 9/28 [01:51<04:02, 12.79s/it] 36%|███▌      | 10/28 [02:03<03:32, 11.82s/it] 39%|███▉      | 11/28 [02:15<03:20, 11.82s/it] 43%|████▎     | 12/28 [02:27<03:11, 11.94s/it] 46%|████▋     | 13/28 [02:38<02:58, 11.87s/it] 50%|█████     | 14/28 [02:50<02:47, 11.97s/it] 54%|█████▎    | 15/28 [03:02<02:35, 12.00s/it] 57%|█████▋    | 16/28 [03:14<02:24, 12.00s/it] 61%|██████    | 17/28 [03:27<02:16, 12.41s/it] 64%|██████▍   | 18/28 [03:39<02:04, 12.41s/it] 68%|██████▊   | 19/28 [03:52<01:52, 12.45s/it] 71%|███████▏  | 20/28 [04:04<01:39, 12.38s/it] 75%|███████▌  | 21/28 [04:16<01:26, 12.33s/it] 79%|███████▊  | 22/28 [04:30<01:19, 13.23s/it] 82%|████████▏ | 23/28 [04:42<01:02, 12.60s/it] 86%|████████▌ | 24/28 [04:55<00:50, 12.62s/it] 89%|████████▉ | 25/28 [05:07<00:37, 12.58s/it] 93%|█████████▎| 26/28 [05:20<00:25, 12.59s/it] 96%|█████████▋| 27/28 [05:33<00:12, 12.68s/it]100%|██████████| 28/28 [05:45<00:00, 12.71s/it]100%|██████████| 28/28 [05:45<00:00, 12.35s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 373.82 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:11<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:11<05:21, 11.89s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:21, 11.89s/it]                                     7%|▋         | 2/28 [00:23<05:07, 11.84s/it] 11%|█         | 3/28 [00:35<04:55, 11.82s/it] 14%|█▍        | 4/28 [00:47<04:47, 12.00s/it] 18%|█▊        | 5/28 [00:59<04:36, 12.01s/it] 21%|██▏       | 6/28 [01:11<04:30, 12.28s/it] 25%|██▌       | 7/28 [01:24<04:19, 12.34s/it] 29%|██▊       | 8/28 [01:36<04:08, 12.45s/it] 32%|███▏      | 9/28 [01:48<03:46, 11.92s/it] 36%|███▌      | 10/28 [02:00<03:36, 12.00s/it] 39%|███▉      | 11/28 [02:12<03:31, 12.45s/it] 43%|████▎     | 12/28 [02:25<03:20, 12.55s/it] 46%|████▋     | 13/28 [02:38<03:08, 12.60s/it] 50%|█████     | 14/28 [02:50<02:56, 12.59s/it] 54%|█████▎    | 15/28 [03:03<02:41, 12.46s/it] 57%|█████▋    | 16/28 [03:15<02:29, 12.50s/it] 61%|██████    | 17/28 [03:27<02:10, 11.84s/it] 64%|██████▍   | 18/28 [03:39<01:58, 11.84s/it] 68%|██████▊   | 19/28 [03:51<01:46, 11.86s/it] 71%|███████▏  | 20/28 [04:03<01:35, 11.90s/it] 75%|███████▌  | 21/28 [04:14<01:23, 11.87s/it] 79%|███████▊  | 22/28 [04:26<01:11, 11.97s/it] 82%|████████▏ | 23/28 [04:39<01:01, 12.38s/it] 86%|████████▌ | 24/28 [04:51<00:48, 12.20s/it] 89%|████████▉ | 25/28 [05:03<00:37, 12.40s/it] 93%|█████████▎| 26/28 [05:16<00:24, 12.39s/it] 96%|█████████▋| 27/28 [05:28<00:12, 12.21s/it]100%|██████████| 28/28 [05:41<00:00, 12.59s/it]100%|██████████| 28/28 [05:41<00:00, 12.18s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 341.81 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:12<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:12<05:46, 12.84s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:24<05:46, 12.84s/it]                                     7%|▋         | 2/28 [00:24<05:16, 12.18s/it] 11%|█         | 3/28 [00:36<05:10, 12.42s/it] 14%|█▍        | 4/28 [00:49<05:02, 12.59s/it] 18%|█▊        | 5/28 [01:02<05:02, 13.16s/it] 21%|██▏       | 6/28 [01:14<04:21, 11.88s/it] 25%|██▌       | 7/28 [01:26<04:15, 12.17s/it] 29%|██▊       | 8/28 [01:38<03:59, 11.96s/it] 32%|███▏      | 9/28 [01:50<03:45, 11.86s/it] 36%|███▌      | 10/28 [02:02<03:34, 11.94s/it] 39%|███▉      | 11/28 [02:14<03:21, 11.84s/it] 43%|████▎     | 12/28 [02:26<03:11, 11.95s/it] 46%|████▋     | 13/28 [02:38<02:58, 11.93s/it] 50%|█████     | 14/28 [02:49<02:46, 11.89s/it] 54%|█████▎    | 15/28 [03:01<02:34, 11.85s/it] 57%|█████▋    | 16/28 [03:13<02:23, 11.94s/it] 61%|██████    | 17/28 [03:25<02:12, 12.01s/it] 64%|██████▍   | 18/28 [03:37<01:59, 12.00s/it] 68%|██████▊   | 19/28 [03:49<01:47, 11.99s/it] 71%|███████▏  | 20/28 [04:01<01:35, 11.99s/it] 75%|███████▌  | 21/28 [04:13<01:24, 12.00s/it] 79%|███████▊  | 22/28 [04:25<01:11, 11.84s/it] 82%|████████▏ | 23/28 [04:37<00:59, 11.97s/it] 86%|████████▌ | 24/28 [04:49<00:47, 11.90s/it] 89%|████████▉ | 25/28 [05:01<00:35, 11.90s/it] 93%|█████████▎| 26/28 [05:13<00:23, 11.99s/it] 96%|█████████▋| 27/28 [05:25<00:11, 11.86s/it]100%|██████████| 28/28 [05:37<00:00, 11.94s/it]100%|██████████| 28/28 [05:37<00:00, 12.04s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 338.50 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model Flux2 prepared for dynamic VRAM loading. 33813MB Staged. 0 patches attached. Force pre-loaded 256 weights: 71 KB.
+  0%|          | 0/28 [00:00<?, ?it/s]  0%|          | 0/28 [00:00<?, ?it/s,   Model Initializing ...  ]  0%|          | 0/28 [00:11<?, ?it/s,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:11<05:19, 11.84s/it,  Model Initialization complete!  ]  4%|▎         | 1/28 [00:23<05:19, 11.84s/it]                                     7%|▋         | 2/28 [00:23<05:06, 11.78s/it] 11%|█         | 3/28 [00:35<04:55, 11.81s/it] 14%|█▍        | 4/28 [00:47<04:43, 11.81s/it] 18%|█▊        | 5/28 [00:58<04:31, 11.80s/it] 21%|██▏       | 6/28 [01:10<04:20, 11.84s/it] 25%|██▌       | 7/28 [01:22<04:11, 11.96s/it] 29%|██▊       | 8/28 [01:34<03:56, 11.84s/it] 32%|███▏      | 9/28 [01:46<03:47, 11.96s/it] 36%|███▌      | 10/28 [01:58<03:33, 11.86s/it] 39%|███▉      | 11/28 [02:10<03:23, 11.94s/it] 43%|████▎     | 12/28 [02:22<03:10, 11.92s/it] 46%|████▋     | 13/28 [02:34<02:58, 11.88s/it] 50%|█████     | 14/28 [02:46<02:45, 11.84s/it] 54%|█████▎    | 15/28 [02:57<02:33, 11.82s/it] 57%|█████▋    | 16/28 [03:09<02:23, 11.94s/it] 61%|██████    | 17/28 [03:21<02:10, 11.84s/it] 64%|██████▍   | 18/28 [03:33<01:59, 11.96s/it] 68%|██████▊   | 19/28 [03:45<01:47, 11.99s/it] 71%|███████▏  | 20/28 [03:57<01:34, 11.85s/it] 75%|███████▌  | 21/28 [04:09<01:23, 11.97s/it] 79%|███████▊  | 22/28 [04:21<01:10, 11.83s/it] 82%|████████▏ | 23/28 [04:33<00:59, 11.97s/it] 86%|████████▌ | 24/28 [04:45<00:47, 11.99s/it] 89%|████████▉ | 25/28 [04:57<00:35, 11.87s/it] 93%|█████████▎| 26/28 [05:08<00:23, 11.93s/it] 96%|█████████▋| 27/28 [05:20<00:11, 11.91s/it]100%|██████████| 28/28 [05:32<00:00, 11.89s/it]100%|██████████| 28/28 [05:32<00:00, 11.88s/it]
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 160MB Staged. 0 patches attached. Force pre-loaded 110 weights: 187 KB.
+[32m[INFO][0m [32mPrompt executed in 333.19 seconds[0m
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/sam3.1/checkpoints/sam3.1_multiplex_fp16.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=False paths=[]
+[1m[33m[WARNING][0m WARNING: No VAE weights detected, VAE not initalized.
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/home/antiai-aiclub/ComfyUI/models/_hf/Comfy-Org/sam3.1/checkpoints/sam3.1_multiplex_fp16.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SAM3ClipModelWrapper
+[32m[INFO][0m Model SAM3ClipModelWrapper prepared for dynamic VRAM loading. 674MB Staged. 0 patches attached. Force pre-loaded 98 weights: 196 KB.
+[32m[INFO][0m Requested to load SAM3
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3ClipModelWrapper prepared for dynamic VRAM loading. 674MB Staged. 0 patches attached. Force pre-loaded 98 weights: 196 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 7.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.48 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.64 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.61 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.52 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.49 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m Model SAM3 prepared for dynamic VRAM loading. 989MB Staged. 0 patches attached. Force pre-loaded 385 weights: 4608 KB.
+[32m[INFO][0m [32mPrompt executed in 1.68 seconds[0m
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m Using RAM pressure cache.

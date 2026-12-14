@@ -1,0 +1,19 @@
+=== 12:14:04 .venv/bin/python -I scripts/stills.py --stage prop_pass
+pp_verse_04_left seed 1225: assets/gen/stills/pp_verse_04_left/pp_verse_04_left_s1225.png (96.2 s)
+pp_verse_04_left seed 1226: assets/gen/stills/pp_verse_04_left/pp_verse_04_left_s1226.png (89.1 s)
+pp_verse_04_right seed 1225: assets/gen/stills/pp_verse_04_right/pp_verse_04_right_s1225.png (124.4 s)
+pp_verse_04_right seed 1226: assets/gen/stills/pp_verse_04_right/pp_verse_04_right_s1226.png (122.2 s)
+pp_verse_09_lead seed 1225: assets/gen/stills/pp_verse_09_lead/pp_verse_09_lead_s1225.png (88.1 s)
+pp_verse_09_lead seed 1226: assets/gen/stills/pp_verse_09_lead/pp_verse_09_lead_s1226.png (85.3 s)
+pp_verse_09_oss seed 1225: assets/gen/stills/pp_verse_09_oss/pp_verse_09_oss_s1225.png (125.2 s)
+pp_verse_09_oss seed 1226: assets/gen/stills/pp_verse_09_oss/pp_verse_09_oss_s1226.png (123.2 s)
+pp_verse_09_twin seed 1225: assets/gen/stills/pp_verse_09_twin/pp_verse_09_twin_s1225.png (88.2 s)
+pp_verse_09_twin seed 1226: assets/gen/stills/pp_verse_09_twin/pp_verse_09_twin_s1226.png (85.4 s)
+pp_verse_02_twin seed 1225: assets/gen/stills/pp_verse_02_twin/pp_verse_02_twin_s1225.png (89.1 s)
+pp_verse_02_twin seed 1226: assets/gen/stills/pp_verse_02_twin/pp_verse_02_twin_s1226.png (89.1 s)
+pp_verse_10_lanterns seed 1225: assets/gen/stills/pp_verse_10_lanterns/pp_verse_10_lanterns_s1225.png (124.2 s)
+pp_verse_10_lanterns seed 1226: assets/gen/stills/pp_verse_10_lanterns/pp_verse_10_lanterns_s1226.png (121.2 s)
+Memory: lowest available 32.2 GB, peak swap 2.7 GB, peak VRAM 31.3 GB
+After stop: 36387 MB available
+Power, whole run: 1470 s; GPU 213.805 Wh, mean 523.3 W, peak 581.63 W, peak 32080.0 MiB; UPS 289.285 Wh, mean 727.8 W, peak 765.0 W, ONLINE, 17 failed
+  stage 1: 1451 s; GPU 213.295 Wh, mean 529.4 W, peak 581.63 W, peak 32080.0 MiB; UPS 288.225 Wh, mean 729.5 W, peak 765.0 W, ONLINE, 17 failed

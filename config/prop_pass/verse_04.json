@@ -1,0 +1,97 @@
+{
+  "_doc": "Prop pass on the verse plate verse_04_v3_s1226 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's. Inpainted inside hand-drawn masks at 0.90 and 1.00: the first test, from noise, redrew the crops' backgrounds, light and people; the second, img2img from the crop at 0.70 and 0.85, kept them but added hands only at 0.85 (with a colour shift) and never changed the bells.",
+  "plate": "verse_04",
+  "take": "verse_04_v3_s1226",
+  "out": "verse_04_v3_s1226_pp",
+  "takes": 1,
+  "ramp": 24,
+  "regions": {
+    "left": {
+      "box": [
+        0,
+        330,
+        790,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "edit": "Each of the two glowing paper lanterns like the one in {prop_lantern} hangs from a hand: the woman in the dove-grey coat and the blue-to-violet scarf holds hers by the top of its wire handle in her hand, her arm coming down from her sleeve; the young man in the charcoal overcoat and the oatmeal scarf holds his by the top of its wire handle in his hand. Nothing else changes.",
+      "mask": [
+        [
+          "ellipse",
+          40,
+          375,
+          280,
+          505
+        ],
+        [
+          "ellipse",
+          420,
+          435,
+          640,
+          565
+        ]
+      ]
+    },
+    "right": {
+      "box": [
+        790,
+        380,
+        1280,
+        720
+      ],
+      "props": [
+        "prop_bells",
+        "prop_lantern"
+      ],
+      "edit": "The bells in the hand of the woman in the olive-green waxed jacket with the small brass padlock pin become the strap of sleigh bells from {prop_bells}, hanging from her hand by its leather loop, its seven round brass bells in one row, lit warmly by the lanterns; her glowing paper lantern like the one in {prop_lantern} hangs from her other hand by the top of its wire handle. Nothing else changes.",
+      "mask": [
+        [
+          "rect",
+          825,
+          465,
+          1005,
+          720
+        ],
+        [
+          "ellipse",
+          1050,
+          415,
+          1255,
+          545
+        ]
+      ]
+    },
+    "oss_lantern": {
+      "box": [
+        1040,
+        400,
+        1280,
+        640
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "passes": {
+        "n100": 1.0,
+        "m100": 1.0
+      },
+      "mask": [
+        [
+          "ellipse",
+          1050,
+          415,
+          1255,
+          545
+        ]
+      ],
+      "edit": "The woman in the olive-green waxed jacket holds her glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in her hand, her arm coming down from her sleeve"
+    }
+  },
+  "passes": {
+    "m90": 0.9,
+    "m100": 1.0
+  },
+  "mask_feather": 6
+}

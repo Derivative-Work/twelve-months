@@ -1,0 +1,19 @@
+=== 12:39:30 .venv/bin/python -I scripts/stills.py --stage prop_pass
+pp_verse_02_twin_d70 seed 1225: assets/gen/stills/pp_verse_02_twin_d70/pp_verse_02_twin_d70_s1225.png (70.3 s)
+pp_verse_02_twin_d85 seed 1225: assets/gen/stills/pp_verse_02_twin_d85/pp_verse_02_twin_d85_s1225.png (77.1 s)
+pp_verse_04_left_d70 seed 1225: assets/gen/stills/pp_verse_04_left_d70/pp_verse_04_left_d70_s1225.png (67.1 s)
+pp_verse_04_left_d85 seed 1225: assets/gen/stills/pp_verse_04_left_d85/pp_verse_04_left_d85_s1225.png (77.1 s)
+pp_verse_04_right_d70 seed 1225: assets/gen/stills/pp_verse_04_right_d70/pp_verse_04_right_d70_s1225.png (90.2 s)
+pp_verse_04_right_d85 seed 1225: assets/gen/stills/pp_verse_04_right_d85/pp_verse_04_right_d85_s1225.png (104.2 s)
+pp_verse_09_lead_d70 seed 1225: assets/gen/stills/pp_verse_09_lead_d70/pp_verse_09_lead_d70_s1225.png (64.1 s)
+pp_verse_09_lead_d85 seed 1225: assets/gen/stills/pp_verse_09_lead_d85/pp_verse_09_lead_d85_s1225.png (73.1 s)
+pp_verse_09_oss_d70 seed 1225: assets/gen/stills/pp_verse_09_oss_d70/pp_verse_09_oss_d70_s1225.png (91.1 s)
+pp_verse_09_oss_d85 seed 1225: assets/gen/stills/pp_verse_09_oss_d85/pp_verse_09_oss_d85_s1225.png (105.1 s)
+pp_verse_09_twin_d70 seed 1225: assets/gen/stills/pp_verse_09_twin_d70/pp_verse_09_twin_d70_s1225.png (64.1 s)
+pp_verse_09_twin_d85 seed 1225: assets/gen/stills/pp_verse_09_twin_d85/pp_verse_09_twin_d85_s1225.png (73.4 s)
+pp_verse_10_lanterns_d70 seed 1225: assets/gen/stills/pp_verse_10_lanterns_d70/pp_verse_10_lanterns_d70_s1225.png (90.1 s)
+pp_verse_10_lanterns_d85 seed 1225: assets/gen/stills/pp_verse_10_lanterns_d85/pp_verse_10_lanterns_d85_s1225.png (104.2 s)
+Memory: lowest available 32.2 GB, peak swap 2.7 GB, peak VRAM 31.3 GB
+After stop: 36403 MB available
+Power, whole run: 1170 s; GPU 168.59 Wh, mean 518.5 W, peak 580.92 W, peak 32080.0 MiB; UPS 228.013 Wh, mean 692.3 W, peak 765.0 W, ONLINE, 12 failed
+  stage 1: 1152 s; GPU 168.045 Wh, mean 525.6 W, peak 580.92 W, peak 32080.0 MiB; UPS 226.76 Wh, mean 701.0 W, peak 765.0 W, ONLINE, 12 failed

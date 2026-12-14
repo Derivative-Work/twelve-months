@@ -1,0 +1,11 @@
+=== 13:25:49 .venv/bin/python -I scripts/stills.py pp_verse_04_oss_lantern_n100 pp_verse_09_oss_n100 pp_verse_10_lanterns_n100 --seeds 1225,1226
+pp_verse_04_oss_lantern_n100 seed 1225: assets/gen/stills/pp_verse_04_oss_lantern_n100/pp_verse_04_oss_lantern_n100_s1225.png (62.1 s)
+pp_verse_04_oss_lantern_n100 seed 1226: assets/gen/stills/pp_verse_04_oss_lantern_n100/pp_verse_04_oss_lantern_n100_s1226.png (56.3 s)
+pp_verse_09_oss_n100 seed 1225: assets/gen/stills/pp_verse_09_oss_n100/pp_verse_09_oss_n100_s1225.png (88.2 s)
+pp_verse_09_oss_n100 seed 1226: assets/gen/stills/pp_verse_09_oss_n100/pp_verse_09_oss_n100_s1226.png (86.1 s)
+pp_verse_10_lanterns_n100 seed 1225: assets/gen/stills/pp_verse_10_lanterns_n100/pp_verse_10_lanterns_n100_s1225.png (88.3 s)
+pp_verse_10_lanterns_n100 seed 1226: assets/gen/stills/pp_verse_10_lanterns_n100/pp_verse_10_lanterns_n100_s1226.png (86.1 s)
+Memory: lowest available 32.2 GB, peak swap 2.7 GB, peak VRAM 31.3 GB
+After stop: 36368 MB available
+Power, whole run: 485 s; GPU 66.916 Wh, mean 495.4 W, peak 582.12 W, peak 31824.0 MiB; UPS 94.377 Wh, mean 721.5 W, peak 774.0 W, ONLINE, 6 failed
+  stage 1: 468 s; GPU 66.486 Wh, mean 512.9 W, peak 582.12 W, peak 31824.0 MiB; UPS 92.691 Wh, mean 725.8 W, peak 774.0 W, ONLINE, 4 failed

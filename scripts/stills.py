@@ -3,7 +3,8 @@ scripts/stills.py, after Sitting On It's; same author, MIT; same graph).
 
 Prompt = the item's subject + its style from config/stills.json. Items with "refs" are conditioned on the picked takes
 of those items (ReferenceLatent; picks in config/picks.json). Items with "init" start from that image and redo only
-the last "denoise" share of the steps (img2img: the face pass, production log 13). Outputs assets/gen/stills/<item>/<stem>_s<seed>.png,
+the last "denoise" share of the steps (img2img: the face pass, production log 13); with "mask" too, only the mask's
+white is redrawn (inpainting: the prop pass, production log 23). Outputs assets/gen/stills/<item>/<stem>_s<seed>.png,
 prompts verbatim in log/prompts/stills/<stem>.txt, one row per take in log/prompts/stills.md. Existing takes are
 skipped, so the same command resumes a stopped batch.
 Usage: .venv/bin/python -I scripts/stills.py [item ...] [--stage plate|flats|props|cast|...] [--seeds 541,542]
@@ -28,10 +29,12 @@ def prompt_for(spec):
     return spec["subject"] + ", " + CFG["styles"][spec["style"]]
 
 
-def graph(prompt, seed, w, h, prefix, refs=(), init=None, denoise=1.0):
+def graph(prompt, seed, w, h, prefix, refs=(), init=None, denoise=1.0, mask=None):
     """refs: uploaded image names, each scaled to 1 MP, VAE-encoded and chained through ReferenceLatent.
     init: an uploaded image to start from (img2img): scaled to w x h, VAE-encoded, and sampled over the last
-    `denoise` share of the steps, so its layout and light hold."""
+    `denoise` share of the steps, so its layout and light hold.
+    mask: with init, an uploaded image whose red channel says where to redraw (white) and where to keep the init
+    (black), grey in between (inpainting: SetLatentNoiseMask, with DifferentialDiffusion for the soft edge)."""
     m = CFG["model"]
     g = {
         "12": {"class_type": "UNETLoader", "inputs": {"unet_name": m["unet"], "weight_dtype": "default"}},
@@ -68,6 +71,13 @@ def graph(prompt, seed, w, h, prefix, refs=(), init=None, denoise=1.0):
         g["split"] = {"class_type": "SplitSigmasDenoise", "inputs": {"sigmas": ["48", 0], "denoise": denoise}}
         g["13"]["inputs"]["latent_image"] = ["init_enc", 0]
         g["13"]["inputs"]["sigmas"] = ["split", 1]
+        if mask:
+            g["mask_load"] = {"class_type": "LoadImage", "inputs": {"image": mask}}
+            g["mask"] = {"class_type": "ImageToMask", "inputs": {"image": ["mask_load", 0], "channel": "red"}}
+            g["masked"] = {"class_type": "SetLatentNoiseMask", "inputs": {"samples": ["init_enc", 0], "mask": ["mask", 0]}}
+            g["diff"] = {"class_type": "DifferentialDiffusion", "inputs": {"model": ["12", 0], "strength": 1.0}}
+            g["22"]["inputs"]["model"] = ["diff", 0]
+            g["13"]["inputs"]["latent_image"] = ["masked", 0]
     return g
 
 
@@ -105,15 +115,18 @@ def main():
         seeds = [int(s) for s in a.seeds.split(",")] if a.seeds else SEEDS[:spec.get("takes", len(SEEDS))]
         refs = [cc.upload_image(pick_path(r)) for r in spec.get("refs", [])]
         init = cc.upload_image(pick_path(spec["init"])) if spec.get("init") else None
+        mask = cc.upload_image(pick_path(spec["mask"])) if spec.get("mask") else None
         for seed in seeds:
             dest = OUT / item / f"{stem}_s{seed}.png"
             if dest.exists():
                 continue
-            outputs, secs = cc.run(graph(prompt, seed, w, h, f"tm/{stem}_s{seed}", refs, init, spec.get("denoise", 1.0)))
+            outputs, secs = cc.run(graph(prompt, seed, w, h, f"tm/{stem}_s{seed}", refs, init, spec.get("denoise", 1.0),
+                                         mask))
             cc.download(outputs["9"]["images"][0], dest)
             when = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
             via = f" (refs: {', '.join(spec['refs'])})" if spec.get("refs") else ""
             via += f" (from {spec['init']}, denoise {spec['denoise']})" if spec.get("init") else ""
+            via += f" (mask {spec['mask']})" if spec.get("mask") else ""
             with open(LOG, "a") as f:
                 f.write(f"| {stem}{via} | {seed} | {w}×{h} | `{dest}` | {secs:.1f} | {when} |\n")
             print(f"{item} seed {seed}: {dest} ({secs:.1f} s)", flush=True)

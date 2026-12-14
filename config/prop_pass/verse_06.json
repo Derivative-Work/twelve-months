@@ -1,0 +1,73 @@
+{
+  "_doc": "Prop pass on the verse plate verse_06_v3_s1226 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's; what must go is cleared first.",
+  "plate": "verse_06",
+  "take": "verse_06_v3_s1226",
+  "out": "verse_06_v3_s1226_pp",
+  "takes": 2,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "bells": {
+      "box": [
+        400,
+        380,
+        760,
+        720
+      ],
+      "clear": [
+        [
+          "ellipse",
+          522,
+          482,
+          612,
+          598
+        ],
+        [
+          "ellipse",
+          648,
+          428,
+          697,
+          478
+        ]
+      ],
+      "mask": [
+        [
+          "ellipse",
+          500,
+          440,
+          630,
+          640
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "From the knitted mitten of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row, lit warmly by the lanterns; the lantern of the woman in the dove-grey coat hangs from its plain wire handle, nothing else on it. Nothing else changes."
+    },
+    "earring": {
+      "box": [
+        400,
+        260,
+        540,
+        400
+      ],
+      "clear": [
+        [
+          "ellipse",
+          440,
+          305,
+          472,
+          348
+        ]
+      ],
+      "props": [],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "The silver-haired woman's earlobe is plain, with no earring. Nothing else changes."
+    }
+  }
+}

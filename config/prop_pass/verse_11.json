@@ -1,0 +1,97 @@
+{
+  "_doc": "Prop pass on the verse plate verse_11_v3_s1225 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's; what must go is cleared first.",
+  "plate": "verse_11",
+  "take": "verse_11_v3_s1225",
+  "out": "verse_11_v3_s1225_pp",
+  "takes": 2,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "twin_lantern": {
+      "box": [
+        440,
+        290,
+        640,
+        460
+      ],
+      "clear": [
+        [
+          "rect",
+          488,
+          328,
+          560,
+          412
+        ]
+      ],
+      "props": [],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "Behind the silver-haired woman's head there is only the dove-grey coat of the woman with the braid, nothing in front of it. Nothing else changes."
+    },
+    "chatgpt_hand": {
+      "box": [
+        1000,
+        260,
+        1240,
+        560
+      ],
+      "mask": [
+        [
+          "ellipse",
+          1075,
+          290,
+          1175,
+          400
+        ]
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The trim man in the camel overcoat holds up his glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in his own hand. Nothing else changes."
+    },
+    "bells": {
+      "box": [
+        480,
+        500,
+        830,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          512,
+          612,
+          598,
+          720
+        ],
+        [
+          "rect",
+          692,
+          618,
+          790,
+          720
+        ]
+      ],
+      "mask": [
+        [
+          "ellipse",
+          500,
+          560,
+          630,
+          720
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row beside her lantern, lit warmly by it. Nothing else changes."
+    }
+  }
+}

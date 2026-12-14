@@ -1,0 +1,69 @@
+{
+  "_doc": "Prop pass on the verse plate verse_02_v3_s1225 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's. Inpainted inside hand-drawn masks at 0.90 and 1.00: the first test, from noise, redrew the crops' backgrounds, light and people; the second, img2img from the crop at 0.70 and 0.85, kept them but added hands only at 0.85 (with a colour shift) and never changed the bells.",
+  "plate": "verse_02",
+  "take": "verse_02_v3_s1225",
+  "out": "verse_02_v3_s1225_pp",
+  "takes": 1,
+  "ramp": 24,
+  "regions": {
+    "twin": {
+      "box": [
+        440,
+        400,
+        820,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "edit": "The woman in the dove-grey coat and the blue-to-violet scarf holds her glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in her hand, her arm coming down from her sleeve. Nothing else changes.",
+      "mask": [
+        [
+          "ellipse",
+          555,
+          435,
+          765,
+          565
+        ]
+      ]
+    },
+    "lead_hand": {
+      "box": [
+        220,
+        380,
+        520,
+        640
+      ],
+      "clear": [
+        [
+          "ellipse",
+          300,
+          448,
+          392,
+          522
+        ]
+      ],
+      "mask": [
+        [
+          "ellipse",
+          262,
+          425,
+          400,
+          545
+        ]
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "The young man in the charcoal overcoat holds his glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in his own left hand, at the end of his own charcoal coat sleeve coming down his side; the older man's dark hand above it holds his own lantern. Nothing else changes."
+    }
+  },
+  "passes": {
+    "m90": 0.9,
+    "m100": 1.0
+  },
+  "mask_feather": 6
+}

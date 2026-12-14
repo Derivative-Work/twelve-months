@@ -681,3 +681,56 @@ in) for listening.
   different people in all, no one twice; only the silver-haired woman from image 5 holds the sleigh bells, and everyone
   else holds only a lantern". Four takes each, then `face_pass.py measure --draft --threshold 0.1 --letterbox --people
   5` on the seven picks (`m3_verse_plates3b`).
+
+## 23. 2026-12-14 — Retakes of verse 02 and 10; the human's look at the props; the prop pass (GPU: FLUX.2, SAM 3.1)
+
+- `scripts/comfy_batch.sh m3_verse_plates3b` (2811 s, GPU 408.0 Wh, UPS 603.8 Wh):
+  - verse 02 version 3 (the maintainer at the far right): all four takes have the five; pick `verse_02_v3_s1225` (its
+    bells already a row of round bells on a strap; the twin's lantern floats).
+  - verse 10 version 4 (the extra sentence on five people and the bells): the same failures as version 3 (s1225 the
+    maintainer missing, the pilot with the bells; s1226 the pilot missing; s1227 and s1228 merged). Twelve takes of the
+    diagonal, one good (version 2's s1227, its lanterns paper bags).
+  - `face_pass.py measure` on the seven picks: five people and five faces on each (to measure again once the prop
+    pass changes the plates).
+  - **The UPS reported OVERLOAD** at 11:40 and 11:48: 945-972 W, 105-108% of its 900 W, with LOWBATT; another
+    project's CPU work started during the batch (15-minute load 6.5 after it; ours, FLUX on the GPU, about 1). Swap
+    peaked at 11.5 GB. Reported to the human, with capping the GPU's power (`nvidia-smi -pl`, root, every project) as
+    their choice.
+- **The human, looking at the picks:** "the lanterns are floating in some, and the bells are not consistent between
+  takes"; then, on verse 02 after its first prop pass, "now Copilot has two right arms". Looked at again at full size,
+  hand by hand: floating lanterns in six of the seven picks; four kinds of bells (hand bells, a horn, jingle clusters, a
+  garland round her lantern), none the prop's row; and hands: verse 02's lead's hand coming out where the pilot's right
+  arm is; verse 05's maintainer with two lanterns; verse 06's twin's lantern with a bell on it and the maintainer in
+  the twin's earrings; verse 08's lead with two lanterns; verse 09's twin and lead with both hands at their sides
+  already; verse 11's twin's lantern afloat behind the maintainer's head and ChatGPT's hanging from a wire; verse 12's
+  pilot's lantern afloat. Seven references at about 1 MP give the props' idea but not their design, and skip hands.
+- **The prop pass** (`scripts/prop_pass.py`, new; `config/prop_pass/<plate>.json`; production log 13's method for
+  props): regions of a plate boxed by hand, each edited again at about 1 MP with FLUX.2, then laid back. Four tests
+  (two seeds or two strengths each, on verse 02, 04, 09 and 10):
+  1. From noise, the crop as image 1 ("keep it exactly... except") and the props as images 2 and 3
+     (`m3_prop_pass_test`, 1470 s, GPU 213.8 Wh): hands right and, in three of five, the bells the prop's row; but each
+     crop redrawn, its background turned to blue snowy woods, its light cooler, two people changed.
+  2. img2img from the crop at 0.70 and 0.85 (`m3_prop_pass_test2`, 1170 s, GPU 168.6 Wh): 0.70 changed nothing; 0.85
+     added hands but shifted colours; the bells never changed.
+  3. Inpainting inside hand-drawn masks at 0.90 and 1.00 (`scripts/stills.py` now takes a "mask": SetLatentNoiseMask
+     with DifferentialDiffusion; `m3_prop_pass_test3`, 1410 s, GPU 203.0 Wh): at 1.00 hands on every floating lantern,
+     and verse 04's bells the prop's row; but where the edit replaced something (verse 09's lantern too many, verse
+     10's paper bags) the mask came back as it was: image 1 shows it, and "keep it exactly" wins.
+  4. The same without the crop as image 1 (passes `n`; `m3_prop_pass_test4`, 485 s, GPU 66.9 Wh; a first start that
+     would have given every earlier item a second seed was stopped before it made anything, its logs
+     `m3_prop_pass_test4_stopped*`): the model painted a new scene in the hole, faces and carolers inside the
+     maintainer's jacket.
+  - So: what must go is **cleared** first (OpenCV's inpainting fills it from around it, `<region>_clear.png`), the
+    cleared crop is image 1 and the init, and the pass only adds (hands, the prop's bells), which has worked every time;
+    compose lays an inpainted pass back through its own mask, in place, so the rest stays the plate's own pixels and
+    regions that overlap do not undo each other. A region with "skip" (a note) is left out.
+  - Kept from the tests (`config/picks.json`): verse 02 the twin's hand (m100); verse 04 both hands on the left (m100)
+    and the bells (m100); verse 09 the lead's hand (m100). Superseded: verse 09's twin's hand (three hands) and the
+    maintainer's first passes.
+- **Verse 02's composite** (`verse_02_v3_s1225_pp`) with the twin's hand: the pilot's two right arms are the plate's
+  own (the lead's hand under the pilot's); a region clears it and gives the lead a hand at the end of his own sleeve.
+- Running (`m3_prop_pass5`): sixteen regions on eight plates at two seeds (clears: verse 02's lead's hand, 05's bells
+  and second lantern, 06's bells and the twin's lantern bell and the maintainer's earring, 08's lead's second lantern
+  and the bells, 09's door-edge hand and chest lantern and bells and the twin's lantern, 11's floating lantern and the
+  bells, 12's floating lantern and the bells; hands: verse 04's maintainer's lantern, 08's twin's, 11's ChatGPT's), then
+  verse 10 version 5: the five in two loose rows, three in front, two behind.

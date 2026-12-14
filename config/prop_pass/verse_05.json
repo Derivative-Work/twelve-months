@@ -1,0 +1,51 @@
+{
+  "_doc": "Prop pass on the verse plate verse_05_v3_s1225 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's; what must go is cleared first.",
+  "plate": "verse_05",
+  "take": "verse_05_v3_s1225",
+  "out": "verse_05_v3_s1225_pp",
+  "takes": 2,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "bells": {
+      "box": [
+        430,
+        440,
+        830,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          580,
+          488,
+          800,
+          605
+        ],
+        [
+          "rect",
+          650,
+          605,
+          775,
+          720
+        ]
+      ],
+      "mask": [
+        [
+          "ellipse",
+          630,
+          470,
+          810,
+          660
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "The silver-haired woman in the olive-green waxed jacket holds up in her left hand the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging in front of her jacket, lit warmly by the lantern below; her one glowing paper lantern hangs from her other hand. Nothing else changes."
+    }
+  }
+}

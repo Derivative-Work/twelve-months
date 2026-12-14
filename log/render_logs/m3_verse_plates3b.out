@@ -1,0 +1,64 @@
+=== 11:26:13 .venv/bin/python -I scripts/stills.py verse_02 verse_10
+verse_02 seed 1225: assets/gen/stills/verse_02/verse_02_v3_s1225.png (341.5 s)
+verse_02 seed 1226: assets/gen/stills/verse_02/verse_02_v3_s1226.png (334.4 s)
+verse_02 seed 1227: assets/gen/stills/verse_02/verse_02_v3_s1227.png (350.9 s)
+verse_02 seed 1228: assets/gen/stills/verse_02/verse_02_v3_s1228.png (335.5 s)
+verse_10 seed 1225: assets/gen/stills/verse_10/verse_10_v4_s1225.png (380.9 s)
+verse_10 seed 1226: assets/gen/stills/verse_10/verse_10_v4_s1226.png (342.2 s)
+verse_10 seed 1227: assets/gen/stills/verse_10/verse_10_v4_s1227.png (344.5 s)
+verse_10 seed 1228: assets/gen/stills/verse_10/verse_10_v4_s1228.png (333.8 s)
+=== 12:12:20 for t in verse_04_v3_s1226 verse_05_v3_s1225 verse_06_v3_s1226 verse_08_v3_s1227 verse_09_v3_s1225 verse_11_v3_s1225 verse_12_v3_s1228; do p=${t%%_v3_*}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 6), 5 faces (of 7) (8.1 s)
+face0: face [131, 224, 247, 368] (116x144), person 4 (cover 1.0), person box [10, 193, 374, 720], draft {'box': [32, 102, 346, 476], 'point': [189, 296], 'fade': [361, 404]}
+face1: face [427, 158, 527, 308] (100x150), person 1 (cover 1.0), person box [300, 134, 580, 566], draft {'box': [342, 30, 612, 420], 'point': [477, 233], 'fade': [300, 346]}
+face2: face [587, 213, 739, 367] (152x154), person 0 (cover 1.0), person box [362, 121, 880, 720], draft {'box': [458, 82, 868, 482], 'point': [663, 290], 'fade': [359, 406]}
+face3: face [814, 196, 913, 310] (99x114), person 3 (cover 1.0), person box [755, 144, 971, 432], draft {'box': [730, 99, 997, 396], 'point': [863, 253], 'fade': [304, 338]}
+face4: face [967, 196, 1103, 351] (136x155), person 2 (cover 1.0), person box [869, 161, 1280, 720], draft {'box': [851, 64, 1219, 467], 'point': [1035, 273], 'fade': [343, 390]}
+review: review/m3/verse_04_v3_s1226_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 6) (2.0 s)
+face0: face [315, 255, 419, 375] (104x120), person 4 (cover 1.0), person box [194, 221, 490, 720], draft {'box': [227, 153, 507, 465], 'point': [367, 315], 'fade': [369, 405]}
+face1: face [458, 121, 549, 225] (91x104), person 2 (cover 1.0), person box [408, 76, 616, 433], draft {'box': [381, 33, 626, 303], 'point': [503, 173], 'fade': [220, 251]}
+face2: face [584, 254, 700, 382] (116x128), person 3 (cover 1.0), person box [436, 226, 802, 716], draft {'box': [485, 145, 799, 478], 'point': [642, 318], 'fade': [376, 414]}
+face3: face [794, 177, 895, 292] (101x115), person 1 (cover 1.0), person box [696, 128, 954, 500], draft {'box': [708, 79, 981, 378], 'point': [844, 234], 'fade': [286, 321]}
+face4: face [922, 256, 1168, 478] (246x222), person 0 (cover 1.0), person box [760, 118, 1280, 720], draft {'box': [713, 67, 1280, 644], 'point': [1045, 367], 'fade': [467, 534]}
+review: review/m3/verse_05_v3_s1225_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 7), 5 faces (of 7) (2.0 s)
+face0: face [293, 247, 398, 358] (105x111), person 2 (cover 0.99), person box [37, 168, 405, 720], draft {'box': [204, 153, 487, 441], 'point': [345, 302], 'fade': [352, 386]}
+face1: face [441, 227, 534, 347] (93x120), person 4 (cover 1.0), person box [370, 198, 600, 718], draft {'box': [362, 125, 613, 437], 'point': [487, 287], 'fade': [341, 377]}
+face2: face [545, 225, 616, 312] (71x87), person 3 (cover 1.0), person box [500, 201, 659, 719], draft {'box': [485, 151, 676, 377], 'point': [580, 268], 'fade': [308, 334]}
+face3: face [665, 220, 733, 306] (68x86), person 1 (cover 1.0), person box [606, 189, 785, 720], draft {'box': [607, 147, 791, 370], 'point': [699, 263], 'fade': [302, 328]}
+face4: face [945, 199, 1009, 277] (64x78), person 0 (cover 1.0), person box [845, 163, 1032, 720], draft {'box': [891, 133, 1063, 336], 'point': [977, 238], 'fade': [273, 296]}
+review: review/m3/verse_06_v3_s1226_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 6), 5 faces (of 8) (2.0 s)
+face0: face [223, 286, 353, 450] (130x164), person 4 (cover 1.0), person box [92, 248, 425, 720], draft {'box': [112, 147, 464, 573], 'point': [288, 368], 'fade': [442, 491]}
+face1: face [412, 185, 514, 304] (102x119), person 1 (cover 1.0), person box [351, 131, 561, 472], draft {'box': [325, 84, 601, 393], 'point': [463, 244], 'fade': [298, 334]}
+face2: face [559, 246, 718, 402] (159x156), person 2 (cover 1.0), person box [412, 151, 881, 719], draft {'box': [424, 113, 853, 519], 'point': [638, 324], 'fade': [394, 441]}
+face3: face [769, 166, 883, 298] (114x132), person 3 (cover 1.0), person box [706, 107, 938, 488], draft {'box': [672, 54, 980, 397], 'point': [826, 232], 'fade': [291, 331]}
+face4: face [922, 290, 1072, 480] (150x190), person 0 (cover 1.0), person box [871, 252, 1276, 719], draft {'box': [794, 128, 1200, 622], 'point': [997, 385], 'fade': [470, 528]}
+review: review/m3/verse_08_v3_s1227_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 8) (2.0 s)
+face0: face [311, 303, 398, 376] (87x73), person 3 (cover 1.0), person box [250, 254, 488, 720], draft {'box': [237, 241, 472, 431], 'point': [354, 339], 'fade': [372, 394]}
+face1: face [378, 132, 444, 212] (66x80), person 4 (cover 1.0), person box [261, 101, 536, 612], draft {'box': [322, 64, 500, 272], 'point': [411, 172], 'fade': [208, 232]}
+face2: face [598, 252, 683, 361] (85x109), person 0 (cover 1.0), person box [502, 230, 776, 719], draft {'box': [526, 159, 755, 443], 'point': [640, 306], 'fade': [356, 388]}
+face3: face [852, 171, 917, 248] (65x77), person 2 (cover 1.0), person box [764, 137, 1021, 604], draft {'box': [797, 106, 972, 306], 'point': [884, 209], 'fade': [244, 267]}
+face4: face [886, 298, 964, 395] (78x97), person 1 (cover 1.0), person box [808, 279, 1057, 720], draft {'box': [820, 216, 1030, 468], 'point': [925, 346], 'fade': [390, 419]}
+review: review/m3/verse_09_v3_s1225_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 6), 5 faces (of 7) (2.0 s)
+face0: face [277, 219, 413, 356] (136x137), person 3 (cover 1.0), person box [146, 150, 527, 719], draft {'box': [161, 103, 529, 459], 'point': [345, 287], 'fade': [349, 390]}
+face1: face [466, 133, 564, 260] (98x127), person 4 (cover 1.0), person box [400, 100, 575, 358], draft {'box': [383, 25, 647, 355], 'point': [515, 196], 'fade': [254, 292]}
+face2: face [550, 263, 684, 436] (134x173), person 2 (cover 1.0), person box [424, 228, 826, 719], draft {'box': [436, 116, 798, 566], 'point': [617, 349], 'fade': [427, 479]}
+face3: face [793, 198, 904, 324] (111x126), person 1 (cover 1.0), person box [678, 114, 1079, 719], draft {'box': [699, 91, 998, 418], 'point': [848, 261], 'fade': [318, 356]}
+face4: face [964, 214, 1060, 345] (96x131), person 0 (cover 1.0), person box [953, 163, 1180, 720], draft {'box': [882, 103, 1142, 443], 'point': [1012, 279], 'fade': [338, 378]}
+review: review/m3/verse_11_v3_s1225_measure.jpg
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 8), 5 faces (of 7) (2.0 s)
+face0: face [261, 307, 358, 396] (97x89), person 3 (cover 1.0), person box [163, 244, 458, 720], draft {'box': [179, 231, 440, 463], 'point': [309, 351], 'fade': [392, 418]}
+face1: face [356, 173, 423, 247] (67x74), person 4 (cover 1.0), person box [259, 139, 510, 480], draft {'box': [299, 110, 480, 302], 'point': [389, 210], 'fade': [243, 266]}
+face2: face [548, 309, 633, 415] (85x106), person 0 (cover 1.0), person box [445, 285, 723, 720], draft {'box': [476, 219, 705, 494], 'point': [590, 362], 'fade': [410, 442]}
+face3: face [715, 224, 786, 312] (71x88), person 1 (cover 1.0), person box [637, 192, 878, 720], draft {'box': [655, 149, 846, 378], 'point': [750, 268], 'fade': [308, 334]}
+face4: face [943, 295, 1047, 423] (104x128), person 2 (cover 1.0), person box [842, 264, 1122, 720], draft {'box': [855, 186, 1135, 519], 'point': [995, 359], 'fade': [417, 455]}
+review: review/m3/verse_12_v3_s1228_measure.jpg
+Memory: lowest available 21.2 GB, peak swap 11.5 GB, peak VRAM 29.8 GB
+After stop: 36293 MB available
+Power, whole run: 2811 s; GPU 408.012 Wh, mean 522.4 W, peak 572.3 W, peak 30544.0 MiB; UPS 603.844 Wh, mean 770.9 W, peak 972.0 W, ONLINE/ONLINE LOWBATT/ONLINE OVERLOAD LOWBATT, 9 failed
+  stage 1: 2764 s; GPU 405.753 Wh, mean 528.6 W, peak 572.3 W, peak 30544.0 MiB; UPS 599.17 Wh, mean 775.0 W, peak 972.0 W, ONLINE/ONLINE LOWBATT/ONLINE OVERLOAD LOWBATT, 8 failed
+  stage 2: 25 s; GPU 1.549 Wh, mean 234.1 W, peak 482.87 W, peak 3988.0 MiB; UPS 2.589 Wh, mean 347.0 W, peak 630.0 W, ONLINE, 1 failed

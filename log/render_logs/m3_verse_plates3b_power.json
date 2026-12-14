@@ -1,0 +1,86 @@
+{
+  "name": "m3_verse_plates3b",
+  "run": {
+    "window": [
+      "2026-12-14T11:26:03-05:00",
+      "2026-12-14T12:12:54-05:00"
+    ],
+    "seconds": 2810.9,
+    "gpu": {
+      "energy_wh": 408.012,
+      "samples": 2810,
+      "peak_power_w": 572.3,
+      "mean_power_w": 522.4,
+      "peak_mem_mib": 30544.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 603.844,
+      "samples": 2779,
+      "failed_samples": 9,
+      "peak_power_w": 972.0,
+      "mean_power_w": 770.9,
+      "statuses": [
+        "ONLINE",
+        "ONLINE LOWBATT",
+        "ONLINE OVERLOAD LOWBATT"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T11:26:13-05:00",
+        "2026-12-14T12:12:17-05:00"
+      ],
+      "seconds": 2764.0,
+      "gpu": {
+        "energy_wh": 405.753,
+        "samples": 2762,
+        "peak_power_w": 572.3,
+        "mean_power_w": 528.6,
+        "peak_mem_mib": 30544.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 599.17,
+        "samples": 2756,
+        "failed_samples": 8,
+        "peak_power_w": 972.0,
+        "mean_power_w": 775.0,
+        "statuses": [
+          "ONLINE",
+          "ONLINE LOWBATT",
+          "ONLINE OVERLOAD LOWBATT"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py verse_02 verse_10"
+    },
+    {
+      "window": [
+        "2026-12-14T12:12:20-05:00",
+        "2026-12-14T12:12:45-05:00"
+      ],
+      "seconds": 25.0,
+      "gpu": {
+        "energy_wh": 1.549,
+        "samples": 25,
+        "peak_power_w": 482.87,
+        "mean_power_w": 234.1,
+        "peak_mem_mib": 3988.0,
+        "peak_util_pct": 90.0
+      },
+      "ups": {
+        "energy_wh": 2.589,
+        "samples": 9,
+        "failed_samples": 1,
+        "peak_power_w": 630.0,
+        "mean_power_w": 347.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "for t in verse_04_v3_s1226 verse_05_v3_s1225 verse_06_v3_s1226 verse_08_v3_s1227 verse_09_v3_s1225 verse_11_v3_s1225 verse_12_v3_s1228; do p=${t%%_v3_*}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done"
+    }
+  ]
+}

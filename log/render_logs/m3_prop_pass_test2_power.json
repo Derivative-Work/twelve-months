@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass_test2",
+  "run": {
+    "window": [
+      "2026-12-14T12:39:21-05:00",
+      "2026-12-14T12:58:51-05:00"
+    ],
+    "seconds": 1169.7,
+    "gpu": {
+      "energy_wh": 168.59,
+      "samples": 1170,
+      "peak_power_w": 580.92,
+      "mean_power_w": 518.5,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 228.013,
+      "samples": 603,
+      "failed_samples": 12,
+      "peak_power_w": 765.0,
+      "mean_power_w": 692.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T12:39:30-05:00",
+        "2026-12-14T12:58:42-05:00"
+      ],
+      "seconds": 1152.0,
+      "gpu": {
+        "energy_wh": 168.045,
+        "samples": 1151,
+        "peak_power_w": 580.92,
+        "mean_power_w": 525.6,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 226.76,
+        "samples": 592,
+        "failed_samples": 12,
+        "peak_power_w": 765.0,
+        "mean_power_w": 701.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage prop_pass"
+    }
+  ]
+}
