@@ -555,3 +555,72 @@ in) for listening.
 - **Face-pass configs:** the drafts' face0 to face4 renamed to the carolers, left to right as checked on the plates;
   passes as on the first group plate (the lead and ChatGPT at 0.60, the pilot and the twin at 0.75), the maintainer at
   both. `face_pass.py crops` wrote 54 stills items, `fp_<plate>_<caroler>_<pass>`, stage `face_pass_verse`.
+
+## 19. 2026-12-13 — Verse 2's face pass; experiments, round 3: all four pairings (GPU: FLUX.2, LongCat, SAM 3.1)
+
+- **Verse 2's face pass** (`scripts/comfy_batch.sh m3_fp_verse02`: its six `fp_verse_02_*` items, 36-46 s each, then
+  the maintainer's back panel; 382 s, GPU 48.6 Wh, UPS 69.0 Wh). `face_pass.py compose --config
+  config/face_pass/verse_02.json` → `assets/gen/stills/verse_02/verse_02_s1227_fp.png`, `review/m3/verse_02_s1227_fp.jpg`.
+  - The maintainer at 0.60 (pick); at 0.75 her pass was reframed, the lead's head gone from its corner.
+  - The pilot's pass at 0.75 painted a lantern into his scarf, just below the chin (as on the first group plate): his
+    fade rows now end at his beard, 246-262 (drafted 268-304); his face sits on the pass's alignment (shift 0).
+  - Her back panel (v3, a fresh take): both seeds from behind, no pin; pick s1226. Her sheet, recomposed
+    (`sheets.py compose oss`), is complete: `review/m3/sheet_oss.jpg`.
+- **Round 3** (human interventions 17), on verse 2's opening (TM08, 19.30-26.18 s), the five-person plate: four
+  composites, `config/lipsync_verse/x3_v02_{ac,ad,bc,bd}.json` (`scripts/verse_clips.py`), the pilot's part by (a) or
+  (b), the maintainer's by (c) or (d):
+  - (a) `copilot_backing`: the backing stem, "sings a Christmas carol";
+  - (b) `copilot_hum`: the bass stem, "hums the low bass part of a Christmas carol with his lips closed";
+  - (c) `oss_psyll`: `audio/stems/derived/perc_syll.wav` (`scripts/proxy_drives.py perc_syll`, new): the lead's own
+    sung onsets, "p" words on the kicks, "k" and "t" words on the snares, "s" words on the hats; in the window active
+    46% of the time, following the drums' envelope at 0.73;
+  - (d) `oss_keep`: the drums and percussion stems, "keeps the beat for a Christmas carol with her lips closed,
+    nodding in time".
+  - Takes go to `assets/gen/lipsync/faces/verse_02/v02_open/`: `lipsync_faces.py` takes a config's `"out"`, and
+    `verse_clips.py` writes `<plate>/<clip>` (the four-person test plate's takes stay in `v02_open/`; without it the
+    new takes would have been skipped as made and the prompt files overwritten). Takes: base 517.1 s, the lead 279.5,
+    copilot_backing 245.9, copilot_hum 246.5, oss_psyll 139.1, oss_keep 134.2.
+- **Mattes, three tries.**
+  - Try 1 (`m4_x3_v02_try1`, 1285 s, GPU 186.3 Wh, UPS 248.4 Wh: the base and the four face takes above): SAM 3.1's
+    text tracking lost the lead from the base take and held ChatGPT only in frames 1-5 and 33-56; the composite
+    stopped ("no person under" the lead's point).
+  - `lipsync_faces.py` now seeds the tracker with the plate's people (`"plate_mattes"`, from `face_pass.py measure`),
+    the whole plate for the base take and the face's crop, scaled, for a face take, and looks for no others.
+  - Try 2 (`m4_x3_v02_try2`, 78 s, GPU 5.2 Wh): the seeds as a multi-page TIFF; one person tracked. A check
+    (`m4_seed_diag`, 34 s, GPU 1.5 Wh): ComfyUI's LoadImage reads only a TIFF's first page. The seeds are now one PNG
+    per person, joined by ImageBatch.
+  - Try 3 (`m4_x3_v02`, stages 1-4): five people in the base take and in every face take; mean base/face IoU 0.88 to
+    0.96. The first two tries' mattes are in `archive/lipsync/verse_02/` (`v02_open_texttrack/`, `v02_open_seed1page/`).
+- **Breath puffs** (`scripts/breath_puffs.py`, new, a prototype for the comparison: the film's are the code layer at
+  M5): per onset of the part (librosa; the bass at least 0.35 s apart, its notes are long), a puff of warm-white vapour
+  leaves the mouth, swells, drifts 70-110 px to the darker side of the face and then up, broken into wisps by a rising
+  noise field, and fades in 1.2 s. Tuned on round 1's composite: warm white vanished on lit skin, straight up it
+  smudged the face, strongest at birth it smeared the lips, white on snow did not show. On (b) 11 puffs, on (d) 18.
+- **Mouths** (`scripts/mouth_drive.py`, which now reads `"out"` and the new drive): verse 2's mouths measured by hand on
+  the plate (`config/verse_clips.json`; measure's drafts sat up to 33 px off). Cavity s.d. (the darkest tenth of the
+  mouth window; the singers on the four-person plate gave 17 to 24):
+  - the maintainer on (c) 8.5, following the drums at +0.47 with no lag: the first drive that moves her mouth (rounds 1
+    and 2 gave 1.7 to 2.5): small shapes, "oo", parted lips, a flash of teeth; on (d) 1.7, closed as asked;
+  - the pilot on (b) 1.0, closed as asked; on (a) 4.2, though he plainly sings (the measure reads his teeth as closed);
+  - the lead 33.0, the twin 21.8, ChatGPT 14.4.
+- **Review:** `review/m4/x3_v02_grid.mp4` (the four, 2x2, with the song) and `x3_v02_grid_close.mp4` (the pilot and the
+  maintainer), sent to the human; `review/m4/verse_02_v02_open_comp_*_mouths.jpg`.
+- **To fix before a final clip:** a thin dark line round the lead's hair where his take meets the maintainer's (her
+  crop take's version of his outline shows at the edge of his matte).
+
+## 20. 2026-12-13 — Face passes on the other eight plates (GPU: FLUX.2)
+
+- Stage 5 of `m4_x3_v02`: `.venv/bin/python -I scripts/stills.py --stage face_pass_verse`, 48 takes, 36-47 s each;
+  2048 s, GPU 264.3 Wh, UPS 435.5 Wh. The whole batch: 2632 s, GPU 330.9 Wh, UPS 532.6 Wh; lowest 23.5 GB RAM
+  available, peak swap 5.6 GB.
+- **The UPS went over its rating** three times in stage 5: 954 W (106% of 900 W) at 20:41, then 684 and 927 W, each
+  with "LOWBATT" (its runtime estimate at that load, 2 minutes; the battery at 100%). Another project's CPU work ran at
+  the same time (load average 21.7 after the batch; a Remotion render with headless Chrome at about 13 cores just
+  after). Not stopped (not ours); the next GPU batch waits for it.
+- `face_pass.py compose --config config/face_pass/verse_<n>.json` for each: `assets/gen/stills/verse_<n>/<pick>_fp.png`,
+  `review/m3/<pick>_fp.jpg`; all nine: `review/m3/verse_plates_fp.jpg`. Faces checked before and after, each person.
+  - Verse 10's maintainer keeps the plate's face (compose's new `"keep"`): at 0.60 her pass tinted her crop purple and
+    her hair lavender; at 0.75 it reframed her as a portrait.
+  - Shifts of 10 to 15 px (verse 5's twin and pilot, verse 6's twin): the passes reframed slightly; aligned, the faces
+    hold. Verse 8's pilot: the bright shape at his scarf is his own lantern, in the plate.
+  - The twin smiles, lips closed, in most passes (her hero's smile); every face's lips closed or nearly.

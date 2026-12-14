@@ -1,0 +1,6 @@
+start	end	stage
+2026-12-13T20:21:49-05:00	2026-12-13T20:23:12-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_ac.json
+2026-12-13T20:23:15-05:00	2026-12-13T20:26:01-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_ad.json
+2026-12-13T20:26:04-05:00	2026-12-13T20:30:50-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_bc.json
+2026-12-13T20:30:53-05:00	2026-12-13T20:31:14-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_bd.json
+2026-12-13T20:31:17-05:00	2026-12-13T21:05:25-05:00	.venv/bin/python -I scripts/stills.py --stage face_pass_verse

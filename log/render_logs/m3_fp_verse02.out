@@ -1,0 +1,15 @@
+=== 19:48:49 .venv/bin/python -I scripts/stills.py fp_verse_02_claude_d60 fp_verse_02_oss_d60 fp_verse_02_oss_d75 fp_verse_02_copilot_d75 fp_verse_02_chatgpt_d60 fp_verse_02_gemini_d75
+fp_verse_02_claude_d60 seed 1225: assets/gen/stills/fp_verse_02_claude_d60/fp_verse_02_claude_d60_s1225.png (42.1 s)
+fp_verse_02_oss_d60 seed 1225: assets/gen/stills/fp_verse_02_oss_d60/fp_verse_02_oss_d60_s1225.png (36.1 s)
+fp_verse_02_oss_d75 seed 1225: assets/gen/stills/fp_verse_02_oss_d75/fp_verse_02_oss_d75_s1225.png (41.2 s)
+fp_verse_02_copilot_d75 seed 1225: assets/gen/stills/fp_verse_02_copilot_d75/fp_verse_02_copilot_d75_s1225.png (46.1 s)
+fp_verse_02_chatgpt_d60 seed 1225: assets/gen/stills/fp_verse_02_chatgpt_d60/fp_verse_02_chatgpt_d60_s1225.png (37.1 s)
+fp_verse_02_gemini_d75 seed 1225: assets/gen/stills/fp_verse_02_gemini_d75/fp_verse_02_gemini_d75_s1225.png (44.1 s)
+=== 19:52:59 .venv/bin/python -I scripts/stills.py sheet_oss_back --seeds 1226,1227
+sheet_oss_back seed 1226: assets/gen/stills/sheet_oss_back/sheet_oss_back_v3_s1226.png (61.3 s)
+sheet_oss_back seed 1227: assets/gen/stills/sheet_oss_back/sheet_oss_back_v3_s1227.png (55.1 s)
+Memory: lowest available 31.4 GB, peak swap 2.5 GB, peak VRAM 31.3 GB
+After stop: 36282 MB available
+Power, whole run: 382 s; GPU 48.602 Wh, mean 456.6 W, peak 585.68 W, peak 31857.0 MiB; UPS 68.952 Wh, mean 656.3 W, peak 765.0 W, ONLINE, 5 failed
+  stage 1: 247 s; GPU 32.422 Wh, mean 473.6 W, peak 585.68 W, peak 31857.0 MiB; UPS 45.181 Wh, mean 648.9 W, peak 765.0 W, ONLINE, 2 failed
+  stage 2: 117 s; GPU 15.5 Wh, mean 483.4 W, peak 584.64 W, peak 31857.0 MiB; UPS 21.822 Wh, mean 693.3 W, peak 765.0 W, ONLINE, 1 failed

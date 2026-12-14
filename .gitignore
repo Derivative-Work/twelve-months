@@ -54,3 +54,5 @@ release/
 # Working material from the agent's sessions (measurement scripts, trial outputs): local only, never committed or
 # published, and not in the manifest.
 scratch/
+# Lip-sync mattes replaced (large): in the manifest
+archive/lipsync/

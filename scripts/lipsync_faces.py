@@ -10,12 +10,17 @@ plate is made of several LongCat takes composited.
      SAM3_VideoTrack, text prompt "person"); the face's own person is the one under its "point" (plate pixels). The
      face take is laid inside the union of that person's two mattes, base and face take, frame by frame, widened by
      "dilate" pixels into the background (never into the other people) and feathered outside that: so neither take's
-     version of the person shows through the other, and the other carolers are always the base take's. The crop
+     version of the person shows through the other, and the other carolers are always the base take's.
+     With "plate_mattes" (the plate's people from scripts/face_pass.py measure; production log 19) the tracker starts
+     from those people instead of looking for them: on verse 2's plate the text search lost the lead and kept ChatGPT
+     only in flashes. The crop
      should hold the whole person, down to the frame's edge, so no seam crosses the body.
    - Without (faces_v11): a feathered ellipse (plate pixels: centre x, centre y, radius x, radius y). Where the
      ellipse cut the hair and the scarf, the base take's head showed through its soft edge (human interventions 12).
 
-Takes go to assets/gen/lipsync/faces/<clip id>/ (base_s<seed>.mp4, <face>_s<seed>.mp4, the crops as PNG, and the
+Takes go to assets/gen/lipsync/faces/<out>/, the config's "out" (default: the clip id; scripts/verse_clips.py writes
+<plate>/<clip id>, so takes of one clip on two plates never meet), with the prompt files and the log rows named by
+<out> with "_" for "/" (base_s<seed>.mp4, <face>_s<seed>.mp4, the crops as PNG, and the
 composite comp_s<seed>.mp4 with comp_s<seed>_song.mp4, the song muxed in; a config's "comp" renames the composite, so
 configs of one clip that differ only in their faces share the base take and every face take they have in common);
 faces are laid in the config's order, so a face further back goes first; prompts verbatim in log/prompts/lipsync/,
@@ -43,6 +48,7 @@ import comfy_client as cc  # noqa: E402
 import lipsync_test as lt  # noqa: E402
 
 CLIPS = Path("audio/test")
+FACES = Path("assets/gen/lipsync/faces")
 FPS = 25
 SAM3 = "sam3.1_multiplex_fp16.safetensors"  # Comfy-Org/sam3.1 @7bb8374 (SAM License), in ComfyUI's checkpoints
 
@@ -69,36 +75,58 @@ def frames(video):
     return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
 
 
+def out_tag(out_dir):
+    """The takes' folder under FACES, "/" read as "_": names the prompt files, the log rows and the staged inputs."""
+    return "_".join(out_dir.relative_to(FACES).parts)
+
+
 def take(cfg, image_path, audio_path, prompt, size, seed, dest, label):
     if dest.exists():
         return
     c = cfg["clip"]
+    tag = out_tag(dest.parent)
     image = lt.stage_input(image_path, Path(image_path).name)
     audio = lt.stage_input(audio_path, Path(audio_path).name)
     w, h = size
     stem = dest.stem
-    outputs, secs = cc.run(lt.graph(prompt, image, audio, seed, w, h, f"tm/lipsync/{c['id']}_{stem}"), timeout=7200)
+    outputs, secs = cc.run(lt.graph(prompt, image, audio, seed, w, h, f"tm/lipsync/{tag}_{stem}"), timeout=7200)
     vid = next(v for vs in outputs["save"].values() if isinstance(vs, list) for v in vs if isinstance(v, dict))
     cc.download(vid, dest)
-    (lt.PROMPTS / f"{c['id']}_{label}.txt").write_text(prompt + "\n")
+    (lt.PROMPTS / f"{tag}_{label}.txt").write_text(prompt + "\n")
     when = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
     with open(lt.LOG, "a") as f:
-        f.write(f"| {c['id']}_{stem} ({label}) | {c['start']:.2f}–{c['end']:.2f} | {seed} | {w}×{h} | `{image_path}` | "
+        f.write(f"| {tag}_{stem} ({label}) | {c['start']:.2f}–{c['end']:.2f} | {seed} | {w}×{h} | `{image_path}` | "
                 f"`{dest}` | {secs:.1f} | {when} |\n")
-    print(f"{c['id']} {stem}: {dest} ({secs:.1f} s)", flush=True)
+    print(f"{tag} {stem}: {dest} ({secs:.1f} s)", flush=True)
 
 
-def matte_graph(video, prefix, n_obj):
-    """SAM 3.1 tracks up to n_obj people through the take; each object's mask is saved, frame by frame, as PNG."""
+def matte_graph(video, prefix, n_obj, init=None):
+    """SAM 3.1 tracks up to n_obj people through the take; each object's mask is saved, frame by frame, as PNG. With
+    init (the first frame's people, the take's size) it tracks exactly those people from the first
+    frame and looks for no others; without, it finds them by the text "person". init: the staged PNGs, one per person
+    (LoadImage reads only the first page of a multi-page TIFF), joined by ImageBatch."""
     g = {
         "ckpt": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": SAM3}},
-        "text": {"class_type": "CLIPTextEncode", "inputs": {"text": "person", "clip": ["ckpt", 1]}},
         "load": {"class_type": "LoadVideo", "inputs": {"file": video}},
         "parts": {"class_type": "GetVideoComponents", "inputs": {"video": ["load", 0]}},
         "track": {"class_type": "SAM3_VideoTrack",
-                  "inputs": {"images": ["parts", 0], "model": ["ckpt", 0], "conditioning": ["text", 0],
+                  "inputs": {"images": ["parts", 0], "model": ["ckpt", 0],
                              "detection_threshold": 0.5, "max_objects": n_obj, "detect_interval": 1}},
     }
+    if init:
+        prev = None
+        for k, name in enumerate(init):
+            g[f"init_load{k}"] = {"class_type": "LoadImage", "inputs": {"image": name}}
+            if prev is None:
+                prev = [f"init_load{k}", 0]
+            else:
+                g[f"init_batch{k}"] = {"class_type": "ImageBatch", "inputs": {"image1": prev, "image2": [f"init_load{k}", 0]}}
+                prev = [f"init_batch{k}", 0]
+        g["init_mask"] = {"class_type": "ImageToMask", "inputs": {"image": prev, "channel": "red"}}
+        g["track"]["inputs"]["initial_mask"] = ["init_mask", 0]
+    else:
+        g["text"] = {"class_type": "CLIPTextEncode", "inputs": {"text": "person", "clip": ["ckpt", 1]}}
+        g["track"]["inputs"]["conditioning"] = ["text", 0]
     for k in range(n_obj):
         g[f"m{k}"] = {"class_type": "SAM3_TrackToMask", "inputs": {"track_data": ["track", 0], "object_indices": str(k)}}
         g[f"i{k}"] = {"class_type": "MaskToImage", "inputs": {"mask": [f"m{k}", 0]}}
@@ -106,13 +134,36 @@ def matte_graph(video, prefix, n_obj):
     return g
 
 
-def mattes(out_dir, name, seed, n_obj):
-    """<name>_s<seed>_mattes.npz: bool [object, frame, height, width], bit-packed along the width."""
+def seed_masks(cfg, size, crop=None):
+    """The plate's people (the config's "plate_mattes", from scripts/face_pass.py measure), for the first frame of a
+    take of the given size: the whole plate for the base take, or the face's crop, scaled. A person with under 1% of
+    the frame is left out."""
+    pm = np.load(cfg["plate_mattes"])["masks"]
+    if crop:
+        x0, y0, x1, y1 = crop
+        pm = pm[:, y0:y1, x0:x1]
+    w, h = size
+    out = [np.asarray(Image.fromarray(m.astype(np.uint8) * 255).resize((w, h), Image.BILINEAR)) > 127 for m in pm]
+    return np.stack([m for m in out if m.mean() >= 0.01])
+
+
+def mattes(out_dir, name, seed, n_obj, init=None):
+    """<name>_s<seed>_mattes.npz: bool [object, frame, height, width], bit-packed along the width. init: the first
+    frame's people (bool [person, height, width]), or None to find them by text."""
     dest = out_dir / f"{name}_s{seed}_mattes.npz"
     if dest.exists():
         return dest
-    video = lt.stage_input(out_dir / f"{name}_s{seed}.mp4", f"{out_dir.name}_{name}_s{seed}.mp4")
-    outputs, secs = cc.run(matte_graph(video, f"tm/mattes/{out_dir.name}_{name}_s{seed}", n_obj), timeout=3600)
+    video = lt.stage_input(out_dir / f"{name}_s{seed}.mp4", f"{out_tag(out_dir)}_{name}_s{seed}.mp4")
+    staged = None
+    if init is not None:
+        n_obj = len(init)
+        staged = []
+        for k, m in enumerate(init):
+            png = out_dir / f"{name}_s{seed}_seed{k}.png"
+            Image.fromarray(m.astype(np.uint8) * 255).save(png)
+            staged.append(lt.stage_input(png, f"{out_tag(out_dir)}_{name}_s{seed}_seed{k}.png"))
+    outputs, secs = cc.run(matte_graph(video, f"tm/mattes/{out_tag(out_dir)}_{name}_s{seed}", n_obj, staged),
+                           timeout=3600)
     objs = []
     with tempfile.TemporaryDirectory() as tmp:
         for k in range(n_obj):
@@ -243,7 +294,7 @@ def main():
     cfg = json.load(open(a.config))
     lt.CFG = cfg  # lt.graph reads the model files from it
     c = cfg["clip"]
-    out_dir = Path("assets/gen/lipsync/faces") / c["id"]
+    out_dir = FACES / cfg.get("out", c["id"])
     out_dir.mkdir(parents=True, exist_ok=True)
     CLIPS.mkdir(parents=True, exist_ok=True)
     lt.PROMPTS.mkdir(parents=True, exist_ok=True)
@@ -263,10 +314,16 @@ def main():
                  face["name"])
         if any("matte" in f for f in cfg["faces"]):
             cc.free()
-            mattes(out_dir, "base", a.seed, cfg.get("people", 4))
+            seeded = "plate_mattes" in cfg
+            mattes(out_dir, "base", a.seed, cfg.get("people", 4),
+                   seed_masks(cfg, cfg["base"]["size"]) if seeded else None)
             for face in cfg["faces"]:
                 if "matte" in face:
-                    mattes(out_dir, face["name"], a.seed, face["matte"].get("people", 3))
+                    x0, y0, x1, y1 = face["crop"]
+                    s = face.get("scale", 2)
+                    size = [int(round((x1 - x0) * s)), int(round((y1 - y0) * s))]
+                    mattes(out_dir, face["name"], a.seed, face["matte"].get("people", 3),
+                           seed_masks(cfg, size, face["crop"]) if seeded else None)
     composite(cfg, out_dir, a.seed)
 
 

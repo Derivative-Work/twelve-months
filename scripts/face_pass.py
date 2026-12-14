@@ -16,7 +16,7 @@ crops    cuts each person's box from the plate take into assets/gen/face_pass/<t
          stills.py makes them like any other still: `scripts/stills.py --stage face_pass2`.
 matte    SAM 3.1 person mattes of the plate take, through ComfyUI (run inside scripts/comfy_batch.sh):
          assets/gen/face_pass/<take>/mattes.npz, bool [person, height, width].
-compose  lays each person's picked pass back (config/picks.json: the first of the person's pass items with a pick;
+compose  lays each person's picked pass back (a person with "keep", a note, keeps the plate's own face) (config/picks.json: the first of the person's pass items with a pick;
          with none, the first pass's seed 1225): scaled to its box, aligned
          to the crop by phase correlation (at most max_shift px), weighted by the person's matte ("dilate" px into the
          background, never into another person, or shrunk by a negative "dilate"; feathered), ramped at the box's inner edges, and faded out between
@@ -279,6 +279,9 @@ def compose():
     out = plate.copy()
     report = []
     for name, p in CFG["people"].items():
+        if p.get("keep"):  # the plate's own face stays: every pass failed (the note says why)
+            report.append(f"{name}: kept as on the plate ({p['keep']})")
+            continue
         x0, y0, x1, y1 = p["box"]
         bw, bh = x1 - x0, y1 - y0
         its = [item(name, ps) for ps in p.get("passes", list(CFG["passes"]))]

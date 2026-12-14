@@ -7,7 +7,9 @@ box of the SAM 3.1 person matte under the caroler's point (from the plate's face
 side and above, grown to whole pixels at the largest scale (2, 1.5, 1.25, 1, 0.75) that keeps the model's frame
 within 0.7 MP. Faces are laid back to front (the higher face first). Mouths for the review come from
 assets/gen/face_pass/<take>/measure.json (scripts/face_pass.py measure), when it exists. The m_onsets are the clip's
-words in the lead's WhisperX transcript that start with m, p or b.
+words in the lead's WhisperX transcript that start with m, p or b. Takes go to assets/gen/lipsync/faces/<plate>/<clip id>/
+(the config's "out"; the front_test plate's stay in <clip id>/, where production logs 16 and 17 put them). An entry's
+"puffs" (caroler:drive[:gap]) is copied for scripts/breath_puffs.py.
 Usage: .venv/bin/python -I scripts/verse_clips.py [id ...]   (default: every clip and experiment whose plate is ready)
 """
 import json
@@ -67,7 +69,8 @@ def person_at(m, x, y, r=6):
 
 
 def config(entry, clip):
-    got = plate(entry.get("plate", clip["plate"]))
+    plate_name = entry.get("plate", clip["plate"])
+    got = plate(plate_name)
     if got is None or not got[1].exists():
         return None
     p, image, work, fp_path = got
@@ -90,7 +93,7 @@ def config(entry, clip):
         crop, s = crop_for(mattes[person_at(mattes, *people[f["caroler"]]["point"])], W, H)
         faces.append({"name": f["name"], "caroler": f["caroler"], "drive": V["drives"][f["drive"]], "crop": crop, "scale": s,
                       "prompt": V["face_prompt"].format(desc=c["desc"], action=V["actions"][f["action"]].format(his=his.lower()),
-                                                        His=his, snow=p["snow"], shot=p["shot"]),
+                                                        His=his, snow=p["snow"].replace("their", his.lower()), shot=p["shot"]),
                       "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3}})
     onsets = {f"{w.strip('.,!?')} ({w.strip('.,!?')[0].lower()})": round(t, 2) for w, t in words()
               if clip["start"] <= t < clip["end"] and w.strip('.,!?"')[:1].lower() in "mpb"}
@@ -100,8 +103,11 @@ def config(entry, clip):
         "song": "audio/song/twelve-months-suno.wav",
         "clip": {"id": clip["id"], "shot": clip["shot"], "line": clip["line"], "start": clip["start"], "end": clip["end"],
                  "sings": clip["sings"], "m_onsets": onsets},
+        "out": p.get("out", "{plate}/{clip}").format(plate=plate_name, clip=clip["id"]),
         **({"comp": entry["comp"]} if "comp" in entry else {}),
+        **({"puffs": entry["puffs"]} if "puffs" in entry else {}),
         "plate": str(image), "people": len(people),
+        **({"plate_mattes": str(Path("assets/gen/face_pass") / work / "mattes.npz")} if "image" not in p else {}),
         "base": {"drive": V["drives"]["backing"], "size": [W, H],
                  "prompt": (f"At night, {NUMBER[len(people)]} carolers stand together {p['where']}, and sing a "
                             f"Christmas carol: {V['base_cast'][str(len(people))]}. Paper lanterns light their faces warmly from below, {p['snow']}, and "

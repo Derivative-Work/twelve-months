@@ -1,0 +1,17 @@
+=== 19:56:11 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_ac.json
+verse_02_v02_open base_s1225: assets/gen/lipsync/faces/verse_02/v02_open/base_s1225.mp4 (517.1 s)
+verse_02_v02_open copilot_backing_s1225: assets/gen/lipsync/faces/verse_02/v02_open/copilot_backing_s1225.mp4 (245.9 s)
+verse_02_v02_open oss_psyll_s1225: assets/gen/lipsync/faces/verse_02/v02_open/oss_psyll_s1225.mp4 (139.1 s)
+verse_02_v02_open claude_s1225: assets/gen/lipsync/faces/verse_02/v02_open/claude_s1225.mp4 (279.5 s)
+mattes base: assets/gen/lipsync/faces/verse_02/v02_open/base_s1225_mattes.npz (5, 172, 720, 1280), people found: 5 (23.0 s)
+mattes copilot_backing: assets/gen/lipsync/faces/verse_02/v02_open/copilot_backing_s1225_mattes.npz (3, 172, 960, 624), people found: 3 (12.0 s)
+mattes oss_psyll: assets/gen/lipsync/faces/verse_02/v02_open/oss_psyll_s1225_mattes.npz (3, 172, 864, 480), people found: 3 (11.0 s)
+mattes claude: assets/gen/lipsync/faces/verse_02/v02_open/claude_s1225_mattes.npz (3, 172, 864, 752), people found: 3 (13.0 s)
+matte copilot_backing: {"object base": 1, "object face": 0, "people in base": 5, "mean IoU base/face": 0.929, "min IoU": 0.884, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+matte oss_psyll: {"object base": 2, "object face": 1, "people in base": 5, "mean IoU base/face": 0.875, "min IoU": 0.826, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 0}
+no person under (305, 474): cover [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+Stopped at this stage (exit 1)
+Memory: lowest available 25.4 GB, peak swap 2.5 GB, peak VRAM 31.2 GB
+After stop: 36098 MB available
+Power, whole run: 1285 s; GPU 186.336 Wh, mean 521.8 W, peak 583.9 W, peak 32099.0 MiB; UPS 248.386 Wh, mean 724.6 W, peak 792.0 W, ONLINE, 29 failed
+  stage 1: 1271 s; GPU 186.217 Wh, mean 527.6 W, peak 583.9 W, peak 32099.0 MiB; UPS 248.386 Wh, mean 724.6 W, peak 792.0 W, ONLINE, 27 failed

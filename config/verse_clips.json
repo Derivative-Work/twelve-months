@@ -104,7 +104,30 @@
       "where": "on a snowy front path, seen from an open front door",
       "snow": "a few snowflakes lie on their shoulders",
       "behind": "a half-built house in its bare timber frame stands across the street",
-      "shot": "Medium shot"
+      "shot": "Medium shot",
+      "mouths": {
+        "claude": [
+          0.212,
+          0.678
+        ],
+        "oss": [
+          0.284,
+          0.389
+        ],
+        "copilot": [
+          0.515,
+          0.318
+        ],
+        "chatgpt": [
+          0.724,
+          0.311
+        ],
+        "gemini": [
+          0.748,
+          0.619
+        ]
+      },
+      "mouths_note": "Measured by hand on verse_02_s1227_fp (plate px: lead 272,488; maintainer 364,280; pilot 659,229; ChatGPT 927,224; twin 957,446): measure's drafts sat up to 33 px off (the lead's fringe pulls his face mask's centre sideways), outside the 36x20 px window that scripts/mouth_drive.py reads."
     },
     "verse_04": {
       "where": "on the snowy porch steps of a house, seen from its open front door",

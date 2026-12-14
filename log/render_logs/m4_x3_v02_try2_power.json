@@ -1,0 +1,56 @@
+{
+  "name": "m4_x3_v02",
+  "run": {
+    "window": [
+      "2026-12-13T20:19:04-05:00",
+      "2026-12-13T20:20:22-05:00"
+    ],
+    "seconds": 78.1,
+    "gpu": {
+      "energy_wh": 5.246,
+      "samples": 79,
+      "peak_power_w": 583.49,
+      "mean_power_w": 239.1,
+      "peak_mem_mib": 4147.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 8.944,
+      "samples": 37,
+      "failed_samples": 0,
+      "peak_power_w": 774.0,
+      "mean_power_w": 412.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T20:19:13-05:00",
+        "2026-12-13T20:20:16-05:00"
+      ],
+      "seconds": 63.0,
+      "gpu": {
+        "energy_wh": 5.012,
+        "samples": 63,
+        "peak_power_w": 583.49,
+        "mean_power_w": 287.2,
+        "peak_mem_mib": 4147.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 8.259,
+        "samples": 32,
+        "failed_samples": 0,
+        "peak_power_w": 774.0,
+        "mean_power_w": 448.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x3_v02_ac.json"
+    }
+  ]
+}

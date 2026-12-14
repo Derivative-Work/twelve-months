@@ -1,0 +1,56 @@
+{
+  "name": "m4_seed_diag",
+  "run": {
+    "window": [
+      "2026-12-13T20:20:40-05:00",
+      "2026-12-13T20:21:14-05:00"
+    ],
+    "seconds": 34.0,
+    "gpu": {
+      "energy_wh": 1.542,
+      "samples": 35,
+      "peak_power_w": 575.13,
+      "mean_power_w": 159.5,
+      "peak_mem_mib": 3763.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 2.311,
+      "samples": 8,
+      "failed_samples": 1,
+      "peak_power_w": 774.0,
+      "mean_power_w": 356.6,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T20:20:48-05:00",
+        "2026-12-13T20:21:05-05:00"
+      ],
+      "seconds": 17.0,
+      "gpu": {
+        "energy_wh": 1.26,
+        "samples": 17,
+        "peak_power_w": 575.13,
+        "mean_power_w": 271.0,
+        "peak_mem_mib": 3763.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 1.911,
+        "samples": 5,
+        "failed_samples": 0,
+        "peak_power_w": 774.0,
+        "mean_power_w": 460.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I /tmp/claude-1000/s/331102988919/sam/seed_diag.py"
+    }
+  ]
+}

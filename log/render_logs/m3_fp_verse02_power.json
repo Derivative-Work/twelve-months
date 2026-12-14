@@ -1,0 +1,82 @@
+{
+  "name": "m3_fp_verse02",
+  "run": {
+    "window": [
+      "2026-12-13T19:48:42-05:00",
+      "2026-12-13T19:55:05-05:00"
+    ],
+    "seconds": 382.2,
+    "gpu": {
+      "energy_wh": 48.602,
+      "samples": 383,
+      "peak_power_w": 585.68,
+      "mean_power_w": 456.6,
+      "peak_mem_mib": 31857.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 68.952,
+      "samples": 240,
+      "failed_samples": 5,
+      "peak_power_w": 765.0,
+      "mean_power_w": 656.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-13T19:48:49-05:00",
+        "2026-12-13T19:52:56-05:00"
+      ],
+      "seconds": 247.0,
+      "gpu": {
+        "energy_wh": 32.422,
+        "samples": 247,
+        "peak_power_w": 585.68,
+        "mean_power_w": 473.6,
+        "peak_mem_mib": 31857.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 45.181,
+        "samples": 176,
+        "failed_samples": 2,
+        "peak_power_w": 765.0,
+        "mean_power_w": 648.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py fp_verse_02_claude_d60 fp_verse_02_oss_d60 fp_verse_02_oss_d75 fp_verse_02_copilot_d75 fp_verse_02_chatgpt_d60 fp_verse_02_gemini_d75"
+    },
+    {
+      "window": [
+        "2026-12-13T19:52:59-05:00",
+        "2026-12-13T19:54:56-05:00"
+      ],
+      "seconds": 117.0,
+      "gpu": {
+        "energy_wh": 15.5,
+        "samples": 116,
+        "peak_power_w": 584.64,
+        "mean_power_w": 483.4,
+        "peak_mem_mib": 31857.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 21.822,
+        "samples": 61,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 693.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py sheet_oss_back --seeds 1226,1227"
+    }
+  ]
+}

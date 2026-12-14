@@ -1,0 +1,11 @@
+=== 20:20:48 .venv/bin/python -I /tmp/claude-1000/s/331102988919/sam/seed_diag.py
+pages read by LoadImage: 1
+object 0: 172 frames, frame 0 pixels 95773
+object 1: 172 frames, frame 0 pixels 0
+object 2: 172 frames, frame 0 pixels 0
+object 3: 172 frames, frame 0 pixels 0
+object 4: 172 frames, frame 0 pixels 0
+Memory: lowest available 27.4 GB, peak swap 2.5 GB, peak VRAM 3.5 GB
+After stop: 35844 MB available
+Power, whole run: 34 s; GPU 1.542 Wh, mean 159.5 W, peak 575.13 W, peak 3763.0 MiB; UPS 2.311 Wh, mean 356.6 W, peak 774.0 W, ONLINE, 1 failed
+  stage 1: 17 s; GPU 1.26 Wh, mean 271.0 W, peak 575.13 W, peak 3763.0 MiB; UPS 1.911 Wh, mean 460.8 W, peak 774.0 W, ONLINE

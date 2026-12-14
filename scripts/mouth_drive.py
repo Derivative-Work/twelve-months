@@ -7,7 +7,7 @@ way: the three on the backing +0.63 to +0.69. For each stem in STEMS, the clip's
 -60). The Pearson correlation of openness with each stem's loudness, at the best lag from 6 frames before to 6 after
 (a positive lag: the mouth follows the sound), in a table; and a sheet per take: each face's mouth every 2nd frame,
 with its openness and its own drive's loudness drawn under them.
-Writes review/m4/<clip id>_<comp>_mouths.jpg and prints the table (markdown).
+Writes review/m4/<out>_<comp>_mouths.jpg (<out>: the config's takes folder, "/" as "_"; by default the clip id) and prints the table (markdown).
 Usage: .venv/bin/python -I scripts/mouth_drive.py --config config/lipsync_verse/<id>.json [--seed 1225] [--video path]
 """
 import argparse
@@ -24,7 +24,8 @@ STEMS = {"lead": ["audio/stems/suno/0 Lead Vocals.wav"], "backing": ["audio/stem
          "bass": ["audio/stems/suno/3 Bass.wav"], "sib": ["audio/stems/derived/sibilance_lead_backing.wav"],
          "perc": ["audio/stems/suno/2 Drums.wav", "audio/stems/suno/6 Percussion.wav"],
          "bass8va": ["audio/stems/derived/bass_8va.wav"], "pvoice": ["audio/stems/derived/perc_voice.wav"],
-         "bsib": ["audio/stems/suno/3 Bass.wav", "audio/stems/derived/sibilance_lead_backing.wav"]}
+         "bsib": ["audio/stems/suno/3 Bass.wav", "audio/stems/derived/sibilance_lead_backing.wav"],
+         "psyll": ["audio/stems/derived/perc_syll.wav"]}
 F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 14)
 
 
@@ -74,7 +75,7 @@ def main():
     cfg = json.load(open(a.config))
     c = cfg["clip"]
     comp = cfg.get("comp", "comp")
-    video = Path(a.video) if a.video else Path("assets/gen/lipsync/faces") / c["id"] / f"{comp}_s{a.seed}.mp4"
+    video = Path(a.video) if a.video else Path("assets/gen/lipsync/faces") / cfg.get("out", c["id"]) / f"{comp}_s{a.seed}.mp4"
     fr = frames(video)
     n, H, W, _ = fr.shape
     drive_of = {f.get("caroler", f["name"]): f["drive"] for f in cfg.get("faces", [])}
@@ -120,7 +121,7 @@ def main():
                 if len(pts) > 1:
                     d.line(pts, fill=col, width=2)
             y += th + plot_h + 6
-    dest = Path("review/m4") / f"{c['id']}_{comp}_s{a.seed}_mouths.jpg"
+    dest = Path("review/m4") / f"{cfg.get('out', c['id']).replace('/', '_')}_{comp}_s{a.seed}_mouths.jpg"
     dest.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(dest, quality=88)
     print(f"\nsheet: {dest}")
