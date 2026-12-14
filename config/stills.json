@@ -4024,6 +4024,124 @@
       "denoise": 1.0,
       "v": 1,
       "mask": "assets/gen/prop_pass/verse_10_v5_s1225/bells_mask.png"
+    },
+    "pp_verse_02_copilot_e_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        848,
+        1184
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_02_v3_s1225/copilot_e_crop.png"
+      ],
+      "_note": "Prop pass on verse_02_v3_s1225, box [150, 60, 610, 700] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older man in the leather aviator cap holds no lantern: his hand and the glowing lantern hanging from it, between him and the young man, are gone, and the black wool of their two overcoats shows there, lit warmly by the young man's lantern. The young man still holds his one lantern. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_e_mask.png"
+    },
+    "pp_verse_05_bells_big_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        976,
+        1024
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_05_v3_s1225/bells_big_crop.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_05_v3_s1225, box [330, 150, 880, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket holds her one glowing paper lantern by its wire handle in her right hand, and in her left hand holds up the strap of sleigh bells from image 2 by its leather loop, its seven round brass bells in one row hanging straight down from her fist in front of her jacket. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_05_v3_s1225/bells_big_mask.png"
+    },
+    "pp_verse_08_lead_big_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        944,
+        1056
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/lead_big_out.png"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [430, 120, 960, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The young man in the charcoal overcoat holds only one lantern, the one on the left of the picture: the lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his other arm hanging at his side. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v3_s1227/lead_big_mask.png"
+    },
+    "pp_verse_09_edge_e_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        752,
+        1312
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_09_v3_s1225/edge_e_crop.png"
+      ],
+      "_note": "Prop pass on verse_09_v3_s1225, box [180, 200, 480, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  At the left edge, by the door frame, there is no hand: the hand reaching in there is gone, and the cream-painted door edge and the young man's black coat show where it was. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_09_v3_s1225/edge_e_mask.png"
+    },
+    "pp_verse_09_hands_e_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        800,
+        1248
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_09_v3_s1225/hands_e_out.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_09_v3_s1225, box [470, 160, 830, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The silver-haired woman holds the leather loop of the strap of sleigh bells from image 2 in her two hands at her waist, both hands sharp and whole, its seven round brass bells in one row hanging straight down in front of her jacket, and her one glowing paper lantern hangs just below by its wire handle from the same hands. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_09_v3_s1225/hands_e_mask.png"
+    },
+    "pp_verse_10_lantern_e_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_10_v5_s1225/lantern_e_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_10_v5_s1225, box [300, 60, 840, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The lantern at the bottom right, held by the ringed hand of the man behind, is a whole glowing square paper lantern like the one in image 2, on a thin dark wire frame, its arched wire handle rising into his hand; the silver-haired woman's strap of sleigh bells hangs in front of her olive-green jacket beside it. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_10_v5_s1225/lantern_e_mask.png"
+    },
+    "pp_verse_11_twin_hold_m100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_11_v3_s1225/twin_hold_crop.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_11_v3_s1225, box [440, 260, 640, 460] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The woman in the blue-violet scarf, standing behind, holds her glowing paper lantern like the one in image 2 up by the top of its wire handle in her raised hand, her arm coming down out of her grey coat sleeve. Nothing else changes",
+      "init": "assets/gen/prop_pass/verse_11_v3_s1225/twin_hold_crop.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_11_v3_s1225/twin_hold_mask.png"
     }
   }
 }

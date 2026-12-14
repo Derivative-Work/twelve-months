@@ -53,7 +53,8 @@
       },
       "edit": "The young man's right arm, on the picture's right, hangs down at his side in his charcoal coat sleeve, his hand empty and out of sight below. Nothing else changes.",
       "tex": "the front of a young man's charcoal wool overcoat, dusted with snow, in shadow",
-      "edit_e": "The young man in the charcoal overcoat holds only one lantern: the glowing lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his arm hanging at his side. Nothing else changes."
+      "edit_e": "The young man in the charcoal overcoat holds only one lantern: the glowing lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his arm hanging at his side. Nothing else changes.",
+      "skip": "the clear stayed a blur; the edit drew a new scene (production log 26)"
     },
     "bells": {
       "box": [
@@ -87,6 +88,28 @@
         "c100": 1.0
       },
       "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row, lit warmly by her lantern. Nothing else changes."
+    },
+    "lead_big": {
+      "box": [
+        430,
+        120,
+        960,
+        720
+      ],
+      "ref_out": true,
+      "mask": [
+        [
+          "rect",
+          668,
+          425,
+          840,
+          720
+        ]
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The young man in the charcoal overcoat holds only one lantern, the one on the left of the picture: the lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his other arm hanging at his side. Nothing else changes."
     }
   }
 }

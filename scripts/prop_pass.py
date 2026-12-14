@@ -23,7 +23,7 @@ again where its "clear" says), for a second pass over the first. But the texture
 (production log 25). A pass named "e..." (edit) draws from noise, the region's original crop as image 1 and the props
 after it, with "edit_e" saying what goes and what shows where it was: FLUX.2's own editing, which removes; it redraws
 the whole crop a little differently, so compose takes only its mask ("compose_mask"), aligned by phase correlation and
-shifted to the plate's mean colour in a ring around the mask. compose lays a masked pass back through its mask, in
+its colours mapped to the plate's by an RGB transform fitted in a ring around the mask (colour_match). compose lays a masked pass back through its mask, in
 place; others by the box; regions in order, so a later one lies over an earlier. A region with "skip" (a note) is left
 out of both.
 
@@ -131,6 +131,9 @@ def crops():
                     filled = filled * (1 - a) + tile * a
             Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
         orig = WORK / f"{name}_crop.png"
+        if r.get("ref_out"):  # image 1 of an edit is the plate as composed so far (the earlier regions' fixes in it)
+            orig = WORK / f"{name}_out.png"
+            Image.open(GEN / CFG["plate"] / f"{CFG['out']}.png").convert("RGB").crop((x0, y0, x1, y1)).save(orig)
         mask_path = None
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
@@ -167,6 +170,26 @@ def crops():
     STILLS_PATH.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n")
 
 
+def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05):
+    """The take's colours mapped to the plate's by an affine RGB transform (3x3 and an offset), fitted by least squares
+    on the pixels of a ring around the mask, where the take and the plate show the same thing; pulled towards no change
+    by a small ridge. The edits come back cooler and bluer than the plate (production log 26), and a mean shift alone
+    turned a violet scarf orange."""
+    from scipy import ndimage
+    m = np.asarray(Image.open(mask_path).convert("L"), np.float32) / 255
+    ring = ndimage.binary_dilation(m > 0.05, iterations=ring_px) & (m <= 0.05)
+    ring_new = np.roll(ring, (-dy, -dx), (0, 1))  # the take moves by (dy, dx) onto the plate
+    if ring.sum() < 200:
+        return new
+    X = np.concatenate([new[ring_new] / 255, np.ones((int(ring.sum()), 1), np.float32)], 1)
+    Y = ref[ring] / 255
+    eye = np.vstack([np.eye(3), np.zeros((1, 3))]).astype(np.float32)
+    lam = ridge * len(X)
+    M = np.linalg.solve(X.T @ X + lam * np.eye(4), X.T @ Y + lam * eye)
+    flat = np.concatenate([new.reshape(-1, 3) / 255, np.ones((new.shape[0] * new.shape[1], 1), np.float32)], 1)
+    return np.clip(flat @ M * 255, 0, 255).reshape(new.shape).astype(np.float32)
+
+
 def compose():
     from face_pass import phase_shift
     plate = np.asarray(Image.open(PLATE).convert("RGB")).astype(np.float32)
@@ -188,13 +211,8 @@ def compose():
             dy = dx = 0
         else:
             dy, dx = phase_shift(out[y0:y1, x0:x1].mean(2), new.mean(2), CFG.get("max_shift", 16))
-        if spec.get("compose_mask"):  # an edit from noise: its colour shifted to the plate's around the mask
-            from scipy import ndimage
-            m = np.asarray(Image.open(spec["compose_mask"]).convert("L"), np.float32) / 255
-            ring = (ndimage.binary_dilation(m > 0.05, iterations=12) & (m <= 0.05))
-            ring_new = np.roll(ring, (-dy, -dx), (0, 1))  # the take moves by (dy, dx) onto the plate
-            if ring.sum() > 50:
-                new = new + (out[y0:y1, x0:x1][ring].mean(0) - new[ring_new].mean(0))[None, None, :]
+        if spec.get("compose_mask"):  # an edit from noise: its colours mapped to the plate's around the mask
+            new = colour_match(new, out[y0:y1, x0:x1], spec["compose_mask"], dy, dx)
         placed = np.zeros_like(plate)
         ya, yb, xa, xb = max(0, y0 + dy), min(H, y0 + dy + bh), max(0, x0 + dx), min(W, x0 + dx + bw)
         placed[ya:yb, xa:xb] = new[ya - y0 - dy:yb - y0 - dy, xa - x0 - dx:xb - x0 - dx]

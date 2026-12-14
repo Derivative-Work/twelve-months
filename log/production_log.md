@@ -790,3 +790,27 @@ in) for listening.
   floating lantern t55 (to compare with the edit).
 - Running (`m3_prop_pass7`): ten edits (verse 05, 06, 08, 09 ×3, 10, 11, 12) and verse 10's strap of bells on its
   base, at seeds 1225 and 1226.
+
+## 26. 2026-12-14 — Edits keep the framing only with a face in the crop; colours fitted, not shifted (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_prop_pass7` (1287 s; GPU 178.6 Wh; UPS 252.0 Wh, peak 783 W): ten edits and verse 10's
+  strap of bells, at seeds 1225 and 1226 (22 takes).
+- **The edits** (`e100`): where the crop shows a face or a whole figure they keep the framing and do as told: verse
+  06's earring gone (both seeds), verse 09's twin's lantern gone (both), verse 09's chest lantern gone (s1226; s1225
+  put a hand on her chest), verse 10's second hand on the middle lantern gone (s1225). Where the crop is mostly plain
+  coat they draw a new scene: verse 05 (a full-length woman in the snow, both seeds), verse 08 (the young man full
+  length in a snowy wood), verse 09's door edge (s1226 two new people; s1225 kept the hand). Told "the woman behind
+  shows where it was", verse 11 and 12 painted a new face where the lantern had been (both seeds each): rejected.
+- Verse 10's strap (`c100` on the texture pass's base): s1226 hangs from her hand; s1225 lies on her jacket.
+- **Colour:** the edits come back cooler and bluer than the plate (ring mean RGB 37, 48, 88 against 78, 50, 47 on verse
+  10). Shifting the mean turned the violet scarf orange; compose now fits an RGB transform (3×3 and an offset, least
+  squares with a small pull to no change) on a 30 px ring around the mask, where take and plate show the same thing
+  (`colour_match`). With it the earring, the twin's coat and verse 10's scarf join the plate with no seam to be seen.
+- Composed and looked at hand by hand: verse 06 and 12 read right; verse 09's twin and the maintainer's chest right,
+  but the maintainer's hands ghosted where the chest's mask edge crosses the earlier pass's hands; verse 02's gap a
+  hard black block; verse 10's fourth lantern a flat white sheet with no handle, the ringed hand holding nothing; verse
+  08's lead still with two lanterns; verse 05 untouched.
+- **Next** (`m3_prop_pass8`, running): every failed edit again with a bigger box that takes in the faces above (verse
+  02's gap, 05's bells, 08's second lantern, 09's door edge and hands, 10's fourth lantern); where an edit should keep
+  the fixes already made, image 1 is the plate as composed so far ("ref_out"). Verse 11's floating lantern gets a hand
+  instead (`twin_hold`, an add).

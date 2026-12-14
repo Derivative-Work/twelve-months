@@ -35,7 +35,8 @@
       },
       "edit": "Behind the silver-haired woman's head there is only the dove-grey coat of the woman with the braid, nothing in front of it. Nothing else changes.",
       "tex": "a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat",
-      "edit_e": "The glowing paper lantern behind the silver-haired woman's head is gone: the grey wool coat of the woman standing behind her shows where it was. Nothing else changes."
+      "edit_e": "The glowing paper lantern behind the silver-haired woman's head is gone: the grey wool coat of the woman standing behind her shows where it was. Nothing else changes.",
+      "skip": "the clear stayed a blur or a flat patch; the edit drew a new face where the lantern was (production log 26)"
     },
     "chatgpt_hand": {
       "box": [
@@ -100,6 +101,30 @@
         "c100": 1.0
       },
       "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row beside her lantern, lit warmly by it. Nothing else changes."
+    },
+    "twin_hold": {
+      "box": [
+        440,
+        260,
+        640,
+        460
+      ],
+      "mask": [
+        [
+          "ellipse",
+          478,
+          286,
+          578,
+          354
+        ]
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The woman in the blue-violet scarf, standing behind, holds her glowing paper lantern like the one in {prop_lantern} up by the top of its wire handle in her raised hand, her arm coming down out of her grey coat sleeve. Nothing else changes."
     }
   }
 }

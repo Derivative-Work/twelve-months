@@ -122,11 +122,14 @@
       ],
       "props": [],
       "passes": {
+        "t55": 0.55,
+        "t70": 0.7,
         "e100": 1.0
       },
       "edit": "At the edge of the doorway there is only the young man's charcoal coat, no hand. Nothing else changes.",
       "tex": "the cream-painted edge of an open front door beside a black wool coat in shadow",
-      "edit_e": "The hand at the edge of the door is gone: the cream-painted door edge and the black coat beside it show where it was. Nothing else changes."
+      "edit_e": "The hand at the edge of the door is gone: the cream-painted door edge and the black coat beside it show where it was. Nothing else changes.",
+      "skip": "replaced by edge_e: the texture pass left a faint smudge (production log 26)"
     },
     "oss2": {
       "box": [
@@ -264,6 +267,52 @@
         "e100": 1.0
       },
       "edit_e": "The glowing paper lantern held against the silver-haired woman's chest is gone, and so is the cluster of brass bells at the bottom left: her olive-green waxed jacket, open over a cream knit sweater, and her patchwork scarf show where the lantern was, and the hem of her jacket where the bells were. Nothing else changes."
+    },
+    "edge_e": {
+      "box": [
+        180,
+        200,
+        480,
+        720
+      ],
+      "mask": [
+        [
+          "ellipse",
+          238,
+          528,
+          292,
+          606
+        ]
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "At the left edge, by the door frame, there is no hand: the hand reaching in there is gone, and the cream-painted door edge and the young man's black coat show where it was. Nothing else changes."
+    },
+    "hands_e": {
+      "box": [
+        470,
+        160,
+        830,
+        720
+      ],
+      "ref_out": true,
+      "mask": [
+        [
+          "rect",
+          555,
+          480,
+          690,
+          712
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The silver-haired woman holds the leather loop of the strap of sleigh bells from {prop_bells} in her two hands at her waist, both hands sharp and whole, its seven round brass bells in one row hanging straight down in front of her jacket, and her one glowing paper lantern hangs just below by its wire handle from the same hands. Nothing else changes."
     }
   },
   "passes": {

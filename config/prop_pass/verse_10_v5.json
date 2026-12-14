@@ -120,6 +120,31 @@
         "c100": 1.0
       },
       "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down in front of her jacket, lit warmly by the lanterns. Nothing else changes."
+    },
+    "lantern_e": {
+      "box": [
+        300,
+        60,
+        840,
+        720
+      ],
+      "ref_out": true,
+      "mask": [
+        [
+          "rect",
+          505,
+          560,
+          790,
+          720
+        ]
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The lantern at the bottom right, held by the ringed hand of the man behind, is a whole glowing square paper lantern like the one in {prop_lantern}, on a thin dark wire frame, its arched wire handle rising into his hand; the silver-haired woman's strap of sleigh bells hangs in front of her olive-green jacket beside it. Nothing else changes."
     }
   }
 }
