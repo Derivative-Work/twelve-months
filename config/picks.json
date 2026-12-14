@@ -43,6 +43,15 @@
     "pp_verse_04_right_m100": "pp_verse_04_right_m100_s1225",
     "pp_verse_09_lead_m100": "pp_verse_09_lead_m100_s1225",
     "pp_verse_09_twin_m100": "pp_verse_09_twin_m100_s1225",
-    "pp_verse_02_twin_m100": "pp_verse_02_twin_m100_s1225"
+    "pp_verse_02_twin_m100": "pp_verse_02_twin_m100_s1225",
+    "pp_verse_02_lead_hand_c100": "pp_verse_02_lead_hand_c100_s1225",
+    "pp_verse_04_oss_lantern_m100": "pp_verse_04_oss_lantern_m100_s1225",
+    "pp_verse_05_bells_c100": "pp_verse_05_bells_c100_s1225",
+    "pp_verse_06_bells_c100": "pp_verse_06_bells_c100_s1225",
+    "pp_verse_08_bells_c100": "pp_verse_08_bells_c100_s1226",
+    "pp_verse_09_oss2_c100": "pp_verse_09_oss2_c100_s1225",
+    "pp_verse_11_chatgpt_hand_m100": "pp_verse_11_chatgpt_hand_m100_s1225",
+    "pp_verse_11_bells_c100": "pp_verse_11_bells_c100_s1226",
+    "pp_verse_12_bells_c100": "pp_verse_12_bells_c100_s1225"
   }
 }

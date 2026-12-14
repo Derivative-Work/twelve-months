@@ -94,18 +94,39 @@
       ],
       "clear": [
         [
-          "ellipse",
+          "rect",
           238,
           528,
+          250,
+          606,
+          [
+            200,
+            540,
+            232,
+            600
+          ]
+        ],
+        [
+          "rect",
+          250,
+          528,
           292,
-          606
+          606,
+          [
+            300,
+            600,
+            340,
+            680
+          ]
         ]
       ],
       "props": [],
       "passes": {
-        "c100": 1.0
+        "t55": 0.55,
+        "t70": 0.7
       },
-      "edit": "At the edge of the doorway there is only the young man's charcoal coat, no hand. Nothing else changes."
+      "edit": "At the edge of the doorway there is only the young man's charcoal coat, no hand. Nothing else changes.",
+      "tex": "the cream-painted edge of an open front door beside a black wool coat in shadow"
     },
     "oss2": {
       "box": [
@@ -165,9 +186,48 @@
       ],
       "props": [],
       "passes": {
-        "c100": 1.0
+        "t55": 0.55,
+        "t70": 0.7
       },
-      "edit": "The woman in the dove-grey coat has nothing held in front of her, her coat front plain dove-grey wool and her scarf hanging down it. Nothing else changes."
+      "edit": "The woman in the dove-grey coat has nothing held in front of her, her coat front plain dove-grey wool and her scarf hanging down it. Nothing else changes.",
+      "tex": "the front of a woman's dove-grey wool coat and the long blue-to-violet end of her knitted scarf hanging down it, a few flakes of snow"
+    },
+    "oss2_tex": {
+      "box": [
+        500,
+        370,
+        800,
+        720
+      ],
+      "init_from": "oss2",
+      "clear": [
+        [
+          "rect",
+          585,
+          392,
+          708,
+          512
+        ],
+        [
+          "rect",
+          645,
+          512,
+          708,
+          556
+        ],
+        [
+          "rect",
+          515,
+          588,
+          575,
+          720
+        ]
+      ],
+      "passes": {
+        "t55": 0.55,
+        "t70": 0.7
+      },
+      "tex": "an older woman's worn olive-green waxed cotton jacket, open over a cream knit sweater, a patchwork scarf of mismatched wool hanging down its front, snow on the cloth"
     }
   },
   "passes": {

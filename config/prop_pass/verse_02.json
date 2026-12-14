@@ -59,6 +59,62 @@
         "c100": 1.0
       },
       "edit": "The young man in the charcoal overcoat holds his glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in his own left hand, at the end of his own charcoal coat sleeve coming down his side; the older man's dark hand above it holds his own lantern. Nothing else changes."
+    },
+    "copilot_lantern": {
+      "box": [
+        220,
+        380,
+        520,
+        640
+      ],
+      "init_from": "lead_hand",
+      "clear": [
+        [
+          "ellipse",
+          372,
+          392,
+          452,
+          456,
+          [
+            455,
+            400,
+            500,
+            470
+          ]
+        ],
+        [
+          "rect",
+          388,
+          448,
+          482,
+          545,
+          [
+            455,
+            400,
+            500,
+            470
+          ]
+        ],
+        [
+          "rect",
+          410,
+          540,
+          482,
+          636,
+          [
+            455,
+            400,
+            500,
+            470
+          ]
+        ]
+      ],
+      "passes": {
+        "t55": 0.55,
+        "t70": 0.7
+      },
+      "tex": "the black wool overcoats of two men standing close together, in deep shadow, a few flakes of snow on the cloth",
+      "_why": "the pilot's hand and lantern sat right over the lead's hand, so the pilot read as having two right arms (human interventions 22); the pilot's lantern goes, the lead keeps his"
     }
   },
   "passes": {

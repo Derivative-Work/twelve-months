@@ -20,14 +20,22 @@
           424,
           382,
           472,
-          508
+          508,
+          [
+            400,
+            300,
+            430,
+            370
+          ]
         ]
       ],
       "props": [],
       "passes": {
-        "c100": 1.0
+        "t55": 0.55,
+        "t70": 0.7
       },
-      "edit": "Behind the young man's shoulder there is only the black overcoat of the older man, nothing in front of it. Nothing else changes."
+      "edit": "Behind the young man's shoulder there is only the black overcoat of the older man, nothing in front of it. Nothing else changes.",
+      "tex": "a man's black wool overcoat in shadow, dusted with falling snow"
     },
     "bells": {
       "box": [
@@ -58,9 +66,10 @@
         "prop_bells"
       ],
       "passes": {
-        "c100": 1.0
+        "c100b": 1.0
       },
-      "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row above her glowing lantern, lit warmly by it. Nothing else changes."
+      "edit": "The silver-haired woman in the olive-green waxed jacket holds up in her left hand both the leather loop of the strap of sleigh bells from {prop_bells}, its seven round brass bells in one row hanging straight down beside her lantern, and the arched wire handle of her one glowing paper lantern, which hangs just below her hand. Nothing else changes.",
+      "_why_b": "c100 hung the lantern from the bottom of the strap (s1225) or the strap into the lantern (s1226)"
     }
   }
 }

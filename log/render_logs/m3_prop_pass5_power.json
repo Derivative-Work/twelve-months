@@ -1,0 +1,82 @@
+{
+  "name": "m3_prop_pass5",
+  "run": {
+    "window": [
+      "2026-12-14T13:35:41-05:00",
+      "2026-12-14T14:39:55-05:00"
+    ],
+    "seconds": 3853.1,
+    "gpu": {
+      "energy_wh": 559.155,
+      "samples": 3852,
+      "peak_power_w": 585.25,
+      "mean_power_w": 522.3,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 766.292,
+      "samples": 3807,
+      "failed_samples": 41,
+      "peak_power_w": 828.0,
+      "mean_power_w": 737.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T13:35:50-05:00",
+        "2026-12-14T14:16:59-05:00"
+      ],
+      "seconds": 2469.0,
+      "gpu": {
+        "energy_wh": 354.799,
+        "samples": 2467,
+        "peak_power_w": 585.25,
+        "mean_power_w": 517.5,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 486.352,
+        "samples": 1261,
+        "failed_samples": 27,
+        "peak_power_w": 801.0,
+        "mean_power_w": 705.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_02_lead_hand_c100 pp_verse_04_oss_lantern_m100 pp_verse_05_bells_c100 pp_verse_06_bells_c100 pp_verse_06_earring_c100 pp_verse_08_twin_hand_m100 pp_verse_08_lead_one_c100 pp_verse_08_bells_c100 pp_verse_09_edge_hand_c100 pp_verse_09_oss2_c100 pp_verse_09_twin2_c100 pp_verse_11_twin_lantern_c100 pp_verse_11_chatgpt_hand_m100 pp_verse_11_bells_c100 pp_verse_12_copilot_lantern_c100 pp_verse_12_bells_c100 --seeds 1225,1226"
+    },
+    {
+      "window": [
+        "2026-12-14T14:17:02-05:00",
+        "2026-12-14T14:39:46-05:00"
+      ],
+      "seconds": 1364.0,
+      "gpu": {
+        "energy_wh": 203.531,
+        "samples": 1363,
+        "peak_power_w": 572.73,
+        "mean_power_w": 537.6,
+        "peak_mem_mib": 30736.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 277.911,
+        "samples": 2533,
+        "failed_samples": 14,
+        "peak_power_w": 828.0,
+        "mean_power_w": 755.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py verse_10"
+    }
+  ]
+}

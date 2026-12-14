@@ -14,8 +14,14 @@ px): crops writes <region>_mask.png and the items inpaint (scripts/stills.py "ma
 {prop_lantern}. A region's own "passes" replace the config's. A region's "clear" (shapes as "mask") is filled from
 around it (OpenCV's inpainting) before the pass, into <region>_clear.png, the pass's image 1 and init, and joins the
 mask: a pass that has to remove or replace something (old bells, a lantern too many, a hand too many) first clears it,
-then only adds (production log 23). compose lays a masked pass back through its mask, in place; others by the box. A region with "skip" (a note) is
-left out of both.
+then only adds (production log 23). A clear shape's sixth item, a box of the plate, fills it with that patch's median
+colour and a matched grain in place of the blur (a dark coat where a lantern's light would bleed in). But what it cleared comes back as the blur it was given, so a pass named "t..."
+(texture) follows: no references at all, the init (the cleared crop) at that strength (0.55, 0.70) inside the mask,
+and the region's "tex" says what is there (wool coat, skin) so the model draws its texture back. A region's
+"init_from" (another region with the same box) starts from that region's picked take instead of the plate (cleared
+again where its "clear" says), for a second pass over the first. compose lays a masked pass back through its mask, in
+place; others by the box; regions in order, so a later one lies over an earlier. A region with "skip" (a note) is left
+out of both.
 
 crops    cuts each region from the plate take into assets/gen/prop_pass/<take>/<region>_crop.png and writes the stills
          items pp_<plate>_<region> (stage prop_pass, "takes" seeds) into config/stills.json: no init, refs [the crop,
@@ -46,6 +52,8 @@ PREFACE = ("Image 1 is a photograph: keep it exactly as it is, the people, their
 # the masked part came back as it was wherever the edit replaced something (production log 23)
 PREFACE_NOCROP = ("A night photograph of carolers on a snowy porch, lit warmly by glowing paper lanterns. {refs} "
                   "{edit}")
+# a pass named t...: only texture, where a clear left a blur; no references, so nothing is copied back
+PREFACE_TEX = "A close photograph at night in warm golden light, fine film grain, sharp natural texture: {edit}"
 PROP_REF = {"prop_bells": "the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle "
                           "and seven round brass sleigh bells riveted in one row",
             "prop_lantern": "the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame "
@@ -54,6 +62,15 @@ PROP_REF = {"prop_bells": "the strap of sleigh bells: keep its design exactly, a
 
 def item(region, ps=None):
     return f"pp_{CFG['plate']}_{region}" + (f"_{ps}" if ps else "")
+
+
+def picked(region):
+    """The region's picked item and take (config/picks.json; with none, its first pass at seed 1225)."""
+    picks = json.load(open("config/picks.json"))["stills"]
+    r = CFG["regions"][region]
+    its = [item(region, ps) for ps in (r.get("passes") or CFG.get("passes") or {None: 1})]
+    it = next((i for i in its if i in picks), its[0])
+    return it, picks.get(it, f"{it}_s1225")
 
 
 def gen_size(w, h, mp=1.0):
@@ -66,7 +83,7 @@ def shapes(spec, box):
     x0, y0, x1, y1 = box
     mk = Image.new("L", (x1 - x0, y1 - y0), 0)
     d = ImageDraw.Draw(mk)
-    for shape, a0, b0, a1, b1 in spec:
+    for shape, a0, b0, a1, b1, *_ in spec:
         (d.rectangle if shape == "rect" else d.ellipse)((a0 - x0, b0 - y0, a1 - x0, b1 - y0), fill=255)
     return mk
 
@@ -81,12 +98,34 @@ def crops():
         x0, y0, x1, y1 = r["box"]
         crop = WORK / f"{name}_crop.png"
         plate.crop((x0, y0, x1, y1)).save(crop)
+        base = plate.crop((x0, y0, x1, y1))
+        if r.get("init_from"):  # a second pass: the other region's picked take (the same box) is the start
+            src = CFG["regions"][r["init_from"]]
+            assert src["box"] == r["box"], f"{name}: init_from {r['init_from']} needs the same box"
+            it, stem = picked(r["init_from"])
+            base = Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+            crop = WORK / f"{name}_from.png"
+            base.save(crop)
+            print(f"{name}: from {stem}")
         if r.get("clear"):  # what must go is filled from around it first, so image 1 no longer shows it
             import cv2
             hole = np.asarray(shapes(r["clear"], r["box"]))
-            raw = np.asarray(plate.crop((x0, y0, x1, y1)))
+            raw = np.asarray(base)
             crop = WORK / f"{name}_clear.png"
-            Image.fromarray(cv2.inpaint(raw, hole, 15, cv2.INPAINT_TELEA)).save(crop)
+            filled = cv2.inpaint(raw, hole, 15, cv2.INPAINT_TELEA).astype(np.float32)
+            src = np.asarray(plate, np.float32)
+            for sh in r["clear"]:
+                if len(sh) == 6:  # the colour of a patch of the plate (sample box) in place of the blur, with grain
+                    from scipy import ndimage
+                    sx0, sy0, sx1, sy1 = sh[5]
+                    patch = src[sy0:sy1, sx0:sx1].reshape(-1, 3)
+                    rng = np.random.default_rng(1225)
+                    grain = ndimage.gaussian_filter(rng.normal(size=(y1 - y0, x1 - x0)), 1.0)
+                    grain = grain / (grain.std() + 1e-6) * min(4.0, float(patch.std(0).mean()))
+                    tile = np.median(patch, 0)[None, None, :] + grain[..., None]
+                    a = ndimage.gaussian_filter(np.asarray(shapes([sh], r["box"]), np.float32) / 255, 2)[..., None]
+                    filled = filled * (1 - a) + tile * a
+            Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
         mask_path = None
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
@@ -95,15 +134,21 @@ def crops():
             mask_path = WORK / f"{name}_mask.png"
             Image.fromarray(np.clip(mk, 0, 255).astype(np.uint8)).convert("RGB").save(mask_path)
         for ps, denoise in (r.get("passes") or CFG.get("passes") or {None: 1.0}).items():
+            tex = bool(ps and ps.startswith("t"))
+            props = [] if tex else r.get("props", [])
             first = 1 if ps and ps.startswith("n") else 2  # image number of the first prop
             refs = " ".join(f"Image {i + first} is a studio photograph, only a reference for {PROP_REF[p]}; its "
-                            f"backdrop and studio light are not used." for i, p in enumerate(r["props"]))
-            text = r.get("edit_n", r["edit"]) if first == 1 else r["edit"]  # "edit_n": the wording without the crop
-            edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(r["props"])})
+                            f"backdrop and studio light are not used." for i, p in enumerate(props))
+            if tex:
+                subject = PREFACE_TEX.format(edit=r["tex"])
+            else:
+                text = r.get("edit_n", r["edit"]) if first == 1 else r["edit"]  # "edit_n": the wording without the crop
+                edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(props)})
+                subject = (PREFACE_NOCROP if first == 1 else PREFACE).format(refs=refs, edit=edit)
             spec = {"stage": "prop_pass", "style": "film", "size": gen_size(x1 - x0, y1 - y0),
-                    "takes": CFG.get("takes", 2), "refs": ([] if first == 1 else [str(crop)]) + r["props"],
+                    "takes": CFG.get("takes", 2), "refs": ([] if first == 1 or tex else [str(crop)]) + props,
                     "_note": f"Prop pass on {CFG['take']}, box {r['box']} ({CFG_PATH}; scripts/prop_pass.py crops).",
-                    "subject": (PREFACE_NOCROP if first == 1 else PREFACE).format(refs=refs, edit=edit).rstrip(".")}
+                    "subject": subject.rstrip(".")}
             if ps:
                 spec.update({"init": str(crop), "denoise": denoise, "v": CFG.get("v", 1)})
                 if mask_path:
@@ -115,7 +160,6 @@ def crops():
 
 def compose():
     from face_pass import phase_shift
-    picks = json.load(open("config/picks.json"))["stills"]
     plate = np.asarray(Image.open(PLATE).convert("RGB")).astype(np.float32)
     H, W = plate.shape[:2]
     out = plate.copy()
@@ -127,9 +171,7 @@ def compose():
             continue
         x0, y0, x1, y1 = r["box"]
         bw, bh = x1 - x0, y1 - y0
-        its = [item(name, ps) for ps in (r.get("passes") or CFG.get("passes") or {None: 1})]
-        it = next((i for i in its if i in picks), its[0])
-        stem = picks.get(it, f"{it}_s1225")
+        it, stem = picked(name)
         new = np.asarray(Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((bw, bh), Image.LANCZOS))
         new = new.astype(np.float32)
         spec = json.load(open(STILLS_PATH))["items"][it]

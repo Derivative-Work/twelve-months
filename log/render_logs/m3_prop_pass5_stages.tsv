@@ -1,0 +1,3 @@
+start	end	stage
+2026-12-14T13:35:50-05:00	2026-12-14T14:16:59-05:00	.venv/bin/python -I scripts/stills.py pp_verse_02_lead_hand_c100 pp_verse_04_oss_lantern_m100 pp_verse_05_bells_c100 pp_verse_06_bells_c100 pp_verse_06_earring_c100 pp_verse_08_twin_hand_m100 pp_verse_08_lead_one_c100 pp_verse_08_bells_c100 pp_verse_09_edge_hand_c100 pp_verse_09_oss2_c100 pp_verse_09_twin2_c100 pp_verse_11_twin_lantern_c100 pp_verse_11_chatgpt_hand_m100 pp_verse_11_bells_c100 pp_verse_12_copilot_lantern_c100 pp_verse_12_bells_c100 --seeds 1225,1226
+2026-12-14T14:17:02-05:00	2026-12-14T14:39:46-05:00	.venv/bin/python -I scripts/stills.py verse_10

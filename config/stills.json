@@ -3489,6 +3489,377 @@
       "denoise": 1.0,
       "v": 1,
       "mask": "assets/gen/prop_pass/verse_12_v3_s1228/bells_mask.png"
+    },
+    "pp_verse_02_copilot_lantern_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1072,
+        928
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_02_v3_s1225, box [220, 380, 520, 640] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the black wool overcoats of two men standing close together, in deep shadow, a few flakes of snow on the cloth",
+      "init": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_lantern_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_lantern_mask.png"
+    },
+    "pp_verse_02_copilot_lantern_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1072,
+        928
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_02_v3_s1225, box [220, 380, 520, 640] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the black wool overcoats of two men standing close together, in deep shadow, a few flakes of snow on the cloth",
+      "init": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_lantern_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_02_v3_s1225/copilot_lantern_mask.png"
+    },
+    "pp_verse_05_bells_base_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1200,
+        832
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_05_v3_s1225, box [430, 440, 830, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of an older woman's worn olive-green waxed cotton jacket and the patchwork scarf of mismatched wool hanging down it, beside a black wool coat dusted with snow",
+      "init": "assets/gen/prop_pass/verse_05_v3_s1225/bells_base_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_05_v3_s1225/bells_base_mask.png"
+    },
+    "pp_verse_05_bells_base_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1200,
+        832
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_05_v3_s1225, box [430, 440, 830, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of an older woman's worn olive-green waxed cotton jacket and the patchwork scarf of mismatched wool hanging down it, beside a black wool coat dusted with snow",
+      "init": "assets/gen/prop_pass/verse_05_v3_s1225/bells_base_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_05_v3_s1225/bells_base_mask.png"
+    },
+    "pp_verse_06_earring_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_06_v3_s1226, box [400, 260, 540, 400] (config/prop_pass/verse_06.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: an older woman's bare ear lobe and the side of her neck, soft natural skin, a grey knitted scarf at her collar",
+      "init": "assets/gen/prop_pass/verse_06_v3_s1226/earring_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_06_v3_s1226/earring_mask.png"
+    },
+    "pp_verse_06_earring_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_06_v3_s1226, box [400, 260, 540, 400] (config/prop_pass/verse_06.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: an older woman's bare ear lobe and the side of her neck, soft natural skin, a grey knitted scarf at her collar",
+      "init": "assets/gen/prop_pass/verse_06_v3_s1226/earring_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_06_v3_s1226/earring_mask.png"
+    },
+    "pp_verse_08_lead_one_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        944,
+        1072
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_08_v3_s1227, box [600, 380, 900, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of a young man's charcoal wool overcoat, dusted with snow, in shadow",
+      "init": "assets/gen/prop_pass/verse_08_v3_s1227/lead_one_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_08_v3_s1227/lead_one_mask.png"
+    },
+    "pp_verse_08_lead_one_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        944,
+        1072
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_08_v3_s1227, box [600, 380, 900, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of a young man's charcoal wool overcoat, dusted with snow, in shadow",
+      "init": "assets/gen/prop_pass/verse_08_v3_s1227/lead_one_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_08_v3_s1227/lead_one_mask.png"
+    },
+    "pp_verse_09_edge_hand_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        800,
+        1248
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [200, 460, 340, 680] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the cream-painted edge of an open front door beside a black wool coat in shadow",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/edge_hand_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/edge_hand_mask.png"
+    },
+    "pp_verse_09_edge_hand_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        800,
+        1248
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [200, 460, 340, 680] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the cream-painted edge of an open front door beside a black wool coat in shadow",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/edge_hand_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/edge_hand_mask.png"
+    },
+    "pp_verse_09_twin2_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [800, 380, 1080, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of a woman's dove-grey wool coat and the long blue-to-violet end of her knitted scarf hanging down it, a few flakes of snow",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/twin2_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/twin2_mask.png"
+    },
+    "pp_verse_09_twin2_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [800, 380, 1080, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the front of a woman's dove-grey wool coat and the long blue-to-violet end of her knitted scarf hanging down it, a few flakes of snow",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/twin2_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/twin2_mask.png"
+    },
+    "pp_verse_09_oss2_tex_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [500, 370, 800, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: an older woman's worn olive-green waxed cotton jacket, open over a cream knit sweater, a patchwork scarf of mismatched wool hanging down its front, snow on the cloth",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/oss2_tex_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/oss2_tex_mask.png"
+    },
+    "pp_verse_09_oss2_tex_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 1,
+      "refs": [],
+      "_note": "Prop pass on verse_09_v3_s1225, box [500, 370, 800, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: an older woman's worn olive-green waxed cotton jacket, open over a cream knit sweater, a patchwork scarf of mismatched wool hanging down its front, snow on the cloth",
+      "init": "assets/gen/prop_pass/verse_09_v3_s1225/oss2_tex_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_09_v3_s1225/oss2_tex_mask.png"
+    },
+    "pp_verse_11_twin_lantern_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1088,
+        928
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_11_v3_s1225, box [440, 290, 640, 460] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat",
+      "init": "assets/gen/prop_pass/verse_11_v3_s1225/twin_lantern_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_11_v3_s1225/twin_lantern_mask.png"
+    },
+    "pp_verse_11_twin_lantern_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1088,
+        928
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_11_v3_s1225, box [440, 290, 640, 460] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat",
+      "init": "assets/gen/prop_pass/verse_11_v3_s1225/twin_lantern_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_11_v3_s1225/twin_lantern_mask.png"
+    },
+    "pp_verse_12_copilot_lantern_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_12_v3_s1228, box [380, 330, 540, 560] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a man's black wool overcoat in shadow, dusted with falling snow",
+      "init": "assets/gen/prop_pass/verse_12_v3_s1228/copilot_lantern_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_12_v3_s1228/copilot_lantern_mask.png"
+    },
+    "pp_verse_12_copilot_lantern_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_12_v3_s1228, box [380, 330, 540, 560] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a man's black wool overcoat in shadow, dusted with falling snow",
+      "init": "assets/gen/prop_pass/verse_12_v3_s1228/copilot_lantern_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_12_v3_s1228/copilot_lantern_mask.png"
+    },
+    "pp_verse_12_bells_c100b": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        880,
+        1136
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_12_v3_s1228/bells_clear.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_12_v3_s1228, box [740, 380, 1000, 720] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The silver-haired woman in the olive-green waxed jacket holds up in her left hand both the leather loop of the strap of sleigh bells from image 2, its seven round brass bells in one row hanging straight down beside her lantern, and the arched wire handle of her one glowing paper lantern, which hangs just below her hand. Nothing else changes",
+      "init": "assets/gen/prop_pass/verse_12_v3_s1228/bells_clear.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_12_v3_s1228/bells_mask.png"
+    },
+    "pp_verse_10_upper_hand_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_10_v5_s1225, box [380, 400, 540, 560] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a woman's dark grey wool coat in shadow and the violet end of her knitted scarf",
+      "init": "assets/gen/prop_pass/verse_10_v5_s1225/upper_hand_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_10_v5_s1225/upper_hand_mask.png"
+    },
+    "pp_verse_10_upper_hand_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        992
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_10_v5_s1225, box [380, 400, 540, 560] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: a woman's dark grey wool coat in shadow and the violet end of her knitted scarf",
+      "init": "assets/gen/prop_pass/verse_10_v5_s1225/upper_hand_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_10_v5_s1225/upper_hand_mask.png"
+    },
+    "pp_verse_10_base_t55": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1264,
+        784
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_10_v5_s1225, box [480, 520, 800, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the lower front of an older woman's olive-green waxed jacket and the ends of her patchwork scarf in shadow, and at the right the glowing white paper side of a square lantern on a thin dark wire frame",
+      "init": "assets/gen/prop_pass/verse_10_v5_s1225/base_clear.png",
+      "denoise": 0.55,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_10_v5_s1225/base_mask.png"
+    },
+    "pp_verse_10_base_t70": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1264,
+        784
+      ],
+      "takes": 2,
+      "refs": [],
+      "_note": "Prop pass on verse_10_v5_s1225, box [480, 520, 800, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "A close photograph at night in warm golden light, fine film grain, sharp natural texture: the lower front of an older woman's olive-green waxed jacket and the ends of her patchwork scarf in shadow, and at the right the glowing white paper side of a square lantern on a thin dark wire frame",
+      "init": "assets/gen/prop_pass/verse_10_v5_s1225/base_clear.png",
+      "denoise": 0.7,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_10_v5_s1225/base_mask.png"
     }
   }
 }

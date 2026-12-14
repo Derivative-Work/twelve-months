@@ -45,7 +45,62 @@
       "passes": {
         "c100": 1.0
       },
-      "edit": "The silver-haired woman in the olive-green waxed jacket holds up in her left hand the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging in front of her jacket, lit warmly by the lantern below; her one glowing paper lantern hangs from her other hand. Nothing else changes."
+      "edit": "The silver-haired woman in the olive-green waxed jacket holds up in her left hand the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging in front of her jacket, lit warmly by the lantern below; her one glowing paper lantern hangs from her other hand. Nothing else changes.",
+      "skip": "replaced by bells_base then bells2: the strap hung beside her hand, not from it, and the cleared parts stayed a blur"
+    },
+    "bells_base": {
+      "box": [
+        430,
+        440,
+        830,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          580,
+          488,
+          775,
+          605,
+          [
+            455,
+            560,
+            500,
+            620
+          ]
+        ],
+        [
+          "rect",
+          775,
+          488,
+          800,
+          605,
+          [
+            790,
+            600,
+            835,
+            690
+          ]
+        ],
+        [
+          "rect",
+          650,
+          605,
+          775,
+          720,
+          [
+            455,
+            560,
+            500,
+            620
+          ]
+        ]
+      ],
+      "passes": {
+        "t55": 0.55,
+        "t70": 0.7
+      },
+      "tex": "the front of an older woman's worn olive-green waxed cotton jacket and the patchwork scarf of mismatched wool hanging down it, beside a black wool coat dusted with snow"
     }
   }
 }

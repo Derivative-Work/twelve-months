@@ -1,0 +1,100 @@
+{
+  "_doc": "Prop pass on the verse plate verse_10_v5_s1225 (scripts/prop_pass.py; production log 24): the two rows, all five; a second hand on the middle lantern, a fourth lantern too many, and hand bells for the prop's strap.",
+  "plate": "verse_10",
+  "take": "verse_10_v5_s1225",
+  "out": "verse_10_v5_s1225_pp",
+  "takes": 2,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "upper_hand": {
+      "box": [
+        380,
+        400,
+        540,
+        560
+      ],
+      "clear": [
+        [
+          "ellipse",
+          422,
+          428,
+          500,
+          478
+        ]
+      ],
+      "passes": {
+        "t55": 0.55,
+        "t70": 0.7
+      },
+      "tex": "a woman's dark grey wool coat in shadow and the violet end of her knitted scarf"
+    },
+    "base": {
+      "box": [
+        480,
+        520,
+        800,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          515,
+          586,
+          652,
+          720,
+          [
+            640,
+            480,
+            680,
+            525
+          ]
+        ],
+        [
+          "rect",
+          540,
+          555,
+          590,
+          590,
+          [
+            640,
+            480,
+            680,
+            525
+          ]
+        ],
+        [
+          "rect",
+          652,
+          598,
+          758,
+          720,
+          [
+            400,
+            560,
+            440,
+            640
+          ]
+        ],
+        [
+          "rect",
+          758,
+          598,
+          778,
+          720,
+          [
+            800,
+            560,
+            840,
+            640
+          ]
+        ]
+      ],
+      "passes": {
+        "t55": 0.55,
+        "t70": 0.7
+      },
+      "tex": "the lower front of an older woman's olive-green waxed jacket and the ends of her patchwork scarf in shadow, and at the right the glowing white paper side of a square lantern on a thin dark wire frame"
+    }
+  }
+}

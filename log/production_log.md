@@ -734,3 +734,36 @@ in) for listening.
   and the bells, 09's door-edge hand and chest lantern and bells and the twin's lantern, 11's floating lantern and the
   bells, 12's floating lantern and the bells; hands: verse 04's maintainer's lantern, 08's twin's, 11's ChatGPT's), then
   verse 10 version 5: the five in two loose rows, three in front, two behind.
+
+## 24. 2026-12-14 — The fix regions; verse 10 in two rows; the texture pass (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_prop_pass5` (3853 s; GPU 559.2 Wh, mean 522 W; UPS 766.3 Wh, peak 828 W, no overload;
+  lowest available RAM 30.9 GB, swap 5.7 GB): stage 1, the sixteen regions of production log 23 at seeds 1225 and 1226
+  (32 takes, 2469 s); stage 2, verse 10 version 5 (four takes, 1364 s).
+- **What is added comes out right; what is cleared comes back as the blur it was given.** Every region that only
+  removes (verse 06's earring, 08's second lantern, 09's door-edge hand and the twin's lantern, 11's and 12's floating
+  lanterns) came back a smudge at both seeds: with the cleared crop as image 1 and "keep it exactly", the blur is
+  kept. Adds: the prop's strap of bells in verse 05, 06, 08, 09, 11 and 12 (a row of round bells on a leather strap
+  at last), hands on verse 04's maintainer's and verse 11's ChatGPT's lanterns, and the lead's hand in verse 02 (its
+  cuff now comes from his own side). Verse 08's twin's hand: none at either seed. Verse 05's s1226 gave her a second
+  lantern again; s1225 hangs the strap beside her hand, not from it; verse 12's hangs her lantern from the strap's
+  last bell (s1225) or the strap into the lantern (s1226).
+- Picks (`config/picks.json`): verse 02 the lead's hand s1225; 04 the maintainer's hand s1225; 06 bells s1225; 08 bells
+  s1226; 09 the maintainer's bells s1225; 11 ChatGPT's hand s1225, bells s1226; and, for now, 05 bells s1225 and 12
+  bells s1225. Each plate composed with them (`scripts/prop_pass.py compose`) and looked at hand by hand: verse 04 and
+  06 read right (one lantern each, held, or none to be seen; the bells only the maintainer's).
+- **Verse 02 again:** with the lead's new hand the pilot's hand and lantern still sit just above it, the two arms out
+  of the same black coats. The pilot's hand and lantern go (the region `copilot_lantern`, from the lead's-hand take);
+  the lead keeps his.
+- **Verse 10 version 5** (`verse_10_v5_takes.jpg`): all five in s1225 and s1227 for the first time in sixteen takes
+  (s1226 without the pilot; s1228 the lead in the maintainer's jacket and scarf). s1225 is the two rows asked for,
+  every face clear; in it a second hand on the middle lantern, a fourth lantern, and hand bells. Its prop pass:
+  `config/prop_pass/verse_10_v5.json`.
+- **The texture pass** (`scripts/prop_pass.py`, passes named `t`): no references, the cleared crop (or an earlier
+  pass's pick, "init_from") as the init at 0.55 and 0.70 inside the mask, the region's "tex" saying what is there
+  (a black wool coat, a grey coat and a braid, the side of a neck). Where OpenCV's fill pulled in a lantern's light or a
+  face's skin, a clear shape now names a patch of the plate whose median colour, with a matched grain, fills it instead
+  (mirroring the patch made kaleidoscope patterns, which the pass would keep).
+- Running (`m3_prop_pass6`): the texture pass on eleven regions (verse 02, 05, 06, 08, 09 ×3, 11, 12, 10 ×2) at
+  seed 1225; verse 08's twin's hand at seeds 1227 and 1228; verse 12's bells reworded (her hand holds both the strap's
+  loop and the lantern's handle; `c100b`). Verse 05's bells go texture first (`bells_base`), then the strap.

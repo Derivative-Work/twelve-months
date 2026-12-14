@@ -20,14 +20,22 @@
           488,
           328,
           560,
-          412
+          412,
+          [
+            460,
+            320,
+            488,
+            345
+          ]
         ]
       ],
       "props": [],
       "passes": {
-        "c100": 1.0
+        "t55": 0.55,
+        "t70": 0.7
       },
-      "edit": "Behind the silver-haired woman's head there is only the dove-grey coat of the woman with the braid, nothing in front of it. Nothing else changes."
+      "edit": "Behind the silver-haired woman's head there is only the dove-grey coat of the woman with the braid, nothing in front of it. Nothing else changes.",
+      "tex": "a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat"
     },
     "chatgpt_hand": {
       "box": [
