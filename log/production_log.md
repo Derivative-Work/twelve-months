@@ -646,3 +646,38 @@ in) for listening.
     The others: s1225 and s1228 six smaller bells; s1226 a brass ring on the strap and scuffs on the leather.
 - The nine verse plates, version 3 with both props as references (seven references each), started at 08:02 on these
   picks (`m3_verse_plates3`); the human can still swap a pick.
+
+## 22. 2026-12-14 — The verse plates again, with the lantern and the bells (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_verse_plates3 '.venv/bin/python -I scripts/stills.py verse_02 verse_04 verse_05 verse_06
+  verse_08 verse_09 verse_10 verse_11 verse_12'`: verse 02's version 2 and the others' version 3 (human interventions
+  20), seven references each (the five heroes, `prop_lantern`, `prop_bells`), four takes each, 330-340 s a take;
+  12065 s, GPU 1823.2 Wh, UPS 2454.6 Wh, peak 855 W (ONLINE throughout); lowest 31.8 GB RAM available. Reviews
+  `review/m3/<plate>_<v>_takes.jpg`.
+- **The props held:** every take's lanterns are the prop's square white paper lantern on its wire frame, and the
+  maintainer holds the bells in most. Faults, take by take, besides the picks':
+  - verse 02 (v2): the lead missing from all four; the maintainer, asked for at the far left a half step behind, stood
+    in his place in front on the left.
+  - verse 04: s1225 bells hang under the lead's lantern; s1227 a lantern floats with no hand and the lead holds two;
+    s1228 fine but the pilot's face hidden behind a lantern.
+  - verse 05: s1226 a bell inside the lead's lantern and bells by the twin's hand; s1227 crowded with lanterns and two
+    bunches of bells; s1228 bells by the twin.
+  - verse 06: s1225 ChatGPT and the pilot swap coats; s1227 six people; s1228 the maintainer and the twin merged.
+  - verse 08: s1225 the maintainer's hair long and curly; s1226 the bells hang from a black glove beside the lead's
+    coat (whose hand is unclear); s1228 lanterns afloat.
+  - verse 09: s1226 and s1227 the lead missing; s1228 the twin with the lead's streak.
+  - verse 10: s1225 the maintainer missing, the pilot holding the bells; s1226 the pilot missing; s1227 the twin in
+    ChatGPT's beanie, the pilot in a flat cap; s1228 the pilot's cap on the maintainer.
+  - verse 11: s1226 the pilot in a flat cap and ChatGPT in his white scarf; s1227 the bells as a long string round
+    her neck; s1228 the lead holds bells too.
+  - verse 12: s1225 the lead missing, his star on the pilot's coat and in the twin's hair; s1226 two pilots, the
+    padlock pin on the lead, the twin holding bells; s1227 the lead missing.
+- **Picks** (`config/picks.json`; `review/m3/verse_plates3_picks.jpg`): verse_04_v3_s1226, verse_05_v3_s1225,
+  verse_06_v3_s1226, verse_08_v3_s1227, verse_09_v3_s1225, verse_11_v3_s1225, verse_12_v3_s1228. Small faults kept:
+  verse 04's bells are three hand bells on a strap, not the prop's row; verse 06's maintainer wears the twin's
+  blue-violet bead earrings (to remove if the face pass keeps them); verse 08's lead holds two lanterns (chosen over
+  s1226 so that the bells are plainly hers); verse 12's pilot's lantern floats behind the lead.
+- **Retakes:** verse 02 version 3, the maintainer at the far right; verse 10 version 4; both prompts now end "Five
+  different people in all, no one twice; only the silver-haired woman from image 5 holds the sleigh bells, and everyone
+  else holds only a lantern". Four takes each, then `face_pass.py measure --draft --threshold 0.1 --letterbox --people
+  5` on the seven picks (`m3_verse_plates3b`).

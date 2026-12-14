@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-14T08:02:29-05:00	2026-12-14T11:23:16-05:00	.venv/bin/python -I scripts/stills.py verse_02 verse_04 verse_05 verse_06 verse_08 verse_09 verse_10 verse_11 verse_12
