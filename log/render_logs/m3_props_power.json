@@ -1,0 +1,56 @@
+{
+  "name": "m3_props",
+  "run": {
+    "window": [
+      "2026-12-14T07:57:27-05:00",
+      "2026-12-14T08:01:52-05:00"
+    ],
+    "seconds": 265.3,
+    "gpu": {
+      "energy_wh": 30.381,
+      "samples": 266,
+      "peak_power_w": 499.49,
+      "mean_power_w": 411.0,
+      "peak_mem_mib": 32049.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 44.028,
+      "samples": 165,
+      "failed_samples": 4,
+      "peak_power_w": 747.0,
+      "mean_power_w": 582.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T07:57:36-05:00",
+        "2026-12-14T08:01:44-05:00"
+      ],
+      "seconds": 248.0,
+      "gpu": {
+        "energy_wh": 29.992,
+        "samples": 248,
+        "peak_power_w": 499.49,
+        "mean_power_w": 436.1,
+        "peak_mem_mib": 32049.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 42.662,
+        "samples": 155,
+        "failed_samples": 3,
+        "peak_power_w": 747.0,
+        "mean_power_w": 610.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py prop_lantern prop_bells"
+    }
+  ]
+}

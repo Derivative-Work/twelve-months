@@ -1,0 +1,4 @@
+2026-12-14 07:48:22 waiting: jobs: none; GPU 271 MiB, 0%
+IDLE 2026-12-14 07:57:27: no other project's jobs for 10 min; GPU 271 MiB, 0%; load average: 0.01, 0.06, 0.03
+Mem:            38Gi       2.7Gi       3.3Gi        50Mi        32Gi        35Gi
+/dev/vda2      1007G  806G  158G  84% /

@@ -1,0 +1,13 @@
+=== 07:57:36 .venv/bin/python -I scripts/stills.py prop_lantern prop_bells
+prop_lantern seed 1225: assets/gen/stills/prop_lantern/prop_lantern_s1225.png (38.1 s)
+prop_lantern seed 1226: assets/gen/stills/prop_lantern/prop_lantern_s1226.png (29.0 s)
+prop_lantern seed 1227: assets/gen/stills/prop_lantern/prop_lantern_s1227.png (29.1 s)
+prop_lantern seed 1228: assets/gen/stills/prop_lantern/prop_lantern_s1228.png (29.0 s)
+prop_bells seed 1225: assets/gen/stills/prop_bells/prop_bells_s1225.png (33.1 s)
+prop_bells seed 1226: assets/gen/stills/prop_bells/prop_bells_s1226.png (29.2 s)
+prop_bells seed 1227: assets/gen/stills/prop_bells/prop_bells_s1227.png (30.1 s)
+prop_bells seed 1228: assets/gen/stills/prop_bells/prop_bells_s1228.png (30.0 s)
+Memory: lowest available 32.4 GB, peak swap 2.5 GB, peak VRAM 31.2 GB
+After stop: 36325 MB available
+Power, whole run: 265 s; GPU 30.381 Wh, mean 411.0 W, peak 499.49 W, peak 32049.0 MiB; UPS 44.028 Wh, mean 582.9 W, peak 747.0 W, ONLINE, 4 failed
+  stage 1: 248 s; GPU 29.992 Wh, mean 436.1 W, peak 499.49 W, peak 32049.0 MiB; UPS 42.662 Wh, mean 610.1 W, peak 747.0 W, ONLINE, 3 failed

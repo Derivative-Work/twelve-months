@@ -624,3 +624,25 @@ in) for listening.
   - Shifts of 10 to 15 px (verse 5's twin and pilot, verse 6's twin): the passes reframed slightly; aligned, the faces
     hold. Verse 8's pilot: the bright shape at his scarf is his own lantern, in the plate.
   - The twin smiles, lips closed, in most passes (her hero's smile); every face's lips closed or nearly.
+
+## 21. 2026-12-14 — The props: one lantern, the sleigh bells (GPU: FLUX.2)
+
+- **The wait** (human interventions 20; the human asked to wait for Chapter One to go idle, Blender and generation
+  included): `scripts/wait_idle.sh` from 23:13 never ended, though Chapter One went quiet in the night. It counted a
+  sleeping `ugrep` that another project's Claude Code session had left in sugar-push 3.6 days before (0.2% CPU;
+  Claude Code's own tool, run as the claude binary): not ours, left alone. The script now skips processes running the
+  Claude Code binary and prints what it waits on whenever that changes (`log/render_logs/m3_props_wait.out`; the
+  stuck run's empty log is `m3_props_wait_stuck.out`). Chapter One's Blender runs start in its own folder, so the
+  check sees them.
+- `scripts/comfy_batch.sh m3_props '.venv/bin/python -I scripts/stills.py prop_lantern prop_bells'`: four takes each,
+  29-38 s; 265 s, GPU 30.4 Wh, UPS 44.0 Wh, peak 747 W; lowest 32.4 GB RAM available. `assets/gen/stills/prop_*/`;
+  review `review/m3/props.jpg`.
+- **Picks** (`config/picks.json`):
+  - `prop_lantern_s1225`: a plain square lantern of white paper on a thin black wire frame, an arched wire handle, an
+    even warm glow. The others: s1226 a crease across its panels and a dark border round the picture; s1227 its flat lid
+    floats askew; s1228 taller and narrower. None has the flat wire top the prompt asked for: the picked one is open at
+    the top.
+  - `prop_bells_s1227`: seven round brass bells riveted in a row on a dark leather strap with a loop handle, no marks.
+    The others: s1225 and s1228 six smaller bells; s1226 a brass ring on the strap and scuffs on the leather.
+- The nine verse plates, version 3 with both props as references (seven references each), started at 08:02 on these
+  picks (`m3_verse_plates3`); the human can still swap a pick.

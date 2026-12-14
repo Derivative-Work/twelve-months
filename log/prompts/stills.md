@@ -297,3 +297,11 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | fp_verse_12_chatgpt_d60 (refs: sheet_chatgpt_hero) (from assets/gen/face_pass/verse_12_v2_s1225/chatgpt_crop.png, denoise 0.6) | 1225 | 944×1056 | `assets/gen/stills/fp_verse_12_chatgpt_d60/fp_verse_12_chatgpt_d60_s1225.png` | 39.4 | 2026-12-13T21:04:02-05:00 |
 | fp_verse_12_oss_d60 (refs: sheet_oss_hero) (from assets/gen/face_pass/verse_12_v2_s1225/oss_crop.png, denoise 0.6) | 1225 | 912×1104 | `assets/gen/stills/fp_verse_12_oss_d60/fp_verse_12_oss_d60_s1225.png` | 39.4 | 2026-12-13T21:04:41-05:00 |
 | fp_verse_12_oss_d75 (refs: sheet_oss_hero) (from assets/gen/face_pass/verse_12_v2_s1225/oss_crop.png, denoise 0.75) | 1225 | 912×1104 | `assets/gen/stills/fp_verse_12_oss_d75/fp_verse_12_oss_d75_s1225.png` | 44.1 | 2026-12-13T21:05:25-05:00 |
+| prop_lantern | 1225 | 1024×1024 | `assets/gen/stills/prop_lantern/prop_lantern_s1225.png` | 38.1 | 2026-12-14T07:58:14-05:00 |
+| prop_lantern | 1226 | 1024×1024 | `assets/gen/stills/prop_lantern/prop_lantern_s1226.png` | 29.0 | 2026-12-14T07:58:43-05:00 |
+| prop_lantern | 1227 | 1024×1024 | `assets/gen/stills/prop_lantern/prop_lantern_s1227.png` | 29.1 | 2026-12-14T07:59:12-05:00 |
+| prop_lantern | 1228 | 1024×1024 | `assets/gen/stills/prop_lantern/prop_lantern_s1228.png` | 29.0 | 2026-12-14T07:59:41-05:00 |
+| prop_bells | 1225 | 1024×1024 | `assets/gen/stills/prop_bells/prop_bells_s1225.png` | 33.1 | 2026-12-14T08:00:14-05:00 |
+| prop_bells | 1226 | 1024×1024 | `assets/gen/stills/prop_bells/prop_bells_s1226.png` | 29.2 | 2026-12-14T08:00:44-05:00 |
+| prop_bells | 1227 | 1024×1024 | `assets/gen/stills/prop_bells/prop_bells_s1227.png` | 30.1 | 2026-12-14T08:01:14-05:00 |
+| prop_bells | 1228 | 1024×1024 | `assets/gen/stills/prop_bells/prop_bells_s1228.png` | 30.0 | 2026-12-14T08:01:44-05:00 |
