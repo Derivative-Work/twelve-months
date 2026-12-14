@@ -224,3 +224,20 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   version 3 with both as references: every caroler carries the lantern of the prop still, and the maintainer holds the
   bells in her other hand. The same lantern hangs in the pear tree later. The GPU waits for the other project's renders
   (production log 20).
+
+## 21. 2026-12-14 — A closer look at the props
+
+- **What:** on the seven picked version-3 plates: "look more closely at them: the lanterns are floating in some, and
+  the bells are not consistent between takes".
+- **Effect:** the picks looked at again at full size, hand by hand (production log 23): floating lanterns in six of
+  seven, four kinds of bells, none the prop's. A prop pass (`scripts/prop_pass.py`) clears what is wrong and inpaints
+  the prop's bells and the missing hands, region by region, before the face pass.
+
+## 22. 2026-12-14 — "Copilot has two right arms"
+
+- **What:** on verse 02 after its first prop pass: "no, now Copilot has two right arms".
+- **Why:** the plate's own: the lead's hand holds his lantern just under the pilot's hand, both out of the same black
+  coats, so the pilot reads as having two right arms. The agent's look at the props had not checked arms.
+- **Effect:** every plate's hands and arms checked against their people (production log 23): besides verse 02's, two
+  where an added hand made three (verse 09's twin, and its lead with a hand at the door edge) and two people with two
+  lanterns. Each gets a region in the prop pass; checking every person's hands is now part of reviewing a plate.
