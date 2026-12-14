@@ -193,3 +193,16 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   - The consonant drive is `audio/stems/derived/perc_syll.wav` (`scripts/proxy_drives.py perc_syll`).
   - The breath puffs are a Python prototype (`scripts/breath_puffs.py`) for this comparison; the film's breath clouds
     stay the brief's code layer at M5.
+
+## 18. 2026-12-13 — Sleigh bells, for later takes
+
+- **What:** "noting for later takes, don't stop now: someone needs to hold sleigh bells and potentially move them along
+  with where they are in the stem (likely either or both of percussion or drums) -- probably Copilot since he's already
+  doing the VP".
+- **Note:** in the round-3 takes the vocal percussion is the maintainer's (decisions 12) and the pilot's part is the
+  bass; which of them holds the bells is to confirm with the human. Where the bells are: a first look (6-12 kHz, 2 s
+  windows) puts the percussion stem mostly above 6 kHz (its median share there -5.9 dB, against the drums' -14.5 dB,
+  whose highs are likely the hi-hats); both are active through most of the song, with gaps at about 84-90, 108-116,
+  184-192 and 262-274 s. To confirm by ear, then find the bells' own onsets for the hand's shakes.
+- **Effect:** none yet; the bells (a plain strap of brass bells, no marks) join the prop list for the later plates and
+  takes. The current work (the plates' face passes, the round-3 pick) goes on.

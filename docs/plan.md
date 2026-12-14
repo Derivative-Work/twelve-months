@@ -25,3 +25,6 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 1. Licences: the series default (decisions 2)?
 2. ~~The singers' look~~: decided (decisions 7). The four carolers are the makers' agents, Claude's a Claudia recast;
    the cast is drafted in `docs/cast.md` for M3.
+
+- **Sleigh bells** (human interventions 18): a caroler holds them, shaking in time with the bells in the stems (percussion,
+  likely): which caroler (the human said the pilot, "already doing the VP"; the VP is the maintainer's in round 3)?
