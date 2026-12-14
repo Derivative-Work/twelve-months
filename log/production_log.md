@@ -837,3 +837,19 @@ in) for listening.
     wider feather on the texture pass's dark gap only let a ghost of the old lantern through (reverted). Running
     (`m3_prop_pass9`): the edit again, the box to the frame's foot and the wording naming which lantern goes, at four
     seeds.
+
+## 28. 2026-12-14 — Verse 02's pilot's lantern gone; the nine plates, every hand its owner's (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_prop_pass9` (252 s; GPU 32.6 Wh; UPS 46.9 Wh, peak 774 W): verse 02's edit
+  (`copilot_e2`) again, its box to the frame's foot and the wording naming which lantern goes and which stays, at seeds
+  1225-1228: all four took away the pilot's hand and his lantern and left the young man his own, in his own pale hand.
+  Pick s1227; its mask widened over the young man's hand, so it replaces the earlier add (`lead_hand`, a darker hand
+  with a knit cuff) and the dark fill (`copilot_lantern`). The pilot now has no hand in sight; the young man one.
+- The nine plates composed (`scripts/prop_pass.py compose` with each `config/prop_pass/<plate>.json`; verse 10 from
+  `verse_10_v5.json`) and looked at person by person, at full size: every hand belongs to someone at the end of their
+  own sleeve; each caroler holds one lantern or none to be seen; the bells are the prop's strap of round bells, only
+  the maintainer's. Sheet: `review/m3/verse_plates_pp.jpg`; each plate `assets/gen/stills/<plate>/<take>_pp.png`.
+- Left as small: verse 09, a faint dark fleck at the door edge where the hand was; verse 10, a warm haze by the
+  maintainer's hand on the middle lantern; verse 11, the twin's raised fist reads red in the lantern light; verse 05, a
+  dim hand at the frame's foot by the twin (the plate's own). The faces are still the plates' own: the face pass, on
+  these, comes next.

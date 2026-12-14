@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass9",
+  "run": {
+    "window": [
+      "2026-12-14T15:55:05-05:00",
+      "2026-12-14T15:59:17-05:00"
+    ],
+    "seconds": 252.2,
+    "gpu": {
+      "energy_wh": 32.6,
+      "samples": 253,
+      "peak_power_w": 583.08,
+      "mean_power_w": 463.6,
+      "peak_mem_mib": 31952.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 46.93,
+      "samples": 149,
+      "failed_samples": 1,
+      "peak_power_w": 774.0,
+      "mean_power_w": 651.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T15:55:14-05:00",
+        "2026-12-14T15:59:09-05:00"
+      ],
+      "seconds": 235.0,
+      "gpu": {
+        "energy_wh": 32.169,
+        "samples": 235,
+        "peak_power_w": 583.08,
+        "mean_power_w": 493.7,
+        "peak_mem_mib": 31952.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 45.316,
+        "samples": 137,
+        "failed_samples": 1,
+        "peak_power_w": 774.0,
+        "mean_power_w": 689.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_02_copilot_e2_e100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

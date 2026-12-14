@@ -58,7 +58,8 @@
       "passes": {
         "c100": 1.0
       },
-      "edit": "The young man in the charcoal overcoat holds his glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in his own left hand, at the end of his own charcoal coat sleeve coming down his side; the older man's dark hand above it holds his own lantern. Nothing else changes."
+      "edit": "The young man in the charcoal overcoat holds his glowing paper lantern like the one in {prop_lantern} by the top of its wire handle in his own left hand, at the end of his own charcoal coat sleeve coming down his side; the older man's dark hand above it holds his own lantern. Nothing else changes.",
+      "skip": "replaced by copilot_e2: its hand, with the pilot's gone, is the young man's own, pale, out of his own sleeve"
     },
     "copilot_lantern": {
       "box": [
@@ -114,7 +115,8 @@
         "t70": 0.7
       },
       "tex": "the black wool overcoats of two men standing close together, in deep shadow, a few flakes of snow on the cloth",
-      "_why": "the pilot's hand and lantern sat right over the lead's hand, so the pilot read as having two right arms (human interventions 22); the pilot's lantern goes, the lead keeps his"
+      "_why": "the pilot's hand and lantern sat right over the lead's hand, so the pilot read as having two right arms (human interventions 22); the pilot's lantern goes, the lead keeps his",
+      "skip": "replaced by copilot_e2: the dark fill stayed a hard black block (production log 26)"
     },
     "copilot_e": {
       "box": [
@@ -180,6 +182,13 @@
           540,
           482,
           636
+        ],
+        [
+          "ellipse",
+          290,
+          435,
+          405,
+          535
         ]
       ],
       "passes": {
