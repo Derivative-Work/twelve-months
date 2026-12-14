@@ -65,11 +65,11 @@
       ],
       "props": [],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
       "edit": "The silver-haired woman's earlobe is plain, with no earring. Nothing else changes.",
-      "tex": "an older woman's bare ear lobe and the side of her neck, soft natural skin, a grey knitted scarf at her collar"
+      "tex": "an older woman's bare ear lobe and the side of her neck, soft natural skin, a grey knitted scarf at her collar",
+      "edit_e": "The silver-haired woman wears no earrings: the purple bead earring is gone, and her bare ear lobe and the side of her neck show where it hung. Nothing else changes."
     }
   }
 }

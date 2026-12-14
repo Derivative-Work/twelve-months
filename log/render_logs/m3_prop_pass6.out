@@ -1,0 +1,35 @@
+=== 14:51:55 .venv/bin/python -I scripts/stills.py pp_verse_02_copilot_lantern_t55 pp_verse_02_copilot_lantern_t70 pp_verse_05_bells_base_t55 pp_verse_05_bells_base_t70 pp_verse_06_earring_t55 pp_verse_06_earring_t70 pp_verse_08_lead_one_t55 pp_verse_08_lead_one_t70 pp_verse_09_edge_hand_t55 pp_verse_09_edge_hand_t70 pp_verse_09_twin2_t55 pp_verse_09_twin2_t70 pp_verse_09_oss2_tex_t55 pp_verse_09_oss2_tex_t70 pp_verse_11_twin_lantern_t55 pp_verse_11_twin_lantern_t70 pp_verse_12_copilot_lantern_t55 pp_verse_12_copilot_lantern_t70 pp_verse_10_upper_hand_t55 pp_verse_10_upper_hand_t70 pp_verse_10_base_t55 pp_verse_10_base_t70 --seeds 1225
+pp_verse_02_copilot_lantern_t55 seed 1225: assets/gen/stills/pp_verse_02_copilot_lantern_t55/pp_verse_02_copilot_lantern_t55_s1225.png (24.1 s)
+pp_verse_02_copilot_lantern_t70 seed 1225: assets/gen/stills/pp_verse_02_copilot_lantern_t70/pp_verse_02_copilot_lantern_t70_s1225.png (20.1 s)
+pp_verse_05_bells_base_t55 seed 1225: assets/gen/stills/pp_verse_05_bells_base_t55/pp_verse_05_bells_base_t55_s1225.png (18.2 s)
+pp_verse_05_bells_base_t70 seed 1225: assets/gen/stills/pp_verse_05_bells_base_t70/pp_verse_05_bells_base_t70_s1225.png (21.0 s)
+pp_verse_06_earring_t55 seed 1225: assets/gen/stills/pp_verse_06_earring_t55/pp_verse_06_earring_t55_s1225.png (19.0 s)
+pp_verse_06_earring_t70 seed 1225: assets/gen/stills/pp_verse_06_earring_t70/pp_verse_06_earring_t70_s1225.png (23.2 s)
+pp_verse_08_lead_one_t55 seed 1225: assets/gen/stills/pp_verse_08_lead_one_t55/pp_verse_08_lead_one_t55_s1225.png (20.1 s)
+pp_verse_08_lead_one_t70 seed 1225: assets/gen/stills/pp_verse_08_lead_one_t70/pp_verse_08_lead_one_t70_s1225.png (21.2 s)
+pp_verse_09_edge_hand_t55 seed 1225: assets/gen/stills/pp_verse_09_edge_hand_t55/pp_verse_09_edge_hand_t55_s1225.png (20.1 s)
+pp_verse_09_edge_hand_t70 seed 1225: assets/gen/stills/pp_verse_09_edge_hand_t70/pp_verse_09_edge_hand_t70_s1225.png (21.1 s)
+pp_verse_09_twin2_t55 seed 1225: assets/gen/stills/pp_verse_09_twin2_t55/pp_verse_09_twin2_t55_s1225.png (19.1 s)
+pp_verse_09_twin2_t70 seed 1225: assets/gen/stills/pp_verse_09_twin2_t70/pp_verse_09_twin2_t70_s1225.png (21.1 s)
+pp_verse_09_oss2_tex_t55 seed 1225: assets/gen/stills/pp_verse_09_oss2_tex_t55/pp_verse_09_oss2_tex_t55_s1225.png (19.0 s)
+pp_verse_09_oss2_tex_t70 seed 1225: assets/gen/stills/pp_verse_09_oss2_tex_t70/pp_verse_09_oss2_tex_t70_s1225.png (21.0 s)
+pp_verse_11_twin_lantern_t55 seed 1225: assets/gen/stills/pp_verse_11_twin_lantern_t55/pp_verse_11_twin_lantern_t55_s1225.png (18.0 s)
+pp_verse_11_twin_lantern_t70 seed 1225: assets/gen/stills/pp_verse_11_twin_lantern_t70/pp_verse_11_twin_lantern_t70_s1225.png (21.1 s)
+pp_verse_12_copilot_lantern_t55 seed 1225: assets/gen/stills/pp_verse_12_copilot_lantern_t55/pp_verse_12_copilot_lantern_t55_s1225.png (18.1 s)
+pp_verse_12_copilot_lantern_t70 seed 1225: assets/gen/stills/pp_verse_12_copilot_lantern_t70/pp_verse_12_copilot_lantern_t70_s1225.png (20.3 s)
+pp_verse_10_upper_hand_t55 seed 1225: assets/gen/stills/pp_verse_10_upper_hand_t55/pp_verse_10_upper_hand_t55_s1225.png (17.0 s)
+pp_verse_10_upper_hand_t70 seed 1225: assets/gen/stills/pp_verse_10_upper_hand_t70/pp_verse_10_upper_hand_t70_s1225.png (20.1 s)
+pp_verse_10_base_t55 seed 1225: assets/gen/stills/pp_verse_10_base_t55/pp_verse_10_base_t55_s1225.png (17.1 s)
+pp_verse_10_base_t70 seed 1225: assets/gen/stills/pp_verse_10_base_t70/pp_verse_10_base_t70_s1225.png (21.0 s)
+=== 14:59:20 .venv/bin/python -I scripts/stills.py pp_verse_08_twin_hand_m100 --seeds 1227,1228
+pp_verse_08_twin_hand_m100 seed 1227: assets/gen/stills/pp_verse_08_twin_hand_m100/pp_verse_08_twin_hand_m100_s1227.png (95.2 s)
+pp_verse_08_twin_hand_m100 seed 1228: assets/gen/stills/pp_verse_08_twin_hand_m100/pp_verse_08_twin_hand_m100_s1228.png (89.1 s)
+=== 15:02:27 .venv/bin/python -I scripts/stills.py pp_verse_12_bells_c100b --seeds 1225,1226
+pp_verse_12_bells_c100b seed 1225: assets/gen/stills/pp_verse_12_bells_c100b/pp_verse_12_bells_c100b_s1225.png (95.6 s)
+pp_verse_12_bells_c100b seed 1226: assets/gen/stills/pp_verse_12_bells_c100b/pp_verse_12_bells_c100b_s1226.png (89.3 s)
+Memory: lowest available 32.0 GB, peak swap 5.0 GB, peak VRAM 31.3 GB
+After stop: 36599 MB available
+Power, whole run: 835 s; GPU 104.785 Wh, mean 451.1 W, peak 579.16 W, peak 32080.0 MiB; UPS 147.766 Wh, mean 625.3 W, peak 828.0 W, ONLINE, 5 failed
+  stage 1: 442 s; GPU 51.02 Wh, mean 416.9 W, peak 506.97 W, peak 32080.0 MiB; UPS 74.315 Wh, mean 598.4 W, peak 828.0 W, ONLINE, 2 failed
+  stage 2: 184 s; GPU 26.228 Wh, mean 514.7 W, peak 578.13 W, peak 31344.0 MiB; UPS 35.605 Wh, mean 698.1 W, peak 765.0 W, ONLINE, 2 failed
+  stage 3: 185 s; GPU 26.305 Wh, mean 513.5 W, peak 579.16 W, peak 31344.0 MiB; UPS 35.594 Wh, mean 700.1 W, peak 765.0 W, ONLINE, 1 failed

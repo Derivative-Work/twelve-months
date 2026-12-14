@@ -1,0 +1,108 @@
+{
+  "name": "m3_prop_pass6",
+  "run": {
+    "window": [
+      "2026-12-14T14:51:45-05:00",
+      "2026-12-14T15:05:41-05:00"
+    ],
+    "seconds": 835.4,
+    "gpu": {
+      "energy_wh": 104.785,
+      "samples": 836,
+      "peak_power_w": 579.16,
+      "mean_power_w": 451.1,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 147.766,
+      "samples": 511,
+      "failed_samples": 5,
+      "peak_power_w": 828.0,
+      "mean_power_w": 625.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T14:51:55-05:00",
+        "2026-12-14T14:59:17-05:00"
+      ],
+      "seconds": 442.0,
+      "gpu": {
+        "energy_wh": 51.02,
+        "samples": 441,
+        "peak_power_w": 506.97,
+        "mean_power_w": 416.9,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 74.315,
+        "samples": 311,
+        "failed_samples": 2,
+        "peak_power_w": 828.0,
+        "mean_power_w": 598.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_02_copilot_lantern_t55 pp_verse_02_copilot_lantern_t70 pp_verse_05_bells_base_t55 pp_verse_05_bells_base_t70 pp_verse_06_earring_t55 pp_verse_06_earring_t70 pp_verse_08_lead_one_t55 pp_verse_08_lead_one_t70 pp_verse_09_edge_hand_t55 pp_verse_09_edge_hand_t70 pp_verse_09_twin2_t55 pp_verse_09_twin2_t70 pp_verse_09_oss2_tex_t55 pp_verse_09_oss2_tex_t70 pp_verse_11_twin_lantern_t55 pp_verse_11_twin_lantern_t70 pp_verse_12_copilot_lantern_t55 pp_verse_12_copilot_lantern_t70 pp_verse_10_upper_hand_t55 pp_verse_10_upper_hand_t70 pp_verse_10_base_t55 pp_verse_10_base_t70 --seeds 1225"
+    },
+    {
+      "window": [
+        "2026-12-14T14:59:20-05:00",
+        "2026-12-14T15:02:24-05:00"
+      ],
+      "seconds": 184.0,
+      "gpu": {
+        "energy_wh": 26.228,
+        "samples": 184,
+        "peak_power_w": 578.13,
+        "mean_power_w": 514.7,
+        "peak_mem_mib": 31344.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 35.605,
+        "samples": 97,
+        "failed_samples": 2,
+        "peak_power_w": 765.0,
+        "mean_power_w": 698.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_08_twin_hand_m100 --seeds 1227,1228"
+    },
+    {
+      "window": [
+        "2026-12-14T15:02:27-05:00",
+        "2026-12-14T15:05:32-05:00"
+      ],
+      "seconds": 185.0,
+      "gpu": {
+        "energy_wh": 26.305,
+        "samples": 185,
+        "peak_power_w": 579.16,
+        "mean_power_w": 513.5,
+        "peak_mem_mib": 31344.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 35.594,
+        "samples": 90,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 700.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_12_bells_c100b --seeds 1225,1226"
+    }
+  ]
+}

@@ -32,10 +32,12 @@
       "props": [],
       "passes": {
         "t55": 0.55,
-        "t70": 0.7
+        "t70": 0.7,
+        "e100": 1.0
       },
       "edit": "Behind the young man's shoulder there is only the black overcoat of the older man, nothing in front of it. Nothing else changes.",
-      "tex": "a man's black wool overcoat in shadow, dusted with falling snow"
+      "tex": "a man's black wool overcoat in shadow, dusted with falling snow",
+      "edit_e": "The glowing paper lantern hanging in the air behind the young man's shoulder is gone: the black overcoat of the man standing behind shows where it was. Nothing else changes."
     },
     "bells": {
       "box": [

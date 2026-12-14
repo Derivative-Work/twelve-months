@@ -767,3 +767,26 @@ in) for listening.
 - Running (`m3_prop_pass6`): the texture pass on eleven regions (verse 02, 05, 06, 08, 09 ×3, 11, 12, 10 ×2) at
   seed 1225; verse 08's twin's hand at seeds 1227 and 1228; verse 12's bells reworded (her hand holds both the strap's
   loop and the lantern's handle; `c100b`). Verse 05's bells go texture first (`bells_base`), then the strap.
+
+## 25. 2026-12-14 — The texture pass mostly fails; FLUX.2's own editing for removals (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_prop_pass6` (835 s; GPU 104.8 Wh; UPS 147.8 Wh, peak 828 W, no overload): stage 1, the
+  texture pass on eleven regions at 0.55 and 0.70, seed 1225 (22 takes, 442 s: about 20 s a take at part strength
+  with no references); stage 2, verse 08's twin's hand at seeds 1227 and 1228; stage 3, verse 12's bells `c100b`.
+- **The texture pass mostly keeps what it is given.** At 0.55 the blur stays, read as out of focus; at 0.70 some of it
+  turns to cloth, but the model also starts inventing (a hand holding a biscuit on verse 09's maintainer, blocks of
+  scarf on verse 05). A flat fill stays a flat patch with hard edges (verse 11). Usable: verse 02's gap after the
+  pilot's lantern (t55: dark coat), verse 12's (t55), and verse 10's base (t70: the maintainer's jacket front with its
+  buttons, and the fourth lantern's paper side where the hand bells were).
+- Verse 08's twin's hand: s1228 holds her own lantern's handle at last, her arm down her own side. Verse 12's
+  `c100b`: s1226 hangs her lantern from her hand by its handle, the bells' strap beside it.
+- **For removals, FLUX.2's editing** (`scripts/prop_pass.py`, passes named `e`): from noise, the region's original
+  crop as image 1 ("keep it exactly... except") and an "edit_e" saying what is gone and what shows where it was. It
+  redraws the whole crop a little differently (the first test: light, background), so compose takes only the mask,
+  aligned by phase correlation and shifted to the plate's mean colour in a 12 px ring around it. Verse 05's bells go
+  in one edit (her second lantern and the hand bells gone, the strap in her left hand); verse 09's chest lantern and
+  its old bells in one.
+- Picks: verse 02's pilot's lantern t55, 08's twin's hand s1228, 10's base t70, 12's bells c100b s1226 and its
+  floating lantern t55 (to compare with the edit).
+- Running (`m3_prop_pass7`): ten edits (verse 05, 06, 08, 09 ×3, 10, 11, 12) and verse 10's strap of bells on its
+  base, at seeds 1225 and 1226.

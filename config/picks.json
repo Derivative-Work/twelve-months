@@ -52,6 +52,11 @@
     "pp_verse_09_oss2_c100": "pp_verse_09_oss2_c100_s1225",
     "pp_verse_11_chatgpt_hand_m100": "pp_verse_11_chatgpt_hand_m100_s1225",
     "pp_verse_11_bells_c100": "pp_verse_11_bells_c100_s1226",
-    "pp_verse_12_bells_c100": "pp_verse_12_bells_c100_s1225"
+    "pp_verse_12_bells_c100": "pp_verse_12_bells_c100_s1225",
+    "pp_verse_08_twin_hand_m100": "pp_verse_08_twin_hand_m100_s1228",
+    "pp_verse_12_bells_c100b": "pp_verse_12_bells_c100b_s1226",
+    "pp_verse_10_base_t70": "pp_verse_10_base_t70_s1225",
+    "pp_verse_02_copilot_lantern_t55": "pp_verse_02_copilot_lantern_t55_s1225",
+    "pp_verse_12_copilot_lantern_t55": "pp_verse_12_copilot_lantern_t55_s1225"
   }
 }

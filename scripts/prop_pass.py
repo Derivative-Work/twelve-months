@@ -19,7 +19,11 @@ colour and a matched grain in place of the blur (a dark coat where a lantern's l
 (texture) follows: no references at all, the init (the cleared crop) at that strength (0.55, 0.70) inside the mask,
 and the region's "tex" says what is there (wool coat, skin) so the model draws its texture back. A region's
 "init_from" (another region with the same box) starts from that region's picked take instead of the plate (cleared
-again where its "clear" says), for a second pass over the first. compose lays a masked pass back through its mask, in
+again where its "clear" says), for a second pass over the first. But the texture pass mostly kept the blur too, read as out of focus
+(production log 25). A pass named "e..." (edit) draws from noise, the region's original crop as image 1 and the props
+after it, with "edit_e" saying what goes and what shows where it was: FLUX.2's own editing, which removes; it redraws
+the whole crop a little differently, so compose takes only its mask ("compose_mask"), aligned by phase correlation and
+shifted to the plate's mean colour in a ring around the mask. compose lays a masked pass back through its mask, in
 place; others by the box; regions in order, so a later one lies over an earlier. A region with "skip" (a note) is left
 out of both.
 
@@ -126,6 +130,7 @@ def crops():
                     a = ndimage.gaussian_filter(np.asarray(shapes([sh], r["box"]), np.float32) / 255, 2)[..., None]
                     filled = filled * (1 - a) + tile * a
             Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
+        orig = WORK / f"{name}_crop.png"
         mask_path = None
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
@@ -135,6 +140,7 @@ def crops():
             Image.fromarray(np.clip(mk, 0, 255).astype(np.uint8)).convert("RGB").save(mask_path)
         for ps, denoise in (r.get("passes") or CFG.get("passes") or {None: 1.0}).items():
             tex = bool(ps and ps.startswith("t"))
+            edit_mode = bool(ps and ps.startswith("e"))
             props = [] if tex else r.get("props", [])
             first = 1 if ps and ps.startswith("n") else 2  # image number of the first prop
             refs = " ".join(f"Image {i + first} is a studio photograph, only a reference for {PROP_REF[p]}; its "
@@ -142,14 +148,17 @@ def crops():
             if tex:
                 subject = PREFACE_TEX.format(edit=r["tex"])
             else:
-                text = r.get("edit_n", r["edit"]) if first == 1 else r["edit"]  # "edit_n": the wording without the crop
+                text = r.get("edit_n", r.get("edit")) if first == 1 else r.get("edit_e" if edit_mode else "edit", r.get("edit"))
                 edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(props)})
                 subject = (PREFACE_NOCROP if first == 1 else PREFACE).format(refs=refs, edit=edit)
             spec = {"stage": "prop_pass", "style": "film", "size": gen_size(x1 - x0, y1 - y0),
-                    "takes": CFG.get("takes", 2), "refs": ([] if first == 1 or tex else [str(crop)]) + props,
+                    "takes": CFG.get("takes", 2),
+                    "refs": ([] if first == 1 or tex else [str(orig if edit_mode else crop)]) + props,
                     "_note": f"Prop pass on {CFG['take']}, box {r['box']} ({CFG_PATH}; scripts/prop_pass.py crops).",
                     "subject": subject.rstrip(".")}
-            if ps:
+            if edit_mode:  # from noise; compose takes only the mask
+                spec.update({"v": CFG.get("v", 1), "compose_mask": str(mask_path)})
+            elif ps:
                 spec.update({"init": str(crop), "denoise": denoise, "v": CFG.get("v", 1)})
                 if mask_path:
                     spec["mask"] = str(mask_path)
@@ -178,7 +187,14 @@ def compose():
         if spec.get("mask"):  # inpainted: in place, and only the mask goes back (the rest is the plate's own)
             dy = dx = 0
         else:
-            dy, dx = phase_shift(plate[y0:y1, x0:x1].mean(2), new.mean(2), CFG.get("max_shift", 16))
+            dy, dx = phase_shift(out[y0:y1, x0:x1].mean(2), new.mean(2), CFG.get("max_shift", 16))
+        if spec.get("compose_mask"):  # an edit from noise: its colour shifted to the plate's around the mask
+            from scipy import ndimage
+            m = np.asarray(Image.open(spec["compose_mask"]).convert("L"), np.float32) / 255
+            ring = (ndimage.binary_dilation(m > 0.05, iterations=12) & (m <= 0.05))
+            ring_new = np.roll(ring, (-dy, -dx), (0, 1))  # the take moves by (dy, dx) onto the plate
+            if ring.sum() > 50:
+                new = new + (out[y0:y1, x0:x1][ring].mean(0) - new[ring_new].mean(0))[None, None, :]
         placed = np.zeros_like(plate)
         ya, yb, xa, xb = max(0, y0 + dy), min(H, y0 + dy + bh), max(0, x0 + dx), min(W, x0 + dx + bw)
         placed[ya:yb, xa:xb] = new[ya - y0 - dy:yb - y0 - dy, xa - x0 - dx:xb - x0 - dx]
@@ -188,9 +204,10 @@ def compose():
                                   big if xa == 0 else xx - xa + 0.5 + 0 * yy, big if xb == W else xb - 0.5 - xx + 0 * yy])
         inside = (yy >= ya) & (yy < yb) & (xx >= xa) & (xx < xb)
         a = np.where(inside, np.clip(dist / rr, 0, 1), 0)[..., None]
-        if spec.get("mask"):
+        if spec.get("mask") or spec.get("compose_mask"):
             a = np.zeros((H, W, 1), np.float32)
-            a[y0:y1, x0:x1, 0] = np.asarray(Image.open(spec["mask"]).convert("L"), np.float32) / 255
+            a[y0:y1, x0:x1, 0] = np.asarray(Image.open(spec.get("mask") or spec["compose_mask"]).convert("L"),
+                                            np.float32) / 255
         out = out * (1 - a) + placed * a
         print(f"{name}: {stem}, box {r['box']}, shift dx {dx} dy {dy}")
         cells.append((name, Image.fromarray(plate[y0:y1, x0:x1].astype(np.uint8)),

@@ -24,10 +24,10 @@
         ]
       ],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
-      "tex": "a woman's dark grey wool coat in shadow and the violet end of her knitted scarf"
+      "tex": "a woman's dark grey wool coat in shadow and the violet end of her knitted scarf",
+      "edit_e": "Only one hand holds the middle lantern's handle: the upper of the two hands on it is gone, and the dark grey coat and the violet end of the scarf show where it was. Nothing else changes."
     },
     "base": {
       "box": [
@@ -95,6 +95,31 @@
         "t70": 0.7
       },
       "tex": "the lower front of an older woman's olive-green waxed jacket and the ends of her patchwork scarf in shadow, and at the right the glowing white paper side of a square lantern on a thin dark wire frame"
+    },
+    "bells": {
+      "box": [
+        480,
+        520,
+        800,
+        720
+      ],
+      "init_from": "base",
+      "mask": [
+        [
+          "ellipse",
+          560,
+          535,
+          665,
+          720
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "From the hand of the silver-haired woman in the olive-green waxed jacket hangs the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down in front of her jacket, lit warmly by the lanterns. Nothing else changes."
     }
   }
 }

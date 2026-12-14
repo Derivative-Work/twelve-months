@@ -49,11 +49,11 @@
       ],
       "props": [],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
       "edit": "The young man's right arm, on the picture's right, hangs down at his side in his charcoal coat sleeve, his hand empty and out of sight below. Nothing else changes.",
-      "tex": "the front of a young man's charcoal wool overcoat, dusted with snow, in shadow"
+      "tex": "the front of a young man's charcoal wool overcoat, dusted with snow, in shadow",
+      "edit_e": "The young man in the charcoal overcoat holds only one lantern: the glowing lantern on the right and the hand holding it are gone, and the front of his charcoal coat shows there, his arm hanging at his side. Nothing else changes."
     },
     "bells": {
       "box": [

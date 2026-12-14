@@ -31,11 +31,11 @@
       ],
       "props": [],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
       "edit": "Behind the silver-haired woman's head there is only the dove-grey coat of the woman with the braid, nothing in front of it. Nothing else changes.",
-      "tex": "a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat"
+      "tex": "a woman's grey wool coat in shadow with a long black braid hanging down it, behind the snowy shoulder of a black coat",
+      "edit_e": "The glowing paper lantern behind the silver-haired woman's head is gone: the grey wool coat of the woman standing behind her shows where it was. Nothing else changes."
     },
     "chatgpt_hand": {
       "box": [

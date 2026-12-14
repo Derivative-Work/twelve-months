@@ -122,11 +122,11 @@
       ],
       "props": [],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
       "edit": "At the edge of the doorway there is only the young man's charcoal coat, no hand. Nothing else changes.",
-      "tex": "the cream-painted edge of an open front door beside a black wool coat in shadow"
+      "tex": "the cream-painted edge of an open front door beside a black wool coat in shadow",
+      "edit_e": "The hand at the edge of the door is gone: the cream-painted door edge and the black coat beside it show where it was. Nothing else changes."
     },
     "oss2": {
       "box": [
@@ -186,11 +186,11 @@
       ],
       "props": [],
       "passes": {
-        "t55": 0.55,
-        "t70": 0.7
+        "e100": 1.0
       },
       "edit": "The woman in the dove-grey coat has nothing held in front of her, her coat front plain dove-grey wool and her scarf hanging down it. Nothing else changes.",
-      "tex": "the front of a woman's dove-grey wool coat and the long blue-to-violet end of her knitted scarf hanging down it, a few flakes of snow"
+      "tex": "the front of a woman's dove-grey wool coat and the long blue-to-violet end of her knitted scarf hanging down it, a few flakes of snow",
+      "edit_e": "The woman in the dove-grey coat holds no lantern: the glowing paper lantern hanging in front of her coat is gone, and the front of her dove-grey coat and the long blue-to-violet end of her scarf show where it was; her hands stay at her sides. Nothing else changes."
     },
     "oss2_tex": {
       "box": [
@@ -227,7 +227,43 @@
         "t55": 0.55,
         "t70": 0.7
       },
-      "tex": "an older woman's worn olive-green waxed cotton jacket, open over a cream knit sweater, a patchwork scarf of mismatched wool hanging down its front, snow on the cloth"
+      "tex": "an older woman's worn olive-green waxed cotton jacket, open over a cream knit sweater, a patchwork scarf of mismatched wool hanging down its front, snow on the cloth",
+      "skip": "replaced by oss2_chest: the texture pass kept the blur at 0.55 and drew a new hand at 0.70 (production log 25)"
+    },
+    "oss2_chest": {
+      "box": [
+        500,
+        370,
+        800,
+        720
+      ],
+      "mask": [
+        [
+          "rect",
+          585,
+          392,
+          708,
+          512
+        ],
+        [
+          "rect",
+          645,
+          512,
+          708,
+          556
+        ],
+        [
+          "rect",
+          515,
+          588,
+          575,
+          720
+        ]
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The glowing paper lantern held against the silver-haired woman's chest is gone, and so is the cluster of brass bells at the bottom left: her olive-green waxed jacket, open over a cream knit sweater, and her patchwork scarf show where the lantern was, and the hem of her jacket where the bells were. Nothing else changes."
     }
   },
   "passes": {

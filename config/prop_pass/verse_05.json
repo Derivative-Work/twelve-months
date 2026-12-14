@@ -100,7 +100,65 @@
         "t55": 0.55,
         "t70": 0.7
       },
-      "tex": "the front of an older woman's worn olive-green waxed cotton jacket and the patchwork scarf of mismatched wool hanging down it, beside a black wool coat dusted with snow"
+      "tex": "the front of an older woman's worn olive-green waxed cotton jacket and the patchwork scarf of mismatched wool hanging down it, beside a black wool coat dusted with snow",
+      "skip": "replaced by bells_e: the texture pass kept the flat fill (production log 25)"
+    },
+    "bells2": {
+      "box": [
+        430,
+        440,
+        830,
+        720
+      ],
+      "init_from": "bells_base",
+      "mask": [
+        [
+          "ellipse",
+          560,
+          505,
+          625,
+          600
+        ],
+        [
+          "ellipse",
+          640,
+          480,
+          800,
+          705
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "The silver-haired woman in the olive-green waxed jacket holds her one glowing paper lantern by its wire handle in her right hand, and in her left hand, beside it, holds up the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down from her fist in front of her jacket. Nothing else changes.",
+      "skip": "replaced by bells_e, with bells_base"
+    },
+    "bells_e": {
+      "box": [
+        430,
+        440,
+        830,
+        720
+      ],
+      "mask": [
+        [
+          "rect",
+          500,
+          480,
+          805,
+          720
+        ]
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket holds her one glowing paper lantern by its wire handle in her right hand, and in her left hand holds up the strap of sleigh bells from {prop_bells} by its leather loop, its seven round brass bells in one row hanging straight down from her fist in front of her jacket. Nothing else changes."
     }
   }
 }
