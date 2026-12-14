@@ -206,3 +206,9 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   184-192 and 262-274 s. To confirm by ear, then find the bells' own onsets for the hand's shakes.
 - **Effect:** none yet; the bells (a plain strap of brass bells, no marks) join the prop list for the later plates and
   takes. The current work (the plates' face passes, the round-3 pick) goes on.
+
+## 19. 2026-12-13 — The maintainer holds the sleigh bells
+
+- **What:** "I mixed the two up; yes give the maintainer the sleigh bells".
+- **Effect:** the bells are hers (human interventions 18): the vocal percussionist holds them, a plain strap of brass
+  bells with no marks, in the later plates and takes, shaking with the bells' onsets in the percussion stem.

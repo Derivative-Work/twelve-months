@@ -17,7 +17,7 @@ shows the caroler (decisions 8).
 | The pilot | Copilot (GitHub, Microsoft): the house's own agent, the eldest (2021) | Bass | Black and white (GitHub's own palette; purple would clash with the Gemini stand-in) | Round vintage aviator goggles on a leather aviator cap | Lives here: knows the door |
 | The prim one | ChatGPT and Codex (OpenAI), which powered Copilot's 2021 preview | Prim tenor (the creator's asides) | Teal green (ChatGPT's) | A small teal-green speech-bubble pin | The stopwatch at 7:47 (G8); "(planted twenty twenty-one)" |
 | The twin | Gemini (Google) | Harmony | A blue-to-violet ombre | Two matching blue-violet glass bead earrings ("Gemini": twins) | |
-| The maintainer | Open-source agents: no single maker, built in the open by many hands | Vocal percussion (Suno's drums and percussion stems) | None: a scarf knitted from mismatched wool, a jacket darned in different wools | A small plain brass lapel pin shaped like an open padlock, its shackle swung open | Keeps the beat |
+| The maintainer | Open-source agents: no single maker, built in the open by many hands | Vocal percussion (Suno's drums and percussion stems), and the sleigh bells (human interventions 19) | None: a scarf knitted from mismatched wool, a jacket darned in different wools | A small plain brass lapel pin shaped like an open padlock, its shackle swung open; in later takes a plain strap of brass sleigh bells in her hand, no marks | Keeps the beat |
 
 ## Identity text
 
