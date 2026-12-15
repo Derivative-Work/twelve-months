@@ -1,0 +1,25 @@
+=== 12:44:31 .venv/bin/python -I scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12 set_street
+tree_g1d seed 1225: assets/gen/stills/tree_g1d/tree_g1d_v2_s1225.png (107.2 s)
+tree_g1d seed 1226: assets/gen/stills/tree_g1d/tree_g1d_v2_s1226.png (97.2 s)
+tree_g1d seed 1227: assets/gen/stills/tree_g1d/tree_g1d_v2_s1227.png (97.1 s)
+tree_g1d seed 1228: assets/gen/stills/tree_g1d/tree_g1d_v2_s1228.png (97.1 s)
+tree_g1f seed 1225: assets/gen/stills/tree_g1f/tree_g1f_v2_s1225.png (100.1 s)
+tree_g1f seed 1226: assets/gen/stills/tree_g1f/tree_g1f_v2_s1226.png (97.1 s)
+tree_g1f seed 1227: assets/gen/stills/tree_g1f/tree_g1f_v2_s1227.png (97.1 s)
+tree_g1f seed 1228: assets/gen/stills/tree_g1f/tree_g1f_v2_s1228.png (97.1 s)
+set_new_house_10 seed 1225: assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1225.png (71.1 s)
+set_new_house_10 seed 1226: assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1226.png (68.1 s)
+set_new_house_10 seed 1227: assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1227.png (68.1 s)
+set_new_house_10 seed 1228: assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1228.png (68.1 s)
+set_new_house_12 seed 1225: assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1225.png (70.1 s)
+set_new_house_12 seed 1226: assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1226.png (68.1 s)
+set_new_house_12 seed 1227: assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1227.png (68.1 s)
+set_new_house_12 seed 1228: assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1228.png (68.1 s)
+set_street seed 1225: assets/gen/stills/set_street/set_street_v2_s1225.png (233.3 s)
+set_street seed 1226: assets/gen/stills/set_street/set_street_v2_s1226.png (230.6 s)
+set_street seed 1227: assets/gen/stills/set_street/set_street_v2_s1227.png (229.4 s)
+set_street seed 1228: assets/gen/stills/set_street/set_street_v2_s1228.png (229.3 s)
+Memory: lowest available 28.8 GB, peak swap 2.2 GB, peak VRAM 30.6 GB
+After stop: 36494 MB available
+Power, whole run: 2282 s; GPU 334.355 Wh, mean 527.4 W, peak 581.13 W, peak 31376.0 MiB; UPS 451.934 Wh, mean 715.9 W, peak 846.0 W, ONLINE, 16 failed
+  stage 1: 2263 s; GPU 333.85 Wh, mean 531.4 W, peak 581.13 W, peak 31376.0 MiB; UPS 450.799 Wh, mean 717.8 W, peak 846.0 W, ONLINE, 16 failed

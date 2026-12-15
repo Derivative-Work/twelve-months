@@ -5951,9 +5951,9 @@
         "tree_g1a",
         "prop_lantern"
       ],
-      "_note": "G1f (December): full again, bowing onto the roof, again (production log 36): version 1's branches stayed level, its prompt keeping 'the same pear tree with its trunk, roots and branches'. Now the branches may move. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree's trunk and roots, the same snow, night sky and light, except for what follows: its branches may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, and under their weight the branches bend down in deep sagging curves, the long branches over the house bowed down until they lie on the snowy porch roof, lanterns resting on it",
-      "v": 2
+      "_note": "G1f (December): full again, bowing onto the roof, a third time (production log 38): version 2's branches stayed up or bowed to the snow, not onto the porch roof. Now the roof's front edge, at the top right of the frame, is named. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree's trunk and roots, the same snow, night sky and light, except for what follows: its branches may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on its branches, each by its wire handle, and under their weight the long branches that reach over the porch bend down until they rest on the snowy front edge of the porch roof at the top right of the picture, their lanterns lying on the roof's edge and hanging down over it in front of the porch posts, the branches thick and bowed, not drooping twigs",
+      "v": 3
     },
     "set_new_house_04": {
       "stage": "set_states",
@@ -6012,6 +6012,38 @@
       "_note": "N, December: mostly lit, again (production log 36): version 1, an edit of the January frame, gave the finished house more windows than July's openings. Now an edit of the July pick (set_new_house_07), from noise, so the windows go into its openings.",
       "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size with the same dark shingled roof, the same snow, night sky and light, except for what follows. Now the house is finished outside: plain white clapboard siding over its walls, white-trimmed windows with glass fitted in exactly the same openings, no new windows, and a plain front door in the door opening; warm light glows in every window but one. Its fence, lamppost, work light and lumber stay as they are",
       "v": 2
+    },
+    "set_new_house_dark": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house_10"
+      ],
+      "_note": "N, the finished house with no light on (production log 38): FLUX.2 lit every window however many the October and December prompts asked for, so their picks take chosen windows from this one in code (scripts/set_fix.py), as the old house's window states (W) will at M5. An edit of the October pick, from noise.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same white clapboard house with the same windows, trim, door and dark shingled roof, the same snow, night sky and light, except for what follows. Now no light is on anywhere in the house: every window is dark, black glass behind the same white sash bars and trim, the rooms behind it unlit. Its fence, lamppost, work light and lumber stay as they are, the work light still shining"
+    },
+    "pp_set_street_sign_c100": {
+      "stage": "prop_pass",
+      "style": "set",
+      "size": [
+        1104,
+        896
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/prop_pass/set_street_v2_s1225/sign_crop.png"
+      ],
+      "_note": "Prop pass on set_street_v2_s1225, box [520, 440, 1080, 896] (config/prop_pass/set_street.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the houses, the shed, the parcels, the tree, the framing, the snow, night sky and light, except for what follows. In the snow of the old house's front yard, in front of its porch steps, stands a real-estate sign: a plain white rectangular board hanging from the arm of a square wooden post, the board plain white and blank. Nothing else changes",
+      "init": "assets/gen/prop_pass/set_street_v2_s1225/sign_crop.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/set_street_v2_s1225/sign_mask.png"
     }
   }
 }

@@ -1,0 +1,35 @@
+{
+  "_doc": "A second real-estate sign for the street's version 2 pick (scripts/prop_pass.py; production log 38): version 2, with the buildings' picks as references, drew one blank sign, beside the shed (npm's: SOLD 2020); the old house's (SOLD 2018) is added in its front yard in front of the porch steps, a plain white board, its words in code (docs/sets.md). FLUX.2 inpainting adds well (production log 23).",
+  "plate": "set_street",
+  "take": "set_street_v2_s1225",
+  "out": "set_street_v2_s1225_pp",
+  "style": "set",
+  "preface": "Image 1 is a photograph: keep it exactly as it is, the houses, the shed, the parcels, the tree, the framing, the snow, night sky and light, except for what follows. {refs}{edit}",
+  "takes": 4,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "sign": {
+      "box": [
+        520,
+        440,
+        1080,
+        896
+      ],
+      "mask": [
+        [
+          "rect",
+          680,
+          590,
+          870,
+          840
+        ]
+      ],
+      "props": [],
+      "passes": {
+        "c100": 1.0
+      },
+      "edit": "In the snow of the old house's front yard, in front of its porch steps, stands a real-estate sign: a plain white rectangular board hanging from the arm of a square wooden post, the board plain white and blank. Nothing else changes."
+    }
+  }
+}

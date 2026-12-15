@@ -1,0 +1,56 @@
+{
+  "name": "m3_set_states2",
+  "run": {
+    "window": [
+      "2026-12-15T12:44:21-05:00",
+      "2026-12-15T13:22:23-05:00"
+    ],
+    "seconds": 2281.6,
+    "gpu": {
+      "energy_wh": 334.355,
+      "samples": 2281,
+      "peak_power_w": 581.13,
+      "mean_power_w": 527.4,
+      "peak_mem_mib": 31376.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 451.934,
+      "samples": 2261,
+      "failed_samples": 16,
+      "peak_power_w": 846.0,
+      "mean_power_w": 715.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T12:44:31-05:00",
+        "2026-12-15T13:22:14-05:00"
+      ],
+      "seconds": 2263.0,
+      "gpu": {
+        "energy_wh": 333.85,
+        "samples": 2261,
+        "peak_power_w": 581.13,
+        "mean_power_w": 531.4,
+        "peak_mem_mib": 31376.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 450.799,
+        "samples": 2253,
+        "failed_samples": 16,
+        "peak_power_w": 846.0,
+        "mean_power_w": 717.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12 set_street"
+    }
+  ]
+}

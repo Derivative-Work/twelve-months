@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-15T12:44:31-05:00	2026-12-15T13:22:14-05:00	.venv/bin/python -I scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12 set_street

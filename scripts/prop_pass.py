@@ -31,7 +31,8 @@ place; others by the box; regions in order, so a later one lies over an earlier.
 out of both. With "edit_from_clear", an edit's image 1 is its own (or its "ref_out") crop with the "clear" shapes
 filled: hands and props held in the wrong place, which an edit otherwise copies back where they were (production log 30).
 A region's "unmask" (shapes) is cut from its mask after the takes are made: where a clear came back as a blur
-and the plate's own pixels read better (production log 30). A region's "recolour", [[shape, box], ...]: inside the shape (feathered) its
+and the plate's own pixels read better (production log 30). A config's "preface" and "style" replace the pass's own (a set
+with nobody in it: the "set" style, and a preface that names no people; production log 38). A region's "recolour", [[shape, box], ...]: inside the shape (feathered) its
 mean Lab hue moved to the box's, its chroma to the box's scaled by their lightness, its lightness kept: a hand
 drawn red, in its owner's skin (production log 31).
 
@@ -192,8 +193,8 @@ def crops():
             else:
                 text = r.get("edit_n", r.get("edit")) if first == 1 else r.get("edit_e" if edit_mode else "edit", r.get("edit"))
                 edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(props)})
-                subject = (PREFACE_NOCROP if first == 1 else PREFACE).format(refs=refs, edit=edit)
-            spec = {"stage": "prop_pass", "style": "film", "size": gen_size(x1 - x0, y1 - y0),
+                subject = (PREFACE_NOCROP if first == 1 else CFG.get("preface", PREFACE)).format(refs=refs, edit=edit)
+            spec = {"stage": "prop_pass", "style": CFG.get("style", "film"), "size": gen_size(x1 - x0, y1 - y0),
                     "takes": CFG.get("takes", 2),
                     "refs": ([] if first == 1 or tex else
                              [str((crop if r.get("edit_from_clear") else orig) if edit_mode else crop)]) + props,

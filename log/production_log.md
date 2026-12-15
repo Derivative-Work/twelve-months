@@ -1253,3 +1253,38 @@ in) for listening.
   LongCat seed in `config/seeds.json`; its face takes stay seed 1225's.
 - To run after the set remakes (`m3_set_states2`), as `m4_verse_props`: the same 13 commands; the takes and person
   mattes exist and are skipped, but for verse 9's base.
+
+## 38. 2026-12-15 — The set remakes (GPU: FLUX.2)
+
+- `scripts/comfy_batch.sh m3_set_states2 '.venv/bin/python -I scripts/stills.py tree_g1d tree_g1f set_new_house_10
+  set_new_house_12 set_street'` (version 2 of each, production log 36): 20 takes, 68-233 s each; 2282 s; GPU 334.4
+  Wh, mean 527.4 W, peak 581.1 W; UPS 451.9 Wh, mean 715.9 W, peak 846 W (ONLINE; 16 failed readings); lowest 28.8 GB
+  available, peak swap 2.2 GB. Sheets `review/m3/<item>_v2_takes.jpg`, image 1 first.
+- Seed 1226 handed back G1a unchanged again, in both tree states.
+- **G1d** (August, overloaded, branches bowing): s1225 and s1228 turned the branches into a weeping willow's thin whips
+  down to the snow ("drooping like a weeping willow" in the prompt); s1227 crowds some seventy lanterns in, the main
+  branches bowed on the left, its twigs drooping too. **Pick** `tree_g1d_v2_s1227`: at 1:1 the lanterns hang among
+  the twigs, few with their wire handle in sight, which reads at the frame's size in the storm's cuts (TM38-39); the
+  twigs are more willow than pear.
+- **G1f** (December, full again, bowing onto the roof): none. s1225 lines small lanterns along the porch, s1227 is a
+  crowd on level branches, s1228 bends one branch to the snow (G1e's break, again). Version 3: the long branches over
+  the porch bowed onto the porch roof's front edge, which the G1a framing shows at the top right, "thick and bowed,
+  not drooping twigs".
+- **The new house**, October and December: every take lit all six windows, however many the prompt asked for; the
+  two items' takes are near-identical seed by seed. In s1227 the windows sit in July's openings (the gable end one up,
+  one down; the long side two up, two down and the door): **picks** `set_new_house_10_v2_s1227` and
+  `set_new_house_12_v2_s1227`, the lit house. October is "some rooms lit" (brief, N), so a darkening of four of the six
+  windows in code was tried (`scripts/set_fix.py` "unlight": the glass, warm and bright, turned to dark glass): the
+  sash bars went dark with it, the grain stippled the edges, and the window behind the work light's glare barely
+  changed. Withdrawn; its outputs in `archive/set_fix/unlight_threshold/`. Instead `set_new_house_dark`, an edit of
+  the October pick with no light on, from which October and December will take chosen windows, aligned and colour
+  matched; the old house's window states (W) at M5 need the same.
+- **The street:** s1225 matches the picks (the old house's centre gable and attic window, its porch and rows of lit
+  windows, the shed and parcels, the low brick hall with a blank plaque, the two-storey frame); s1226's and s1227's
+  old houses are other houses; s1228 hides the new house behind the hall. **Pick** `set_street_v2_s1225` (was
+  `set_street_s1225`). It drew one blank sign, by the shed (npm's, SOLD 2020); the old house's (SOLD 2018) is added by
+  a prop pass (`config/prop_pass/set_street.json`, a mask in its front yard in front of the porch steps;
+  `scripts/prop_pass.py` now takes a config's own "preface" and "style": the pass's preface named people). The
+  parcels it piled by the porch read as the shed's overflowing.
+- Next on the GPU, after `m4_verse_props`: `scripts/comfy_batch.sh m3_set_fixes '.venv/bin/python -I scripts/stills.py
+  set_new_house_dark tree_g1f pp_set_street_sign_c100'`.

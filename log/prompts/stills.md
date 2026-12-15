@@ -807,3 +807,23 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | set_new_house_12 (refs: set_new_house) | 1226 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_s1226.png` | 68.1 | 2026-12-15T08:41:22-05:00 |
 | set_new_house_12 (refs: set_new_house) | 1227 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_s1227.png` | 68.3 | 2026-12-15T08:42:30-05:00 |
 | set_new_house_12 (refs: set_new_house) | 1228 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_s1228.png` | 68.1 | 2026-12-15T08:43:38-05:00 |
+| tree_g1d_v2 (refs: tree_g1a, prop_lantern) | 1225 | 1536×864 | `assets/gen/stills/tree_g1d/tree_g1d_v2_s1225.png` | 107.2 | 2026-12-15T12:46:19-05:00 |
+| tree_g1d_v2 (refs: tree_g1a, prop_lantern) | 1226 | 1536×864 | `assets/gen/stills/tree_g1d/tree_g1d_v2_s1226.png` | 97.2 | 2026-12-15T12:47:56-05:00 |
+| tree_g1d_v2 (refs: tree_g1a, prop_lantern) | 1227 | 1536×864 | `assets/gen/stills/tree_g1d/tree_g1d_v2_s1227.png` | 97.1 | 2026-12-15T12:49:33-05:00 |
+| tree_g1d_v2 (refs: tree_g1a, prop_lantern) | 1228 | 1536×864 | `assets/gen/stills/tree_g1d/tree_g1d_v2_s1228.png` | 97.1 | 2026-12-15T12:51:10-05:00 |
+| tree_g1f_v2 (refs: tree_g1a, prop_lantern) | 1225 | 1536×864 | `assets/gen/stills/tree_g1f/tree_g1f_v2_s1225.png` | 100.1 | 2026-12-15T12:52:50-05:00 |
+| tree_g1f_v2 (refs: tree_g1a, prop_lantern) | 1226 | 1536×864 | `assets/gen/stills/tree_g1f/tree_g1f_v2_s1226.png` | 97.1 | 2026-12-15T12:54:27-05:00 |
+| tree_g1f_v2 (refs: tree_g1a, prop_lantern) | 1227 | 1536×864 | `assets/gen/stills/tree_g1f/tree_g1f_v2_s1227.png` | 97.1 | 2026-12-15T12:56:05-05:00 |
+| tree_g1f_v2 (refs: tree_g1a, prop_lantern) | 1228 | 1536×864 | `assets/gen/stills/tree_g1f/tree_g1f_v2_s1228.png` | 97.1 | 2026-12-15T12:57:42-05:00 |
+| set_new_house_10_v2 (refs: set_new_house_07) | 1225 | 1536×864 | `assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1225.png` | 71.1 | 2026-12-15T12:58:53-05:00 |
+| set_new_house_10_v2 (refs: set_new_house_07) | 1226 | 1536×864 | `assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1226.png` | 68.1 | 2026-12-15T13:00:01-05:00 |
+| set_new_house_10_v2 (refs: set_new_house_07) | 1227 | 1536×864 | `assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1227.png` | 68.1 | 2026-12-15T13:01:09-05:00 |
+| set_new_house_10_v2 (refs: set_new_house_07) | 1228 | 1536×864 | `assets/gen/stills/set_new_house_10/set_new_house_10_v2_s1228.png` | 68.1 | 2026-12-15T13:02:17-05:00 |
+| set_new_house_12_v2 (refs: set_new_house_07) | 1225 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1225.png` | 70.1 | 2026-12-15T13:03:27-05:00 |
+| set_new_house_12_v2 (refs: set_new_house_07) | 1226 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1226.png` | 68.1 | 2026-12-15T13:04:35-05:00 |
+| set_new_house_12_v2 (refs: set_new_house_07) | 1227 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1227.png` | 68.1 | 2026-12-15T13:05:43-05:00 |
+| set_new_house_12_v2 (refs: set_new_house_07) | 1228 | 1536×864 | `assets/gen/stills/set_new_house_12/set_new_house_12_v2_s1228.png` | 68.1 | 2026-12-15T13:06:52-05:00 |
+| set_street_v2 (refs: set_old_house, set_shed, set_hall, set_new_house) | 1225 | 2560×896 | `assets/gen/stills/set_street/set_street_v2_s1225.png` | 233.3 | 2026-12-15T13:10:45-05:00 |
+| set_street_v2 (refs: set_old_house, set_shed, set_hall, set_new_house) | 1226 | 2560×896 | `assets/gen/stills/set_street/set_street_v2_s1226.png` | 230.6 | 2026-12-15T13:14:35-05:00 |
+| set_street_v2 (refs: set_old_house, set_shed, set_hall, set_new_house) | 1227 | 2560×896 | `assets/gen/stills/set_street/set_street_v2_s1227.png` | 229.4 | 2026-12-15T13:18:25-05:00 |
+| set_street_v2 (refs: set_old_house, set_shed, set_hall, set_new_house) | 1228 | 2560×896 | `assets/gen/stills/set_street/set_street_v2_s1228.png` | 229.3 | 2026-12-15T13:22:14-05:00 |
