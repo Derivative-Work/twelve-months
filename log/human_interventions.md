@@ -274,3 +274,11 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   Three approaches could not lower verse 05's hands without a new scene.
 - **Effect:** verse 04, 05 and 08 made again as new versions of the plate whose prompts say how each person holds their
   lantern, and their takes reviewed arm by arm, shoulder, elbow and wrist (production log 31).
+
+## 26. 2026-12-15 — The nine plates approved; keep going
+
+- **What:** on the nine plates after production log 31 (verse 04, 05 and 08 made again): "much better, keep going".
+- **Effect:** the nine picks stand (`config/picks.json`). Next in M3, the face pass on them: each caroler's head made
+  again from their sheet hero and laid back inside their matte (production log 20's method, on the prop-passed plates;
+  the faces are still the plates' own). The verse 05 maintainer's lantern and bells in one hand, and the back row's
+  lanterns out of sight, stay as they are.
