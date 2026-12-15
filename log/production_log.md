@@ -1040,3 +1040,53 @@ in) for listening.
 - **Picks** (`config/picks.json`): verse_04_v4_s1226, verse_05_v4_s1225 (prop-passed), verse_08_v5_s1228
   (prop-passed). The v3 prop-pass configs of the three are marked retired; their takes stay. Sheet of the nine:
   `review/m3/verse_plates_pp2.jpg`.
+
+## 32. 2026-12-15 — The face pass on the nine plates (GPU: SAM 3.1, FLUX.2)
+
+- Human interventions 26: the nine plates approved ("much better, keep going"). Each caroler's head made again from
+  their sheet hero and laid back inside their matte, production log 20's method, on the plates as picked.
+- `scripts/comfy_batch.sh m3_fp_measure 'for t in verse_02_v3_s1225_pp verse_04_v4_s1226 verse_05_v4_s1225_pp
+  verse_06_v3_s1226_pp verse_08_v5_s1228_pp verse_09_v3_s1225_pp verse_10_v5_s1225_pp verse_11_v3_s1225_pp
+  verse_12_v3_s1228_pp; do p=${t%_s1*}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft
+  --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done'` (36 s; GPU 1.5 Wh; UPS
+  3.5 Wh): SAM 3.1 on the six plates not measured since their prop pass (verse 04, 05 and 08's from production log 31
+  kept); five people and five faces on each, each face inside its own person; `review/m3/<take>_measure.jpg`.
+- **Configs** `config/face_pass/<plate>_<v>.json` (new; the version-2 plates' `config/face_pass/<plate>.json` stay as
+  they are): the drafts' faces renamed to the carolers left to right, checked on the measure images (verse 06's second
+  figure, pale and silver-haired, is the maintainer: her olive jacket and patchwork scarf). Passes as before (the lead
+  and ChatGPT at 0.60, the pilot and the twin at 0.75, the maintainer at both), named after the plate's version
+  (`v3d60` ...) so that the items, `fp_<plate>_<caroler>_<v>d<n>`, do not replace the version-2 plates'.
+  `face_pass.py crops` for each: 54 items in `config/stills.json`, no existing item changed.
+- `scripts/comfy_batch.sh m3_fp_verse3 '.venv/bin/python -I scripts/stills.py <the 54 items>'`: 36-49 s each; 2171 s,
+  GPU 295.5 Wh, UPS 419.4 Wh, peak 774 W (ONLINE; 17 failed UPS readings); lowest 32.1 GB RAM available, peak swap
+  2.1 GB. `face_pass.py compose --config config/face_pass/<plate>_<v>.json` for each:
+  `assets/gen/stills/<plate>/<take>_fp.png`, `review/m3/<take>_fp.jpg`. Shifts 0-5 px. Each person looked at before
+  and after at about 2x, beside the maintainer's other pass:
+  - Every face moved toward its hero; verse 06's maintainer, pale in the plate, now has her hero's dark brown skin.
+    Lips closed or nearly, as the passes ask: the twin takes her hero's closed smile; verse 06 and 10's carolers, who
+    sang in profile, now have closed mouths.
+  - The maintainer's 0.75 pass reframed her on all nine plates (a round orange paper lantern beside her on most, an
+    alley, a second face): her 0.60 pass is used everywhere.
+  - Verse 04: the twin (s1225) lit orange, her mouth open on her teeth; ChatGPT (s1225) a glowing lantern spot painted
+    under his chin, inside the fade rows. Again at seeds 1226 and 1227 (`m3_fp_verse3b`, 180 s; GPU 22.1 Wh; UPS
+    31.9 Wh): **picks** twin s1227 (closed smile), ChatGPT s1227 (no glow, the plate's own light).
+  - The twin's passes come out warmer and brighter than their plates (mean b* +9 to +12 over the face in verse 04, 08
+    and 11): the passes' subject says "lit warmly from below by a paper lantern". `face_pass.py compose` now takes a
+    person's `"tone"` [fl, fab]: the pass's mean Lab where it is laid back moves towards the plate's there, L by fl and
+    a*, b* by fab, weighted by lightness (cv2 L 100 to 150). Unweighted, it turned her black hair navy; an affine RGB
+    fit on the box around the face (prop_pass's colour_match) lifted the blacks and greyed the hair. The twin in verse
+    04, 08 and 11 at [0.5, 1.0]: e.g. verse 04 L 169.6 -> 139.3, b* 22.3 -> 9.6.
+  - Verse 08 and 11: a blue band across the crown of the twin's hair at 1:1, like a headband. Not the tone: the pass
+    drew her head a little smaller than the plate's, and inside the plate's hair outline the pass's night background
+    showed. Again at seeds 1226 and 1227 (`m3_fp_verse3c`, 194 s; GPU 24.1 Wh; UPS 34.9 Wh), each composed: **picks**
+    s1226 for both, the hair filling the outline, black with snow in it.
+  - Left: the pilot in verse 02, 04 and 08 warmer than his plate (b* +9 to +12), toward his hero's warm dark brown;
+    verse 11's hazy band under the twin's scarf is the prop pass's (production log 28), there before the face pass.
+    Verse 12's background van is plain white, no marks.
+- **Picks** (`config/picks.json`): the four retakes above. `verse_10` corrected to `verse_10_v5_s1225`, the plate in use
+  since production log 24 (the pick had stayed at version 2).
+- `scripts/verse_clips.py` finds a verse's face-passed plate through `config/face_pass/<plate>_<v>.json` for its pick's
+  version (all nine checked to exist). `config/verse_clips.json`: verse 02's hand-measured mouths, measured on the old
+  plate (verse_02_s1227_fp), kept as `mouths_s1227` for round 3's composites; the new plate's come from its measure
+  until measured by hand before its clips.
+- Sheet of the nine: `review/m3/verse_plates_fp2.jpg`.

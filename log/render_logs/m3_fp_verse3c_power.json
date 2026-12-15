@@ -1,0 +1,56 @@
+{
+  "name": "m3_fp_verse3c",
+  "run": {
+    "window": [
+      "2026-12-15T06:20:59-05:00",
+      "2026-12-15T06:24:13-05:00"
+    ],
+    "seconds": 194.1,
+    "gpu": {
+      "energy_wh": 24.145,
+      "samples": 195,
+      "peak_power_w": 585.29,
+      "mean_power_w": 445.8,
+      "peak_mem_mib": 32048.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 34.854,
+      "samples": 175,
+      "failed_samples": 1,
+      "peak_power_w": 765.0,
+      "mean_power_w": 662.0,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T06:21:08-05:00",
+        "2026-12-15T06:24:04-05:00"
+      ],
+      "seconds": 176.0,
+      "gpu": {
+        "energy_wh": 23.64,
+        "samples": 176,
+        "peak_power_w": 585.29,
+        "mean_power_w": 484.9,
+        "peak_mem_mib": 32048.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 33.781,
+        "samples": 169,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 676.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py fp_verse_08_gemini_v5d75 fp_verse_11_gemini_v3d75 --seeds 1226,1227"
+    }
+  ]
+}

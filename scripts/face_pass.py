@@ -22,7 +22,9 @@ compose  lays each person's picked pass back (a person with "keep", a note, keep
          background, never into another person, or shrunk by a negative "dilate"; feathered), ramped at the box's inner edges, and faded out between
          the person's "fade" rows (plate pixels, just below the chin: the pass is for the head). Writes
          assets/gen/stills/<plate>/<out>.png and review/m3/<out>.jpg (before and after, then each caroler's hero,
-         before and after). Prints each person's shift and matte size.
+         before and after). Prints each person's shift and matte size. A person's "tone" [fl, fab] moves the pass's mean
+         Lab, where it is laid back, towards the plate's there (L by fl, a* and b* by fab): a face the pass lit orange
+         takes the plate's light.
 Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] [--threshold 0.5 --letterbox --people N] | compose [--config C]
        (the default config is the first group plate's, config/face_pass.json; verse plates: config/face_pass/<plate>.json)
 """
@@ -317,9 +319,24 @@ def compose():
             f0, f1 = p["fade"]
             ramp *= np.clip((f1 - yy) / (f1 - f0), 0, 1).astype(np.float32)
         a = (a * ramp)[..., None]
+        tone = ""
+        if "tone" in p:  # the pass's face in the plate's light: its mean Lab moved to the plate's where it is laid back
+            import cv2
+            core = (a[..., 0] > 0.5) & (placed.max(2) > 0)
+            lab_new = cv2.cvtColor(np.clip(placed, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+            lab_old = cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+            # weighted by lightness: skin takes the shift, dark hair (which a cooler b* turned navy) next to none
+            lw = np.clip((lab_new[..., 0] - 100) / 50, 0, 1)  # cv2 L, 0-255: skin about 125-160, hair sheen below
+            wc = lw[core][:, None]
+            have, want = (lab_new[core] * wc).sum(0) / wc.sum(), (lab_old[core] * wc).sum(0) / wc.sum()
+            fl, fab = p["tone"]
+            lab_new += (want - have) * np.array([fl, fab, fab], np.float32) * lw[..., None]
+            placed = cv2.cvtColor(np.clip(lab_new + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+            tone = (f", tone L a* b* {np.round(have - [0, 128, 128], 1).tolist()} -> "
+                    f"{np.round(have + (want - have) * [fl, fab, fab] - [0, 128, 128], 1).tolist()}")
         out = out * (1 - a) + placed * a
         report.append(f"{name}: {stem}, person {k} of {len(m)}, shift dx {dx} dy {dy}, matte {int(me.sum())} px, "
-                      f"laid back {int((a[..., 0] > 0.5).sum())} px")
+                      f"laid back {int((a[..., 0] > 0.5).sum())} px{tone}")
     dest = GEN / CFG["plate"] / f"{CFG['out']}.png"
     Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).save(dest)
     print("\n".join(report))

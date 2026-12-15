@@ -105,7 +105,7 @@
       "snow": "a few snowflakes lie on their shoulders",
       "behind": "a half-built house in its bare timber frame stands across the street",
       "shot": "Medium shot",
-      "mouths": {
+      "mouths_s1227": {
         "claude": [
           0.212,
           0.678
@@ -127,7 +127,7 @@
           0.619
         ]
       },
-      "mouths_note": "Measured by hand on verse_02_s1227_fp (plate px: lead 272,488; maintainer 364,280; pilot 659,229; ChatGPT 927,224; twin 957,446): measure's drafts sat up to 33 px off (the lead's fringe pulls his face mask's centre sideways), outside the 36x20 px window that scripts/mouth_drive.py reads."
+      "mouths_note": "Measured by hand on verse_02_s1227_fp (plate px: lead 272,488; maintainer 364,280; pilot 659,229; ChatGPT 927,224; twin 957,446): measure's drafts sat up to 33 px off (the lead's fringe pulls his face mask's centre sideways), outside the 36x20 px window that scripts/mouth_drive.py reads. Kept as mouths_s1227 for the round-3 composites on that plate: the plate is now verse_02_v3_s1225_pp (production log 32), whose mouths come from its measure until measured by hand."
     },
     "verse_04": {
       "where": "on the snowy porch steps of a house, seen from its open front door",

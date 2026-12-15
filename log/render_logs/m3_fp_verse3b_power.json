@@ -1,0 +1,56 @@
+{
+  "name": "m3_fp_verse3b",
+  "run": {
+    "window": [
+      "2026-12-15T06:15:55-05:00",
+      "2026-12-15T06:18:55-05:00"
+    ],
+    "seconds": 180.1,
+    "gpu": {
+      "energy_wh": 22.107,
+      "samples": 181,
+      "peak_power_w": 584.61,
+      "mean_power_w": 439.7,
+      "peak_mem_mib": 32048.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 31.855,
+      "samples": 92,
+      "failed_samples": 2,
+      "peak_power_w": 765.0,
+      "mean_power_w": 674.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T06:16:04-05:00",
+        "2026-12-15T06:18:46-05:00"
+      ],
+      "seconds": 162.0,
+      "gpu": {
+        "energy_wh": 21.572,
+        "samples": 162,
+        "peak_power_w": 584.61,
+        "mean_power_w": 480.8,
+        "peak_mem_mib": 32048.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 31.091,
+        "samples": 88,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 693.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py fp_verse_04_gemini_v4d75 fp_verse_04_chatgpt_v4d60 --seeds 1226,1227"
+    }
+  ]
+}

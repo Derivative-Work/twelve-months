@@ -30,7 +30,7 @@
     "verse_06": "verse_06_v3_s1226",
     "verse_08": "verse_08_v5_s1228",
     "verse_09": "verse_09_v3_s1225",
-    "verse_10": "verse_10_v2_s1227",
+    "verse_10": "verse_10_v5_s1225",
     "verse_11": "verse_11_v3_s1225",
     "verse_12": "verse_12_v3_s1228",
     "sheet_oss_p_right": "sheet_oss_p_right_v2_s1226",
@@ -96,6 +96,10 @@
     "pp_verse_05_v4_twin_tab_m100": "pp_verse_05_v4_twin_tab_m100_s1226",
     "pp_verse_05_v4_bells_e100": "pp_verse_05_v4_bells_e100_s1228",
     "pp_verse_08_v5_maint_bells2_m100": "pp_verse_08_v5_maint_bells2_m100_s1225",
-    "pp_verse_08_v5_lead_e_e100": "pp_verse_08_v5_lead_e_e100_s1226"
+    "pp_verse_08_v5_lead_e_e100": "pp_verse_08_v5_lead_e_e100_s1226",
+    "fp_verse_04_gemini_v4d75": "fp_verse_04_gemini_v4d75_s1227",
+    "fp_verse_04_chatgpt_v4d60": "fp_verse_04_chatgpt_v4d60_s1227",
+    "fp_verse_08_gemini_v5d75": "fp_verse_08_gemini_v5d75_s1226",
+    "fp_verse_11_gemini_v3d75": "fp_verse_11_gemini_v3d75_s1226"
   }
 }

@@ -1,0 +1,118 @@
+{
+  "_doc": "Face pass on the verse plate verse_05_v4_s1225_pp (scripts/face_pass.py; decisions 10 and 11): boxes, points and fade rows drafted from SAM 3.1's faces (measure), checked on the plate, and the people renamed from face<n> to the carolers. Renamed left to right; passes as on the v2 plates (production log 20: the lead and ChatGPT at 0.60, the pilot and the twin at 0.75, the maintainer at both), named after the plate's version so the items (fp_<plate>_<caroler>_v4d60) do not replace the v2 plates' (human interventions 26).",
+  "plate": "verse_05",
+  "take": "verse_05_v4_s1225_pp",
+  "out": "verse_05_v4_s1225_pp_fp",
+  "stage": "face_pass_verse",
+  "megapixels": 1.0,
+  "preface": "Image 1 is a studio photograph, only a reference for who this {noun} is: keep {his} face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used.",
+  "passes": {
+    "v4d60": 0.6,
+    "v4d75": 0.75
+  },
+  "subject": "A night photograph of the same {noun}, head and shoulders, standing outdoors on a snowy street at night, {his} lips closed, lit warmly from below by a paper lantern, snowflakes falling",
+  "matte": {
+    "dilate": -2,
+    "feather": 1.5,
+    "ramp": 12,
+    "max_shift": 24
+  },
+  "people": {
+    "gemini": {
+      "box": [
+        231,
+        156,
+        498,
+        465
+      ],
+      "point": [
+        364,
+        316
+      ],
+      "fade": [
+        370,
+        406
+      ],
+      "passes": [
+        "v4d75"
+      ]
+    },
+    "copilot": {
+      "box": [
+        379,
+        28,
+        614,
+        296
+      ],
+      "point": [
+        496,
+        167
+      ],
+      "fade": [
+        214,
+        245
+      ],
+      "passes": [
+        "v4d75"
+      ]
+    },
+    "oss": {
+      "box": [
+        494,
+        134,
+        780,
+        501
+      ],
+      "point": [
+        637,
+        324
+      ],
+      "fade": [
+        388,
+        430
+      ],
+      "passes": [
+        "v4d60",
+        "v4d75"
+      ]
+    },
+    "chatgpt": {
+      "box": [
+        611,
+        31,
+        843,
+        294
+      ],
+      "point": [
+        727,
+        167
+      ],
+      "fade": [
+        213,
+        243
+      ],
+      "passes": [
+        "v4d60"
+      ]
+    },
+    "claude": {
+      "box": [
+        720,
+        60,
+        1171,
+        484
+      ],
+      "point": [
+        945,
+        280
+      ],
+      "fade": [
+        354,
+        403
+      ],
+      "passes": [
+        "v4d60"
+      ]
+    }
+  }
+}

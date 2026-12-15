@@ -1,0 +1,56 @@
+{
+  "name": "m3_fp_measure",
+  "run": {
+    "window": [
+      "2026-12-15T05:36:45-05:00",
+      "2026-12-15T05:37:21-05:00"
+    ],
+    "seconds": 36.0,
+    "gpu": {
+      "energy_wh": 1.486,
+      "samples": 37,
+      "peak_power_w": 478.67,
+      "mean_power_w": 145.1,
+      "peak_mem_mib": 3954.0,
+      "peak_util_pct": 92.0
+    },
+    "ups": {
+      "energy_wh": 3.498,
+      "samples": 21,
+      "failed_samples": 1,
+      "peak_power_w": 648.0,
+      "mean_power_w": 293.6,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T05:36:54-05:00",
+        "2026-12-15T05:37:12-05:00"
+      ],
+      "seconds": 18.0,
+      "gpu": {
+        "energy_wh": 1.091,
+        "samples": 18,
+        "peak_power_w": 478.67,
+        "mean_power_w": 232.6,
+        "peak_mem_mib": 3954.0,
+        "peak_util_pct": 92.0
+      },
+      "ups": {
+        "energy_wh": 2.223,
+        "samples": 11,
+        "failed_samples": 0,
+        "peak_power_w": 648.0,
+        "mean_power_w": 423.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "for t in verse_02_v3_s1225_pp verse_04_v4_s1226 verse_05_v4_s1225_pp verse_06_v3_s1226_pp verse_08_v5_s1228_pp verse_09_v3_s1225_pp verse_10_v5_s1225_pp verse_11_v3_s1225_pp verse_12_v3_s1228_pp; do p=${t%_s1*}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done"
+    }
+  ]
+}

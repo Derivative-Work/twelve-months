@@ -1,8 +1,9 @@
 """Writes a scripts/lipsync_faces.py config for each clip or experiment in config/verse_clips.json (human
 interventions 13 and 14; decisions 11), into config/lipsync_verse/<id>.json.
 
-The plate is the clip's verse plate after its face pass: verse_02 names its image, the others are the pick of
-config/picks.json with "_fp". Each face's crop holds that caroler's whole figure down to the frame's bottom edge: the
+The plate is the clip's verse plate after its face pass: front_test names its image; a verse's is the "out" of
+config/face_pass/<plate>_<v>.json for the version of its pick in config/picks.json (verse_05_v4_s1225 ->
+verse_05_v4.json), or else the pick with "_fp" (the version-2 plates' config/face_pass/<plate>.json). Each face's crop holds that caroler's whole figure down to the frame's bottom edge: the
 box of the SAM 3.1 person matte under the caroler's point (from the plate's face-pass config), 24 px wider on each
 side and above, grown to whole pixels at the largest scale (2, 1.5, 1.25, 1, 0.75) that keeps the model's frame
 within 0.7 MP. Faces are laid back to front (the higher face first). Mouths for the review come from
@@ -13,6 +14,7 @@ words in the lead's WhisperX transcript that start with m, p or b. Takes go to a
 Usage: .venv/bin/python -I scripts/verse_clips.py [id ...]   (default: every clip and experiment whose plate is ready)
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -40,6 +42,11 @@ def plate(name):
     if name not in PICKS:
         return None
     stem = PICKS[name]
+    m = re.match(rf"{name}_(v\d+)_s\d+$", stem)  # a later version's face pass has a config of its own (production log 32)
+    cfg = Path(f"config/face_pass/{name}_{m.group(1)}.json") if m else None
+    if cfg and cfg.exists():
+        c = json.load(open(cfg))
+        return p, Path(f"assets/gen/stills/{name}/{c['out']}.png"), c["take"], cfg
     return p, Path(f"assets/gen/stills/{name}/{stem}_fp.png"), stem, Path(f"config/face_pass/{name}.json")
 
 

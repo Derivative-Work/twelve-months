@@ -4846,6 +4846,924 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  His left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; where the bells were is his charcoal wool overcoat flecked with snow like the rest of it. Nothing else changes",
       "v": 1,
       "compose_mask": "assets/gen/prop_pass/verse_08_v5_s1228/v5_lead_ec_mask.png"
+    },
+    "fp_verse_02_claude_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1104,
+        896
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [70, 91, 394, 354], img2img at denoise 0.6 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_02_copilot_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [381, 26, 626, 310], img2img at denoise 0.75 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_02_gemini_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [515, 139, 791, 475], img2img at denoise 0.75 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_02_chatgpt_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        976,
+        1024
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [743, 77, 988, 334], img2img at denoise 0.6 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_02_oss_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [902, 134, 1178, 467], img2img at denoise 0.6 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_02_oss_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_02_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_02_v3_s1225_pp, box [902, 134, 1178, 467], img2img at denoise 0.75 (config/face_pass/verse_02_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_04_gemini_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [50, 115, 339, 448], img2img at denoise 0.75 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_04_copilot_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1056
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [322, 31, 548, 283], img2img at denoise 0.75 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_04_claude_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1024,
+        976
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [435, 60, 794, 406], img2img at denoise 0.6 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_04_chatgpt_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [715, 63, 925, 323], img2img at denoise 0.6 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_04_oss_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [845, 82, 1144, 446], img2img at denoise 0.6 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_04_oss_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_04_v4_s1226/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_04_v4_s1226, box [845, 82, 1144, 446], img2img at denoise 0.75 (config/face_pass/verse_04_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_05_gemini_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [231, 156, 498, 465], img2img at denoise 0.75 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_05_copilot_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [379, 28, 614, 296], img2img at denoise 0.75 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_05_oss_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        880,
+        1136
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [494, 134, 780, 501], img2img at denoise 0.6 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_05_oss_v4d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        880,
+        1136
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [494, 134, 780, 501], img2img at denoise 0.75 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_05_chatgpt_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [611, 31, 843, 294], img2img at denoise 0.6 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_05_claude_v4d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1024,
+        976
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_05_v4_s1225_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_05_v4_s1225_pp, box [720, 60, 1171, 484], img2img at denoise 0.6 (config/face_pass/verse_05_v4.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_06_claude_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        992,
+        1008
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [202, 152, 488, 443], img2img at denoise 0.6 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_06_oss_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [356, 121, 616, 446], img2img at denoise 0.6 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_06_oss_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [356, 121, 616, 446], img2img at denoise 0.75 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_06_gemini_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [483, 150, 677, 379], img2img at denoise 0.75 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_06_chatgpt_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [607, 151, 791, 362], img2img at denoise 0.6 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_06_copilot_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_06_v3_s1226_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_06_v3_s1226_pp, box [891, 132, 1063, 337], img2img at denoise 0.75 (config/face_pass/verse_06_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_08_gemini_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [123, 118, 415, 464], img2img at denoise 0.75 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_08_chatgpt_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [362, 60, 568, 294], img2img at denoise 0.6 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_08_claude_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1040,
+        960
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [441, 131, 775, 438], img2img at denoise 0.6 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_08_copilot_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        880,
+        1136
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [664, 20, 890, 308], img2img at denoise 0.75 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_08_oss_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        864,
+        1152
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [836, 84, 1151, 503], img2img at denoise 0.6 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_08_oss_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        864,
+        1152
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_08_v5_s1228_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_08_v5_s1228_pp, box [836, 84, 1151, 503], img2img at denoise 0.75 (config/face_pass/verse_08_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_09_claude_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1120,
+        896
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [237, 242, 472, 429], img2img at denoise 0.6 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_09_copilot_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [325, 65, 497, 270], img2img at denoise 0.75 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_09_oss_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [526, 160, 755, 441], img2img at denoise 0.6 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_09_oss_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [526, 160, 755, 441], img2img at denoise 0.75 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_09_chatgpt_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1056
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [795, 106, 973, 304], img2img at denoise 0.6 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_09_gemini_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_09_v3_s1225_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_09_v3_s1225_pp, box [820, 217, 1030, 467], img2img at denoise 0.75 (config/face_pass/verse_09_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_10_gemini_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [276, 167, 505, 430], img2img at denoise 0.75 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_10_chatgpt_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        960,
+        1056
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [439, 74, 633, 288], img2img at denoise 0.6 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_10_oss_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [513, 145, 742, 478], img2img at denoise 0.6 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_10_oss_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [513, 145, 742, 478], img2img at denoise 0.75 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_10_copilot_v5d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        784,
+        1264
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [627, 43, 795, 311], img2img at denoise 0.75 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_10_claude_v5d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_10_v5_s1225_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_10_v5_s1225_pp, box [697, 63, 970, 409], img2img at denoise 0.6 (config/face_pass/verse_10_v5.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_11_claude_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1024,
+        976
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [161, 104, 530, 455], img2img at denoise 0.6 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_11_gemini_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [383, 25, 647, 355], img2img at denoise 0.75 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_11_oss_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [436, 117, 798, 564], img2img at denoise 0.6 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_11_oss_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1104
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [436, 117, 798, 564], img2img at denoise 0.75 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_11_copilot_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        944,
+        1056
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [699, 89, 998, 422], img2img at denoise 0.75 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_11_chatgpt_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        896,
+        1120
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_11_v3_s1225_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_11_v3_s1225_pp, box [882, 107, 1142, 434], img2img at denoise 0.6 (config/face_pass/verse_11_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_12_claude_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        1072,
+        944
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/claude_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_claude_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [178, 231, 442, 463], img2img at denoise 0.6 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a 28-year-old Caucasian American man with a grown-up angular face, defined cheekbones and a strong jawline, clean-shaven, pale skin and light freckles across his nose, calm blue-grey eyes, glossy black hair longer on top with a heavy straight fringe to his brows and short at the sides, one clay-orange streak through the fringe on his right side, a small flat clay-orange eight-pointed star clip in his hair above his left ear, a charcoal wool overcoat over a dark grey sweater and a thick oatmeal knit scarf loosened below his chin"
+    },
+    "fp_verse_12_copilot_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        976,
+        1024
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/copilot_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_copilot_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [299, 110, 480, 302], img2img at denoise 0.75 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a broad-shouldered Black man in his mid-fifties with a warm, steady face, a close-cropped grey beard and deep-set brown eyes, a vintage brown leather aviator cap with sheepskin-lined ear flaps down over his ears, round vintage aviator goggles with dark lenses pushed up on the cap, a long black wool overcoat and a plain white knit scarf"
+    },
+    "fp_verse_12_gemini_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/gemini_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_gemini_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [476, 219, 705, 494], img2img at denoise 0.75 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: an East Asian woman in her mid-forties with a lively, open face and laugh lines, a long black braid over her right shoulder, a long knit scarf dyed in a smooth ombre from bright blue to violet, a pair of earrings, each one round blue-violet glass bead on a short drop, a dove-grey wool coat"
+    },
+    "fp_verse_12_chatgpt_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/chatgpt_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_chatgpt_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [655, 149, 846, 378], img2img at denoise 0.6 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this man is: keep his face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same man, head and shoulders, standing outdoors on a snowy street at night, his lips closed, lit warmly from below by a paper lantern, snowflakes falling: a trim Latino man in his late thirties with a neat, precise face, clean-shaven, short dark hair, thin silver wire-rimmed glasses, a teal-green knit beanie, a buttoned-up camel overcoat over a dark shirt, with a small teal-green enamel speech-bubble pin on its left lapel"
+    },
+    "fp_verse_12_oss_v3d60": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/oss_crop.png",
+      "denoise": 0.6,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [855, 187, 1135, 517], img2img at denoise 0.6 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "fp_verse_12_oss_v3d75": {
+      "stage": "face_pass_verse",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 1,
+      "v": 1,
+      "init": "assets/gen/face_pass/verse_12_v3_s1228_pp/oss_crop.png",
+      "denoise": 0.75,
+      "refs": [
+        "sheet_oss_hero"
+      ],
+      "_note": "Face pass on verse_12_v3_s1228_pp, box [855, 187, 1135, 517], img2img at denoise 0.75 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
+      "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
     }
   }
 }

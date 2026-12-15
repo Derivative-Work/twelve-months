@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-15T06:16:04-05:00	2026-12-15T06:18:46-05:00	.venv/bin/python -I scripts/stills.py fp_verse_04_gemini_v4d75 fp_verse_04_chatgpt_v4d60 --seeds 1226,1227
