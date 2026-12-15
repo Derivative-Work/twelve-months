@@ -1164,3 +1164,18 @@ in) for listening.
   them. `config/set_fix.json`: region [800, 200, 1070, 745], keep [860, 210, 1025, 470]; 29 drops healed (3963 px).
 - `.venv/bin/python -I scripts/set_fix.py fix shirt_s1225`: `assets/gen/stills/shirt/shirt_s1225_fix.png` (the pick),
   `review/m3/shirt_s1225_fix.jpg`, and the take beside the pick, `review/m3/shirt_s1225_fix_close.jpg`.
+
+## 35. 2026-12-15 — The shirt: pit stains (CPU)
+
+- Human interventions 30: the shirt needs pit stains to read as sweat. `scripts/set_fix.py` stain `"pits"` (new): at
+  each armpit an oval of wet cloth (smooth noise on its radius, from `config/seeds.json` main: a ragged wet-to-dry
+  edge), a full core fading to the edge with a faint dried line, inside the shirt's matte; lightness down by up to
+  `pit_dark`, the hue moved part way to the cloth's (`pit_chroma`).
+- Tries, each at 1:1 and at the frame's size: an even shape with a rim looked pasted on; darkest at the seam and fading
+  out, natural but too faint at the frame's size; a fuller core and a ragged edge read, but a short upward radius gave
+  both a flat top, a dark band across the upper chest, and at chroma x1.15 the pits looked dyed. Kept: ovals centred
+  under the arms, `[[850, 318, 36, 66, 72, -6], [1033, 308, 28, 62, 70, 6]]` ([x, y, rx, ry up, ry down, angle]),
+  `pit_dark` 0.5, `pit_chroma` 1.0; the right one on the body just inside the sleeve that hangs in front of it.
+- `.venv/bin/python -I scripts/set_fix.py fix shirt_s1225`: the pick, `assets/gen/stills/shirt/shirt_s1225_fix.png`;
+  production log 34's (chest only) kept as `archive/set_fix/shirt_s1225_fix_prodlog34.png`.
+  `review/m3/shirt_s1225_fix_close.jpg`: the take, production log 34's pick and this one.

@@ -16,7 +16,11 @@ stain   {"prompt": SAM 3.1's text, "like": [x0, y0, x1, y1] of clean cloth, "lif
         and the takes drew it brown to black, which read as blood or soot. "drops": {"region", "keep"} boxes: inside
         region but outside keep (the damp patches), small compact drops darker than the cloth round them (6 to 600
         px, no longer than 4 to 1, filling a quarter of their box), away from the matte's edge, healed from round them
-        (TELEA): scattered drops read as spatter, a blood cue (human interventions 29).
+        (TELEA): scattered drops read as spatter, a blood cue (human interventions 29). "pits": [[px, py, rx, ry_up,
+        ry_down, angle], ...] and "pit_dark": a pit stain at each armpit seam (px, py), its wet core darkest there and
+        running down the side, its edge ragged (smooth noise from config/seeds.json main), a faint dried line at the
+        edge, lightness down by up to pit_dark and the hue moved part way to the cloth's (its chroma times "pit_chroma",
+        default 1: at 1.15 the pits looked dyed) (human interventions 30).
 matte   (run inside scripts/comfy_batch.sh) SAM 3.1 "<prompt>" on each take with a stain, the take letterboxed to a
         square as face_pass's measure does; the best mask: assets/gen/set_fix/<take>/matte.png.
 fix     writes assets/gen/stills/<item>/<out>.png and review/m3/<out>.jpg (the take, then before and after at each fix).
@@ -119,9 +123,40 @@ def stain(img, st, matte):
                           cv2.INPAINT_TELEA).astype(np.float32)
         w = np.maximum(w, drops.astype(np.float32))
         print(f"  drops: {ndimage.label(drops)[1]} healed ({int(drops.sum())} px), outside {dr['keep']}")
+    if st.get("pits"):  # pit stains (human interventions 30): a wet core darkest at the armpit seam, running down the
+        rgb = pits(rgb, st, ref, matte)  # side, a ragged wet-to-dry edge and a faint dried line, in the cloth's blue
     print(f"  stain: like {st['like']} L a* b* {np.round(ref - [0, 128, 128], 1)}, {int((w > 0.5).sum())} px "
           f"recoloured, lift to {st.get('lift', 0.0) * ref[0]:.0f}")
     return rgb, w > 0.05
+
+
+def pits(rgb, st, ref, matte):
+    seed = json.load(open("config/seeds.json"))["main"]
+    rng = np.random.default_rng(seed)
+    lab = cv2.cvtColor(np.clip(rgb + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    h, w = lab.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+
+    def noise(sigma):
+        n = ndimage.gaussian_filter(rng.normal(size=(h, w)).astype(np.float32), sigma)
+        return n / n.std()
+    wt = np.zeros((h, w), np.float32)
+    for px, py, rx, ry_up, ry_down, ang in st["pits"]:  # (px, py) the armpit seam; radii up and down from it
+        t = np.deg2rad(ang)
+        dx, dy = xx - px, yy - py
+        u = (dx * np.cos(t) + dy * np.sin(t)) / rx
+        v = -dx * np.sin(t) + dy * np.cos(t)
+        v = np.where(v > 0, v / ry_down, v / ry_up)
+        r = np.sqrt(u * u + v * v) * (1 + 0.20 * noise(16) + 0.08 * noise(5) + 0.04 * noise(2))
+        body = np.clip((1 - r) / 0.3, 0, 1) ** 0.8 * (0.8 + 0.2 * np.clip(1 - r, 0, 1))
+        rim = np.exp(-((r - 0.99) / 0.035) ** 2) * 0.22
+        wt = np.maximum(wt, np.clip(body + rim, 0, 1))
+    mt = ndimage.gaussian_filter(ndimage.binary_erosion(matte, iterations=2).astype(np.float32), 1.5)
+    wt = ndimage.gaussian_filter(wt * mt, 1.0)
+    lab[..., 0] *= 1 - st.get("pit_dark", 0.5) * wt
+    lab[..., 1:] += ((128 + (ref[1:] - 128) * st.get("pit_chroma", 1.0)) - lab[..., 1:]) * wt[..., None] * 0.45
+    print(f"  pits: {len(st['pits'])}, darkened by up to {st.get('pit_dark', 0.5):.0%} (seed {seed})")
+    return cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
 
 
 def matte_step():

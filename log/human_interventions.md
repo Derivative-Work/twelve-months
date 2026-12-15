@@ -311,3 +311,11 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   chest still read as spatter, a blood cue: healed from the cloth round them, leaving only the damp patches on the
   chest (production log 34; `review/m3/shirt_s1225_fix_close.jpg`). Every later shot of the shirt (D5, S1 at M4) is to
   be checked for brown or red stains and for spatter.
+
+## 30. 2026-12-15 — More pit stains
+
+- **What:** on the shirt with the chest patches only (human interventions 29): "Not quite, it needs more pit stains for
+  it to properly read as it".
+- **Effect:** pit stains added in code under both arms, joining the chest patches (production log 35;
+  `review/m3/shirt_s1225_fix_close.jpg`: the take, the chest-only pick, the pick with pit stains, at 1:1 and at the
+  frame's size). For the human to look at again.
