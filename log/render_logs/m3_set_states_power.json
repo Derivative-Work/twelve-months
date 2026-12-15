@@ -1,0 +1,56 @@
+{
+  "name": "m3_set_states",
+  "run": {
+    "window": [
+      "2026-12-15T07:52:41-05:00",
+      "2026-12-15T08:43:46-05:00"
+    ],
+    "seconds": 3064.9,
+    "gpu": {
+      "energy_wh": 446.958,
+      "samples": 3064,
+      "peak_power_w": 581.23,
+      "mean_power_w": 524.8,
+      "peak_mem_mib": 31760.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 612.109,
+      "samples": 2730,
+      "failed_samples": 31,
+      "peak_power_w": 792.0,
+      "mean_power_w": 722.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T07:52:49-05:00",
+        "2026-12-15T08:43:38-05:00"
+      ],
+      "seconds": 3049.0,
+      "gpu": {
+        "energy_wh": 446.535,
+        "samples": 3047,
+        "peak_power_w": 581.23,
+        "mean_power_w": 527.4,
+        "peak_mem_mib": 31760.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 611.721,
+        "samples": 2722,
+        "failed_samples": 29,
+        "peak_power_w": 792.0,
+        "mean_power_w": 724.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage set_states"
+    }
+  ]
+}

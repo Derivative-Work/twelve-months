@@ -5913,8 +5913,9 @@
         "tree_g1a",
         "prop_lantern"
       ],
-      "_note": "G1d (August): overloaded, branches bowing: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is overloaded: about a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, two or three to a twig, and the branches bow low under their weight, the lowest nearly touching the snow"
+      "_note": "G1d (August): overloaded, branches bowing, again (production log 36): version 1's branches stayed level, its prompt keeping 'the same pear tree with its trunk, roots and branches'. Now the branches may move. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree's trunk and roots, the same snow, night sky and light, except for what follows: its branches may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is overloaded: about a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, two or three to a twig, and under their weight every branch bends down in a deep sagging curve, the long lower branches bowing almost to the snow, the tree's crown pulled down and drooping like a weeping willow",
+      "v": 2
     },
     "tree_g1e": {
       "stage": "set_states",
@@ -5943,8 +5944,9 @@
         "tree_g1a",
         "prop_lantern"
       ],
-      "_note": "G1f (December): full again, bowing onto the roof: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, and the heavy branches bow down onto the porch roof and rest on its snow"
+      "_note": "G1f (December): full again, bowing onto the roof, again (production log 36): version 1's branches stayed level, its prompt keeping 'the same pear tree with its trunk, roots and branches'. Now the branches may move. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree's trunk and roots, the same snow, night sky and light, except for what follows: its branches may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, and under their weight the branches bend down in deep sagging curves, the long branches over the house bowed down until they lie on the snowy porch roof, lanterns resting on it",
+      "v": 2
     },
     "set_new_house_04": {
       "stage": "set_states",
@@ -5983,10 +5985,11 @@
       ],
       "takes": 4,
       "refs": [
-        "set_new_house"
+        "set_new_house_07"
       ],
-      "_note": "N, October: some rooms lit: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house being built is finished outside: plain white clapboard siding, a dark shingled roof with snow on it, white-trimmed windows with glass and a plain front door; warm light glows in two of its windows, every other window dark. Its fence, lamppost, work light and lumber stay as they are"
+      "_note": "N, October: some rooms lit, again (production log 36): version 1, an edit of the January frame, gave the finished house more windows than July's openings. Now an edit of the July pick (set_new_house_07), from noise, so the windows go into its openings.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size with the same dark shingled roof, the same snow, night sky and light, except for what follows. Now the house is finished outside: plain white clapboard siding over its walls, white-trimmed windows with glass fitted in exactly the same openings, no new windows, and a plain front door in the door opening; warm light glows in two of its windows, every other window dark. Its fence, lamppost, work light and lumber stay as they are",
+      "v": 2
     },
     "set_new_house_12": {
       "stage": "set_states",
@@ -5997,10 +6000,11 @@
       ],
       "takes": 4,
       "refs": [
-        "set_new_house"
+        "set_new_house_07"
       ],
-      "_note": "N, December: mostly lit: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house is finished: plain white clapboard siding, a dark shingled roof with snow on it, white-trimmed windows with glass and a plain front door; warm light glows in nearly every window, only one window still dark. Its fence, lamppost, work light and lumber stay as they are"
+      "_note": "N, December: mostly lit, again (production log 36): version 1, an edit of the January frame, gave the finished house more windows than July's openings. Now an edit of the July pick (set_new_house_07), from noise, so the windows go into its openings.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size with the same dark shingled roof, the same snow, night sky and light, except for what follows. Now the house is finished outside: plain white clapboard siding over its walls, white-trimmed windows with glass fitted in exactly the same openings, no new windows, and a plain front door in the door opening; warm light glows in every window but one. Its fence, lamppost, work light and lumber stay as they are",
+      "v": 2
     }
   }
 }

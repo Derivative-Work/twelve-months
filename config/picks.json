@@ -109,6 +109,11 @@
     "set_hall": "set_hall_s1226",
     "tree_g1a": "tree_g1a_s1226",
     "shirt": "shirt_s1225_fix",
-    "nursery_tag": "nursery_tag_s1226_fix"
+    "nursery_tag": "nursery_tag_s1226_fix",
+    "tree_g1b": "tree_g1b_s1227",
+    "tree_g1c": "tree_g1c_s1227",
+    "tree_g1e": "tree_g1e_s1228",
+    "set_new_house_04": "set_new_house_04_s1225",
+    "set_new_house_07": "set_new_house_07_s1225"
   }
 }

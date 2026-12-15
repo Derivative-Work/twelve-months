@@ -1179,3 +1179,28 @@ in) for listening.
 - `.venv/bin/python -I scripts/set_fix.py fix shirt_s1225`: the pick, `assets/gen/stills/shirt/shirt_s1225_fix.png`;
   production log 34's (chest only) kept as `archive/set_fix/shirt_s1225_fix_prodlog34.png`.
   `review/m3/shirt_s1225_fix_close.jpg`: the take, production log 34's pick and this one.
+
+## 36. 2026-12-15 — The tree's states and the new house's (GPU: FLUX.2)
+
+- Nine items (stage `set_states`; `docs/sets.md`): the tree's G1b-G1f and the new house in April, July, October and
+  December, each an edit of its pick from noise: the pick as image 1 ("keep it exactly ... except for what follows"),
+  for the tree the lantern (`prop_lantern`) as image 2, so it stays one tree and one house.
+- `scripts/comfy_batch.sh m3_set_states '.venv/bin/python -I scripts/stills.py --stage set_states'`: 36 takes, 72-101
+  s each; 3065 s; GPU 447.0 Wh, mean 524.8 W, peak 581.2 W; UPS 612.1 Wh, mean 722.3 W, peak 792 W (ONLINE; 31 failed
+  readings); lowest 32.0 GB available, peak swap 2.1 GB. Sheets `review/m3/<item>_takes.jpg`.
+- Every edit kept the camera, the framing, the house, the fence and the light. Seed 1226 returned the tree's G1a
+  unchanged in all five states, and seed 1228 the house's frame in all four (half-finished in two): rejected.
+- **The tree:** lanterns hang by their handles from the branches (checked at 1:1, a thin wire above most), each state's
+  layout its own (each an edit of G1a). **Picks** G1b s1227 (seven at different heights), G1c s1227 (about thirty
+  spread through the tree; s1225's crowd one side, s1228's sixty fill the frame), G1e s1228 (the biggest branch split
+  from the trunk, its end in the snow, half the lanterns dark grey paper). G1d and G1f: no take bows its branches; the
+  prompt kept "the same pear tree with its trunk, roots and branches". Version 2 of both: the trunk and roots kept,
+  "its branches may move", every branch sagging in a deep curve (G1d), the branches over the house lying on the porch
+  roof (G1f).
+- **The new house:** seed 1225 is one house throughout: the April sheathing and the July roof share their openings,
+  October and December are one finished house. **Picks** April s1225, July s1225. But the finished house has more
+  windows than July's openings, and October's seven lit windows of thirteen are more than "some rooms". Version 2 of
+  October and December: edits of the July pick, the windows fitted in its openings, two lit in October, all but one
+  in December.
+- Made after the verse clips (the GPU is theirs now): `scripts/comfy_batch.sh m3_set_states2 '.venv/bin/python -I
+  scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12'`.
