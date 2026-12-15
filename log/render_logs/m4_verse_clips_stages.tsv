@@ -1,0 +1,14 @@
+start	end	stage
+2026-12-15T08:44:10-05:00	2026-12-15T09:02:05-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json
+2026-12-15T09:02:08-05:00	2026-12-15T09:23:03-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v04_open.json
+2026-12-15T09:23:06-05:00	2026-12-15T09:45:05-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v05_open.json
+2026-12-15T09:45:08-05:00	2026-12-15T10:15:47-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json
+2026-12-15T10:15:50-05:00	2026-12-15T10:36:29-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_open.json
+2026-12-15T10:36:32-05:00	2026-12-15T10:58:23-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v09_open.json
+2026-12-15T10:58:26-05:00	2026-12-15T11:18:39-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_open.json
+2026-12-15T11:18:42-05:00	2026-12-15T11:51:30-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v11_open.json
+2026-12-15T11:51:33-05:00	2026-12-15T12:13:23-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v12_open.json
+2026-12-15T12:13:26-05:00	2026-12-15T12:20:31-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_shout.json
+2026-12-15T12:20:34-05:00	2026-12-15T12:27:19-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v09_shout.json
+2026-12-15T12:27:22-05:00	2026-12-15T12:34:38-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_shout.json
+2026-12-15T12:34:41-05:00	2026-12-15T12:42:12-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v12_shout.json

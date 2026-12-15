@@ -11,6 +11,10 @@ plate is made of several LongCat takes composited.
      face take is laid inside the union of that person's two mattes, base and face take, frame by frame, widened by
      "dilate" pixels into the background (never into the other people) and feathered outside that: so neither take's
      version of the person shows through the other, and the other carolers are always the base take's.
+     With "props" in "matte" (production log 37), SAM 3.1 also tracks each prop word ("paper lantern", "sleigh bells")
+     through both takes, and the props the person holds (their matte touches that person's more than the others') join
+     the union: SAM's "person" leaves a held prop out, and where the hand sits elsewhere in the face take, the base
+     take's copy of the lantern or the bells showed beside the face take's (the maintainer's bells on verse 8).
      With "plate_mattes" (the plate's people from scripts/face_pass.py measure; production log 19) the tracker starts
      from those people instead of looking for them: on verse 2's plate the text search lost the lead and kept ChatGPT
      only in flashes. The crop
@@ -18,6 +22,8 @@ plate is made of several LongCat takes composited.
    - Without (faces_v11): a feathered ellipse (plate pixels: centre x, centre y, radius x, radius y). Where the
      ellipse cut the hair and the scarf, the base take's head showed through its soft edge (human interventions 12).
 
+The base take's seed is the config's base "seed" if it has one (a retake of the base alone: verse 9's invented a
+prop; production log 37), else --seed; the face takes and the composite's name keep --seed.
 Takes go to assets/gen/lipsync/faces/<out>/, the config's "out" (default: the clip id; scripts/verse_clips.py writes
 <plate>/<clip id>, so takes of one clip on two plates never meet), with the prompt files and the log rows named by
 <out> with "_" for "/" (base_s<seed>.mp4, <face>_s<seed>.mp4, the crops as PNG, and the
@@ -98,6 +104,67 @@ def take(cfg, image_path, audio_path, prompt, size, seed, dest, label):
         f.write(f"| {tag}_{stem} ({label}) | {c['start']:.2f}–{c['end']:.2f} | {seed} | {w}×{h} | `{image_path}` | "
                 f"`{dest}` | {secs:.1f} | {when} |\n")
     print(f"{tag} {stem}: {dest} ({secs:.1f} s)", flush=True)
+
+
+def prop_graph(video, prefix, prompts, n_obj):
+    """SAM 3.1 tracks up to n_obj objects per prompt word through the take, found by text; masks saved as PNG."""
+    g = {
+        "ckpt": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": SAM3}},
+        "load": {"class_type": "LoadVideo", "inputs": {"file": video}},
+        "parts": {"class_type": "GetVideoComponents", "inputs": {"video": ["load", 0]}},
+    }
+    for j, word in enumerate(prompts):
+        g[f"text{j}"] = {"class_type": "CLIPTextEncode", "inputs": {"text": word, "clip": ["ckpt", 1]}}
+        g[f"track{j}"] = {"class_type": "SAM3_VideoTrack",
+                          "inputs": {"images": ["parts", 0], "model": ["ckpt", 0], "conditioning": [f"text{j}", 0],
+                                     "detection_threshold": 0.5, "max_objects": n_obj, "detect_interval": 1}}
+        for k in range(n_obj):
+            g[f"m{j}_{k}"] = {"class_type": "SAM3_TrackToMask", "inputs": {"track_data": [f"track{j}", 0], "object_indices": str(k)}}
+            g[f"i{j}_{k}"] = {"class_type": "MaskToImage", "inputs": {"mask": [f"m{j}_{k}", 0]}}
+            g[f"s{j}_{k}"] = {"class_type": "SaveImage", "inputs": {"images": [f"i{j}_{k}", 0],
+                                                                    "filename_prefix": f"{prefix}_p{j}_obj{k}"}}
+    return g
+
+
+def prop_mattes(out_dir, name, seed, prompts, n_obj=6):
+    """<name>_s<seed>_props.npz: bool [object, frame, height, width] for every object any prompt word found (bit-packed
+    along the width), with "word": the prompt's index per object. Empty objects are dropped."""
+    dest = out_dir / f"{name}_s{seed}_props.npz"
+    if dest.exists():
+        return dest
+    video = lt.stage_input(out_dir / f"{name}_s{seed}.mp4", f"{out_tag(out_dir)}_{name}_s{seed}.mp4")
+    outputs, secs = cc.run(prop_graph(video, f"tm/props/{out_tag(out_dir)}_{name}_s{seed}", prompts, n_obj), timeout=3600)
+    objs, words = [], []
+    with tempfile.TemporaryDirectory() as tmp:
+        for j in range(len(prompts)):
+            for k in range(n_obj):
+                ims = outputs.get(f"s{j}_{k}", {}).get("images", [])
+                if not ims:
+                    continue
+                m = np.stack([np.asarray(Image.open(cc.download(im, Path(tmp) / f"{j}_{k}_{i}.png")).convert("L")) > 127
+                              for i, im in enumerate(ims)])
+                if m.any():
+                    objs.append(m)
+                    words.append(j)
+    m = np.stack(objs) if objs else np.zeros((0, 1, 1, 1), bool)
+    np.savez_compressed(dest, masks=np.packbits(m, axis=-1), shape=np.array(m.shape), word=np.array(words, int))
+    print(f"props {name}: {dest} {m.shape}, found: {[prompts[w] for w in words]} ({secs:.1f} s)", flush=True)
+    return dest
+
+
+def own_props(props, people, k, frames_=10, near=10):
+    """The props held by person k: each prop whose matte, over the first frames, touches person k's (widened by near
+    px) more than any other person's. props, people: bool [object, frame, h, w] of one take."""
+    if not len(props):
+        return np.zeros((0,) + people.shape[1:], bool)
+    f = min(frames_, people.shape[1], props.shape[1])
+    wide = [np.stack([ndimage.binary_dilation(people[p, i], structure=disk(near)) for i in range(f)]) for p in range(len(people))]
+    keep = []
+    for q in range(len(props)):
+        touch = [int((props[q, :f] & w).sum()) for w in wide]
+        if touch[k] > 0 and touch[k] == max(touch):
+            keep.append(q)
+    return props[keep]
 
 
 def matte_graph(video, prefix, n_obj, init=None):
@@ -203,10 +270,17 @@ def matte_alphas(cfg, out_dir, seed, face, n):
     m = face["matte"]
     r, sigma = m.get("dilate", 6), m.get("feather", 1.5)
     hold = int(np.ceil(2 * sigma))
-    mb = load_mattes(out_dir / f"base_s{seed}_mattes.npz")
+    bs = cfg["base"].get("seed", seed)
+    mb = load_mattes(out_dir / f"base_s{bs}_mattes.npz")
     mc = load_mattes(out_dir / f"{face['name']}_s{seed}_mattes.npz")
     kb, kc = person_at(mb, px, py), person_at(mc, round((px - x0) * s), round((py - y0) * s))
     others = np.delete(mb, kb, axis=0).any(axis=0)
+    pb = pc = None
+    if m.get("props"):
+        ob = own_props(load_mattes(out_dir / f"base_s{bs}_props.npz"), mb, kb)
+        oc = own_props(load_mattes(out_dir / f"{face['name']}_s{seed}_props.npz"), mc, kc)
+        held = (len(ob), len(oc))
+        pb, pc = ob.any(axis=0), oc.any(axis=0)  # [frame, h, w]; all False when the person holds none
     H, W = mb.shape[2:]
     ramp = np.ones((y1 - y0, x1 - x0), np.float32)  # fade to nothing at a crop edge that is not the frame's edge
     edge = 8
@@ -226,6 +300,10 @@ def matte_alphas(cfg, out_dir, seed, face, n):
         c = np.asarray(Image.fromarray(mc[kc, i].astype(np.uint8) * 255).resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 127
         b = mb[kb, i, y0:y1, x0:x1]
         u = b | c
+        if pb is not None:
+            u = u | pb[min(i, len(pb) - 1), y0:y1, x0:x1]
+        if pc is not None:
+            u = u | (np.asarray(Image.fromarray(pc[min(i, len(pc) - 1)].astype(np.uint8) * 255).resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 127)
         cut += int(mb[kb, i].sum() - b.sum())
         ious.append((b & c).sum() / max(1, u.sum()))
         wide = ndimage.binary_dilation(u, structure=disk(r))
@@ -241,6 +319,8 @@ def matte_alphas(cfg, out_dir, seed, face, n):
     report = {"object base": kb, "object face": kc, "people in base": int(mb.reshape(len(mb), -1).any(1).sum()),
               "mean IoU base/face": round(float(np.mean(ious)), 3), "min IoU": round(float(np.min(ious)), 3),
               "person pixels outside the crop (all frames)": cut, "person pixels at an inner crop edge": near_edge}
+    if pb is not None:
+        report["props held (base, face take)"] = held
     return alphas, report
 
 
@@ -254,7 +334,7 @@ def mask(shape, ellipse, feather):
 
 def composite(cfg, out_dir, seed):
     c = cfg["clip"]
-    base = frames(out_dir / f"base_s{seed}.mp4").copy()
+    base = frames(out_dir / f"base_s{cfg['base'].get('seed', seed)}.mp4").copy()
     n, H, W, _ = base.shape
     for face in cfg["faces"]:
         ft = frames(out_dir / f"{face['name']}_s{seed}.mp4")
@@ -298,10 +378,11 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     CLIPS.mkdir(parents=True, exist_ok=True)
     lt.PROMPTS.mkdir(parents=True, exist_ok=True)
+    bs = cfg["base"].get("seed", a.seed)
     if not a.composite_only:
         base_audio = cut(cfg["base"]["drive"], c, CLIPS / f"lipsync_{c['id']}_base.wav")
-        take(cfg, cfg["plate"], base_audio, cfg["base"]["prompt"], cfg["base"]["size"], a.seed,
-             out_dir / f"base_s{a.seed}.mp4", "base")
+        take(cfg, cfg["plate"], base_audio, cfg["base"]["prompt"], cfg["base"]["size"], bs,
+             out_dir / f"base_s{bs}.mp4", "base")
         plate = Image.open(cfg["plate"]).convert("RGB")
         for face in cfg["faces"]:
             x0, y0, x1, y1 = face["crop"]
@@ -315,7 +396,7 @@ def main():
         if any("matte" in f for f in cfg["faces"]):
             cc.free()
             seeded = "plate_mattes" in cfg
-            mattes(out_dir, "base", a.seed, cfg.get("people", 4),
+            mattes(out_dir, "base", bs, cfg.get("people", 4),
                    seed_masks(cfg, cfg["base"]["size"]) if seeded else None)
             for face in cfg["faces"]:
                 if "matte" in face:
@@ -324,6 +405,12 @@ def main():
                     size = [int(round((x1 - x0) * s)), int(round((y1 - y0) * s))]
                     mattes(out_dir, face["name"], a.seed, face["matte"].get("people", 3),
                            seed_masks(cfg, size, face["crop"]) if seeded else None)
+            words = sorted({w for f in cfg["faces"] for w in f.get("matte", {}).get("props", [])})
+            if words:
+                prop_mattes(out_dir, "base", bs, words)
+                for face in cfg["faces"]:
+                    if face.get("matte", {}).get("props"):
+                        prop_mattes(out_dir, face["name"], a.seed, face["matte"]["props"])
     composite(cfg, out_dir, a.seed)
 
 

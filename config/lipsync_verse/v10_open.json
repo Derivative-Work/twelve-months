@@ -1,0 +1,151 @@
+{
+  "_doc": "v10_open: In the tenth month of outage, my true love gave to me (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v10_open",
+    "shot": "TM54",
+    "line": "In the tenth month of outage, my true love gave to me",
+    "start": 182.8,
+    "end": 189.68,
+    "sings": "lead",
+    "m_onsets": {
+      "month (m)": 184.28,
+      "my (m)": 185.8,
+      "me (m)": 187.24,
+      "percent (p)": 188.9
+    }
+  },
+  "out": "verse_10/v10_open",
+  "puffs": [
+    "copilot:bass:0.35"
+  ],
+  "plate": "assets/gen/stills/verse_10/verse_10_v5_s1225_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_10_v5_s1225_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on snowy front steps, turned toward an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, snow lies thick on their shoulders and hats, and a new house with a few lit windows stands across the street. Medium shot from the side, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_hum",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/suno/3 Bass.wav"
+      ],
+      "crop": [
+        654,
+        64,
+        846,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        711,
+        182
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        631,
+        80,
+        1079,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        833,
+        242
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "oss_psyll",
+      "caroler": "oss",
+      "drive": [
+        "audio/stems/derived/perc_syll.wav"
+      ],
+      "crop": [
+        405,
+        176,
+        789,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies thick on her shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        627,
+        318
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    }
+  ],
+  "mouths": {
+    "gemini": [
+      0.294,
+      0.447
+    ],
+    "chatgpt": [
+      0.398,
+      0.277
+    ],
+    "oss": [
+      0.466,
+      0.472
+    ],
+    "copilot": [
+      0.541,
+      0.265
+    ],
+    "claude": [
+      0.621,
+      0.348
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

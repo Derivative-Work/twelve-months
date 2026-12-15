@@ -1,5 +1,10 @@
 {
-  "_doc": "The singing carolers from the front (human interventions 13; decisions 11): the lip-synced verse openings and FIVE HUNDREDS shouts that the human's audio edits should leave alone. scripts/verse_clips.py writes one scripts/lipsync_faces.py config per clip into config/lipsync_verse/, from its plate (the face-passed take; the lead's crop from his SAM 3.1 matte, the mouths from SAM 3.1's faces). Song seconds. LongCat renders 93-frame segments (3.72 s), each further one adding 80 frames (3.2 s), so a clip is 3.68, 6.88 or 10.08 s: an opening starts about 0.35 s before its first word and runs on into the gifts, which the edit cuts away from; a shout clip holds the line before it, the shout and the first Developers. 'sings': who sings, by the stems (all: lead and backing; lead: the backing stem is only the lead's leakage, below -45 dB on average). The base take is always driven by the backing stem and the lead's take by the lead stem, as in faces_v11b. A clip's or experiment's \"faces\" (default: the lead on the lead stem) each get a take of their own on a crop, driven by one of \"drives\" and prompted with their \"cast\" description and one of \"actions\". \"experiments\" (human interventions 14) reuse a clip's window, on the four-person test plate (\"plate\", front_test), and its base take: the pilot on the bass stem, with and without the vocal stems' sibilance (scripts/sibilance.py), and the twin as a vocal percussionist on the drums and percussion stems, with a singing and a beatboxing prompt.",
+  "_doc": "The singing carolers from the front (human interventions 13; decisions 11): the lip-synced verse openings and FIVE HUNDREDS shouts that the human's audio edits should leave alone. scripts/verse_clips.py writes one scripts/lipsync_faces.py config per clip into config/lipsync_verse/, from its plate (the face-passed take; the lead's crop from his SAM 3.1 matte, the mouths from SAM 3.1's faces). Song seconds. LongCat renders 93-frame segments (3.72 s), each further one adding 80 frames (3.2 s), so a clip is 3.68, 6.88 or 10.08 s: an opening starts about 0.35 s before its first word and runs on into the gifts, which the edit cuts away from; a shout clip holds the line before it, the shout and the first Developers. 'sings': who sings, by the stems (all: lead and backing; lead: the backing stem is only the lead's leakage, below -45 dB on average). The base take is always driven by the backing stem and the lead's take by the lead stem, as in faces_v11b. A clip's or experiment's \"faces\" (default: the lead on the lead stem) each get a take of their own on a crop, driven by one of \"drives\" and prompted with their \"cast\" description and one of \"actions\". \"experiments\" (human interventions 14) reuse a clip's window, on the four-person test plate (\"plate\", front_test), and its base take: the pilot on the bass stem, with and without the vocal stems' sibilance (scripts/sibilance.py), and the twin as a vocal percussionist on the drums and percussion stems, with a singing and a beatboxing prompt. Round 3's pick (human interventions 28; decisions 14), option 3, is every clip's default: the lead sings on the lead stem, the pilot hums the bass with his lips closed and a breath puff on each bass note (default_puffs), and the maintainer mouths the drum hits as sung consonants (perc_syll); the twin and ChatGPT are the base take's.",
+  "props": [
+    "paper lantern",
+    "sleigh bells"
+  ],
+  "props_note": "SAM 3.1 prompt words for the props the carolers hold (lipsync_faces.py, matte 'props'; production log 37): a held prop joins its carrier's matte, so the base take's copy of it no longer shows beside the face take's.",
   "base_cast": {
     "4": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf",
     "5": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool"
@@ -68,6 +73,18 @@
       "drive": "lead",
       "action": "sing",
       "name": "claude"
+    },
+    {
+      "caroler": "copilot",
+      "drive": "bass",
+      "action": "hum",
+      "name": "copilot_hum"
+    },
+    {
+      "caroler": "oss",
+      "drive": "psyll",
+      "action": "beatbox",
+      "name": "oss_psyll"
     }
   ],
   "plates": {
@@ -105,7 +122,18 @@
       "snow": "a few snowflakes lie on their shoulders",
       "behind": "a half-built house in its bare timber frame stands across the street",
       "shot": "Medium shot",
-      "mouths_s1227": {
+      "out": "verse_02/{clip}_v3",
+      "note": "The plate is verse_02_v3_s1225_pp after its face pass (production log 32); its takes go to verse_02/<clip>_v3, beside round 3's on the old plate (verse_02_s1227)."
+    },
+    "verse_02_s1227": {
+      "where": "on a snowy front path, seen from an open front door",
+      "snow": "a few snowflakes lie on their shoulders",
+      "behind": "a half-built house in its bare timber frame stands across the street",
+      "shot": "Medium shot",
+      "image": "assets/gen/stills/verse_02/verse_02_s1227_fp.png",
+      "work": "verse_02_s1227",
+      "face_pass": "config/face_pass/verse_02.json",
+      "mouths": {
         "claude": [
           0.212,
           0.678
@@ -127,7 +155,10 @@
           0.619
         ]
       },
-      "mouths_note": "Measured by hand on verse_02_s1227_fp (plate px: lead 272,488; maintainer 364,280; pilot 659,229; ChatGPT 927,224; twin 957,446): measure's drafts sat up to 33 px off (the lead's fringe pulls his face mask's centre sideways), outside the 36x20 px window that scripts/mouth_drive.py reads. Kept as mouths_s1227 for the round-3 composites on that plate: the plate is now verse_02_v3_s1225_pp (production log 32), whose mouths come from its measure until measured by hand."
+      "mouths_note": "Measured by hand on verse_02_s1227_fp (plate px: lead 272,488; maintainer 364,280; pilot 659,229; ChatGPT 927,224; twin 957,446): measure's drafts sat up to 33 px off (the lead's fringe pulls his face mask's centre sideways), outside the 36x20 px window that scripts/mouth_drive.py reads.",
+      "note": "Round 3's plate (production log 19): verse 2's version-1 five-person plate after its face pass. The x3 experiments stay on it; their takes are in verse_02/<clip>.",
+      "out": "verse_02/{clip}",
+      "plate_mattes": true
     },
     "verse_04": {
       "where": "on the snowy porch steps of a house, seen from its open front door",
@@ -231,7 +262,16 @@
       "start": 126.5,
       "end": 130.18,
       "sings": "lead",
-      "line": "(doesn't count) FIVE HUNDREDS!"
+      "line": "(doesn't count) FIVE HUNDREDS!",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
     },
     {
       "id": "v09_open",
@@ -240,7 +280,9 @@
       "start": 160.9,
       "end": 167.78,
       "sings": "all",
-      "line": "In the ninth month of outage, my true love gave to me"
+      "line": "In the ninth month of outage, my true love gave to me",
+      "base_seed": 1226,
+      "base_seed_note": "The base take again, alone, on the next LongCat seed (config/seeds.json lipsync_test; production log 37): seed 1225's gave the twin an orange paper bag with a doodled face from 1.8 s, a prop she does not hold on the plate."
     },
     {
       "id": "v09_shout",
@@ -249,7 +291,16 @@
       "start": 169.6,
       "end": 173.28,
       "sings": "all",
-      "line": "seven hours of nothing, FIVE HUNDREDS!"
+      "line": "seven hours of nothing, FIVE HUNDREDS!",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
     },
     {
       "id": "v10_open",
@@ -267,7 +318,16 @@
       "start": 199.3,
       "end": 202.98,
       "sings": "lead",
-      "line": "six degraded (doesn't count), FIVE HUNDREDS!"
+      "line": "six degraded (doesn't count), FIVE HUNDREDS!",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
     },
     {
       "id": "v11_open",
@@ -294,7 +354,16 @@
       "start": 252.9,
       "end": 256.58,
       "sings": "lead",
-      "line": "six degraded (doesn't count), FIVE HUNDREDS!"
+      "line": "six degraded (doesn't count), FIVE HUNDREDS!",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        }
+      ],
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
     }
   ],
   "experiments": [
@@ -466,7 +535,8 @@
           "action": "beatbox",
           "name": "oss_psyll"
         }
-      ]
+      ],
+      "plate": "verse_02_s1227"
     },
     {
       "id": "x3_v02_ad",
@@ -495,7 +565,8 @@
       ],
       "puffs": [
         "oss:perc"
-      ]
+      ],
+      "plate": "verse_02_s1227"
     },
     {
       "id": "x3_v02_bc",
@@ -524,7 +595,8 @@
       ],
       "puffs": [
         "copilot:bass:0.35"
-      ]
+      ],
+      "plate": "verse_02_s1227"
     },
     {
       "id": "x3_v02_bd",
@@ -554,7 +626,11 @@
       "puffs": [
         "copilot:bass:0.35",
         "oss:perc"
-      ]
+      ],
+      "plate": "verse_02_s1227"
     }
+  ],
+  "default_puffs": [
+    "copilot:bass:0.35"
   ]
 }

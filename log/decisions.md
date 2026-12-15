@@ -202,3 +202,13 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   puff on each bass note; the maintainer's is the vocal percussion as sung consonants (`oss_psyll`:
   `audio/stems/derived/perc_syll.wav`), the only drive that has moved her mouth in time with the drums. The breath
   puffs stay a prototype (`scripts/breath_puffs.py`) until the code layer at M5.
+
+## 15. 2026-12-15 — On the FIVE HUNDREDS shouts the whole choir sings (agent, an open choice for the human)
+
+- Option 3 (decisions 14) is every verse opening's. The four shout clips (`v08_shout`, `v09_shout`, `v10_shout`,
+  `v12_shout`) hold the line before the shout, the shout and the first "Developers!", and the brief has the choir belt
+  "FIVE HUNDREDS!": a pilot humming with his lips closed through it, or the maintainer mouthing drum hits, would look as
+  if they sat it out.
+- So in those four only the lead has a take of his own (the lead stem); the pilot and the maintainer stay the base
+  take's, driven by the backing stem like the twin and ChatGPT, and there are no breath puffs. For the human to confirm
+  when the clips are reviewed; the other way is option 3's faces on the shouts too.

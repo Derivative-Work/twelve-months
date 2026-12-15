@@ -1,0 +1,87 @@
+{
+  "_doc": "v12_shout: six degraded (doesn't count), FIVE HUNDREDS! (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v12_shout",
+    "shot": "TM68",
+    "line": "six degraded (doesn't count), FIVE HUNDREDS!",
+    "start": 252.9,
+    "end": 256.58,
+    "sings": "lead",
+    "m_onsets": {}
+  },
+  "out": "verse_12/v12_shout",
+  "plate": "assets/gen/stills/verse_12/verse_12_v3_s1228_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_12_v3_s1228_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on the deep snow of a front path, seen through an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, heavy snow is falling and piled on their hats and shoulders, and a lit new house and a white moving van stand across the street. Medium wide shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        136,
+        216,
+        480,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and heavy snow is falling and piled on his hats and shoulders. Medium wide shot, still camera.",
+      "point": [
+        310,
+        351
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.249,
+      0.491
+    ],
+    "copilot": [
+      0.308,
+      0.306
+    ],
+    "gemini": [
+      0.455,
+      0.544
+    ],
+    "chatgpt": [
+      0.586,
+      0.394
+    ],
+    "oss": [
+      0.768,
+      0.525
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

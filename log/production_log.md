@@ -1207,3 +1207,49 @@ in) for listening.
   the four picks as images 1 to 4, the new house a two-storey frame.
 - Made after the verse clips (the GPU is theirs now): `scripts/comfy_batch.sh m3_set_states2 '.venv/bin/python -I
   scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12 set_street'`.
+
+## 37. 2026-12-15 — The 13 verse clips (GPU: LongCat-Video-Avatar, SAM 3.1)
+
+- Configs: `.venv/bin/python -I scripts/verse_clips.py v02_open v04_open v05_open v06_open v08_open v09_open v10_open
+  v11_open v12_open v08_shout v09_shout v10_shout v12_shout` -> `config/lipsync_verse/<id>.json`. Option 3 on every
+  opening (decisions 14): the lead sings on the lead stem, the pilot hums the bass (lips closed), the maintainer mouths
+  the drum hits (`perc_syll`); the twin and ChatGPT are the base take's, on the backing stem. On the four shouts only the
+  lead has a take of his own (decisions 15, an open choice for the human). Mouths from SAM 3.1's lips (production log
+  33). Verse 2 is redone on round 3's plate (`verse_02_s1227`, out `verse_02/v02_open_v3`); round 1's `v02_open.json` is
+  in git at 50c0c44.
+- `scripts/comfy_batch.sh m4_verse_clips` (13 stages of `.venv/bin/python -I scripts/lipsync_faces.py --config
+  config/lipsync_verse/<id>.json`): 14300 s (openings 1075-1968 s each, shouts 405-451 s); GPU 2133.9 Wh, mean 537.2
+  W, peak 585.9 W; UPS 2814.8 Wh, mean 727.3 W, peak 792 W (ONLINE; 212 failed readings); lowest 22.1 GB available,
+  peak swap 3.4 GB, peak VRAM 31.3 GB. No errors. Composites `assets/gen/lipsync/faces/verse_NN/<clip>/comp_s1225.mp4`
+  (`_song.mp4` with the song).
+- Breath puffs on the nine openings (`.venv/bin/python -I scripts/breath_puffs.py --config ... --video
+  .../comp_s1225.mp4`, the configs' `copilot:bass:0.35`; 84 s, `log/render_logs/m4_verse_puffs.out`): 2 to 14 a clip
+  (verse 2: 11, verse 4: 14, verses 9 and 11: 2), as the bass plays. -> `comp_s1225_puffs.mp4`, `_puffs_song.mp4`.
+- **Review** (`review/m4/verse_clips_frames_{a,b,c}.jpg`, five frames a clip; `review/m4/<out>_comp_s1225_mouths.jpg`
+  and `<out>_s1225_seam_<face>.jpg`):
+  - Mouths (`scripts/mouth_drive.py`): the pilot's cavity s.d. 0.7-3.2 on every opening, closed as he hums; the lead
+    17-50 where he faces the camera. The lead's 0.8 on verse 10 and the maintainer's on verse 6 are profiles, half the
+    mouth window on the night sky: the sheet shows the lead opening on the line. Verse 12's opening is a drum break (the
+    drums stem at 0.0008 RMS; `perc_syll` silent), so the maintainer rests there, as she should.
+  - Seams (`scripts/lipsync_seam.py`, which now reads the config's `"out"` and writes to `review/m4/`): ghost means 8-33
+    levels; the worst frames (the lead on verse 8's shout, 84; the maintainer on verse 5, 66; the lead on verse 6, 51)
+    are clean at 2x: the base take's head sits a little aside, and the union matte covers it.
+  - **Doubled props:** on verse 8's opening at 3.4 and 5.0 s, two strands of sleigh bells by the maintainer's right
+    hand, the face take's in her hand and the base take's beside it. SAM's "person" matte leaves a held prop out, so
+    where the hand sits elsewhere in the face take, the base take's copy shows. A new measure in `lipsync_seam.py`
+    ("stray": outside the matte and off the other people, the two takes more than 40 levels apart in blobs of 60 px or
+    more) flags it in every take: the bells, the lanterns' rims (a few px apart between takes), and big snowflakes. On
+    verse 8's shout at 2.6-3.4 s the base take's copy of the lead's lantern shows under his coat, cut by a hard edge.
+  - **Verse 9's opening:** from 1.8 s the base take puts an orange paper bag with a doodled face in front of the twin,
+    who holds nothing on the plate (she is the base take's): the base take is rejected.
+- **The fix** (`scripts/lipsync_faces.py`): with `"props"` in a face's `"matte"`, SAM 3.1 also tracks each prop word
+  ("paper lantern", "sleigh bells"; `config/verse_clips.json` `"props"`, written into every matted face by
+  `verse_clips.py`) through the base take and the face take (`<take>_s1225_props.npz`), and the props the person holds
+  (over the first ten frames, touching that person's matte, widened by 10 px, more than any other's) join the union.
+  The 13 configs, regenerated, differ from the batch's only by the prop words. The composites made without it are in
+  `archive/lipsync/verse_NN/<clip>/comp_noprops/` (392 MB).
+- **Verse 9's base again:** a config's base `"seed"` now retakes the base take alone (`lipsync_faces.py`,
+  `lipsync_seam.py`; `verse_clips.py` writes it from a clip's `"base_seed"`): verse 9's opening on 1226, the next
+  LongCat seed in `config/seeds.json`; its face takes stay seed 1225's.
+- To run after the set remakes (`m3_set_states2`), as `m4_verse_props`: the same 13 commands; the takes and person
+  mattes exist and are skipped, but for verse 9's base.

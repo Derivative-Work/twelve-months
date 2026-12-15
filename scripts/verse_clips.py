@@ -103,7 +103,7 @@ def config(entry, clip):
         faces.append({"name": f["name"], "caroler": f["caroler"], "drive": V["drives"][f["drive"]], "crop": crop, "scale": s,
                       "prompt": V["face_prompt"].format(desc=c["desc"], action=V["actions"][f["action"]].format(his=his.lower()),
                                                         His=his, snow=p["snow"].replace("their", his.lower()), shot=p["shot"]),
-                      "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3}})
+                      "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3, **({"props": V["props"]} if V.get("props") else {})}})
     onsets = {f"{w.strip('.,!?')} ({w.strip('.,!?')[0].lower()})": round(t, 2) for w, t in words()
               if clip["start"] <= t < clip["end"] and w.strip('.,!?"')[:1].lower() in "mpb"}
     return {
@@ -121,7 +121,8 @@ def config(entry, clip):
         "base": {"drive": V["drives"]["backing"], "size": [W, H],
                  "prompt": (f"At night, {NUMBER[len(people)]} carolers stand together {p['where']}, and sing a "
                             f"Christmas carol: {V['base_cast'][str(len(people))]}. Paper lanterns light their faces warmly from below, {p['snow']}, and "
-                            f"{p['behind']}. {p['shot']}, still camera.")},
+                            f"{p['behind']}. {p['shot']}, still camera."),
+                 **({"seed": entry["base_seed"]} if "base_seed" in entry else {})},
         "faces": faces, "mouths": mouths, "model": LIPSYNC["model"]}
 
 

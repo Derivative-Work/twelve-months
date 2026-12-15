@@ -1,0 +1,150 @@
+{
+  "_doc": "v04_open: In the fourth month of outage, my true love gave to me (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v04_open",
+    "shot": "TM13",
+    "line": "In the fourth month of outage, my true love gave to me",
+    "start": 45.0,
+    "end": 51.88,
+    "sings": "all",
+    "m_onsets": {
+      "month (m)": 46.42,
+      "my (m)": 47.92,
+      "me (m)": 49.34
+    }
+  },
+  "out": "verse_04/v04_open",
+  "puffs": [
+    "copilot:bass:0.35"
+  ],
+  "plate": "assets/gen/stills/verse_04/verse_04_v4_s1226_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_04_v4_s1226/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on the snowy porch steps of a house, seen from its open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, snow lies lightly on their shoulders and hats, and a half-built house with plywood walls and no roof stands across the street. Medium shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_hum",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/suno/3 Bass.wav"
+      ],
+      "crop": [
+        260,
+        16,
+        580,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies lightly on his shoulders and hats. Medium shot, still camera.",
+      "point": [
+        435,
+        161
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        352,
+        16,
+        864,
+        720
+      ],
+      "scale": 1.25,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies lightly on his shoulders and hats. Medium shot, still camera.",
+      "point": [
+        614,
+        239
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "oss_psyll",
+      "caroler": "oss",
+      "drive": [
+        "audio/stems/derived/perc_syll.wav"
+      ],
+      "crop": [
+        773,
+        112,
+        1221,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies lightly on her shoulders and hats. Medium shot, still camera.",
+      "point": [
+        994,
+        271
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    }
+  ],
+  "mouths": {
+    "gemini": [
+      0.143,
+      0.442
+    ],
+    "copilot": [
+      0.337,
+      0.229
+    ],
+    "claude": [
+      0.484,
+      0.332
+    ],
+    "chatgpt": [
+      0.643,
+      0.294
+    ],
+    "oss": [
+      0.772,
+      0.415
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

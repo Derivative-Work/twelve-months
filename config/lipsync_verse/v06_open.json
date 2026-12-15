@@ -1,0 +1,150 @@
+{
+  "_doc": "v06_open: In the sixth month of outage, my true love gave to me: six degraded (doesn't count), FIVE HUNDREDS! (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v06_open",
+    "shot": "TM20, TM22",
+    "line": "In the sixth month of outage, my true love gave to me: six degraded (doesn't count), FIVE HUNDREDS!",
+    "start": 82.2,
+    "end": 92.28,
+    "sings": "lead",
+    "m_onsets": {
+      "month (m)": 83.6,
+      "my (m)": 85.06,
+      "me (m)": 86.53
+    }
+  },
+  "out": "verse_06/v06_open",
+  "puffs": [
+    "copilot:bass:0.35"
+  ],
+  "plate": "assets/gen/stills/verse_06/verse_06_v3_s1226_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_06_v3_s1226_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on a snowy front path, turned toward an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, snow lies on their shoulders and hats, and a half-built house with plywood walls stands across the street. Medium shot from the side, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_hum",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/suno/3 Bass.wav"
+      ],
+      "crop": [
+        819,
+        136,
+        1059,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        977,
+        238
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "oss_psyll",
+      "caroler": "oss",
+      "drive": [
+        "audio/stems/derived/perc_syll.wav"
+      ],
+      "crop": [
+        345,
+        168,
+        617,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies on her shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        486,
+        289
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        13,
+        144,
+        429,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        345,
+        303
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.299,
+      0.433
+    ],
+    "oss": [
+      0.407,
+      0.438
+    ],
+    "gemini": [
+      0.472,
+      0.399
+    ],
+    "chatgpt": [
+      0.561,
+      0.376
+    ],
+    "copilot": [
+      0.76,
+      0.339
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

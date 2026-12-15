@@ -1,0 +1,87 @@
+{
+  "_doc": "v09_shout: seven hours of nothing, FIVE HUNDREDS! (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v09_shout",
+    "shot": "TM49",
+    "line": "seven hours of nothing, FIVE HUNDREDS!",
+    "start": 169.6,
+    "end": 173.28,
+    "sings": "all",
+    "m_onsets": {}
+  },
+  "out": "verse_09/v09_shout",
+  "plate": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_09_v3_s1225_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on a snowy front path, seen through an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, snow lies thick on their shoulders and hats, and a roofed new house stands dark across the street. Medium wide shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        225,
+        224,
+        513,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium wide shot, still camera.",
+      "point": [
+        354,
+        339
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ]
+      }
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.269,
+      0.476
+    ],
+    "copilot": [
+      0.317,
+      0.248
+    ],
+    "oss": [
+      0.501,
+      0.448
+    ],
+    "chatgpt": [
+      0.69,
+      0.312
+    ],
+    "gemini": [
+      0.722,
+      0.518
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}
