@@ -319,3 +319,9 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** pit stains added in code under both arms, joining the chest patches (production log 35;
   `review/m3/shirt_s1225_fix_close.jpg`: the take, the chest-only pick, the pick with pit stains, at 1:1 and at the
   frame's size). For the human to look at again.
+
+## 31. 2026-12-15 — The shirt's pit stains approved
+
+- **What:** on the shirt with pit stains (human interventions 30, production log 35): "Pit stains are much better now".
+- **Effect:** `shirt_s1225_fix` stands as the shirt (S1, D5). Its shots at M4 are checked for the same: blue damp
+  patches with pit stains, no brown or red, no spatter.
