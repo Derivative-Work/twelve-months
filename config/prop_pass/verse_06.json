@@ -70,6 +70,102 @@
       "edit": "The silver-haired woman's earlobe is plain, with no earring. Nothing else changes.",
       "tex": "an older woman's bare ear lobe and the side of her neck, soft natural skin, a grey knitted scarf at her collar",
       "edit_e": "The silver-haired woman wears no earrings: the purple bead earring is gone, and her bare ear lobe and the side of her neck show where it hung. Nothing else changes."
+    },
+    "lantern_b": {
+      "box": [
+        360,
+        180,
+        760,
+        720
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "mask_feather": 8,
+      "mask": [
+        [
+          "rect",
+          548,
+          450,
+          655,
+          694
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds the leather strap of round brass bells ({prop_bells}) in her gloved left hand, hanging down in front of her. No lantern hangs behind the strap: the lantern that was there is gone, and the grey wool coat beside her shows there, lit by the other lanterns. Her other gloved hand holds her one lantern, as it does. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "_note": "Mask to the lantern's foot (694): at 672 its bottom edge stayed in as a bright smear (production log 30).",
+      "skip": "superseded by lantern_b2: every take left a soft smear where the lantern had been (production log 30)"
+    },
+    "lantern_b2": {
+      "_note": "Image 1 has the second lantern cleared (the twin's grey coat's colour, with grain), so the edit has nothing to remove (human interventions 24).",
+      "box": [
+        360,
+        180,
+        760,
+        720
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask_feather": 8,
+      "clear": [
+        [
+          "rect",
+          557,
+          532,
+          648,
+          692,
+          [
+            560,
+            380,
+            585,
+            420
+          ]
+        ],
+        [
+          "poly",
+          [
+            [
+              557,
+              486
+            ],
+            [
+              602,
+              486
+            ],
+            [
+              652,
+              530
+            ],
+            [
+              557,
+              534
+            ]
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "rect",
+          550,
+          450,
+          655,
+          698
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds the leather strap of round brass bells ({prop_bells}) in her knit-gloved hand, the bells hanging straight down in front of a grey wool coat lit warm by the lanterns. Her other gloved hand holds her one glowing lantern low at her side, as it does. Nothing else changes.",
+      "ref_out": true,
+      "edit_from_clear": true,
+      "passes": {
+        "e100": 1.0
+      }
     }
   }
 }

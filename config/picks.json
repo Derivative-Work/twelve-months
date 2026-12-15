@@ -80,6 +80,17 @@
     "pp_verse_10_strap_arm_e100": "pp_verse_10_strap_arm_e100_s1225",
     "pp_verse_11_twin_arm_e100": "pp_verse_11_twin_arm_e100_s1225",
     "pp_verse_11_chatgpt_arm_e100": "pp_verse_11_chatgpt_arm_e100_s1228",
-    "pp_verse_10_back_lantern_e100": "pp_verse_10_back_lantern_e100_s1228"
+    "pp_verse_10_back_lantern_e100": "pp_verse_10_back_lantern_e100_s1228",
+    "pp_verse_02_maint_body_e100": "pp_verse_02_maint_body_e100_s1225",
+    "pp_verse_02_lead_lantern_e100": "pp_verse_02_lead_lantern_e100_s1225",
+    "pp_verse_04_twin_body_e100": "pp_verse_04_twin_body_e100_s1227",
+    "pp_verse_09_chest_e100": "pp_verse_09_chest_e100_s1228",
+    "pp_verse_10_maint_sleeves_e100": "pp_verse_10_maint_sleeves_e100_s1228",
+    "pp_verse_11_lead_hold_e100": "pp_verse_11_lead_hold_e100_s1228",
+    "pp_verse_11_pilot_hold_e100": "pp_verse_11_pilot_hold_e100_s1226",
+    "pp_verse_12_twin_hold_e100": "pp_verse_12_twin_hold_e100_s1227",
+    "pp_verse_12_pilot_coat_e100": "pp_verse_12_pilot_coat_e100_s1225",
+    "pp_verse_06_lantern_b2_e100": "pp_verse_06_lantern_b2_e100_s1226",
+    "pp_verse_08_lantern_hold_m100": "pp_verse_08_lantern_hold_m100_s1225"
   }
 }

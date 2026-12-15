@@ -1,0 +1,17 @@
+=== 19:15:05 .venv/bin/python -I scripts/stills.py pp_verse_05_maint_low_e100 pp_verse_06_lantern_b2_e100 pp_verse_08_maint_low_e100 --seeds 1225,1226,1227,1228
+pp_verse_05_maint_low_e100 seed 1225: assets/gen/stills/pp_verse_05_maint_low_e100/pp_verse_05_maint_low_e100_s1225.png (126.2 s)
+pp_verse_05_maint_low_e100 seed 1226: assets/gen/stills/pp_verse_05_maint_low_e100/pp_verse_05_maint_low_e100_s1226.png (121.2 s)
+pp_verse_05_maint_low_e100 seed 1227: assets/gen/stills/pp_verse_05_maint_low_e100/pp_verse_05_maint_low_e100_s1227.png (121.2 s)
+pp_verse_05_maint_low_e100 seed 1228: assets/gen/stills/pp_verse_05_maint_low_e100/pp_verse_05_maint_low_e100_s1228.png (121.2 s)
+pp_verse_06_lantern_b2_e100 seed 1225: assets/gen/stills/pp_verse_06_lantern_b2_e100/pp_verse_06_lantern_b2_e100_s1225.png (87.2 s)
+pp_verse_06_lantern_b2_e100 seed 1226: assets/gen/stills/pp_verse_06_lantern_b2_e100/pp_verse_06_lantern_b2_e100_s1226.png (86.1 s)
+pp_verse_06_lantern_b2_e100 seed 1227: assets/gen/stills/pp_verse_06_lantern_b2_e100/pp_verse_06_lantern_b2_e100_s1227.png (85.2 s)
+pp_verse_06_lantern_b2_e100 seed 1228: assets/gen/stills/pp_verse_06_lantern_b2_e100/pp_verse_06_lantern_b2_e100_s1228.png (86.1 s)
+pp_verse_08_maint_low_e100 seed 1225: assets/gen/stills/pp_verse_08_maint_low_e100/pp_verse_08_maint_low_e100_s1225.png (124.4 s)
+pp_verse_08_maint_low_e100 seed 1226: assets/gen/stills/pp_verse_08_maint_low_e100/pp_verse_08_maint_low_e100_s1226.png (122.3 s)
+pp_verse_08_maint_low_e100 seed 1227: assets/gen/stills/pp_verse_08_maint_low_e100/pp_verse_08_maint_low_e100_s1227.png (122.2 s)
+pp_verse_08_maint_low_e100 seed 1228: assets/gen/stills/pp_verse_08_maint_low_e100/pp_verse_08_maint_low_e100_s1228.png (122.2 s)
+Memory: lowest available 32.3 GB, peak swap 2.0 GB, peak VRAM 31.3 GB
+After stop: 36412 MB available
+Power, whole run: 1344 s; GPU 197.492 Wh, mean 528.7 W, peak 581.1 W, peak 32080.0 MiB; UPS 268.708 Wh, mean 722.0 W, peak 810.0 W, ONLINE, 24 failed
+  stage 1: 1326 s; GPU 196.982 Wh, mean 535.2 W, peak 581.1 W, peak 32080.0 MiB; UPS 267.381 Wh, mean 728.1 W, peak 810.0 W, ONLINE, 23 failed

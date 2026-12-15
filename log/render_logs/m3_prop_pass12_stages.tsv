@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-14T17:41:37-05:00	2026-12-14T19:03:08-05:00	.venv/bin/python -I scripts/stills.py pp_verse_02_maint_body_e100 pp_verse_02_lead_lantern_e100 pp_verse_04_twin_body_e100 pp_verse_05_maint_body_e100 pp_verse_06_lantern_b_e100 pp_verse_08_maint_body_e100 pp_verse_09_chest_e100 pp_verse_10_maint_sleeves_e100 pp_verse_11_lead_hold_e100 pp_verse_11_pilot_hold_e100 pp_verse_12_twin_hold_e100 pp_verse_12_pilot_coat_e100 pp_verse_12_maint_hold_e100 --seeds 1225,1226,1227,1228

@@ -888,3 +888,75 @@ in) for listening.
   owner's own sleeve, each arm bending to it, none hanging at the side as well. Sheet: `review/m3/verse_plates_pp.jpg`.
   Left as small: a faint pale trace where verse 10's back lantern was; verse 04's knit sleeve a little greener than
   her coat; verse 05's sleeve lit brighter than her jacket.
+
+## 30. 2026-12-14 — Each hand where a person would hold it; the seams between takes (GPU: FLUX.2)
+
+- Human interventions 24: hands in implausible places, and poor blending between takes. All nine plates looked at
+  in full-size gridded tiles with each mask's outline, person by person, asking whether each hold is one a person
+  would make. Found: verse 02, a pale hand on the maintainer's lantern and her bells hanging upward on her chest;
+  verse 05, both her hands raised by her shoulders; verse 06, the maintainer holding two lanterns; verse 08, her
+  lantern with no hand on its handle; verse 10, a bare forearm on the strap hand and a fuzzy blue cuff; verse 11, the
+  young man and the pilot each with a palm on a lantern's side, its handle empty, and a string from the pilot's chin;
+  verse 12, the twin's hand under her lantern. Seams: verse 02's lantern halo, a black flap at its corner and a soft
+  column in the pilot's coat; verse 09, a glowing band down the maintainer's chest; verse 12, a dark smooth patch on
+  the pilot's coat.
+- One edit per person, below the chin (`e100`, image 1 the plate as the regions before it compose it), naming what
+  each hand holds and where. `scripts/comfy_batch.sh m3_prop_pass12 '.venv/bin/python -I scripts/stills.py <13 items>
+  --seeds 1225,1226,1227,1228'` (4909 s; GPU 719.6 Wh; UPS 993.8 Wh, peak 792 W, 72 failed UPS readings): 52 takes,
+  each seed laid into its plate. Picks:
+  - verse 02 `maint_body` s1225: the lantern in her right hand at her waist and the strap of bells in her left at her
+    hip, each hand at the end of her own olive sleeve (s1226 and s1227 a haze column; s1228 a swirl on her chest).
+  - verse 02 `lead_lantern` s1225: the only seed without the flap; no halo. The ring fit turned its light grey, so
+    its "keep_highlights" keep the take's own.
+  - verse 04 `twin_body` s1227: her left hand closed on the handle at the end of the grey knit cuff. s1225 has the
+    same hold, but its wall's stud stood 18 px from the plate's at the mask's top edge, a step. s1226 put the hand
+    at her collar and lost the scarf's tail.
+  - verse 09 `chest` s1228: the band gone. Every seed dropped the open-padlock pin, so the mask stops short of it
+    (x 684).
+  - verse 10 `maint_sleeves` s1228: both hands out of olive sleeves, the strap hand on the strap's loop. s1225 and
+    s1226 kept the bare forearm; s1227 lost the strap.
+  - verse 11 `lead_hold` s1228 and `pilot_hold` s1226: each hand closed on the top of the handle, the lantern hanging
+    below it; the pilot's string gone. The masks now run to the frame's foot; at 600–625 they cut the lanterns off.
+  - verse 12 `twin_hold` s1227: a fist on the handle's top at the end of a ribbed cuff, her braid behind the hand.
+  - verse 12 `pilot_coat` s1225, through a soft ellipse (feather 14): the coat between the young man and the twin
+    gets back the falling snow that the removed lantern (`copilot_lantern`) had left smooth. Through the rectangle,
+    every seed showed a darker block with hard edges.
+  - Left out: verse 12 `maint_hold`, because the plate's hold already reads (the strap in her hand, the lantern's
+    handle over her wrist) and the takes changed little.
+  - Failed:
+    - verse 05 `maint_body`: all four seeds kept her hands raised, where image 1 had them.
+    - verse 06 `lantern_b`: every seed left a soft smear where the lantern had been.
+    - verse 08 `maint_body`: no seed put a hand on the lantern. In image 1 its handle ran up to her chest, and the
+      takes kept it.
+- `scripts/prop_pass.py`:
+  - "edit_from_clear": an edit's image 1 is its own crop (or its "ref_out" image) with the "clear" shapes filled,
+    since an edit copies back a hand or prop that image 1 still shows.
+  - "unmask": shapes cut from a region's mask after its takes are made.
+  - The older regions with a clear and an edit are unchanged; their image 1 was the uncleared crop.
+- `m3_prop_pass13` (1344 s; GPU 197.5 Wh; UPS 268.7 Wh, peak 810 W): the three again with image 1 cleared, at four
+  seeds (12 takes).
+  - verse 06 `lantern_b2`: the lantern filled with the twin's grey coat's colour and grain. All four seeds are clean;
+    picked s1226, the prop's single row of bells on its looped strap (s1227 too many small bells, s1228 two rows).
+  - verse 05 and 08 `maint_low`: the hands, strap, bells and lantern cleared, and verse 08's box widened to her right
+    side. Cleared that much, image 1 no longer held the edit, and every take was a new scene, outdoors on snow.
+- `m3_prop_pass14` (1361 s; GPU 200.1 Wh; UPS 268.8 Wh, peak 765 W): 12 takes.
+  - verse 05 `body_low`, from the plate's own crop, where her hands are at her waist: all four seeds zoomed out to a
+    full-length woman on snow, as `bells_e` did (log 26).
+  - verse 08 `maint_low2`, in `maint_body`'s box: only s1226 kept the door, and it lost her pin.
+  - verse 08 `lantern_hold`, an inpaint (the crop as image 1) of her right arm from the shoulder down to a hand on the
+    handle of the lantern she already holds, with the wire above the hand cleared. Picked s1225: the olive sleeve down
+    her side to a hand on the handle (s1226 and s1228 a hand with no arm; s1227 no hand). The cleared wire came back
+    as a pale streak, so the plate's own wire is back there ("unmask"). It reads as the handle arching on past her
+    grip.
+- Verse 05 keeps its raised hands (`bells_big` s1226, `lantern_arm` s1227): the lantern and the strap held up by her
+  shoulders, each hand at the end of its own sleeve. Three approaches and twelve seeds could not lower them without
+  a new scene. Left for the human.
+- Verse 08's twin (`twin_arm` s1225, its mask widened earlier this round): her coat's tone stepped at the box's edge
+  (x 140), where the feather was cut off. The mask's edge is now inside the box (165), with its colours fitted on her
+  own coat beside it ("match_boxes").
+- All nine plates looked at again at full size, hand by hand and along every mask's edge. Each plate is regenerated by
+  `scripts/prop_pass.py compose --config config/prop_pass/<plate>.json`. Sheet: `review/m3/verse_plates_pp.jpg`.
+  Left as small:
+  - verse 06's maintainer wears a dark leather glove on one hand and a knit one on the other;
+  - verse 10 a faint pale edge where the back lantern was;
+  - verse 12 the dark gap between the young man's coat and the twin's, below the coat fix, plain shadow.

@@ -226,6 +226,92 @@
       },
       "mask_feather": 12,
       "_note": "the mask runs to the frame's foot: raised to 590, the plate's own sleeve still hung below the new elbow"
+    },
+    "lead_hold": {
+      "box": [
+        140,
+        100,
+        560,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              196,
+              350
+            ],
+            [
+              410,
+              350
+            ],
+            [
+              420,
+              720
+            ],
+            [
+              190,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The young man in the black overcoat and knit scarf holds his one glowing paper lantern ({prop_lantern}) by its wire handle in one hand, at chest height in front of him, his hand closed around the top of the handle at the end of his own sleeve, the lantern hanging below it. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
+    },
+    "pilot_hold": {
+      "box": [
+        720,
+        100,
+        1100,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              795,
+              330
+            ],
+            [
+              1012,
+              330
+            ],
+            [
+              1022,
+              720
+            ],
+            [
+              790,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older man in the leather aviator cap and black overcoat holds his one glowing paper lantern ({prop_lantern}) by its wire handle in one hand in front of his chest, his hand closed around the top of the handle at the end of his own sleeve, the lantern hanging below it; nothing hangs from his neck. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
     }
   }
 }

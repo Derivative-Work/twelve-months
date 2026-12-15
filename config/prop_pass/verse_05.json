@@ -245,6 +245,292 @@
       "passes": {
         "e100": 1.0
       }
+    },
+    "maint_body": {
+      "box": [
+        420,
+        150,
+        900,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              470,
+              400
+            ],
+            [
+              520,
+              345
+            ],
+            [
+              580,
+              360
+            ],
+            [
+              720,
+              350
+            ],
+            [
+              800,
+              330
+            ],
+            [
+              850,
+              380
+            ],
+            [
+              850,
+              450
+            ],
+            [
+              802,
+              560
+            ],
+            [
+              792,
+              720
+            ],
+            [
+              470,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds the leather strap of round brass bells ({prop_bells}) in her right hand in front of her chest, the bells hanging down, and her one glowing paper lantern ({prop_lantern}) by its wire handle in her left hand, hanging at her waist. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. The young man in the camel coat behind her has no hand in sight. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "superseded by maint_low: every take kept both her hands raised by her shoulders, where image 1 had them (production log 30)"
+    },
+    "maint_low": {
+      "_note": "Image 1 is cleared of her raised hands, the strap, the bells and the lantern, so the edit draws them low (human interventions 24).",
+      "box": [
+        420,
+        150,
+        900,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "clear": [
+        [
+          "poly",
+          [
+            [
+              508,
+              342
+            ],
+            [
+              598,
+              342
+            ],
+            [
+              612,
+              470
+            ],
+            [
+              612,
+              675
+            ],
+            [
+              553,
+              675
+            ],
+            [
+              553,
+              472
+            ],
+            [
+              508,
+              472
+            ]
+          ]
+        ],
+        [
+          "poly",
+          [
+            [
+              628,
+              440
+            ],
+            [
+              655,
+              368
+            ],
+            [
+              698,
+              348
+            ],
+            [
+              806,
+              348
+            ],
+            [
+              838,
+              388
+            ],
+            [
+              838,
+              505
+            ],
+            [
+              800,
+              505
+            ],
+            [
+              800,
+              618
+            ],
+            [
+              628,
+              618
+            ]
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              470,
+              400
+            ],
+            [
+              520,
+              345
+            ],
+            [
+              580,
+              360
+            ],
+            [
+              720,
+              350
+            ],
+            [
+              800,
+              330
+            ],
+            [
+              850,
+              380
+            ],
+            [
+              850,
+              450
+            ],
+            [
+              802,
+              560
+            ],
+            [
+              792,
+              720
+            ],
+            [
+              470,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket stands with both arms down at her sides. Her right hand, low at her right hip, holds the leather strap of round brass bells ({prop_bells}), the bells hanging straight down beside her leg; her left hand, low at her waist, holds her one glowing paper lantern ({prop_lantern}) by the top of its wire handle, the lantern hanging in front of her hip. Both hands are hers, brown like her face, at the ends of her own olive sleeves. The young man in the camel coat behind her has no hand in sight. Nothing else changes.",
+      "ref_out": true,
+      "edit_from_clear": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "cleared that much, image 1 no longer held the edit: the takes were new scenes (outdoors, other people, her body narrower), pasted in with seams (production log 30)"
+    },
+    "body_low": {
+      "_note": "From the plate's own crop (her hands at her waist there, on two lanterns), not the composite whose hands bells_big raised; replaces bells_big and lantern_arm if picked (production log 30).",
+      "box": [
+        330,
+        150,
+        880,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask_feather": 12,
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              455,
+              405
+            ],
+            [
+              540,
+              380
+            ],
+            [
+              600,
+              378
+            ],
+            [
+              700,
+              378
+            ],
+            [
+              760,
+              395
+            ],
+            [
+              800,
+              410
+            ],
+            [
+              818,
+              500
+            ],
+            [
+              805,
+              720
+            ],
+            [
+              468,
+              720
+            ],
+            [
+              450,
+              520
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket stands with her arms down at her sides. Her right hand holds her one glowing paper lantern ({prop_lantern}) by the top of its wire handle at her waist, the lantern hanging in front of her hip. Her left hand, low at her left side, holds the leather loop of the strap of sleigh bells ({prop_bells}), its round brass bells in one row hanging straight down beside her leg. Both hands are hers, at the ends of her own olive sleeves. Nothing else changes.",
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "all four takes zoomed out to a full-length woman on snow (as bells_e did, production log 26); the plate keeps bells_big and lantern_arm (production log 30)"
     }
   }
 }

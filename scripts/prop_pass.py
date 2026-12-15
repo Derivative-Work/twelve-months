@@ -25,7 +25,10 @@ after it, with "edit_e" saying what goes and what shows where it was: FLUX.2's o
 the whole crop a little differently, so compose takes only its mask ("compose_mask"), aligned by phase correlation and
 its colours mapped to the plate's by an RGB transform fitted in a ring around the mask (colour_match). compose lays a masked pass back through its mask, in
 place; others by the box; regions in order, so a later one lies over an earlier. A region with "skip" (a note) is left
-out of both.
+out of both. With "edit_from_clear", an edit's image 1 is its own (or its "ref_out") crop with the "clear" shapes
+filled: hands and props held in the wrong place, which an edit otherwise copies back where they were (production log 30).
+A region's "unmask" (shapes) is cut from its mask after the takes are made: where a clear came back as a blur
+and the plate's own pixels read better (production log 30).
 
 crops    cuts each region from the plate take into assets/gen/prop_pass/<take>/<region>_crop.png and writes the stills
          items pp_<plate>_<region> (stage prop_pass, "takes" seeds) into config/stills.json: no init, refs [the crop,
@@ -116,9 +119,17 @@ def crops():
             crop = WORK / f"{name}_from.png"
             base.save(crop)
             print(f"{name}: from {stem}")
+        orig = WORK / f"{name}_crop.png"
+        if r.get("ref_out"):  # image 1 of an edit is the plate as the regions before this one compose it; written
+            orig = WORK / f"{name}_out.png"  # once, as its takes were made from it (a rerun would put the fix in it)
+            if not orig.exists():
+                ref = layered(upto=name)[y0:y1, x0:x1]
+                Image.fromarray(np.clip(ref + 0.5, 0, 255).astype(np.uint8)).save(orig)
         if r.get("clear"):  # what must go is filled from around it first, so image 1 no longer shows it
             import cv2
             hole = np.asarray(shapes(r["clear"], r["box"]))
+            if r.get("edit_from_clear"):  # an edit's own image 1 is cleared (hands and props that must move)
+                base = Image.open(orig).convert("RGB")
             raw = np.asarray(base)
             crop = WORK / f"{name}_clear.png"
             filled = cv2.inpaint(raw, hole, 15, cv2.INPAINT_TELEA).astype(np.float32)
@@ -135,16 +146,12 @@ def crops():
                     a = ndimage.gaussian_filter(np.asarray(shapes([sh], r["box"]), np.float32) / 255, 2)[..., None]
                     filled = filled * (1 - a) + tile * a
             Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
-        orig = WORK / f"{name}_crop.png"
-        if r.get("ref_out"):  # image 1 of an edit is the plate as the regions before this one compose it; written
-            orig = WORK / f"{name}_out.png"  # once, as its takes were made from it (a rerun would put the fix in it)
-            if not orig.exists():
-                ref = layered(upto=name)[y0:y1, x0:x1]
-                Image.fromarray(np.clip(ref + 0.5, 0, 255).astype(np.uint8)).save(orig)
         mask_path = None
         if r.get("mask") or r.get("clear"):
             from scipy import ndimage
             mk = np.maximum(np.asarray(shapes(r.get("mask", []), r["box"])), np.asarray(shapes(r.get("clear", []), r["box"])))
+            if r.get("unmask"):  # shapes the take leaves to the plate after all (a clear that came back as a blur)
+                mk = np.where(np.asarray(shapes(r["unmask"], r["box"])) > 0, 0, mk)
             mk = ndimage.gaussian_filter(mk.astype(np.float32), r.get("mask_feather", CFG.get("mask_feather", 6)))
             mask_path = WORK / f"{name}_mask.png"
             Image.fromarray(np.clip(mk, 0, 255).astype(np.uint8)).convert("RGB").save(mask_path)
@@ -163,7 +170,8 @@ def crops():
                 subject = (PREFACE_NOCROP if first == 1 else PREFACE).format(refs=refs, edit=edit)
             spec = {"stage": "prop_pass", "style": "film", "size": gen_size(x1 - x0, y1 - y0),
                     "takes": CFG.get("takes", 2),
-                    "refs": ([] if first == 1 or tex else [str(orig if edit_mode else crop)]) + props,
+                    "refs": ([] if first == 1 or tex else
+                             [str((crop if r.get("edit_from_clear") else orig) if edit_mode else crop)]) + props,
                     "_note": f"Prop pass on {CFG['take']}, box {r['box']} ({CFG_PATH}; scripts/prop_pass.py crops).",
                     "subject": subject.rstrip(".")}
             if edit_mode:  # from noise; compose takes only the mask

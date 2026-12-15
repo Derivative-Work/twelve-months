@@ -1,0 +1,17 @@
+=== 19:41:08 .venv/bin/python -I scripts/stills.py pp_verse_05_body_low_e100 pp_verse_08_maint_low2_e100 pp_verse_08_lantern_hold_m100 --seeds 1225,1226,1227,1228
+pp_verse_05_body_low_e100 seed 1225: assets/gen/stills/pp_verse_05_body_low_e100/pp_verse_05_body_low_e100_s1225.png (126.2 s)
+pp_verse_05_body_low_e100 seed 1226: assets/gen/stills/pp_verse_05_body_low_e100/pp_verse_05_body_low_e100_s1226.png (121.4 s)
+pp_verse_05_body_low_e100 seed 1227: assets/gen/stills/pp_verse_05_body_low_e100/pp_verse_05_body_low_e100_s1227.png (121.2 s)
+pp_verse_05_body_low_e100 seed 1228: assets/gen/stills/pp_verse_05_body_low_e100/pp_verse_05_body_low_e100_s1228.png (121.3 s)
+pp_verse_08_maint_low2_e100 seed 1225: assets/gen/stills/pp_verse_08_maint_low2_e100/pp_verse_08_maint_low2_e100_s1225.png (124.2 s)
+pp_verse_08_maint_low2_e100 seed 1226: assets/gen/stills/pp_verse_08_maint_low2_e100/pp_verse_08_maint_low2_e100_s1226.png (123.2 s)
+pp_verse_08_maint_low2_e100 seed 1227: assets/gen/stills/pp_verse_08_maint_low2_e100/pp_verse_08_maint_low2_e100_s1227.png (123.2 s)
+pp_verse_08_maint_low2_e100 seed 1228: assets/gen/stills/pp_verse_08_maint_low2_e100/pp_verse_08_maint_low2_e100_s1228.png (123.2 s)
+pp_verse_08_lantern_hold_m100 seed 1225: assets/gen/stills/pp_verse_08_lantern_hold_m100/pp_verse_08_lantern_hold_m100_s1225.png (91.1 s)
+pp_verse_08_lantern_hold_m100 seed 1226: assets/gen/stills/pp_verse_08_lantern_hold_m100/pp_verse_08_lantern_hold_m100_s1226.png (89.3 s)
+pp_verse_08_lantern_hold_m100 seed 1227: assets/gen/stills/pp_verse_08_lantern_hold_m100/pp_verse_08_lantern_hold_m100_s1227.png (89.1 s)
+pp_verse_08_lantern_hold_m100 seed 1228: assets/gen/stills/pp_verse_08_lantern_hold_m100/pp_verse_08_lantern_hold_m100_s1228.png (89.1 s)
+Memory: lowest available 32.3 GB, peak swap 2.0 GB, peak VRAM 31.2 GB
+After stop: 36447 MB available
+Power, whole run: 1361 s; GPU 200.108 Wh, mean 529.0 W, peak 579.32 W, peak 31984.0 MiB; UPS 268.784 Wh, mean 715.6 W, peak 765.0 W, ONLINE, 7 failed
+  stage 1: 1343 s; GPU 199.618 Wh, mean 535.4 W, peak 579.32 W, peak 31984.0 MiB; UPS 267.729 Wh, mean 720.5 W, peak 765.0 W, ONLINE, 6 failed

@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-14T19:15:05-05:00	2026-12-14T19:37:11-05:00	.venv/bin/python -I scripts/stills.py pp_verse_05_maint_low_e100 pp_verse_06_lantern_b2_e100 pp_verse_08_maint_low_e100 --seeds 1225,1226,1227,1228

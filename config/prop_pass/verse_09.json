@@ -365,6 +365,47 @@
       "passes": {
         "e100": 1.0
       }
+    },
+    "chest": {
+      "box": [
+        480,
+        150,
+        820,
+        720
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              565,
+              340
+            ],
+            [
+              680,
+              336
+            ],
+            [
+              684,
+              492
+            ],
+            [
+              580,
+              495
+            ],
+            [
+              560,
+              430
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket wears a cream sweater under her open jacket and a long striped scarf whose two ends hang straight down the front of the jacket to her waist, all evenly lit, with no glow on her chest. Her two hands hold the leather strap at her waist just as they do. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "_note": "Mask stops at x 684, short of the open-padlock pin (690-705, 392-413): every take dropped it (production log 30)."
     }
   },
   "passes": {

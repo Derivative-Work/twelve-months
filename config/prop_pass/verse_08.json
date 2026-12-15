@@ -123,8 +123,8 @@
           "poly",
           [
             [
-              200,
-              520
+              165,
+              516
             ],
             [
               300,
@@ -143,7 +143,7 @@
               720
             ],
             [
-              200,
+              165,
               720
             ]
           ]
@@ -154,7 +154,468 @@
       "passes": {
         "e100": 1.0
       },
-      "_note": "every seed drew her right arm, across her front, not the left the first mask was for (ghosted hands): the mask follows s1225's arm, her body below the scarf"
+      "_note": "every seed drew her right arm, across her front, not the left the first mask was for (ghosted hands): the mask follows s1225's arm, her body below the scarf; widened to her braid side (a smudged seam there) and the take's own lantern light kept (a fringe at its edge); its left edge at 165, inside the box (at the box's own edge, 140, the feather was cut off into a step), its colours fitted on her own coat beside it (production log 30)",
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "match_boxes": [
+        [
+          96,
+          470,
+          150,
+          720
+        ],
+        [
+          150,
+          430,
+          300,
+          500
+        ]
+      ],
+      "mask_feather": 14
+    },
+    "maint_body": {
+      "box": [
+        860,
+        230,
+        1280,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              905,
+              470
+            ],
+            [
+              960,
+              430
+            ],
+            [
+              1150,
+              420
+            ],
+            [
+              1272,
+              470
+            ],
+            [
+              1276,
+              720
+            ],
+            [
+              900,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds her one glowing paper lantern ({prop_lantern}) by its wire handle in her right hand, hanging at her waist in front of her, and in her left hand the leather strap of round brass bells ({prop_bells}), hanging at her side. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "superseded by maint_low: no take put a hand on the lantern: its handle ran up to her chest in image 1, and the takes kept it (production log 30)"
+    },
+    "maint_low": {
+      "_note": "Image 1 has the handless lantern and its handle cleared; the box widens to her right side so the edit can draw the arm that holds it (human interventions 24).",
+      "box": [
+        800,
+        230,
+        1280,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "clear": [
+        [
+          "rect",
+          914,
+          624,
+          1000,
+          720,
+          [
+            1150,
+            640,
+            1180,
+            700
+          ]
+        ],
+        [
+          "poly",
+          [
+            [
+              972,
+              632
+            ],
+            [
+              958,
+              600
+            ],
+            [
+              955,
+              565
+            ],
+            [
+              965,
+              540
+            ],
+            [
+              990,
+              526
+            ],
+            [
+              1026,
+              526
+            ],
+            [
+              1026,
+              541
+            ],
+            [
+              996,
+              543
+            ],
+            [
+              978,
+              552
+            ],
+            [
+              972,
+              570
+            ],
+            [
+              975,
+              600
+            ],
+            [
+              990,
+              632
+            ]
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              862,
+              470
+            ],
+            [
+              960,
+              430
+            ],
+            [
+              1150,
+              420
+            ],
+            [
+              1272,
+              470
+            ],
+            [
+              1276,
+              720
+            ],
+            [
+              850,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket stands with her right arm hanging relaxed at her side in its olive sleeve; her right hand, low by her hip, holds her one glowing paper lantern ({prop_lantern}) by the top of its wire handle, the lantern hanging beside her leg at the bottom edge of the picture. Her left hand holds the leather strap of round brass bells ({prop_bells}) in front of her, as it does. Both hands are hers, brown like her face, at the ends of her own olive sleeves. Nothing else changes.",
+      "ref_out": true,
+      "edit_from_clear": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "every take moved her outdoors onto snow: the box took in the pilot's face beside hers (production log 30)"
+    },
+    "maint_low2": {
+      "_note": "maint_low again in maint_body's box, which kept the door and siding (production log 30).",
+      "box": [
+        860,
+        230,
+        1280,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "clear": [
+        [
+          "rect",
+          914,
+          624,
+          1000,
+          720,
+          [
+            1150,
+            640,
+            1180,
+            700
+          ]
+        ],
+        [
+          "poly",
+          [
+            [
+              972,
+              632
+            ],
+            [
+              958,
+              600
+            ],
+            [
+              955,
+              565
+            ],
+            [
+              965,
+              540
+            ],
+            [
+              990,
+              526
+            ],
+            [
+              1026,
+              526
+            ],
+            [
+              1026,
+              541
+            ],
+            [
+              996,
+              543
+            ],
+            [
+              978,
+              552
+            ],
+            [
+              972,
+              570
+            ],
+            [
+              975,
+              600
+            ],
+            [
+              990,
+              632
+            ]
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              868,
+              470
+            ],
+            [
+              960,
+              430
+            ],
+            [
+              1150,
+              420
+            ],
+            [
+              1272,
+              470
+            ],
+            [
+              1276,
+              720
+            ],
+            [
+              862,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket stands with her right arm hanging relaxed at her side in its olive sleeve; her right hand, low by her hip, holds her one glowing paper lantern ({prop_lantern}) by the top of its wire handle, the lantern hanging beside her leg at the bottom edge of the picture. Her left hand holds the leather strap of round brass bells ({prop_bells}) in front of her, as it does. Both hands are hers, brown like her face, at the ends of her own olive sleeves. Nothing else changes.",
+      "ref_out": true,
+      "edit_from_clear": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "s1226 alone kept the door and siding, and it drops her padlock pin and puts the lantern and the strap in one hand; lantern_hold s1225 is used (production log 30)"
+    },
+    "lantern_hold": {
+      "_note": "An inpaint (the crop as image 1), which adds and keeps the scene: her right arm from the shoulder down her side to a hand on the handle of the lantern she has; the wire above the hand cleared (production log 30).",
+      "box": [
+        820,
+        400,
+        1100,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "clear": [
+        [
+          "poly",
+          [
+            [
+              955,
+              566
+            ],
+            [
+              965,
+              540
+            ],
+            [
+              990,
+              526
+            ],
+            [
+              1026,
+              526
+            ],
+            [
+              1026,
+              541
+            ],
+            [
+              996,
+              543
+            ],
+            [
+              978,
+              552
+            ],
+            [
+              975,
+              566
+            ]
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              866,
+              468
+            ],
+            [
+              912,
+              460
+            ],
+            [
+              924,
+              540
+            ],
+            [
+              960,
+              548
+            ],
+            [
+              1004,
+              552
+            ],
+            [
+              1006,
+              606
+            ],
+            [
+              962,
+              614
+            ],
+            [
+              918,
+              642
+            ],
+            [
+              872,
+              664
+            ],
+            [
+              856,
+              560
+            ]
+          ]
+        ]
+      ],
+      "edit": "The older woman's right arm, in the sleeve of her olive field jacket, comes down from her right shoulder at her side and bends at the elbow, and her right hand, brown like her face, closes around the top of the wire handle of her glowing paper lantern ({prop_lantern}) in front of her waist, the lantern hanging below it. Nothing else changes.",
+      "ref_out": true,
+      "edit_from_clear": true,
+      "passes": {
+        "m100": 1.0
+      },
+      "unmask": [
+        [
+          "poly",
+          [
+            [
+              960,
+              558
+            ],
+            [
+              966,
+              538
+            ],
+            [
+              990,
+              524
+            ],
+            [
+              1028,
+              524
+            ],
+            [
+              1028,
+              543
+            ],
+            [
+              996,
+              545
+            ],
+            [
+              980,
+              553
+            ],
+            [
+              976,
+              558
+            ]
+          ]
+        ]
+      ]
     }
   }
 }

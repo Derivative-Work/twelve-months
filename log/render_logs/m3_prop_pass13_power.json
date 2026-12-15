@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass13",
+  "run": {
+    "window": [
+      "2026-12-14T19:14:56-05:00",
+      "2026-12-14T19:37:20-05:00"
+    ],
+    "seconds": 1343.7,
+    "gpu": {
+      "energy_wh": 197.492,
+      "samples": 1344,
+      "peak_power_w": 581.1,
+      "mean_power_w": 528.7,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 268.708,
+      "samples": 893,
+      "failed_samples": 24,
+      "peak_power_w": 810.0,
+      "mean_power_w": 722.0,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T19:15:05-05:00",
+        "2026-12-14T19:37:11-05:00"
+      ],
+      "seconds": 1326.0,
+      "gpu": {
+        "energy_wh": 196.982,
+        "samples": 1325,
+        "peak_power_w": 581.1,
+        "mean_power_w": 535.2,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 267.381,
+        "samples": 883,
+        "failed_samples": 23,
+        "peak_power_w": 810.0,
+        "mean_power_w": 728.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_05_maint_low_e100 pp_verse_06_lantern_b2_e100 pp_verse_08_maint_low_e100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

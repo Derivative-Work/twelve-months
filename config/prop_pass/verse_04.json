@@ -210,6 +210,65 @@
       "passes": {
         "e100": 1.0
       }
+    },
+    "twin_body": {
+      "box": [
+        0,
+        100,
+        560,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              12,
+              388
+            ],
+            [
+              110,
+              378
+            ],
+            [
+              200,
+              393
+            ],
+            [
+              240,
+              418
+            ],
+            [
+              350,
+              428
+            ],
+            [
+              362,
+              560
+            ],
+            [
+              356,
+              720
+            ],
+            [
+              12,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The woman in the grey wool coat and blue scarf holds her one glowing paper lantern ({prop_lantern}) by its wire handle in her right hand in front of her, at her waist: her right arm bent at the elbow, the grey wool sleeve of her coat (the same coat, the same grey) running from her shoulder to the wrist; her left arm hangs at her side. Her face, scarf and braid stay just as they are, and the plywood wall and door behind her. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
     }
   },
   "passes": {

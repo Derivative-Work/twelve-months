@@ -255,6 +255,125 @@
       "passes": {
         "e100": 1.0
       }
+    },
+    "maint_body": {
+      "box": [
+        760,
+        150,
+        1180,
+        720
+      ],
+      "props": [
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              870,
+              440
+            ],
+            [
+              920,
+              380
+            ],
+            [
+              1000,
+              350
+            ],
+            [
+              1110,
+              330
+            ],
+            [
+              1162,
+              380
+            ],
+            [
+              1166,
+              720
+            ],
+            [
+              830,
+              720
+            ],
+            [
+              830,
+              540
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds her one glowing paper lantern ({prop_lantern}) by its wire handle in her right hand, hanging at her waist in front of her, and in her left hand, at her side, the leather strap of round brass bells ({prop_bells}), hanging straight down. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. Her face and scarf stay just as they are. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
+    },
+    "lead_lantern": {
+      "box": [
+        120,
+        80,
+        560,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              232,
+              520
+            ],
+            [
+              300,
+              440
+            ],
+            [
+              395,
+              438
+            ],
+            [
+              482,
+              378
+            ],
+            [
+              484,
+              622
+            ],
+            [
+              428,
+              642
+            ],
+            [
+              424,
+              720
+            ],
+            [
+              236,
+              720
+            ],
+            [
+              226,
+              600
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The young man in the charcoal overcoat and knit scarf holds his one glowing paper lantern ({prop_lantern}) by its wire handle in his left hand, low in front of him, the handle's two ends on the lantern's top corners. The older man in the aviator cap behind him has no hand in sight; his black coat is plain there. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "keep_highlights": [
+        185,
+        235
+      ]
     }
   },
   "passes": {

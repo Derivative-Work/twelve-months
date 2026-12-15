@@ -72,6 +72,104 @@
       },
       "edit": "The silver-haired woman in the olive-green waxed jacket holds up in her left hand both the leather loop of the strap of sleigh bells from {prop_bells}, its seven round brass bells in one row hanging straight down beside her lantern, and the arched wire handle of her one glowing paper lantern, which hangs just below her hand. Nothing else changes.",
       "_why_b": "c100 hung the lantern from the bottom of the strap (s1225) or the strap into the lantern (s1226)"
+    },
+    "twin_hold": {
+      "box": [
+        400,
+        240,
+        760,
+        720
+      ],
+      "props": [
+        "prop_lantern"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              428,
+              468
+            ],
+            [
+              578,
+              468
+            ],
+            [
+              582,
+              720
+            ],
+            [
+              424,
+              720
+            ]
+          ]
+        ]
+      ],
+      "edit_e": "The woman in the grey wool coat and blue scarf holds her one glowing paper lantern ({prop_lantern}) by its wire handle in her right hand at her side, her hand closed around the top of the handle at the end of her own grey sleeve, the lantern hanging below it. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      }
+    },
+    "pilot_coat": {
+      "box": [
+        300,
+        120,
+        620,
+        560
+      ],
+      "mask_feather": 14,
+      "mask": [
+        [
+          "ellipse",
+          406,
+          366,
+          490,
+          524
+        ]
+      ],
+      "edit_e": "The older man in the aviator cap: his black wool overcoat, flecked with snow like the rest of it, shows plainly between the young man and the woman in the blue scarf, with nothing in front of it. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "_note": "Through a soft ellipse: the rectangle left a hard-edged darker patch; s1225 gives the coat back its falling snow, where the removed lantern left it smooth (production log 30)."
+    },
+    "maint_hold": {
+      "box": [
+        760,
+        250,
+        1130,
+        720
+      ],
+      "props": [
+        "prop_bells",
+        "prop_lantern"
+      ],
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "mask": [
+        [
+          "ellipse",
+          782,
+          438,
+          912,
+          642
+        ]
+      ],
+      "edit_e": "The older woman in the olive field jacket holds, in her right hand at her chest, the top of the leather strap of round brass bells ({prop_bells}) and the wire handle of her one glowing paper lantern ({prop_lantern}), both hanging below her hand, her hand at the end of her own olive sleeve. Nothing else changes.",
+      "ref_out": true,
+      "passes": {
+        "e100": 1.0
+      },
+      "skip": "the plate's hold already reads (strap in her hand, the lantern's handle over her wrist); the takes changed little and a layer adds a seam (production log 30)"
     }
   }
 }

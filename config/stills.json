@@ -4320,6 +4320,337 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older woman in the olive field jacket holds one glowing paper lantern by its wire handle in her right hand. There is no second lantern behind it: the top of the lantern just behind hers is gone, and the dark grey wool of the coat beside her shows there, in shadow. Every face, hand and lantern else stays just as it is. Nothing else changes",
       "v": 1,
       "compose_mask": "assets/gen/prop_pass/verse_10_v5_s1225/back_lantern_mask.png"
+    },
+    "pp_verse_02_maint_body_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_02_v3_s1225/maint_body_out.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_02_v3_s1225, box [760, 150, 1180, 720] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds her one glowing paper lantern (image 2) by its wire handle in her right hand, hanging at her waist in front of her, and in her left hand, at her side, the leather strap of round brass bells (image 3), hanging straight down. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. Her face and scarf stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/maint_body_mask.png"
+    },
+    "pp_verse_02_lead_lantern_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        832,
+        1200
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_02_v3_s1225/lead_lantern_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_02_v3_s1225, box [120, 80, 560, 720] (config/prop_pass/verse_02.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The young man in the charcoal overcoat and knit scarf holds his one glowing paper lantern (image 2) by its wire handle in his left hand, low in front of him, the handle's two ends on the lantern's top corners. The older man in the aviator cap behind him has no hand in sight; his black coat is plain there. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_02_v3_s1225/lead_lantern_mask.png"
+    },
+    "pp_verse_04_twin_body_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        944,
+        1056
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_04_v3_s1226/twin_body_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_04_v3_s1226, box [0, 100, 560, 720] (config/prop_pass/verse_04.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The woman in the grey wool coat and blue scarf holds her one glowing paper lantern (image 2) by its wire handle in her right hand in front of her, at her waist: her right arm bent at the elbow, the grey wool sleeve of her coat (the same coat, the same grey) running from her shoulder to the wrist; her left arm hangs at her side. Her face, scarf and braid stay just as they are, and the plywood wall and door behind her. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_04_v3_s1226/twin_body_mask.png"
+    },
+    "pp_verse_05_maint_body_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_05_v3_s1225/maint_body_out.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_05_v3_s1225, box [420, 150, 900, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds the leather strap of round brass bells (image 3) in her right hand in front of her chest, the bells hanging down, and her one glowing paper lantern (image 2) by its wire handle in her left hand, hanging at her waist. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. The young man in the camel coat behind her has no hand in sight. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_05_v3_s1225/maint_body_mask.png"
+    },
+    "pp_verse_06_lantern_b_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_06_v3_s1226/lantern_b_out.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_06_v3_s1226, box [360, 180, 760, 720] (config/prop_pass/verse_06.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds the leather strap of round brass bells (image 2) in her gloved left hand, hanging down in front of her. No lantern hangs behind the strap: the lantern that was there is gone, and the grey wool coat beside her shows there, lit by the other lanterns. Her other gloved hand holds her one lantern, as it does. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_06_v3_s1226/lantern_b_mask.png"
+    },
+    "pp_verse_08_maint_body_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/maint_body_out.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [860, 230, 1280, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds her one glowing paper lantern (image 2) by its wire handle in her right hand, hanging at her waist in front of her, and in her left hand the leather strap of round brass bells (image 3), hanging at her side. Both hands are hers, brown like her face, at the ends of her own olive sleeves, her arms bending at her sides. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v3_s1227/maint_body_mask.png"
+    },
+    "pp_verse_09_chest_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        768,
+        1296
+      ],
+      "takes": 1,
+      "refs": [
+        "assets/gen/prop_pass/verse_09_v3_s1225/chest_out.png"
+      ],
+      "_note": "Prop pass on verse_09_v3_s1225, box [480, 150, 820, 720] (config/prop_pass/verse_09.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older woman in the olive field jacket wears a cream sweater under her open jacket and a long striped scarf whose two ends hang straight down the front of the jacket to her waist, all evenly lit, with no glow on her chest. Her two hands hold the leather strap at her waist just as they do. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_09_v3_s1225/chest_mask.png"
+    },
+    "pp_verse_10_maint_sleeves_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_10_v5_s1225/maint_sleeves_out.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_10_v5_s1225, box [380, 150, 800, 720] (config/prop_pass/verse_10_v5.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket: both her sleeves are olive green to the wrists. Her right hand holds the middle lantern by its handle, just as it does. Her left hand, at her waist, holds the top of the leather strap of round brass bells (image 2), the olive sleeve of her left arm reaching it from her left side, under the young man's ringed hand; no bare forearm. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_10_v5_s1225/maint_sleeves_mask.png"
+    },
+    "pp_verse_11_lead_hold_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        816,
+        1216
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_11_v3_s1225/lead_hold_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_11_v3_s1225, box [140, 100, 560, 720] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The young man in the black overcoat and knit scarf holds his one glowing paper lantern (image 2) by its wire handle in one hand, at chest height in front of him, his hand closed around the top of the handle at the end of his own sleeve, the lantern hanging below it. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_11_v3_s1225/lead_hold_mask.png"
+    },
+    "pp_verse_11_pilot_hold_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        784,
+        1280
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_11_v3_s1225/pilot_hold_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_11_v3_s1225, box [720, 100, 1100, 720] (config/prop_pass/verse_11.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The older man in the leather aviator cap and black overcoat holds his one glowing paper lantern (image 2) by its wire handle in one hand in front of his chest, his hand closed around the top of the handle at the end of his own sleeve, the lantern hanging below it; nothing hangs from his neck. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_11_v3_s1225/pilot_hold_mask.png"
+    },
+    "pp_verse_12_twin_hold_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1152
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_12_v3_s1228/twin_hold_out.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_12_v3_s1228, box [400, 240, 760, 720] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The woman in the grey wool coat and blue scarf holds her one glowing paper lantern (image 2) by its wire handle in her right hand at her side, her hand closed around the top of the handle at the end of her own grey sleeve, the lantern hanging below it. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_12_v3_s1228/twin_hold_mask.png"
+    },
+    "pp_verse_12_pilot_coat_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        848,
+        1168
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_12_v3_s1228/pilot_coat_out.png"
+      ],
+      "_note": "Prop pass on verse_12_v3_s1228, box [300, 120, 620, 560] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows.  The older man in the aviator cap: his black wool overcoat, flecked with snow like the rest of it, shows plainly between the young man and the woman in the blue scarf, with nothing in front of it. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_12_v3_s1228/pilot_coat_mask.png"
+    },
+    "pp_verse_12_maint_hold_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        880,
+        1120
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_12_v3_s1228/maint_hold_out.png",
+        "prop_bells",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_12_v3_s1228, box [760, 250, 1130, 720] (config/prop_pass/verse_12.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The older woman in the olive field jacket holds, in her right hand at her chest, the top of the leather strap of round brass bells (image 2) and the wire handle of her one glowing paper lantern (image 3), both hanging below her hand, her hand at the end of her own olive sleeve. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_12_v3_s1228/maint_hold_mask.png"
+    },
+    "pp_verse_05_maint_low_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_05_v3_s1225/maint_low_clear.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_05_v3_s1225, box [420, 150, 900, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket stands with both arms down at her sides. Her right hand, low at her right hip, holds the leather strap of round brass bells (image 3), the bells hanging straight down beside her leg; her left hand, low at her waist, holds her one glowing paper lantern (image 2) by the top of its wire handle, the lantern hanging in front of her hip. Both hands are hers, brown like her face, at the ends of her own olive sleeves. The young man in the camel coat behind her has no hand in sight. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_05_v3_s1225/maint_low_mask.png"
+    },
+    "pp_verse_06_lantern_b2_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_06_v3_s1226/lantern_b2_clear.png",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_06_v3_s1226, box [360, 180, 760, 720] (config/prop_pass/verse_06.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket holds the leather strap of round brass bells (image 2) in her knit-gloved hand, the bells hanging straight down in front of a grey wool coat lit warm by the lanterns. Her other gloved hand holds her one glowing lantern low at her side, as it does. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_06_v3_s1226/lantern_b2_mask.png"
+    },
+    "pp_verse_08_maint_low_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        992,
+        1008
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/maint_low_clear.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [800, 230, 1280, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket stands with her right arm hanging relaxed at her side in its olive sleeve; her right hand, low by her hip, holds her one glowing paper lantern (image 2) by the top of its wire handle, the lantern hanging beside her leg at the bottom edge of the picture. Her left hand holds the leather strap of round brass bells (image 3) in front of her, as it does. Both hands are hers, brown like her face, at the ends of her own olive sleeves. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v3_s1227/maint_low_mask.png"
+    },
+    "pp_verse_05_body_low_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        976,
+        1024
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_05_v3_s1225/body_low_crop.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_05_v3_s1225, box [330, 150, 880, 720] (config/prop_pass/verse_05.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. Her second lantern and the brass hand bells on their leather strap are gone. The silver-haired woman in the olive-green waxed jacket stands with her arms down at her sides. Her right hand holds her one glowing paper lantern (image 2) by the top of its wire handle at her waist, the lantern hanging in front of her hip. Her left hand, low at her left side, holds the leather loop of the strap of sleigh bells (image 3), its round brass bells in one row hanging straight down beside her leg. Both hands are hers, at the ends of her own olive sleeves. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_05_v3_s1225/body_low_mask.png"
+    },
+    "pp_verse_08_maint_low2_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        928,
+        1088
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/maint_low2_clear.png",
+        "prop_lantern",
+        "prop_bells"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [860, 230, 1280, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly, a dark leather strap with a loop handle and seven round brass sleigh bells riveted in one row; its backdrop and studio light are not used. The older woman in the olive field jacket stands with her right arm hanging relaxed at her side in its olive sleeve; her right hand, low by her hip, holds her one glowing paper lantern (image 2) by the top of its wire handle, the lantern hanging beside her leg at the bottom edge of the picture. Her left hand holds the leather strap of round brass bells (image 3) in front of her, as it does. Both hands are hers, brown like her face, at the ends of her own olive sleeves. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v3_s1227/maint_low2_mask.png"
+    },
+    "pp_verse_08_lantern_hold_m100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        928,
+        1072
+      ],
+      "takes": 2,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v3_s1227/lantern_hold_clear.png",
+        "prop_lantern"
+      ],
+      "_note": "Prop pass on verse_08_v3_s1227, box [820, 400, 1100, 720] (config/prop_pass/verse_08.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. The older woman's right arm, in the sleeve of her olive field jacket, comes down from her right shoulder at her side and bends at the elbow, and her right hand, brown like her face, closes around the top of the wire handle of her glowing paper lantern (image 2) in front of her waist, the lantern hanging below it. Nothing else changes",
+      "init": "assets/gen/prop_pass/verse_08_v3_s1227/lantern_hold_clear.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/prop_pass/verse_08_v3_s1227/lantern_hold_mask.png"
     }
   }
 }
