@@ -262,3 +262,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   and each region was looked at by itself, at the size of its crop, not for its seams in the plate.
 - **Effect:** every hand judged against the body it belongs to, and every region's edge looked at in the plate at
   full size (production log 30).
+
+## 25. 2026-12-14 — A new take of verse 05; the lead's bent arm in verse 04 and 08
+
+- **What:** on the nine plates after production log 30, asked whether to keep verse 05's raised hands or make a new
+  take of the plate: "Yes, new take. Verse 4 and 8 are also showing an impossibly bent right arm on the Claude standin
+  and might need to be redone as well".
+- **Why:** the prop pass moves a hand onto a lantern's handle inside a crop; in verse 04 and 08 it put the lead's right
+  hand at his chest with no elbow between it and his shoulder (verse 04) or with the wrist folded back into his coat
+  (verse 08), and the agent's review traced arms to their sleeves without asking whether the elbow could bend that way.
+  Three approaches could not lower verse 05's hands without a new scene.
+- **Effect:** verse 04, 05 and 08 made again as new versions of the plate whose prompts say how each person holds their
+  lantern, and their takes reviewed arm by arm, shoulder, elbow and wrist (production log 31).
