@@ -1,0 +1,82 @@
+{
+  "name": "m3_matte_lips",
+  "run": {
+    "window": [
+      "2026-12-15T07:50:19-05:00",
+      "2026-12-15T07:50:57-05:00"
+    ],
+    "seconds": 38.0,
+    "gpu": {
+      "energy_wh": 1.511,
+      "samples": 39,
+      "peak_power_w": 387.23,
+      "mean_power_w": 140.4,
+      "peak_mem_mib": 3954.0,
+      "peak_util_pct": 91.0
+    },
+    "ups": {
+      "energy_wh": 3.168,
+      "samples": 25,
+      "failed_samples": 0,
+      "peak_power_w": 684.0,
+      "mean_power_w": 273.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T07:50:28-05:00",
+        "2026-12-15T07:50:31-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.043,
+        "samples": 3,
+        "peak_power_w": 110.47,
+        "mean_power_w": 80.9,
+        "peak_mem_mib": 2962.0,
+        "peak_util_pct": 40.0
+      },
+      "ups": {
+        "energy_wh": 0.142,
+        "samples": 3,
+        "failed_samples": 0,
+        "peak_power_w": 333.0,
+        "mean_power_w": 252.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/set_fix.py matte"
+    },
+    {
+      "window": [
+        "2026-12-15T07:50:34-05:00",
+        "2026-12-15T07:50:49-05:00"
+      ],
+      "seconds": 15.0,
+      "gpu": {
+        "energy_wh": 1.017,
+        "samples": 15,
+        "peak_power_w": 387.23,
+        "mean_power_w": 252.6,
+        "peak_mem_mib": 3954.0,
+        "peak_util_pct": 91.0
+      },
+      "ups": {
+        "energy_wh": 1.805,
+        "samples": 7,
+        "failed_samples": 0,
+        "peak_power_w": 684.0,
+        "mean_power_w": 429.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": " .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_02_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_04_v4.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_05_v4.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_06_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_v5.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_09_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_10_v5.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_11_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_12_v3.json --threshold 0.2"
+    }
+  ]
+}

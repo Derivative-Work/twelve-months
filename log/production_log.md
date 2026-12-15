@@ -1090,3 +1090,65 @@ in) for listening.
   plate (verse_02_s1227_fp), kept as `mouths_s1227` for round 3's composites; the new plate's come from its measure
   until measured by hand before its clips.
 - Sheet of the nine: `review/m3/verse_plates_fp2.jpg`.
+
+## 33. 2026-12-15 — The sets, the shirt and the nursery tag; the carolers' lips (GPU: FLUX.2, SAM 3.1)
+
+- Human interventions 27: go on with the rest of M3. Nine set items (`docs/sets.md`, new; decisions 13) in
+  `config/stills.json`, stage `sets`, a new style `set` (night, 35 mm, warm windows against blue snow light, nobody in
+  the picture, no text, no logos): the street (2560x896, for the pan), the old house, the new house's frame, the side
+  yard with the extension cord, the parcel shed, the hall, the pear tree with one lantern (`prop_lantern` as reference),
+  the shirt on its hook, the nursery tag. Every sign, plaque and tag prompted blank; the hall without steeple or cross;
+  the shirt empty, nobody in the hall. No existing item changed.
+- `scripts/comfy_batch.sh m3_sets '.venv/bin/python -I scripts/stills.py --stage sets'`: 36 takes, 66-68 s each;
+  1693 s; GPU 231.8 Wh, mean 492.6 W, peak 583.9 W; UPS 326.8 Wh, mean 689.1 W, peak 792 W (ONLINE; 7 failed
+  readings); lowest 32.3 GB available, peak swap 2.1 GB. Sheets `review/m3/<item>_takes.jpg`; each pick looked at whole
+  and at 1:1 wherever a sign, plaque, label, hook or lantern could be wrong. No people in any take; nobody wears the
+  shirt.
+- **Picks** (`config/picks.json`):
+  - `set_street` s1225: the pan's order left to right, the old house with its porch columns and the tree, a blank
+    sign, the shed piled with plain parcels and its own blank sign, the neighbour's cream house, the brick hall, the new
+    house's frame. The hall's plaque there nearly blank at 1:1 (faint marks, a few pixels).
+  - `set_old_house` s1228: thirteen lit windows, seven up and six down (the brief counts none: each a service, one in
+    ten flickering in October), the plates' white-column porch, a clean roof (s1226's has a broken notch), the tree's
+    roots heaving toward the path.
+  - `set_new_house` s1228: a bare two-storey frame with its rafters, a work light, tarped lumber behind a chain-link
+    fence. s1226 already has a sheathed roof (July's state). A small road sign with marks on the lamppost (cleared,
+    below); s1227 has two and a notice in a window.
+  - `set_neighbor` s1227: one orange cord from the neighbour's outlet across the snow and in at the propped window;
+    s1226's and s1228's doubled and tangled.
+  - `set_shed` s1228: the hanging sign blank, the parcels plain (the others' carry small white labels).
+  - `set_hall` s1226: the only plaque blank at 1:1 (s1228's has an emblem and lines like text; s1225's and s1227's faint
+    marks); the doors' glass clear.
+  - `tree_g1a` s1226: its lantern hangs by its handle from a ring under the branch, a thin wire between; s1225's and
+    s1227's float with nothing to a branch.
+  - `shirt` s1225: empty on a hanger on the hook of the open door, the hall behind; s1226's collar label carries text.
+    All four drew the sweat stains dark brown to black, which read as blood or soot (fixed below).
+  - `nursery_tag` s1226: the largest blank tag, wired round the trunk with a twist, the lantern cut by the frame. All
+    four have green leaves and pears along the top edge, and the tree is bare in December (G1a); s1226 the fewest
+    (fixed below).
+- **Fixes in code** (`scripts/set_fix.py`, new; `config/set_fix.json`), so each pick stays the picture it is:
+  - Clears: a shape filled from around it (OpenCV TELEA), then with a sample box beside it, its own pixels mirrored
+    about the edge they share, so the pole runs on and the night keeps its snowfall and grain (production log 31: a
+    TELEA fill alone reads as a smooth blob). The new house's road sign, from the pole and snowfall above it; the tag's
+    leaves in three hand-drawn shapes, two from the dark beneath them and the leaf over the trunk's edge from the bark
+    below it, short of the lantern. Colour masks could not separate the leaves from the bark, nor the stains from the
+    door's shadow and the floor.
+  - The shirt's stains: inside a SAM 3.1 matte of the shirt, each pixel browner than a box of clean cloth (b* above by 3
+    to 13) takes the cloth's hue, chroma scaled by the square root of L / L_like, its lightness mapped from [0, L_like]
+    to [0.45 L_like, L_like]: a deeper shade of the shirt's own blue, the weave and grain kept. A floor on lightness
+    first flattened the cores into painted blotches; 0.6 was faint. The collar label's marks, like a line of text about
+    15 px wide, cleared.
+  - Outputs `assets/gen/stills/<item>/<take>_fix.png`, the picks; `review/m3/<take>_fix.jpg`. Seen at 1:1: no seams.
+- **The carolers' lips** (`scripts/face_pass.py lips`, new): SAM 3.1 "lips:8" on each verse plate's face-passed
+  image (letterboxed, threshold 0.2), each measured face keeping the best detection inside it; "lips" and "lips box" in
+  `assets/gen/face_pass/<take>/measure.json`, `review/m3/<take>_lips.jpg`. Eight found on each plate, five inside a
+  face. All 45 checked on one sheet: each on the lips, the profiles in verses 06 and 10 included, where the drafts sat
+  on the cheek (up to 38 px off). `scripts/verse_clips.py` takes a face's lips for its mouth (the breath puffs start
+  there).
+- `scripts/comfy_batch.sh m3_matte_lips '.venv/bin/python -I scripts/set_fix.py matte' '<face_pass.py lips --config
+  config/face_pass/<plate>_<v>.json --threshold 0.2, for the nine>'` (38 s; GPU 1.5 Wh; UPS 3.2 Wh, ONLINE; lowest
+  33.0 GB available): the shirt's matte, one mask; the lips.
+- `scripts/verse_clips.py` for option 3 (decisions 14): an entry with neither "faces" nor "puffs" takes the
+  defaults of both (`default_faces`, `default_puffs` in `config/verse_clips.json`, written with the clips' entry); a
+  plate entry with "plate_mattes" keeps the plate's own mattes though it names its image.
+- Nine state items added (stage `set_states`), made next (production log 34).

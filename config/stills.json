@@ -10,7 +10,8 @@
   },
   "styles": {
     "film": "cinematic film still, photographed at night on 35mm film with a fast lens, shallow depth of field, natural skin texture, warm lantern light against cool blue snow light, gentle film grain, no text, no lettering, no logos",
-    "sheet": "a studio reference photograph, photographed on 35mm film, natural skin texture, even soft studio light, gentle film grain, no text, no lettering, no logos"
+    "sheet": "a studio reference photograph, photographed on 35mm film, natural skin texture, even soft studio light, gentle film grain, no text, no lettering, no logos",
+    "set": "cinematic film still, photographed at night on 35mm film, deep focus, warm window light against cool blue snow light, gentle film grain, nobody in the picture, no people, no text, no lettering, no logos, no brand marks"
   },
   "items": {
     "c2_lead_test": {
@@ -5764,6 +5765,242 @@
       ],
       "_note": "Face pass on verse_12_v3_s1228_pp, box [855, 187, 1135, 517], img2img at denoise 0.75 (config/face_pass/verse_12_v3.json; scripts/face_pass.py crops).",
       "subject": "Image 1 is a studio photograph, only a reference for who this woman is: keep her face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used. A night photograph of the same woman, head and shoulders, standing outdoors on a snowy street at night, her lips closed, lit warmly from below by a paper lantern, snowflakes falling: a South Asian woman in her early sixties with a lean, weathered face, high cheekbones, deep crow's feet and bright, quick dark eyes, short cropped silver hair, a worn olive-green waxed cotton field jacket with its elbows darned in different wools, over a cream fisherman's sweater, a long patchwork scarf knitted from mismatched stripes of grey, brown, moss-green and cream wool, and a small plain brass lapel pin on her left lapel in the shape of an open padlock, its shackle raised and swung open"
+    },
+    "set_street": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        2560,
+        896
+      ],
+      "takes": 4,
+      "_note": "The opening pan, TM02-TM04 (docs/sets.md; decisions 13): the whole street, one owner. The signs' and the plaque's words (SOLD 2018, SOLD 2020, Platinum Member, 2016) come in code.",
+      "subject": "A wide panoramic view along a quiet snowy cul-de-sac at night, seen from the street's entrance at eye level, deep snow on the lawns and roofs, snow falling, old iron street lamps glowing: on the left, a large old two-storey clapboard house painted a faded grey-blue with white trim and a steep snowy roof, a deep front porch with white columns across its whole front, warm light in every one of its many tall sash windows, an old pear tree with bare black branches in its front yard beside the porch, and a real-estate sign on a wooden post in the snowy front yard, its board plain white and blank; next to the house, a weathered wooden garden shed with its doors open and plain brown cardboard parcels piled high inside it and stacked against it in the snow, a second blank white sign on a post in front of it; on the right, across the street, a new house going up, only a bare pale timber frame on a concrete foundation, its studs and rafters dusted with snow; beyond the old house, a small neat neighbour's house in cream siding with one lit window; at the far end of the street where it curves round, a low single-storey community hall of old red brick with a flat roof, its glass doors lit, a small blank brass plaque beside them, no steeple and no cross; the street empty, no cars"
+    },
+    "set_old_house": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "W, the old house: each window a service (docs/sets.md; decisions 13); its states come at M4.",
+      "subject": "The front of a large old two-storey clapboard house painted a faded grey-blue with white trim and a steep snowy roof, a deep front porch with white columns across its whole front, seen straight on from across its snowy front yard at night, the whole house in the picture with snowy ground in front and the dark sky above it: a few steps up to a panelled front door in the middle of the porch, twelve tall sash windows across its front, six evenly spaced on each floor, every one lit warm yellow from inside behind plain curtains, a small square window in the gable; an old pear tree with bare black branches stands in the front yard to the left of the porch, its thick roots heaving up the snowy path; deep snow on the yard and on the porch roof, snow falling"
+    },
+    "set_new_house": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "N in January: a bare frame (docs/sets.md; decisions 13). Walls, roof, some rooms lit and mostly lit are edits of the pick.",
+      "subject": "Across a snowy street at night, a new two-storey house going up on its lot: only a bare timber frame on a fresh concrete foundation, pale wooden studs, floor joists and roof rafters against the dark sky, snow dusted on every beam, a stack of lumber under a snowy tarp and a single work light on a stand casting a cold white glow, a plain temporary chain-link fence along the front, the old street lamps glowing, snow falling"
+    },
+    "set_neighbor": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "E, the extension cord from the neighbour's house, from verse 6 (docs/sets.md; decisions 13).",
+      "subject": "At night, the narrow snowy side yard between two houses: on the right, the grey-blue clapboard side wall of an old house with white trim and a lit sash window; on the left, a small neat neighbour's house in cream siding with a lit side door; a bright orange outdoor extension cord runs from an outlet beside the neighbour's door across the snow in a long sagging loop and in through the old house's side window, which is propped open a little on it; footprints in the snow, snow falling"
+    },
+    "set_shed": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "TM03, the parcel shed and its SOLD sign (words in code) (docs/sets.md; decisions 13).",
+      "subject": "At night, a weathered wooden garden shed beside an old grey-blue clapboard house with white trim, its double doors open and stuffed full of parcels, more parcels stacked against its sides and piled in the snow, all plain brown cardboard boxes with no labels and no printing, a bare warm bulb lit inside; a real-estate sign on a wooden post in the snow in front of it, its board plain white and blank; snow on the shed roof and on the boxes, snow falling"
+    },
+    "set_hall": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "TM04, the community hall and its plaque (words in code) (docs/sets.md; decisions 13). Secular: no steeple, no cross.",
+      "subject": "At night at the far end of a snowy cul-de-sac, a low single-storey community hall of old red brick with a flat roof, a pair of glass double doors lit warm from inside, a lamp over the door, and on the brick beside the door a small plain brass plaque, blank; plain and secular, no steeple, no cross, no bell tower; a shovelled snowy path up to the door and an old iron street lamp, snow falling"
+    },
+    "tree_g1a": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "prop_lantern"
+      ],
+      "_note": "G1a, the pear tree in January: one lantern (docs/sets.md; decisions 13). G1b-G1f are edits of the pick.",
+      "subject": "Image 1 is a studio photograph of the paper lantern that hangs in the tree: keep its design exactly; its backdrop is not used. At night, an old pear tree with a thick gnarled trunk and bare black branches stands in the snowy front yard of an old grey-blue clapboard house with white trim, beside its porch, the tree's upper branches reaching over the edge of the porch roof, its thick roots heaving up the snowy path toward the house's stone foundation; hanging from one low branch by its wire handle, a single glowing square paper lantern like the one in image 1, lighting the snow beneath it warmly; the rest of the tree bare, snow along every branch, snow falling"
+    },
+    "shirt": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "_note": "S1: the sweat-darkened dress shirt on its hook just inside the door, never worn (brief, guardrails) (docs/sets.md; decisions 13). A take with anyone in it, or anyone wearing it, is rejected.",
+      "subject": "Inside the front hall of an old house at night, seen from the open front doorway: on a plain brass hook on the wall just inside the door hangs a single empty pale blue cotton dress shirt by its collar, its long sleeves hanging straight down, dark sweat stains spreading under its arms and down its front, warm light from a lamp further inside, worn wooden floorboards and a little drifted snow on the threshold; the hall empty, nobody wearing the shirt"
+    },
+    "nursery_tag": {
+      "stage": "sets",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "prop_lantern"
+      ],
+      "_note": "TM71: the nursery tag at the foot of the trunk, blank; its words in code (Planted June 2021 · technical preview) (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a studio photograph of the paper lantern that hangs in the tree: keep its design exactly; its backdrop is not used. A close-up at night of the lower trunk of an old pear tree in deep snow, its rough dark bark and thick roots: tied round the trunk with a twist of wire, a small plain nursery tag, a blank rectangle of white plastic with nothing on it, catching the warm glow of a paper lantern like the one in image 1 hanging from a branch above, just in the top of the picture; snow on the bark and the roots"
+    },
+    "tree_g1b": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1b (February to April): a handful of lanterns: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now six of the same glowing paper lanterns hang from the pear tree's branches, each by its wire handle from a branch, spread through the tree at different heights, the first lantern still where it was"
+    },
+    "tree_g1c": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1c (May to July): dozens: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now about thirty of the same glowing paper lanterns hang from the pear tree's branches, each by its wire handle from a branch, filling the tree from the lowest branches to the top, the branches a little weighed down"
+    },
+    "tree_g1d": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1d (August): overloaded, branches bowing: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is overloaded: about a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, two or three to a twig, and the branches bow low under their weight, the lowest nearly touching the snow"
+    },
+    "tree_g1e": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1e (September to November): one branch broken, half the lanterns dark: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is crowded with about a hundred of the same paper lanterns hanging by their wire handles, but its biggest branch has cracked and hangs split from the trunk, its end down in the snow, and half the lanterns are dark, unlit grey paper, the other half still glowing"
+    },
+    "tree_g1f": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1f (December): full again, bowing onto the roof: an edit of the G1a pick (tree_g1a), from noise, the pick as image 1 and the lantern as image 2, so it stays one tree (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on every branch, each by its wire handle, and the heavy branches bow down onto the porch roof and rest on its snow"
+    },
+    "set_new_house_04": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house"
+      ],
+      "_note": "N, April: walls: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house being built is closed in: every wall of its timber frame is covered with plain wood sheathing boards, no house wrap and no printing, with rough dark openings where the windows and the door will go; the roof is still bare rafters open to the sky, a dusting of snow on them. Its fence, lamppost, work light and lumber stay as they are"
+    },
+    "set_new_house_07": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house"
+      ],
+      "_note": "N, July: a roof: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house being built has walls of plain wood sheathing boards, no house wrap and no printing, and a finished roof of dark shingles with snow on it; its window and door openings are still empty and dark. Its fence, lamppost, work light and lumber stay as they are"
+    },
+    "set_new_house_10": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house"
+      ],
+      "_note": "N, October: some rooms lit: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house being built is finished outside: plain white clapboard siding, a dark shingled roof with snow on it, white-trimmed windows with glass and a plain front door; warm light glows in two of its windows, every other window dark. Its fence, lamppost, work light and lumber stay as they are"
+    },
+    "set_new_house_12": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house"
+      ],
+      "_note": "N, December: mostly lit: an edit of the January pick (set_new_house), from noise, the pick as image 1, so it stays one house on one street (docs/sets.md; decisions 13).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same street, chain-link fence, lamppost, work light on its tripod and tarped pile of lumber, the same house in the same place and size, the same snow, night sky and light, except for what follows. Now the house is finished: plain white clapboard siding, a dark shingled roof with snow on it, white-trimmed windows with glass and a plain front door; warm light glows in nearly every window, only one window still dark. Its fence, lamppost, work light and lumber stay as they are"
     }
   }
 }

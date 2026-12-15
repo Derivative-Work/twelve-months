@@ -1,0 +1,185 @@
+"""Small fixes on the set stills, in code, so each pick stays the picture it is (production log 33; decisions 13): what
+a prompt asked for and the pick got wrong (a road sign with marks, December's tree in leaf, a sweat stain drawn brown).
+
+Config config/set_fix.json: {"<take>": {"item": stills item, "out": its stem, "note", "clear": [shape, ...],
+"stain": {...}}}. Shapes are ["rect" | "ellipse", x0, y0, x1, y1, sample] or ["poly", [[x, y], ...], sample] in the
+take's pixels.
+
+clear   each shape is filled from around it (OpenCV's TELEA), then, given a sample box [x0, y0, x1, y1] of the take
+        beside it, with that box's own pixels, mirrored about the edge it shares with the shape (a pole or the bark
+        runs on, and the night keeps its snow flecks and grain: a TELEA fill alone reads as a smooth blob at 1:1,
+        production log 31), and laid back feathered by "feather" px (default 3).
+stain   {"prompt": SAM 3.1's text, "like": [x0, y0, x1, y1] of clean cloth, "lift": f}: inside the matte, each pixel
+        browner than the clean cloth (Lab b* above its by 3 to 13) takes the cloth's hue (chroma scaled by the square root
+        of L / L_like), its lightness mapped from [0, L_like] to [f x L_like, L_like] (the cores lifted, their
+        texture kept): sweat darkens a pale blue shirt to a deeper blue,
+        and the takes drew it brown to black, which read as blood or soot.
+matte   (run inside scripts/comfy_batch.sh) SAM 3.1 "<prompt>" on each take with a stain, the take letterboxed to a
+        square as face_pass's measure does; the best mask: assets/gen/set_fix/<take>/matte.png.
+fix     writes assets/gen/stills/<item>/<out>.png and review/m3/<out>.jpg (the take, then before and after at each fix).
+Usage: .venv/bin/python -I scripts/set_fix.py matte | fix [take ...]
+"""
+import json
+import sys
+import tempfile
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from scipy import ndimage
+
+sys.path.insert(0, str(Path(__file__).parent))
+
+CFG = json.load(open("config/set_fix.json"))
+GEN = Path("assets/gen/stills")
+WORK = Path("assets/gen/set_fix")
+SAM3 = "sam3.1_multiplex_fp16.safetensors"
+TAKES = [a for a in sys.argv[2:] if not a.startswith("-")] or [t for t in CFG if not t.startswith("_")]
+
+
+def take_path(take):
+    return GEN / CFG[take]["item"] / f"{take}.png"
+
+
+def shape_mask(sh, size):
+    m = Image.new("L", size, 0)
+    d = ImageDraw.Draw(m)
+    if sh[0] == "poly":
+        d.polygon([tuple(p) for p in sh[1]], fill=255)
+    else:
+        (d.rectangle if sh[0] == "rect" else d.ellipse)(sh[1:5], fill=255)
+    return np.asarray(m) > 0
+
+
+def sample_of(sh):
+    s = sh[2] if sh[0] == "poly" else (sh[5] if len(sh) > 5 else None)
+    return s
+
+
+def refl(i, n):  # periodic mirror: an index past the patch's edge comes back mirrored about that edge
+    i = np.mod(i, 2 * n)
+    return np.where(i < n, i, 2 * n - 1 - i)
+
+
+def clear(img, shapes, feather):
+    h, w = img.shape[:2]
+    out = img.astype(np.float32)
+    for sh in shapes:
+        hole = shape_mask(sh, (w, h))
+        grow = ndimage.binary_dilation(hole, iterations=2)
+        filled = cv2.inpaint(np.clip(out + 0.5, 0, 255).astype(np.uint8), grow.astype(np.uint8) * 255, 15,
+                             cv2.INPAINT_TELEA).astype(np.float32)
+        s = sample_of(sh)
+        if s:
+            sx0, sy0, sx1, sy1 = s
+            patch = out[sy0:sy1, sx0:sx1]
+            tile = patch[refl(np.arange(h) - sy0, sy1 - sy0)][:, refl(np.arange(w) - sx0, sx1 - sx0)]
+            filled = tile
+        a = ndimage.gaussian_filter(grow.astype(np.float32), feather)[..., None]
+        out = out * (1 - a) + filled * a
+    return out
+
+
+def stain(img, st, matte):
+    lab = cv2.cvtColor(np.clip(img + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    L, b = lab[..., 0], lab[..., 2]
+    x0, y0, x1, y1 = st["like"]
+    ref = lab[y0:y1, x0:x1].reshape(-1, 3).mean(0)
+    m = ndimage.gaussian_filter(ndimage.binary_erosion(matte, iterations=2).astype(np.float32), 1.5)
+    w = ndimage.gaussian_filter(np.clip((b - ref[2] - 3) / 10, 0, 1), 3) * m
+    new = lab.copy()
+    lo = st.get("lift", 0.0) * ref[0]  # lightness mapped from [0, L_like] to [lo, L_like]: the cores lifted, their
+    new[..., 0] = np.where(L < ref[0], lo + (ref[0] - lo) * L / ref[0], L)  # weave and grain kept (a floor flattened them)
+    k = np.sqrt(np.clip(new[..., 0] / ref[0], 0, 1))[..., None]  # wet cloth is a deeper blue, not a greyer one
+    new[..., 1:] = 128 + (ref[1:] - 128)[None, None, :] * k
+    lab = lab * (1 - w[..., None]) + new * w[..., None]
+    rgb = cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+    print(f"  stain: like {st['like']} L a* b* {np.round(ref - [0, 128, 128], 1)}, {int((w > 0.5).sum())} px "
+          f"recoloured, lift to {st.get('lift', 0.0) * ref[0]:.0f}")
+    return rgb, w > 0.05
+
+
+def matte_step():
+    import comfy_client as cc
+    for take in TAKES:
+        st = CFG[take].get("stain")
+        if not st:
+            continue
+        work = WORK / take
+        work.mkdir(parents=True, exist_ok=True)
+        im = Image.open(take_path(take)).convert("RGB")
+        pw, ph = im.size
+        square = Image.new("RGB", (max(pw, ph),) * 2)
+        ox, oy = (square.width - pw) // 2, (square.height - ph) // 2
+        square.paste(im, (ox, oy))
+        sq = work / "matte_input.png"
+        square.save(sq)
+        g = {"ckpt": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": SAM3}},
+             "image": {"class_type": "LoadImage", "inputs": {"image": cc.upload_image(sq)}},
+             "t": {"class_type": "CLIPTextEncode", "inputs": {"text": st["prompt"], "clip": ["ckpt", 1]}},
+             "d": {"class_type": "SAM3_Detect", "inputs": {"model": ["ckpt", 0], "image": ["image", 0],
+                                                          "conditioning": ["t", 0], "threshold": 0.3,
+                                                          "refine_iterations": 2, "individual_masks": True}},
+             "i": {"class_type": "MaskToImage", "inputs": {"mask": ["d", 0]}},
+             "save": {"class_type": "SaveImage", "inputs": {"images": ["i", 0],
+                                                            "filename_prefix": f"tm/set_fix/{take}"}}}
+        out, secs = cc.run(g)
+        imgs = out["save"]["images"]
+        with tempfile.TemporaryDirectory() as tmp:
+            masks = [np.asarray(Image.open(cc.download(m, Path(tmp) / f"{k}.png")).convert("L"))[oy:oy + ph, ox:ox + pw]
+                     for k, m in enumerate(imgs)]
+        print(f"{take}: SAM 3.1 \"{st['prompt']}\": {len(masks)} masks ({secs:.1f} s), areas "
+              f"{[int((m > 127).sum()) for m in masks]}")
+        for k, m in enumerate(masks):
+            Image.fromarray(m).save(work / f"matte_{k}.png")
+        Image.fromarray(masks[0]).save(work / "matte.png")  # in score order: the best
+        print(f"  matte: {work / 'matte.png'}")
+
+
+def fix_step():
+    F = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 16)
+    for take in TAKES:
+        c = CFG[take]
+        src = np.asarray(Image.open(take_path(take)).convert("RGB")).astype(np.float32)
+        h, w = src.shape[:2]
+        out = src.copy()
+        boxes = []
+        if c.get("clear"):
+            out = clear(out, c["clear"], c.get("feather", 3))
+            for sh in c["clear"]:
+                ys, xs = np.nonzero(shape_mask(sh, (w, h)))
+                boxes.append([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1])
+            print(f"{take}: cleared {len(c['clear'])} shapes")
+        if c.get("stain"):
+            matte = np.asarray(Image.open(WORK / take / "matte.png").convert("L")) > 127
+            out, where = stain(out, c["stain"], matte)
+            ys, xs = np.nonzero(where)
+            boxes.append([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1])
+        dest = GEN / c["item"] / f"{c['out']}.png"
+        Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).save(dest)
+        print(f"  {dest}")
+        th = 320
+        row = []
+        for x0, y0, x1, y1 in boxes:
+            m = max(24, (x1 - x0) // 4, (y1 - y0) // 4)
+            bx = (max(0, x0 - m), max(0, y0 - m), min(w, x1 + m), min(h, y1 + m))
+            for arr, lab in ((src, "before"), (out, "after")):
+                im = Image.fromarray(np.clip(arr + 0.5, 0, 255).astype(np.uint8)).crop(bx)
+                im = im.resize((max(1, round(im.width * th / im.height)), th), Image.LANCZOS)
+                ImageDraw.Draw(im).text((6, 6), lab, font=F, fill=(255, 230, 120))
+                row.append(im)
+        full = Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).resize((960, round(960 * h / w)))
+        sheet = Image.new("RGB", (max(960, sum(i.width + 6 for i in row)), full.height + 6 + th), (20, 20, 20))
+        sheet.paste(full, (0, 0))
+        x = 0
+        for im in row:
+            sheet.paste(im, (x, full.height + 6))
+            x += im.width + 6
+        rev = Path("review/m3") / f"{c['out']}.jpg"
+        sheet.save(rev, quality=88)
+        print(f"  review: {rev}")
+
+
+if __name__ == "__main__":
+    {"matte": matte_step, "fix": fix_step}[sys.argv[1]]()

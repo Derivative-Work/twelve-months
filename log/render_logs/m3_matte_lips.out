@@ -1,0 +1,81 @@
+=== 07:50:28 .venv/bin/python -I scripts/set_fix.py matte
+shirt_s1225: SAM 3.1 "shirt": 1 masks (2.0 s), areas [169769]
+  matte: assets/gen/set_fix/shirt_s1225/matte.png
+=== 07:50:34  .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_02_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_04_v4.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_05_v4.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_06_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_v5.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_09_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_10_v5.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_11_v3.json --threshold 0.2 && .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_12_v3.json --threshold 0.2
+lips on assets/gen/stills/verse_02/verse_02_v3_s1225_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (2.0 s)
+face at [232, 227]: lips [221, 229, 256, 238], centre [0.186, 0.324] (the draft mouth off by 7, -6 px)
+face at [503, 173]: lips [488, 168, 531, 184], centre [0.398, 0.244] (the draft mouth off by 6, -11 px)
+face at [653, 313]: lips [631, 344, 670, 355], centre [0.507, 0.484] (the draft mouth off by -3, 19 px)
+face at [865, 210]: lips [841, 223, 870, 236], centre [0.668, 0.318] (the draft mouth off by -10, 6 px)
+face at [1040, 307]: lips [1005, 318, 1044, 330], centre [0.799, 0.449] (the draft mouth off by -17, 0 px)
+review: review/m3/verse_02_v3_s1225_pp_lips.jpg
+lips on assets/gen/stills/verse_04/verse_04_v4_s1226_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [194, 288]: lips [168, 313, 202, 326], centre [0.143, 0.442] (the draft mouth off by -11, 15 px)
+face at [435, 161]: lips [413, 157, 449, 174], centre [0.337, 0.229] (the draft mouth off by -4, -8 px)
+face at [614, 239]: lips [601, 233, 640, 247], centre [0.484, 0.332] (the draft mouth off by 5, -16 px)
+face at [820, 198]: lips [808, 206, 840, 219], centre [0.643, 0.294] (the draft mouth off by 3, 1 px)
+face at [994, 271]: lips [969, 294, 1010, 305], centre [0.772, 0.415] (the draft mouth off by -6, 11 px)
+review: review/m3/verse_04_v4_s1226_lips.jpg
+lips on assets/gen/stills/verse_05/verse_05_v4_s1225_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [364, 316]: lips [352, 344, 385, 354], centre [0.288, 0.484] (the draft mouth off by 5, 18 px)
+face at [496, 167]: lips [480, 169, 519, 184], centre [0.39, 0.245] (the draft mouth off by 3, -4 px)
+face at [637, 324]: lips [605, 338, 643, 351], centre [0.486, 0.477] (the draft mouth off by -15, 2 px)
+face at [727, 167]: lips [720, 175, 751, 192], centre [0.574, 0.255] (the draft mouth off by 8, 4 px)
+face at [945, 280]: lips [908, 275, 955, 287], centre [0.728, 0.39] (the draft mouth off by -13, -20 px)
+review: review/m3/verse_05_v4_s1225_pp_lips.jpg
+lips on assets/gen/stills/verse_06/verse_06_v3_s1226_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.3 s)
+face at [345, 303]: lips [375, 308, 390, 317], centre [0.299, 0.433] (the draft mouth off by 38, -5 px)
+face at [486, 289]: lips [512, 311, 528, 322], centre [0.407, 0.438] (the draft mouth off by 34, 11 px)
+face at [580, 269]: lips [596, 283, 613, 293], centre [0.472, 0.399] (the draft mouth off by 24, 8 px)
+face at [699, 260]: lips [709, 267, 729, 276], centre [0.561, 0.376] (the draft mouth off by 20, 1 px)
+face at [977, 238]: lips [960, 240, 988, 249], centre [0.76, 0.339] (the draft mouth off by -4, -4 px)
+review: review/m3/verse_06_v3_s1226_pp_lips.jpg
+lips on assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [269, 297]: lips [249, 330, 284, 342], centre [0.208, 0.465] (the draft mouth off by -2, 22 px)
+face at [465, 182]: lips [450, 192, 478, 203], centre [0.362, 0.273] (the draft mouth off by -1, 4 px)
+face at [608, 290]: lips [581, 289, 617, 301], centre [0.467, 0.409] (the draft mouth off by -10, -10 px)
+face at [777, 169]: lips [756, 165, 799, 185], centre [0.606, 0.243] (the draft mouth off by -1, -8 px)
+face at [993, 301]: lips [976, 321, 1019, 336], centre [0.778, 0.455] (the draft mouth off by 3, 7 px)
+review: review/m3/verse_08_v5_s1228_pp_lips.jpg
+lips on assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [354, 339]: lips [332, 339, 358, 347], centre [0.269, 0.476] (the draft mouth off by -10, -5 px)
+face at [411, 171]: lips [392, 173, 420, 185], centre [0.317, 0.248] (the draft mouth off by -6, -2 px)
+face at [640, 306]: lips [627, 318, 657, 328], centre [0.501, 0.448] (the draft mouth off by 1, 4 px)
+face at [884, 209]: lips [871, 219, 897, 231], centre [0.69, 0.312] (the draft mouth off by -1, 7 px)
+face at [925, 347]: lips [910, 369, 939, 379], centre [0.722, 0.518] (the draft mouth off by -1, 15 px)
+review: review/m3/verse_09_v3_s1225_pp_lips.jpg
+lips on assets/gen/stills/verse_10/verse_10_v5_s1225_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [390, 303]: lips [364, 318, 389, 328], centre [0.294, 0.447] (the draft mouth off by -15, 7 px)
+face at [536, 185]: lips [502, 194, 520, 205], centre [0.398, 0.277] (the draft mouth off by -27, 4 px)
+face at [627, 318]: lips [587, 333, 610, 347], centre [0.466, 0.472] (the draft mouth off by -30, 6 px)
+face at [711, 182]: lips [681, 184, 708, 197], centre [0.541, 0.265] (the draft mouth off by -18, -4 px)
+face at [833, 242]: lips [788, 242, 805, 260], centre [0.621, 0.348] (the draft mouth off by -38, -8 px)
+review: review/m3/verse_10_v5_s1225_pp_lips.jpg
+lips on assets/gen/stills/verse_11/verse_11_v3_s1225_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [345, 286]: lips [330, 284, 368, 297], centre [0.272, 0.403] (the draft mouth off by 3, -12 px)
+face at [515, 196]: lips [493, 226, 530, 238], centre [0.4, 0.321] (the draft mouth off by -3, 19 px)
+face at [617, 349]: lips [601, 369, 645, 384], centre [0.486, 0.522] (the draft mouth off by 6, 6 px)
+face at [848, 262]: lips [823, 280, 874, 295], centre [0.662, 0.398] (the draft mouth off by 0, 9 px)
+face at [1012, 277]: lips [996, 287, 1037, 301], centre [0.794, 0.407] (the draft mouth off by 4, 1 px)
+review: review/m3/verse_11_v3_s1225_pp_lips.jpg
+lips on assets/gen/stills/verse_12/verse_12_v3_s1228_pp_fp.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (1.0 s)
+face at [310, 351]: lips [304, 349, 333, 359], centre [0.249, 0.491] (the draft mouth off by 9, -9 px)
+face at [389, 210]: lips [380, 214, 409, 228], centre [0.308, 0.306] (the draft mouth off by 5, 1 px)
+face at [590, 362]: lips [568, 387, 596, 398], centre [0.455, 0.544] (the draft mouth off by -8, 17 px)
+face at [750, 268]: lips [738, 279, 766, 290], centre [0.586, 0.394] (the draft mouth off by 1, 5 px)
+face at [995, 358]: lips [965, 373, 1003, 385], centre [0.768, 0.525] (the draft mouth off by -11, 4 px)
+review: review/m3/verse_12_v3_s1228_pp_lips.jpg
+Memory: lowest available 33.0 GB, peak swap 2.1 GB, peak VRAM 3.8 GB
+After stop: 36196 MB available
+Power, whole run: 38 s; GPU 1.511 Wh, mean 140.4 W, peak 387.23 W, peak 3954.0 MiB; UPS 3.168 Wh, mean 273.2 W, peak 684.0 W, ONLINE
+  stage 1: 3 s; GPU 0.043 Wh, mean 80.9 W, peak 110.47 W, peak 2962.0 MiB; UPS 0.142 Wh, mean 252.0 W, peak 333.0 W, ONLINE
+  stage 2: 15 s; GPU 1.017 Wh, mean 252.6 W, peak 387.23 W, peak 3954.0 MiB; UPS 1.805 Wh, mean 429.4 W, peak 684.0 W, ONLINE

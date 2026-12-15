@@ -100,6 +100,15 @@
     "fp_verse_04_gemini_v4d75": "fp_verse_04_gemini_v4d75_s1227",
     "fp_verse_04_chatgpt_v4d60": "fp_verse_04_chatgpt_v4d60_s1227",
     "fp_verse_08_gemini_v5d75": "fp_verse_08_gemini_v5d75_s1226",
-    "fp_verse_11_gemini_v3d75": "fp_verse_11_gemini_v3d75_s1226"
+    "fp_verse_11_gemini_v3d75": "fp_verse_11_gemini_v3d75_s1226",
+    "set_street": "set_street_s1225",
+    "set_old_house": "set_old_house_s1228",
+    "set_new_house": "set_new_house_s1228_fix",
+    "set_neighbor": "set_neighbor_s1227",
+    "set_shed": "set_shed_s1228",
+    "set_hall": "set_hall_s1226",
+    "tree_g1a": "tree_g1a_s1226",
+    "shirt": "shirt_s1225_fix",
+    "nursery_tag": "nursery_tag_s1226_fix"
   }
 }

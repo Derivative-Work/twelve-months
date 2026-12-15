@@ -1,0 +1,171 @@
+{
+  "_doc": "Small fixes on the set picks, in code (scripts/set_fix.py; production log 33). Shapes in the take's pixels; a shape's last item, a sample box beside it, fills it with that box's own pixels mirrored about their shared edge.",
+  "set_new_house_s1228": {
+    "item": "set_new_house",
+    "out": "set_new_house_s1228_fix",
+    "note": "A small road sign with marks on the lamppost (words on screen come from code): cleared, the pole and the snowfall above it carried down.",
+    "clear": [
+      [
+        "rect",
+        229,
+        476,
+        257,
+        516,
+        [
+          229,
+          436,
+          257,
+          476
+        ]
+      ]
+    ]
+  },
+  "nursery_tag_s1226": {
+    "item": "nursery_tag",
+    "out": "nursery_tag_s1226_fix",
+    "note": "Leaves and pears along the top edge: the pear tree is bare in December (tree_g1a). Cleared: the blurred leaves at the left from the dark beneath them, the leaf over the trunk's edge from the bark below it, the leafy twig at the right from the dark beneath it, short of the lantern.",
+    "clear": [
+      [
+        "poly",
+        [
+          [
+            0,
+            0
+          ],
+          [
+            280,
+            0
+          ],
+          [
+            275,
+            55
+          ],
+          [
+            200,
+            80
+          ],
+          [
+            110,
+            104
+          ],
+          [
+            0,
+            106
+          ]
+        ],
+        [
+          0,
+          106,
+          280,
+          150
+        ]
+      ],
+      [
+        "poly",
+        [
+          [
+            735,
+            0
+          ],
+          [
+            852,
+            0
+          ],
+          [
+            852,
+            50
+          ],
+          [
+            820,
+            78
+          ],
+          [
+            760,
+            78
+          ],
+          [
+            735,
+            40
+          ]
+        ],
+        [
+          735,
+          78,
+          852,
+          156
+        ]
+      ],
+      [
+        "poly",
+        [
+          [
+            1240,
+            0
+          ],
+          [
+            1536,
+            0
+          ],
+          [
+            1536,
+            80
+          ],
+          [
+            1500,
+            100
+          ],
+          [
+            1440,
+            118
+          ],
+          [
+            1370,
+            118
+          ],
+          [
+            1310,
+            104
+          ],
+          [
+            1270,
+            70
+          ],
+          [
+            1240,
+            30
+          ]
+        ],
+        [
+          1240,
+          118,
+          1536,
+          178
+        ]
+      ]
+    ]
+  },
+  "shirt_s1225": {
+    "item": "shirt",
+    "out": "shirt_s1225_fix",
+    "note": "The sweat stains came out brown to black (blood or soot): a deeper shade of the shirt's own blue, in the SAM 3.1 matte of the shirt. The marks like a line of text on the collar's label cleared.",
+    "clear": [
+      [
+        "rect",
+        955,
+        136,
+        970,
+        149
+      ]
+    ],
+    "stain": {
+      "prompt": "shirt",
+      "like": [
+        1005,
+        400,
+        1045,
+        470
+      ],
+      "lift": 0.45
+    }
+  }
+}

@@ -25,7 +25,8 @@ compose  lays each person's picked pass back (a person with "keep", a note, keep
          before and after). Prints each person's shift and matte size. A person's "tone" [fl, fab] moves the pass's mean
          Lab, where it is laid back, towards the plate's there (L by fl, a* and b* by fab): a face the pass lit orange
          takes the plate's light.
-Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] [--threshold 0.5 --letterbox --people N] | compose [--config C]
+lips     (run inside scripts/comfy_batch.sh) each measured face's lips on a plate take, by SAM 3.1: "lips" in measure.json.
+Usage: .venv/bin/python -I scripts/face_pass.py crops | matte | measure [--take T --draft] [--threshold 0.5 --letterbox --people N] | lips [--take T] | compose [--config C]
        (the default config is the first group plate's, config/face_pass.json; verse plates: config/face_pass/<plate>.json)
 """
 import json
@@ -247,6 +248,63 @@ def measure():
         print(f"draft: {CFG_PATH}")
 
 
+def lips():
+    """Each measured face's lips on a plate take, by SAM 3.1 ("lips:8", letterboxed as measure is), for the clips' mouths
+    and the breath puffs: SAM's face masks run from under the hair to below the chin, and a mouth at 62% of one sat up
+    to 33 px off on verse 2's plate (the lead's fringe pulls the mask sideways). Adds to each face in measure.json its
+    "lips" (plate fractions of the lips' centre) and "lips box", found on the config's face-passed plate (its "out")
+    when the take is the config's; review/m3/<take>_lips.jpg."""
+    import comfy_client as cc
+    take = sys.argv[sys.argv.index("--take") + 1] if "--take" in sys.argv else CFG["take"]
+    plate_name = CFG["plate"] if CFG and CFG["take"] == take else re.sub(r"_v\d+$", "", take.rsplit("_s", 1)[0])
+    paths({"plate": plate_name, "take": take})
+    meas_path = WORK / "measure.json"
+    meas = json.load(open(meas_path))
+    faces = np.load(WORK / "faces.npz")["masks"]
+    src = PLATE  # the face-passed plate when there is one: the clips run on it, and compose moved faces up to 5 px
+    if CFG and CFG["take"] == take and (GEN / plate_name / f"{CFG['out']}.png").exists():
+        src = GEN / plate_name / f"{CFG['out']}.png"
+    print(f"lips on {src}")
+    plate_im = Image.open(src).convert("RGB")
+    pw, ph = plate_im.size
+    square = Image.new("RGB", (max(pw, ph),) * 2)
+    ox, oy = (square.width - pw) // 2, (square.height - ph) // 2
+    square.paste(plate_im, (ox, oy))
+    tmp_in = WORK / "lips_input.png"
+    square.save(tmp_in)
+    outputs, secs = cc.run(detect_graph(cc.upload_image(tmp_in), {"lips": "lips:8"}))
+    with tempfile.TemporaryDirectory() as tmp:
+        got = [np.asarray(Image.open(cc.download(im, Path(tmp) / f"lips{k}.png")).convert("L"))[oy:oy + ph, ox:ox + pw] > 127
+               for k, im in enumerate(outputs["lips"]["images"])]
+    by_face = {}
+    for m in got:  # in score order: each face keeps the best lips inside it
+        if not m.any():
+            continue
+        cover = [float(f[m].mean()) for f in faces]
+        k = int(np.argmax(cover))
+        if cover[k] > 0.5 and k not in by_face:
+            by_face[k] = m
+    print(f"SAM 3.1 lips (threshold {THRESHOLD}, letterboxed): {len(got)} found, {len(by_face)} inside a face ({secs:.1f} s)")
+    im = plate_im.copy()
+    d = ImageDraw.Draw(im)
+    for f in meas["faces"]:
+        k = next(i for i, fm in enumerate(faces) if bbox(fm) == f["face"])
+        if k not in by_face:
+            print(f"face at {f['centre']}: no lips found, its mouth stays the draft {f['mouth']}")
+            continue
+        ys, xs = np.nonzero(by_face[k])
+        cx, cy = float(xs.mean()), float(ys.mean())
+        f["lips"], f["lips box"] = [round(cx / pw, 3), round(cy / ph, 3)], bbox(by_face[k])
+        d.rectangle(f["lips box"], outline=(0, 255, 255), width=1)
+        d.ellipse([cx - 3, cy - 3, cx + 3, cy + 3], fill=(0, 255, 255))
+        dx, dy = round(cx - f["mouth"][0] * pw), round(cy - f["mouth"][1] * ph)
+        print(f"face at {f['centre']}: lips {f['lips box']}, centre {f['lips']} (the draft mouth off by {dx}, {dy} px)")
+    meas_path.write_text(json.dumps(meas, indent=1) + "\n")
+    dest = Path("review/m3") / f"{take}_lips.jpg"
+    im.save(dest, quality=90)
+    print(f"review: {dest}")
+
+
 def person_at(m, x, y, r=6):
     cover = [m[k, max(0, y - r):y + r + 1, max(0, x - r):x + r + 1].mean() for k in range(len(m))]
     k = int(np.argmax(cover))
@@ -383,4 +441,4 @@ def review(before, after):
 
 
 if __name__ == "__main__":
-    {"crops": crops, "matte": matte, "measure": measure, "compose": compose}[sys.argv[1]]()
+    {"crops": crops, "matte": matte, "measure": measure, "lips": lips, "compose": compose}[sys.argv[1]]()

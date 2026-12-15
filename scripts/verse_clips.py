@@ -6,11 +6,13 @@ config/face_pass/<plate>_<v>.json for the version of its pick in config/picks.js
 verse_05_v4.json), or else the pick with "_fp" (the version-2 plates' config/face_pass/<plate>.json). Each face's crop holds that caroler's whole figure down to the frame's bottom edge: the
 box of the SAM 3.1 person matte under the caroler's point (from the plate's face-pass config), 24 px wider on each
 side and above, grown to whole pixels at the largest scale (2, 1.5, 1.25, 1, 0.75) that keeps the model's frame
-within 0.7 MP. Faces are laid back to front (the higher face first). Mouths for the review come from
-assets/gen/face_pass/<take>/measure.json (scripts/face_pass.py measure), when it exists. The m_onsets are the clip's
+within 0.7 MP. Faces are laid back to front (the higher face first). Mouths for the review and the breath puffs come from
+assets/gen/face_pass/<take>/measure.json (scripts/face_pass.py measure; each face's "lips" from face_pass.py lips, else
+its draft mouth), when it exists, unless the plate's entry has mouths measured by hand. The m_onsets are the clip's
 words in the lead's WhisperX transcript that start with m, p or b. Takes go to assets/gen/lipsync/faces/<plate>/<clip id>/
 (the config's "out"; the front_test plate's stay in <clip id>/, where production logs 16 and 17 put them). An entry's
-"puffs" (caroler:drive[:gap]) is copied for scripts/breath_puffs.py.
+"puffs" (caroler:drive[:gap]) is copied for scripts/breath_puffs.py; an entry with neither "faces" nor "puffs" takes
+the defaults of both ("default_faces", "default_puffs": round 3's pick, option 3).
 Usage: .venv/bin/python -I scripts/verse_clips.py [id ...]   (default: every clip and experiment whose plate is ready)
 """
 import json
@@ -92,7 +94,7 @@ def config(entry, clip):
             continue
         if faces_found:
             near = min(faces_found, key=lambda f: (f["centre"][0] - pp["point"][0]) ** 2 + (f["centre"][1] - pp["point"][1]) ** 2)
-            mouths[name] = near["mouth"]
+            mouths[name] = near.get("lips", near["mouth"])  # SAM 3.1's lips (face_pass.py lips), else the draft
     faces = []
     for f in sorted(entry.get("faces", V["default_faces"]), key=lambda f: people[f["caroler"]]["point"][1]):
         c = V["cast"][f["caroler"]]
@@ -112,9 +114,10 @@ def config(entry, clip):
                  "sings": clip["sings"], "m_onsets": onsets},
         "out": p.get("out", "{plate}/{clip}").format(plate=plate_name, clip=clip["id"]),
         **({"comp": entry["comp"]} if "comp" in entry else {}),
-        **({"puffs": entry["puffs"]} if "puffs" in entry else {}),
+        **({"puffs": entry["puffs"]} if "puffs" in entry else
+           {"puffs": V["default_puffs"]} if "faces" not in entry and "default_puffs" in V else {}),
         "plate": str(image), "people": len(people),
-        **({"plate_mattes": str(Path("assets/gen/face_pass") / work / "mattes.npz")} if "image" not in p else {}),
+        **({"plate_mattes": str(Path("assets/gen/face_pass") / work / "mattes.npz")} if "image" not in p or p.get("plate_mattes") else {}),
         "base": {"drive": V["drives"]["backing"], "size": [W, H],
                  "prompt": (f"At night, {NUMBER[len(people)]} carolers stand together {p['where']}, and sing a "
                             f"Christmas carol: {V['base_cast'][str(len(people))]}. Paper lanterns light their faces warmly from below, {p['snow']}, and "
