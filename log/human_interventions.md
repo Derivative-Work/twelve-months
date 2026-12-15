@@ -282,3 +282,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   again from their sheet hero and laid back inside their matte (production log 20's method, on the prop-passed plates;
   the faces are still the plates' own). The verse 05 maintainer's lantern and bells in one hand, and the back row's
   lanterns out of sight, stay as they are.
+
+## 27. 2026-12-15 — Go ahead with the rest of M3; resend what needs review
+
+- **What:** after the face pass on the nine plates (production log 32), asked whether to start on the rest of M3: "Yes
+  go ahead, and also resend me what needs to be reviewed".
+- **Effect:** the items waiting on the human sent again: round 3's four pairings (`review/m4/x3_v02_grid.mp4`,
+  `x3_v02_grid_close.mp4`; options 1-4 = `x3_v02_ac`, `_ad`, `_bc`, `_bd`, the agent's suggestion 3), the nine
+  face-passed plates (`review/m3/verse_plates_fp2.jpg`) and the licences (decisions 2). M3 goes on with the sets, the
+  tree's states, the shirt and the nursery tag.
