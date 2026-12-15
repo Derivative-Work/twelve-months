@@ -101,7 +101,7 @@
     "fp_verse_04_chatgpt_v4d60": "fp_verse_04_chatgpt_v4d60_s1227",
     "fp_verse_08_gemini_v5d75": "fp_verse_08_gemini_v5d75_s1226",
     "fp_verse_11_gemini_v3d75": "fp_verse_11_gemini_v3d75_s1226",
-    "set_street": "set_street_v2_s1225",
+    "set_street": "set_street_v2_s1225_pp",
     "set_old_house": "set_old_house_s1228",
     "set_new_house": "set_new_house_s1228_fix",
     "set_neighbor": "set_neighbor_s1227",
@@ -116,7 +116,10 @@
     "set_new_house_04": "set_new_house_04_s1225",
     "set_new_house_07": "set_new_house_07_s1225",
     "tree_g1d": "tree_g1d_v2_s1227",
-    "set_new_house_10": "set_new_house_10_v2_s1227",
-    "set_new_house_12": "set_new_house_12_v2_s1227"
+    "set_new_house_10": "set_new_house_10_v2_s1227_fix",
+    "set_new_house_12": "set_new_house_12_v2_s1227_fix",
+    "set_new_house_dark": "set_new_house_dark_s1227",
+    "tree_g1f": "tree_g1f_v3_s1225",
+    "pp_set_street_sign_c100": "pp_set_street_sign_c100_v2_s1228"
   }
 }

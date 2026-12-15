@@ -200,5 +200,61 @@
       ],
       "pit_dark": 0.5
     }
+  },
+  "set_new_house_10_v2_s1227": {
+    "item": "set_new_house_10",
+    "out": "set_new_house_10_v2_s1227_fix",
+    "note": "N, October, some rooms lit (brief; production log 39): FLUX.2 lit all six windows. Four come dark from set_new_house_dark s1227 (the same house with no light on), so two rooms glow: the gable end's lower window and the long side's upper right.",
+    "relight": {
+      "from": [
+        "set_new_house_dark",
+        "set_new_house_dark_s1227"
+      ],
+      "windows": [
+        [
+          371,
+          328,
+          423,
+          445
+        ],
+        [
+          657,
+          278,
+          723,
+          415
+        ],
+        [
+          655,
+          455,
+          727,
+          607
+        ],
+        [
+          1083,
+          461,
+          1155,
+          535
+        ]
+      ]
+    }
+  },
+  "set_new_house_12_v2_s1227": {
+    "item": "set_new_house_12",
+    "out": "set_new_house_12_v2_s1227_fix",
+    "note": "N, December, mostly lit (brief; production log 39): every window lit but the gable end's upper one, dark since October.",
+    "relight": {
+      "from": [
+        "set_new_house_dark",
+        "set_new_house_dark_s1227"
+      ],
+      "windows": [
+        [
+          371,
+          328,
+          423,
+          445
+        ]
+      ]
+    }
   }
 }

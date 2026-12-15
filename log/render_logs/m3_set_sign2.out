@@ -1,0 +1,9 @@
+=== 14:27:15 .venv/bin/python -I scripts/stills.py pp_set_street_sign_c100
+pp_set_street_sign_c100 seed 1225: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_v2_s1225.png (65.1 s)
+pp_set_street_sign_c100 seed 1226: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_v2_s1226.png (57.4 s)
+pp_set_street_sign_c100 seed 1227: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_v2_s1227.png (58.1 s)
+pp_set_street_sign_c100 seed 1228: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_v2_s1228.png (58.1 s)
+Memory: lowest available 27.1 GB, peak swap 2.2 GB, peak VRAM 31.1 GB
+After stop: 32556 MB available
+Power, whole run: 257 s; GPU 32.936 Wh, mean 461.2 W, peak 582.0 W, peak 31824.0 MiB; UPS 48.23 Wh, mean 700.2 W, peak 792.0 W, ONLINE, 1 failed
+  stage 1: 239 s; GPU 32.527 Wh, mean 490.9 W, peak 582.0 W, peak 31824.0 MiB; UPS 46.806 Wh, mean 722.3 W, peak 792.0 W, ONLINE, 1 failed

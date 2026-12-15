@@ -21,6 +21,12 @@ stain   {"prompt": SAM 3.1's text, "like": [x0, y0, x1, y1] of clean cloth, "lif
         running down the side, its edge ragged (smooth noise from config/seeds.json main), a faint dried line at the
         edge, lightness down by up to pit_dark and the hue moved part way to the cloth's (its chroma times "pit_chroma",
         default 1: at 1.15 the pits looked dyed) (human interventions 30).
+relight {"from": [item, take], "windows": [[x0, y0, x1, y1], ...]}: each window (its glass, bars and trim) taken from
+        the other take of the same set (the new house with no light on, set_new_house_dark), aligned to this one by
+        phase correlation over the whole picture (round a window alone, lit and dark glass differ too much: it found
+        nothing) and its colours mapped by an affine RGB fit on a ring of siding
+        round it, laid in feathered: FLUX.2 lit every window however many a prompt asked for (production log 38), and
+        a threshold on the glass lost the sash bars.
 matte   (run inside scripts/comfy_batch.sh) SAM 3.1 "<prompt>" on each take with a stain, the take letterboxed to a
         square as face_pass's measure does; the best mask: assets/gen/set_fix/<take>/matte.png.
 fix     writes assets/gen/stills/<item>/<out>.png and review/m3/<out>.jpg (the take, then before and after at each fix).
@@ -159,6 +165,29 @@ def pits(rgb, st, ref, matte):
     return cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
 
 
+def relight(img, rl):
+    src = np.asarray(Image.open(GEN / rl["from"][0] / f"{rl['from'][1]}.png").convert("RGB")).astype(np.float32)
+    h, w = img.shape[:2]
+    out = img.copy()
+    gray = lambda a: cv2.cvtColor(np.clip(a + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32)
+    (dx, dy), resp = cv2.phaseCorrelate(gray(img), gray(src), cv2.createHanningWindow((w, h), cv2.CV_32F))
+    M = np.float32([[1, 0, -dx], [0, 1, -dy]])  # the other take moved onto this one
+    moved = cv2.warpAffine(src, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    print(f"  relight from {rl['from'][1]}: shift ({dx:+.2f}, {dy:+.2f}) px, response {resp:.2f}")
+    for x0, y0, x1, y1 in rl["windows"]:
+        box = np.zeros((h, w), bool)
+        box[y0:y1, x0:x1] = True
+        ring = ndimage.binary_dilation(box, iterations=14) & ~ndimage.binary_dilation(box, iterations=4)
+        A = np.c_[moved[ring], np.ones(int(ring.sum()))]
+        coef, *_ = np.linalg.lstsq(A, img[ring], rcond=None)  # 4x3: the other take's colours to this one's
+        fitted = (np.c_[moved.reshape(-1, 3), np.ones(h * w)] @ coef).reshape(h, w, 3)
+        res = np.abs(np.c_[moved[ring], np.ones(int(ring.sum()))] @ coef - img[ring]).mean()
+        a = ndimage.gaussian_filter(ndimage.binary_dilation(box, iterations=2).astype(np.float32), 1.5)[..., None]
+        out = out * (1 - a) + fitted * a
+        print(f"  window {[x0, y0, x1, y1]}: ring residual {res:.1f} levels")
+    return out
+
+
 def matte_step():
     import comfy_client as cc
     for take in TAKES:
@@ -215,6 +244,9 @@ def fix_step():
             out, where = stain(out, c["stain"], matte)
             ys, xs = np.nonzero(where)
             boxes.append([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1])
+        if c.get("relight"):
+            out = relight(out, c["relight"])
+            boxes += [list(bx) for bx in c["relight"]["windows"]]
         dest = GEN / c["item"] / f"{c['out']}.png"
         Image.fromarray(np.clip(out + 0.5, 0, 255).astype(np.uint8)).save(dest)
         print(f"  {dest}")

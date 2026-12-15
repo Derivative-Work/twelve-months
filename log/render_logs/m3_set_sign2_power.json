@@ -1,0 +1,56 @@
+{
+  "name": "m3_set_sign2",
+  "run": {
+    "window": [
+      "2026-12-15T14:27:06-05:00",
+      "2026-12-15T14:31:23-05:00"
+    ],
+    "seconds": 256.8,
+    "gpu": {
+      "energy_wh": 32.936,
+      "samples": 257,
+      "peak_power_w": 582.0,
+      "mean_power_w": 461.2,
+      "peak_mem_mib": 31824.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 48.23,
+      "samples": 210,
+      "failed_samples": 1,
+      "peak_power_w": 792.0,
+      "mean_power_w": 700.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T14:27:15-05:00",
+        "2026-12-15T14:31:14-05:00"
+      ],
+      "seconds": 239.0,
+      "gpu": {
+        "energy_wh": 32.527,
+        "samples": 239,
+        "peak_power_w": 582.0,
+        "mean_power_w": 490.9,
+        "peak_mem_mib": 31824.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 46.806,
+        "samples": 201,
+        "failed_samples": 1,
+        "peak_power_w": 792.0,
+        "mean_power_w": 722.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_set_street_sign_c100"
+    }
+  ]
+}

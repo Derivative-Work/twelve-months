@@ -58,7 +58,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     },
     {
@@ -86,7 +88,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     },
     {
@@ -114,7 +118,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     }
   ],

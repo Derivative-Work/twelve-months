@@ -1288,3 +1288,107 @@ in) for listening.
   parcels it piled by the porch read as the shed's overflowing.
 - Next on the GPU, after `m4_verse_props`: `scripts/comfy_batch.sh m3_set_fixes '.venv/bin/python -I scripts/stills.py
   set_new_house_dark tree_g1f pp_set_street_sign_c100'`.
+
+## 39. 2026-12-15 — Held props and hands in the mattes, verse 8's shout again; the set fixes and the M3 sheet (GPU: SAM 3.1, LongCat-Video-Avatar, FLUX.2)
+
+**The verse clips**
+
+- `scripts/comfy_batch.sh m4_verse_props` (the 13 commands of production log 37; the takes and person mattes exist and
+  were skipped): 2863 s (openings 197-305 s, shouts 59-65 s, verse 9's opening 747 s with its new base take); GPU
+  233.6 Wh, mean 293.7 W, peak 583.3 W; UPS 366.1 Wh, mean 474.5 W, peak 801 W (ONLINE; 97 failed readings); lowest
+  14.4 GB available, peak swap 3.6 GB, peak VRAM 31.2 GB. No errors.
+  - Verse 9's base on 1226 (`base_s1226.mp4`) is clean: nothing in the twin's hands
+    (`review/m4/verse_09_v09_open_base_s1226_frames.jpg`).
+  - Props held, (base take, face take), per face: on verse 8's opening the pilot (0, 0), the lead (2, 2), the
+    maintainer (3, 3); mostly (2, 2) elsewhere, with the lead on verse 6 at (0, 4) and on verse 10 at (0, 0).
+  - SAM's "sleigh bells" mostly finds the lanterns, though, and lost the strand itself by frame 125 of verse 8's
+    opening, where the base take's bells still showed beside the face take's. The composites with props alone are in
+    `archive/lipsync/verse_NN/<clip>/comp_props/` (263 MB).
+- **The growth** (`scripts/lipsync_faces.py`, `"grow"` in a face's matte, 40 px, written by `verse_clips.py` from
+  `config/verse_clips.json`): frame by frame the union also takes what lies within 40 px of it, off the other people,
+  where the base take and the face take disagree by more than 30 levels (smoothed), in blobs that touch the union:
+  whatever the hand holds. The mean IoU in the report is now the person's own two mattes, before the props and the
+  growth join. On verse 8's opening (in the foreground, 4 min): grown 325,302 px over all frames for the pilot,
+  108,932 for the lead, 139,368 for the maintainer (IoU 0.885, 0.956, 0.948); one strand of bells at 3.4 s and at
+  5.0 s, the lead's lantern whole.
+- The other twelve recomposited with it on the CPU (`for id in ...; do .venv/bin/python -I scripts/lipsync_faces.py
+  --config config/lipsync_verse/$id.json --composite-only; done`, `log/render_logs/m4_verse_grow.out`): 14:15 to
+  14:48, no errors; grown 47,820 to 720,632 px a face. **It ran beside the GPU's `m3_set_fixes` and `m3_set_sign2`,
+  two heavy jobs at once, against the memory plan**: lowest available 28.2 and 27.1 GB, the UPS at 909 W at peak.
+- Breath puffs again on the nine openings (`.venv/bin/python -I scripts/breath_puffs.py --config ... --video
+  .../comp_s1225.mp4`, `log/render_logs/m4_verse_puffs2.out`).
+- **Review** (frame sheets, the seam and stray measures, an off-people check: where the composite differs from the
+  base take by more than 40 levels off every base person and prop, widened 10 px):
+  - **Verse 10's opening, the maintainer's ringed hand:** SAM gave it to the lead, who stands behind it, so the hand
+    came from the lead's take and her sleeve from hers, with a dark notch at the wrist in every version. A matte's
+    `"include"` (shapes in plate pixels, each with its own feather) now raises the face take's weight by hand and lifts
+    the fade at an inner crop edge inside it; a clip's `"paint"` boxes are filled from their sides on every frame
+    (OpenCV's Telea inpainting). Hard boxes first broke the lead's lapel at the box's edge (in
+    `archive/lipsync/verse_10/v10_open/comp_include_hard/`; the composite before, `comp_grow/`); then the hand's box
+    feathered 4 px, the fade lifted beside her lantern at her crop's right edge (x 789, where the other takes swing
+    their copy of the lantern out to x 792), and the strip past it (x 789-798, y 600-720) painted: the hand whole, the
+    lapel cross-fading, no second edge by the lantern.
+  - **Verse 10's opening, the song:** its review copies (`_song.mp4`, `_puffs_song.mp4`) carried the lip-sync test's
+    cut of the song (182.5-188.2 s, `config/lipsync.json`: same clip id, same file name) instead of this clip's
+    (182.8-189.68 s): 0.3 s early and 1.2 s short. The picture and the takes were right (each face's drive is its own
+    cut). `lipsync_faces.cut` now refuses a file of the wrong length; the test's cut is in
+    `archive/audio_test/lipsync_v10_open_song_182.5-188.2.wav`; every verse clip's song cut checked.
+  - **Verse 4's opening:** from 3.0 to 5.0 s the pilot's take walks two passers-by behind his head (a red hat, then a
+    blue coat) that are in neither the plate nor the base take, and the growth took them in. It now stops above plate
+    row 360 (`"grow_top"`), the frame's middle: on every plate the hands and what they hold are below it. Elsewhere
+    the off-people check found the face takes' own people and, on verse 2, the new house's frame a few px aside behind
+    the pilot (no new object).
+  - **Verse 8's shout:** from frame 62 to the end (the last 1.2 s) the base take raises a lantern's rim at the bottom
+    edge under the maintainer's bells, a third lantern in her hands; its composite is in `comp_grow/`. The base
+    retaken on 1226 (`"base_seed"`).
+- `scripts/comfy_batch.sh m4_verse_v08s_base '.venv/bin/python -I scripts/lipsync_faces.py --config
+  config/lipsync_verse/v08_shout.json'` (the face take exists and was skipped): 368 s (the base take 264.3 s, its
+  mattes 11.6 s, its props 23.0 s: three lanterns and four strands of bells); GPU 44.1 Wh, mean 429.6 W, peak 579.9 W;
+  UPS 60.7 Wh, mean 649.2 W, peak 792 W (ONLINE; 3 failed readings); lowest 25.2 GB available, peak swap 2.2 GB, peak
+  VRAM 31.1 GB. No errors. The lead's matte: IoU 0.973, props held (2, 2), grown 26,669 px. The new base is clean: one
+  lantern in each pair of hands, the maintainer's bells in her other, nothing at the bottom edge, all five shouting
+  together from frame 56.
+- The other twelve recomposited with `"grow_top"` (the same loop, `log/render_logs/m4_verse_growtop.out`; the
+  composites before in `archive/lipsync/<out>/comp_grow_full/`): 15:18 to 15:51, no errors; grown 1,243 to 576,192 px
+  a face. The off-people check again: verse 4's upper half from 3,786 px at most to 13, verse 2's from 2,868 to 620;
+  the rest as before. Verse 8's bells one strand, verse 10's hand whole. The check is a one-off measure, not in a
+  script.
+- Breath puffs on the nine openings once more (`log/render_logs/m4_verse_puffs3.out`): 2 to 14 a clip, as before.
+- Seams again on all 13 (`log/render_logs/m4_verse_seam2.out`, the sheets in `review/m4/`): ghost means 3.8 to 27.6
+  levels. The worst, the maintainer on verse 5 (80.5 at frame 139), is the base take's head open-mouthed beside the
+  face take's, eyes closed; the composite shows the face take's head alone, clean at 2x. Verse 8's shout: ghost mean
+  10, strays 20 px a frame (85 on the old base). Its mouths (`scripts/mouth_drive.py`): the lead +0.35 on the lead
+  stem; the base take's four +0.27 to +0.48 on the backing, more on the drums, all shouting.
+- **Review copies** (`.venv/bin/python -I scripts/verse_review.py frames reel`, new): five frames a clip in
+  `review/m4/verse_clips_frames_{a,b,c}.jpg`, and `review/m4/verse_clips_reel.mp4`, the 13 clips in song order with
+  the song (an opening's breath-puff copy), labelled for review only.
+
+**The sets**
+
+- `scripts/comfy_batch.sh m3_set_fixes '.venv/bin/python -I scripts/stills.py set_new_house_dark tree_g1f
+  pp_set_street_sign_c100'`: 12 takes, 58-106 s each; 938 s; GPU 130.8 Wh, mean 501.6 W, peak 584.2 W; UPS 184.7 Wh,
+  mean 724.2 W, peak 909 W (ONLINE; 7 failed readings; the CPU recomposite above ran beside it); lowest 28.2 GB
+  available, peak swap 3.3 GB.
+  - **Pick** `set_new_house_dark_s1227`: aligned with the October pick, every window dark, the sash bars white.
+  - **Pick** `tree_g1f_v3_s1225`: G1a's framing kept, the lanterns resting on the porch roof's gutter (1:1). s1227
+    and s1228 redrew the house; s1226 handed back G1a unchanged.
+  - The sign (v1): s1228 is the best board, but the mask's feather cut its right edge. Version 2 widens the mask
+    (`config/prop_pass/set_street.json`, `[620, 560, 940, 860]`).
+- **Windows from the dark take** (`scripts/set_fix.py` `"relight"`, `config/set_fix.json`): one phase correlation over
+  the whole image aligns the dark take with the lit pick (shift +0.18, -0.02 px, response 0.76; window by window it
+  failed, responses near 0 and shifts up to 52 px, the glass lit in one and dark in the other); then, window by window,
+  an affine colour fit on a ring round the box (residuals 2.5-4.2 levels) and a feathered paste. October
+  (`set_new_house_10_v2_s1227_fix`, "some rooms lit"): four windows dark, the gable end's lower and the long side's
+  upper right still lit. December (`set_new_house_12_v2_s1227_fix`, "mostly lit"): the gable end's upper window dark,
+  five lit. Sheets `review/m3/set_new_house_1{0,2}_v2_s1227_fix.jpg`.
+- `scripts/comfy_batch.sh m3_set_sign2 '.venv/bin/python -I scripts/stills.py pp_set_street_sign_c100'` (version 2):
+  4 takes; 257 s; GPU 32.9 Wh, mean 461.2 W, peak 582.0 W; UPS 48.2 Wh, mean 700.2 W, peak 792 W (ONLINE; 1 failed
+  reading); lowest 27.1 GB available, peak swap 2.2 GB. **Pick** `pp_set_street_sign_c100_v2_s1228`: a blank board
+  hung from a post and arm, whole, in the old house's front yard toward the street; then `.venv/bin/python -I
+  scripts/prop_pass.py compose --config config/prop_pass/set_street.json` -> `set_street_v2_s1225_pp` (shift 0, 0).
+- **Picks** (`config/picks.json`): `set_street` -> `set_street_v2_s1225_pp`; `set_new_house_10` and `_12` -> their
+  `_fix`; `set_new_house_dark` -> `set_new_house_dark_s1227`; `tree_g1f` -> `tree_g1f_v3_s1225`;
+  `pp_set_street_sign_c100` -> `pp_set_street_sign_c100_v2_s1228`.
+- **The M3 sheet** (`review/m3/sets_m3.jpg`) rebuilt from the picks: the street; the old house; the new house in five
+  states (January's frame, April's walls, July's roof, October, December); the side yard and the cord; the parcel
+  shed; the hall; the nursery tag; the shirt; the tree's six states, G1a to G1f. Every sign, plaque and tag blank.

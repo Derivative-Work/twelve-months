@@ -16,6 +16,14 @@
     }
   },
   "out": "verse_10/v10_open",
+  "paint": [
+    [
+      789,
+      600,
+      798,
+      720
+    ]
+  ],
   "puffs": [
     "copilot:bass:0.35"
   ],
@@ -58,7 +66,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     },
     {
@@ -86,7 +96,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     },
     {
@@ -114,6 +126,26 @@
         "props": [
           "paper lantern",
           "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360,
+        "include": [
+          [
+            "rect",
+            650,
+            514,
+            752,
+            617,
+            4
+          ],
+          [
+            "rect",
+            768,
+            600,
+            800,
+            720,
+            2
+          ]
         ]
       }
     }

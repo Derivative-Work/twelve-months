@@ -1,0 +1,44 @@
+## v02_open
+copilot_hum: ghost mean 17.0 levels, max 28.8 at frame 119; worst frames [119, 128, 127] (28.8, 28.3, 28.3); band 6680 px a frame
+claude: ghost mean 13.3 levels, max 38.5 at frame 37; worst frames [37, 38, 36] (38.5, 38.0, 36.6); band 6933 px a frame
+oss_psyll: ghost mean 11.6 levels, max 21.3 at frame 85; worst frames [85, 86, 84] (21.3, 21.2, 20.7); band 6370 px a frame
+## v04_open
+copilot_hum: ghost mean 10.9 levels, max 30.5 at frame 122; worst frames [122, 121, 123] (30.5, 29.3, 28.5); band 6504 px a frame
+claude: ghost mean 4.0 levels, max 7.0 at frame 138; worst frames [138, 137, 132] (7.0, 6.9, 6.8); band 4896 px a frame
+oss_psyll: ghost mean 3.8 levels, max 6.0 at frame 85; worst frames [85, 68, 35] (6.0, 5.6, 5.4); band 6178 px a frame
+## v05_open
+copilot_hum: ghost mean 12.7 levels, max 19.5 at frame 51; worst frames [51, 49, 45] (19.5, 18.9, 18.4); band 3489 px a frame
+claude: ghost mean 8.1 levels, max 15.1 at frame 134; worst frames [134, 171, 144] (15.1, 14.6, 14.1); band 8864 px a frame
+oss_psyll: ghost mean 27.6 levels, max 80.5 at frame 139; worst frames [139, 140, 142] (80.5, 76.2, 69.4); band 4175 px a frame
+## v06_open
+copilot_hum: ghost mean 11.1 levels, max 17.5 at frame 62; worst frames [62, 61, 60] (17.5, 17.4, 16.9); band 7816 px a frame
+oss_psyll: ghost mean 14.8 levels, max 30.9 at frame 185; worst frames [185, 181, 182] (30.9, 30.2, 30.1); band 3427 px a frame
+claude: ghost mean 25.3 levels, max 50.1 at frame 169; worst frames [169, 170, 168] (50.1, 49.8, 49.7); band 8224 px a frame
+## v08_open
+copilot_hum: ghost mean 11.9 levels, max 26.1 at frame 92; worst frames [92, 119, 108] (26.1, 23.5, 21.7); band 6422 px a frame
+claude: ghost mean 8.5 levels, max 52.5 at frame 112; worst frames [112, 114, 115] (52.5, 49.1, 45.9); band 3315 px a frame
+oss_psyll: ghost mean 5.8 levels, max 8.5 at frame 34; worst frames [34, 35, 37] (8.5, 8.5, 8.4); band 5576 px a frame
+## v09_open
+copilot_hum: ghost mean 6.1 levels, max 10.8 at frame 86; worst frames [86, 84, 91] (10.8, 10.7, 10.5); band 5569 px a frame
+oss_psyll: ghost mean 3.9 levels, max 6.5 at frame 108; worst frames [108, 73, 131] (6.5, 5.4, 5.3); band 5880 px a frame
+claude: ghost mean 4.2 levels, max 6.8 at frame 88; worst frames [88, 161, 91] (6.8, 6.7, 6.5); band 3640 px a frame
+## v10_open
+copilot_hum: ghost mean 16.5 levels, max 23.4 at frame 101; worst frames [101, 100, 102] (23.4, 23.3, 23.2); band 2433 px a frame
+claude: ghost mean 11.2 levels, max 16.3 at frame 98; worst frames [98, 96, 116] (16.3, 15.4, 14.8); band 7597 px a frame
+oss_psyll: ghost mean 12.5 levels, max 22.8 at frame 125; worst frames [125, 129, 132] (22.8, 21.8, 21.2); band 5314 px a frame
+## v11_open
+copilot_hum: ghost mean 7.1 levels, max 13.6 at frame 251; worst frames [251, 28, 214] (13.6, 12.6, 12.0); band 5322 px a frame
+claude: ghost mean 8.7 levels, max 14.5 at frame 53; worst frames [53, 51, 89] (14.5, 13.7, 12.9); band 7354 px a frame
+oss_psyll: ghost mean 9.9 levels, max 17.5 at frame 118; worst frames [118, 100, 141] (17.5, 16.4, 16.4); band 3701 px a frame
+## v12_open
+copilot_hum: ghost mean 11.8 levels, max 20.7 at frame 106; worst frames [106, 119, 98] (20.7, 20.5, 20.5); band 4400 px a frame
+claude: ghost mean 7.0 levels, max 9.2 at frame 146; worst frames [146, 91, 57] (9.2, 9.1, 8.6); band 4622 px a frame
+oss_psyll: ghost mean 7.3 levels, max 12.8 at frame 62; worst frames [62, 65, 56] (12.8, 12.7, 12.6); band 5964 px a frame
+## v08_shout
+claude: ghost mean 10.0 levels, max 20.0 at frame 63; worst frames [63, 62, 64] (20.0, 18.9, 18.8); band 3420 px a frame
+## v09_shout
+claude: ghost mean 12.6 levels, max 20.4 at frame 74; worst frames [74, 91, 73] (20.4, 19.7, 19.1); band 4184 px a frame
+## v10_shout
+claude: ghost mean 13.2 levels, max 21.6 at frame 91; worst frames [91, 90, 86] (21.6, 21.4, 21.4); band 7913 px a frame
+## v12_shout
+claude: ghost mean 8.7 levels, max 14.6 at frame 65; worst frames [65, 64, 88] (14.6, 13.6, 13.4); band 4702 px a frame

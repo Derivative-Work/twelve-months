@@ -1,0 +1,56 @@
+{
+  "name": "m3_set_fixes",
+  "run": {
+    "window": [
+      "2026-12-15T14:10:32-05:00",
+      "2026-12-15T14:26:10-05:00"
+    ],
+    "seconds": 937.6,
+    "gpu": {
+      "energy_wh": 130.78,
+      "samples": 938,
+      "peak_power_w": 584.15,
+      "mean_power_w": 501.6,
+      "peak_mem_mib": 31664.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 184.702,
+      "samples": 676,
+      "failed_samples": 7,
+      "peak_power_w": 909.0,
+      "mean_power_w": 724.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T14:10:41-05:00",
+        "2026-12-15T14:26:01-05:00"
+      ],
+      "seconds": 920.0,
+      "gpu": {
+        "energy_wh": 130.283,
+        "samples": 919,
+        "peak_power_w": 584.15,
+        "mean_power_w": 510.4,
+        "peak_mem_mib": 31664.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 183.165,
+        "samples": 668,
+        "failed_samples": 7,
+        "peak_power_w": 909.0,
+        "mean_power_w": 729.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py set_new_house_dark tree_g1f pp_set_street_sign_c100"
+    }
+  ]
+}

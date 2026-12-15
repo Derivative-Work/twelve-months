@@ -103,7 +103,9 @@ def config(entry, clip):
         faces.append({"name": f["name"], "caroler": f["caroler"], "drive": V["drives"][f["drive"]], "crop": crop, "scale": s,
                       "prompt": V["face_prompt"].format(desc=c["desc"], action=V["actions"][f["action"]].format(his=his.lower()),
                                                         His=his, snow=p["snow"].replace("their", his.lower()), shot=p["shot"]),
-                      "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3, **({"props": V["props"]} if V.get("props") else {})}})
+                      "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3, **({"props": V["props"]} if V.get("props") else {}),
+                                                             **({"grow": V["grow"], "grow_top": V.get("grow_top", 0)} if V.get("grow") else {}),
+                                                             **({"include": entry["include"][f["name"]]} if f["name"] in entry.get("include", {}) else {})}})
     onsets = {f"{w.strip('.,!?')} ({w.strip('.,!?')[0].lower()})": round(t, 2) for w, t in words()
               if clip["start"] <= t < clip["end"] and w.strip('.,!?"')[:1].lower() in "mpb"}
     return {
@@ -114,6 +116,7 @@ def config(entry, clip):
                  "sings": clip["sings"], "m_onsets": onsets},
         "out": p.get("out", "{plate}/{clip}").format(plate=plate_name, clip=clip["id"]),
         **({"comp": entry["comp"]} if "comp" in entry else {}),
+        **({"paint": entry["paint"]} if "paint" in entry else {}),
         **({"puffs": entry["puffs"]} if "puffs" in entry else
            {"puffs": V["default_puffs"]} if "faces" not in entry and "default_puffs" in V else {}),
         "plate": str(image), "people": len(people),

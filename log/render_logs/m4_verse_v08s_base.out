@@ -1,0 +1,10 @@
+=== 15:11:42 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_shout.json
+verse_08_v08_shout base_s1226: assets/gen/lipsync/faces/verse_08/v08_shout/base_s1226.mp4 (264.3 s)
+mattes base: assets/gen/lipsync/faces/verse_08/v08_shout/base_s1226_mattes.npz (5, 92, 720, 1280), people found: 5 (11.6 s)
+props base: assets/gen/lipsync/faces/verse_08/v08_shout/base_s1226_props.npz (7, 92, 720, 1280), found: ['paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (23.0 s)
+matte claude: {"object base": 1, "object face": 0, "people in base": 5, "mean IoU base/face": 0.973, "min IoU": 0.951, "person pixels outside the crop (all frames)": 0, "person pixels at an inner crop edge": 27007, "props held (base, face take)": [2, 2], "grown px (all frames)": 26669}
+composite: assets/gen/lipsync/faces/verse_08/v08_shout/comp_s1225.mp4 (92 frames)
+Memory: lowest available 25.2 GB, peak swap 2.2 GB, peak VRAM 31.1 GB
+After stop: 36172 MB available
+Power, whole run: 368 s; GPU 44.062 Wh, mean 429.6 W, peak 579.9 W, peak 31885.0 MiB; UPS 60.689 Wh, mean 649.2 W, peak 792.0 W, ONLINE, 3 failed
+  stage 1: 350 s; GPU 43.92 Wh, mean 451.5 W, peak 579.9 W, peak 31885.0 MiB; UPS 59.907 Wh, mean 669.3 W, peak 792.0 W, ONLINE, 3 failed

@@ -1,0 +1,56 @@
+{
+  "name": "m4_verse_v08s_base",
+  "run": {
+    "window": [
+      "2026-12-15T15:11:33-05:00",
+      "2026-12-15T15:17:41-05:00"
+    ],
+    "seconds": 368.3,
+    "gpu": {
+      "energy_wh": 44.062,
+      "samples": 369,
+      "peak_power_w": 579.9,
+      "mean_power_w": 429.6,
+      "peak_mem_mib": 31885.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 60.689,
+      "samples": 310,
+      "failed_samples": 3,
+      "peak_power_w": 792.0,
+      "mean_power_w": 649.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T15:11:42-05:00",
+        "2026-12-15T15:17:32-05:00"
+      ],
+      "seconds": 350.0,
+      "gpu": {
+        "energy_wh": 43.92,
+        "samples": 350,
+        "peak_power_w": 579.9,
+        "mean_power_w": 451.5,
+        "peak_mem_mib": 31885.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 59.907,
+        "samples": 298,
+        "failed_samples": 3,
+        "peak_power_w": 792.0,
+        "mean_power_w": 669.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_shout.json"
+    }
+  ]
+}

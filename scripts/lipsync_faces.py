@@ -15,6 +15,17 @@ plate is made of several LongCat takes composited.
      through both takes, and the props the person holds (their matte touches that person's more than the others') join
      the union: SAM's "person" leaves a held prop out, and where the hand sits elsewhere in the face take, the base
      take's copy of the lantern or the bells showed beside the face take's (the maintainer's bells on verse 8).
+     SAM's "sleigh bells" mostly finds the lanterns, though, and lost the strand itself, so with "grow" (px) the union
+     also takes, frame by frame, what lies within that distance of it, off the other people, where the two takes
+     disagree (more than "grow_diff" levels, default 30, smoothed; blobs that touch the union): whatever the hand holds,
+     below plate row "grow_top" (default 0), where the hands are; above it, verse 4's pilot take walked a passer-by past
+     his head, and the growth took him in (production log 39). A matte's "include" (["rect" | "ellipse", x0, y0, x1, y1, feather] in plate pixels, the
+     feather a Gaussian sigma in px, 0 if left out; every frame) raises the face take's weight to the shape's by hand and
+     lifts the fade at an inner crop edge inside it: a hand SAM gave to the person behind it comes from the same take as
+     its arm (feathered, so the coat beside it cross-fades instead of breaking), and a held prop's take runs to the
+     crop's edge instead of fading into another take's copy of the prop, which swings elsewhere. A clip's "paint" boxes
+     ([x0, y0, x1, y1]) are then filled from their sides on every frame (OpenCV's Telea inpainting): the strip past that
+     crop's edge where the other takes' copy of the lantern still shows (verse 10's maintainer, production log 39).
      With "plate_mattes" (the plate's people from scripts/face_pass.py measure; production log 19) the tracker starts
      from those people instead of looking for them: on verse 2's plate the text search lost the lead and kept ChatGPT
      only in flashes. The crop
@@ -44,6 +55,7 @@ from pathlib import Path
 
 import tempfile
 
+import cv2
 import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter
@@ -60,8 +72,13 @@ SAM3 = "sam3.1_multiplex_fp16.safetensors"  # Comfy-Org/sam3.1 @7bb8374 (SAM Lic
 
 
 def cut(stems, c, dest):
-    """The clip of the sum of the given stems, 24-bit WAV."""
-    if not dest.exists():
+    """The clip of the sum of the given stems, 24-bit WAV. A file already there must be the clip's length: the lip-sync
+    test's clips share these names, and verse 10's opening once took the test's 5.7 s song (production log 39)."""
+    if dest.exists():
+        info = sf.info(dest)
+        if info.frames != round(c["end"] * info.samplerate) - round(c["start"] * info.samplerate):
+            raise SystemExit(f"{dest} is {info.duration:.3f} s, not this clip's {c['end'] - c['start']:.3f} s: move it to archive/")
+    else:
         x = None
         for src in stems:
             info = sf.info(src)
@@ -258,12 +275,25 @@ def person_at(m, x, y, r=6):
     return k
 
 
+def shape_mask(shapes, crop, H, W):
+    """Shapes in plate pixels, each feathered by its own sigma, as a weight (0 to 1) on the crop."""
+    x0, y0, x1, y1 = crop
+    out = np.zeros((H, W), np.float32)
+    for sh in shapes:
+        im = Image.new("L", (W, H), 0)
+        d = ImageDraw.Draw(im)
+        (d.rectangle if sh[0] == "rect" else d.ellipse)(sh[1:5], fill=255)
+        w = np.asarray(im, np.float32) / 255
+        out = np.maximum(out, ndimage.gaussian_filter(w, sh[5]) if len(sh) > 5 and sh[5] else w)
+    return out[y0:y1, x0:x1]
+
+
 def disk(r):
     y, x = np.ogrid[-r:r + 1, -r:r + 1]
     return x * x + y * y <= r * r
 
 
-def matte_alphas(cfg, out_dir, seed, face, n):
+def matte_alphas(cfg, out_dir, seed, face, n, base=None, ft=None):
     """Per frame, the face take's weight inside its crop (float32, plate pixels), and a report."""
     x0, y0, x1, y1 = face["crop"]
     s, (px, py) = face.get("scale", 2), face["point"]
@@ -295,17 +325,29 @@ def matte_alphas(cfg, out_dir, seed, face, n):
                 ramp[:, :edge] *= v[None, :]
             else:
                 ramp[:, -edge:] *= v[None, ::-1]
-    hard, unions, ious, cut = [], [], [], 0
+    hard, unions, ious, cut, grown = [], [], [], 0, 0
+    inc = shape_mask(m.get("include", []), face["crop"], H, W)
+    ramp = np.maximum(ramp, inc)
     for i in range(n):
         c = np.asarray(Image.fromarray(mc[kc, i].astype(np.uint8) * 255).resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 127
         b = mb[kb, i, y0:y1, x0:x1]
         u = b | c
+        ious.append((b & c).sum() / max(1, u.sum()))  # the person's own two mattes, before props and growth
         if pb is not None:
             u = u | pb[min(i, len(pb) - 1), y0:y1, x0:x1]
         if pc is not None:
             u = u | (np.asarray(Image.fromarray(pc[min(i, len(pc) - 1)].astype(np.uint8) * 255).resize((x1 - x0, y1 - y0), Image.BILINEAR)) > 127)
         cut += int(mb[kb, i].sum() - b.sum())
-        ious.append((b & c).sum() / max(1, u.sum()))
+        if m.get("grow") and base is not None:
+            f = np.asarray(Image.fromarray(ft[i]).resize((x1 - x0, y1 - y0), Image.LANCZOS), np.float32)
+            d = ndimage.gaussian_filter(np.abs(base[i, y0:y1, x0:x1].astype(np.float32) - f).mean(axis=2), 1.0)
+            near = ndimage.binary_dilation(u, structure=disk(m["grow"])) & ~others[i, y0:y1, x0:x1]
+            near[:max(0, m.get("grow_top", 0) - y0)] = False
+            lab, k = ndimage.label(((d > m.get("grow_diff", 30)) & near) | u)
+            keep = np.unique(lab[u])
+            g = np.isin(lab, keep[keep > 0]) & ~u
+            grown += int(g.sum())
+            u = u | ndimage.binary_closing(g, iterations=2) & near
         wide = ndimage.binary_dilation(u, structure=disk(r))
         hard.append((u | (wide & ~others[i, y0:y1, x0:x1])).astype(np.float32))
         unions.append(ndimage.binary_dilation(u, structure=disk(hold)))
@@ -313,7 +355,7 @@ def matte_alphas(cfg, out_dir, seed, face, n):
     for i in range(n):  # a light temporal smoothing, then a spatial feather; the person's own pixels stay at 1
         t = 0.5 * hard[i] + 0.25 * hard[max(0, i - 1)] + 0.25 * hard[min(n - 1, i + 1)]
         a = np.maximum(ndimage.gaussian_filter(t, sigma), unions[i].astype(np.float32)) * ramp
-        alphas.append(a)
+        alphas.append(np.maximum(a, inc))
     near_edge = sum(int((u_[:edge].sum() if y0 else 0) + (u_[-edge:].sum() if y1 < H else 0) +
                         (u_[:, :edge].sum() if x0 else 0) + (u_[:, -edge:].sum() if x1 < W else 0)) for u_ in unions)
     report = {"object base": kb, "object face": kc, "people in base": int(mb.reshape(len(mb), -1).any(1).sum()),
@@ -321,6 +363,8 @@ def matte_alphas(cfg, out_dir, seed, face, n):
               "person pixels outside the crop (all frames)": cut, "person pixels at an inner crop edge": near_edge}
     if pb is not None:
         report["props held (base, face take)"] = held
+    if m.get("grow"):
+        report["grown px (all frames)"] = grown
     return alphas, report
 
 
@@ -341,7 +385,7 @@ def composite(cfg, out_dir, seed):
         x0, y0, x1, y1 = face["crop"]
         n = min(n, len(ft))
         if "matte" in face:
-            alphas, report = matte_alphas(cfg, out_dir, seed, face, n)
+            alphas, report = matte_alphas(cfg, out_dir, seed, face, n, base, ft)
             print(f"matte {face['name']}: {json.dumps(report)}", flush=True)
             np.savez_compressed(out_dir / f"{cfg.get('comp', 'comp')}_s{seed}_{face['name']}_alpha.npz",
                                 alpha=np.stack(alphas).astype(np.float16), crop=np.array(face["crop"]))
@@ -353,6 +397,12 @@ def composite(cfg, out_dir, seed):
             f = np.asarray(Image.fromarray(ft[i]).resize((x1 - x0, y1 - y0), Image.LANCZOS), np.float32)
             region = base[i, y0:y1, x0:x1].astype(np.float32) * (1 - a) + f * a
             base[i, y0:y1, x0:x1] = np.clip(region + 0.5, 0, 255).astype(np.uint8)
+    for x0, y0, x1, y1 in cfg.get("paint", []):  # filled from the box's sides, in a window round it
+        X0, Y0, X1, Y1 = max(0, x0 - 16), max(0, y0 - 16), min(W, x1 + 16), min(H, y1 + 16)
+        hole = np.zeros((Y1 - Y0, X1 - X0), np.uint8)
+        hole[y0 - Y0:y1 - Y0, x0 - X0:x1 - X0] = 255
+        for i in range(n):
+            base[i, Y0:Y1, X0:X1] = cv2.inpaint(np.ascontiguousarray(base[i, Y0:Y1, X0:X1]), hole, 3, cv2.INPAINT_TELEA)
     dest = out_dir / f"{cfg.get('comp', 'comp')}_s{seed}.mp4"
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "14", "-preset", "slow",

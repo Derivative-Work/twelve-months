@@ -5,6 +5,10 @@
     "sleigh bells"
   ],
   "props_note": "SAM 3.1 prompt words for the props the carolers hold (lipsync_faces.py, matte 'props'; production log 37): a held prop joins its carrier's matte, so the base take's copy of it no longer shows beside the face take's.",
+  "grow": 40,
+  "grow_note": "lipsync_faces.py matte 'grow' (production log 39): SAM's 'sleigh bells' mostly finds the lanterns and lost the strand, so the matte also takes what lies within 40 px of the person, off the others, where the two takes disagree: whatever the hand holds.",
+  "grow_top": 360,
+  "grow_top_note": "The growth stops above the frame's middle row: the hands and what they hold are below it on every plate, and above it the pilot's take on verse 4 walked a passer-by past his head (production log 39).",
   "base_cast": {
     "4": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf",
     "5": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool"
@@ -271,7 +275,9 @@
           "name": "claude"
         }
       ],
-      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs.",
+      "base_seed": 1226,
+      "base_seed_note": "The base take on 1225 raised a lantern's rim at the bottom edge under the maintainer's bells for the shout's last 1.2 s (frames 62-91): a third lantern in her hands (production log 39)."
     },
     {
       "id": "v09_open",
@@ -309,7 +315,36 @@
       "start": 182.8,
       "end": 189.68,
       "sings": "lead",
-      "line": "In the tenth month of outage, my true love gave to me"
+      "line": "In the tenth month of outage, my true love gave to me",
+      "include": {
+        "oss_psyll": [
+          [
+            "rect",
+            650,
+            514,
+            752,
+            617,
+            4
+          ],
+          [
+            "rect",
+            768,
+            600,
+            800,
+            720,
+            2
+          ]
+        ]
+      },
+      "include_note": "SAM gave the maintainer's ringed hand to the lead behind it, so the hand came from the lead's take and the maintainer's sleeve from hers, with a dark notch at the wrist; the first box (every hand's place in the base and both takes, x 654-751, y 518-614), feathered so the lead's lapel beside it cross-fades, takes the hand from her take. The second lifts the fade at her crop's right edge (x 789) beside her lantern, which the other takes swing out to x 792, and \"paint\" fills the strip past that edge from its sides (production log 39).",
+      "paint": [
+        [
+          789,
+          600,
+          798,
+          720
+        ]
+      ]
     },
     {
       "id": "v10_shout",

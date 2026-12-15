@@ -1,0 +1,17 @@
+=== 14:10:41 .venv/bin/python -I scripts/stills.py set_new_house_dark tree_g1f pp_set_street_sign_c100
+set_new_house_dark seed 1225: assets/gen/stills/set_new_house_dark/set_new_house_dark_s1225.png (82.9 s)
+set_new_house_dark seed 1226: assets/gen/stills/set_new_house_dark/set_new_house_dark_s1226.png (68.2 s)
+set_new_house_dark seed 1227: assets/gen/stills/set_new_house_dark/set_new_house_dark_s1227.png (68.2 s)
+set_new_house_dark seed 1228: assets/gen/stills/set_new_house_dark/set_new_house_dark_s1228.png (68.2 s)
+tree_g1f seed 1225: assets/gen/stills/tree_g1f/tree_g1f_v3_s1225.png (106.4 s)
+tree_g1f seed 1226: assets/gen/stills/tree_g1f/tree_g1f_v3_s1226.png (97.1 s)
+tree_g1f seed 1227: assets/gen/stills/tree_g1f/tree_g1f_v3_s1227.png (97.1 s)
+tree_g1f seed 1228: assets/gen/stills/tree_g1f/tree_g1f_v3_s1228.png (97.1 s)
+pp_set_street_sign_c100 seed 1225: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_s1225.png (60.3 s)
+pp_set_street_sign_c100 seed 1226: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_s1226.png (58.1 s)
+pp_set_street_sign_c100 seed 1227: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_s1227.png (58.1 s)
+pp_set_street_sign_c100 seed 1228: assets/gen/stills/pp_set_street_sign_c100/pp_set_street_sign_c100_s1228.png (58.1 s)
+Memory: lowest available 28.2 GB, peak swap 3.3 GB, peak VRAM 31.3 GB
+After stop: 34642 MB available
+Power, whole run: 938 s; GPU 130.78 Wh, mean 501.6 W, peak 584.15 W, peak 31664.0 MiB; UPS 184.702 Wh, mean 724.2 W, peak 909.0 W, ONLINE, 7 failed
+  stage 1: 920 s; GPU 130.283 Wh, mean 510.4 W, peak 584.15 W, peak 31664.0 MiB; UPS 183.165 Wh, mean 729.8 W, peak 909.0 W, ONLINE, 7 failed

@@ -22,7 +22,8 @@
       1280,
       720
     ],
-    "prompt": "At night, five carolers stand together huddled together outside a house's open front door in a hard wind, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, wind drives the snow sideways, and a roofed new house stands dark across the street. Medium shot, still camera."
+    "prompt": "At night, five carolers stand together huddled together outside a house's open front door in a hard wind, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, wind drives the snow sideways, and a roofed new house stands dark across the street. Medium shot, still camera.",
+    "seed": 1226
   },
   "faces": [
     {
@@ -50,7 +51,9 @@
         "props": [
           "paper lantern",
           "sleigh bells"
-        ]
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     }
   ],
