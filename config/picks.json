@@ -25,10 +25,10 @@
     "cast_oss_pin": "cast_oss_pin_v3_s1227",
     "sheet_oss_hero": "sheet_oss_hero_s1227",
     "verse_02": "verse_02_v3_s1225",
-    "verse_04": "verse_04_v3_s1226",
-    "verse_05": "verse_05_v3_s1225",
+    "verse_04": "verse_04_v4_s1226",
+    "verse_05": "verse_05_v4_s1225",
     "verse_06": "verse_06_v3_s1226",
-    "verse_08": "verse_08_v3_s1227",
+    "verse_08": "verse_08_v5_s1228",
     "verse_09": "verse_09_v3_s1225",
     "verse_10": "verse_10_v2_s1227",
     "verse_11": "verse_11_v3_s1225",
@@ -91,6 +91,11 @@
     "pp_verse_12_twin_hold_e100": "pp_verse_12_twin_hold_e100_s1227",
     "pp_verse_12_pilot_coat_e100": "pp_verse_12_pilot_coat_e100_s1225",
     "pp_verse_06_lantern_b2_e100": "pp_verse_06_lantern_b2_e100_s1226",
-    "pp_verse_08_lantern_hold_m100": "pp_verse_08_lantern_hold_m100_s1225"
+    "pp_verse_08_lantern_hold_m100": "pp_verse_08_lantern_hold_m100_s1225",
+    "pp_verse_05_v4_pin_m100": "pp_verse_05_v4_pin_m100_s1225",
+    "pp_verse_05_v4_twin_tab_m100": "pp_verse_05_v4_twin_tab_m100_s1226",
+    "pp_verse_05_v4_bells_e100": "pp_verse_05_v4_bells_e100_s1228",
+    "pp_verse_08_v5_maint_bells2_m100": "pp_verse_08_v5_maint_bells2_m100_s1225",
+    "pp_verse_08_v5_lead_e_e100": "pp_verse_08_v5_lead_e_e100_s1226"
   }
 }

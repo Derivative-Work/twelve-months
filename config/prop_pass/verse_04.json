@@ -1,5 +1,5 @@
 {
-  "_doc": "Prop pass on the verse plate verse_04_v3_s1226 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's. Inpainted inside hand-drawn masks at 0.90 and 1.00: the first test, from noise, redrew the crops' backgrounds, light and people; the second, img2img from the crop at 0.70 and 0.85, kept them but added hands only at 0.85 (with a colour shift) and never changed the bells.",
+  "_doc": "Prop pass on the verse plate verse_04_v3_s1226 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's. Inpainted inside hand-drawn masks at 0.90 and 1.00: the first test, from noise, redrew the crops' backgrounds, light and people; the second, img2img from the crop at 0.70 and 0.85, kept them but added hands only at 0.85 (with a colour shift) and never changed the bells. Retired by production log 31 (human interventions 25: the lead's right arm bent where no elbow could be, in verse 04 and 08; verse 05's raised hands): the plate is now verse_04_v4_s1226, which needs no prop pass. Its takes and this config stay.",
   "plate": "verse_04",
   "take": "verse_04_v3_s1226",
   "out": "verse_04_v3_s1226_pp",

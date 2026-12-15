@@ -1,0 +1,13 @@
+=== 23:04:47 .venv/bin/python -I scripts/stills.py pp_verse_08_v5_lead_e_e100 pp_verse_08_v5_lead_ec_e100 --seeds 1225,1226,1227,1228
+pp_verse_08_v5_lead_e_e100 seed 1225: assets/gen/stills/pp_verse_08_v5_lead_e_e100/pp_verse_08_v5_lead_e_e100_s1225.png (60.2 s)
+pp_verse_08_v5_lead_e_e100 seed 1226: assets/gen/stills/pp_verse_08_v5_lead_e_e100/pp_verse_08_v5_lead_e_e100_s1226.png (55.1 s)
+pp_verse_08_v5_lead_e_e100 seed 1227: assets/gen/stills/pp_verse_08_v5_lead_e_e100/pp_verse_08_v5_lead_e_e100_s1227.png (55.1 s)
+pp_verse_08_v5_lead_e_e100 seed 1228: assets/gen/stills/pp_verse_08_v5_lead_e_e100/pp_verse_08_v5_lead_e_e100_s1228.png (55.1 s)
+pp_verse_08_v5_lead_ec_e100 seed 1225: assets/gen/stills/pp_verse_08_v5_lead_ec_e100/pp_verse_08_v5_lead_ec_e100_s1225.png (56.4 s)
+pp_verse_08_v5_lead_ec_e100 seed 1226: assets/gen/stills/pp_verse_08_v5_lead_ec_e100/pp_verse_08_v5_lead_ec_e100_s1226.png (55.2 s)
+pp_verse_08_v5_lead_ec_e100 seed 1227: assets/gen/stills/pp_verse_08_v5_lead_ec_e100/pp_verse_08_v5_lead_ec_e100_s1227.png (55.1 s)
+pp_verse_08_v5_lead_ec_e100 seed 1228: assets/gen/stills/pp_verse_08_v5_lead_ec_e100/pp_verse_08_v5_lead_ec_e100_s1228.png (55.1 s)
+Memory: lowest available 32.4 GB, peak swap 2.1 GB, peak VRAM 31.2 GB
+After stop: 36516 MB available
+Power, whole run: 465 s; GPU 62.507 Wh, mean 482.7 W, peak 585.27 W, peak 32080.0 MiB; UPS 89.347 Wh, mean 676.2 W, peak 765.0 W, ONLINE, 11 failed
+  stage 1: 447 s; GPU 61.952 Wh, mean 499.3 W, peak 585.27 W, peak 32080.0 MiB; UPS 86.888 Wh, mean 700.5 W, peak 765.0 W, ONLINE, 10 failed

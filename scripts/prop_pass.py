@@ -15,7 +15,10 @@ px): crops writes <region>_mask.png and the items inpaint (scripts/stills.py "ma
 around it (OpenCV's inpainting) before the pass, into <region>_clear.png, the pass's image 1 and init, and joins the
 mask: a pass that has to remove or replace something (old bells, a lantern too many, a hand too many) first clears it,
 then only adds (production log 23). A clear shape's sixth item, a box of the plate, fills it with that patch's median
-colour and a matched grain in place of the blur (a dark coat where a lantern's light would bleed in). But what it cleared comes back as the blur it was given, so a pass named "t..."
+colour and a matched grain in place of the blur (a dark coat where a lantern's light would bleed in); with a
+seventh item "clone", the patch itself, tiled mirrored (a coat's snow flecks: a flat fill came back as a smooth block;
+a patch ending at the shape's top edge is mirrored about it), and with an eighth, a box beside the shape, each row's
+colour from that box's columns at the same height. But what it cleared comes back as the blur it was given, so a pass named "t..."
 (texture) follows: no references at all, the init (the cleared crop) at that strength (0.55, 0.70) inside the mask,
 and the region's "tex" says what is there (wool coat, skin) so the model draws its texture back. A region's
 "init_from" (another region with the same box) starts from that region's picked take instead of the plate (cleared
@@ -28,7 +31,9 @@ place; others by the box; regions in order, so a later one lies over an earlier.
 out of both. With "edit_from_clear", an edit's image 1 is its own (or its "ref_out") crop with the "clear" shapes
 filled: hands and props held in the wrong place, which an edit otherwise copies back where they were (production log 30).
 A region's "unmask" (shapes) is cut from its mask after the takes are made: where a clear came back as a blur
-and the plate's own pixels read better (production log 30).
+and the plate's own pixels read better (production log 30). A region's "recolour", [[shape, box], ...]: inside the shape (feathered) its
+mean Lab hue moved to the box's, its chroma to the box's scaled by their lightness, its lightness kept: a hand
+drawn red, in its owner's skin (production log 31).
 
 crops    cuts each region from the plate take into assets/gen/prop_pass/<take>/<region>_crop.png and writes the stills
          items pp_<plate>_<region> (stage prop_pass, "takes" seeds) into config/stills.json: no init, refs [the crop,
@@ -135,7 +140,25 @@ def crops():
             filled = cv2.inpaint(raw, hole, 15, cv2.INPAINT_TELEA).astype(np.float32)
             src = np.asarray(plate, np.float32)
             for sh in r["clear"]:
-                if len(sh) == 6:  # the colour of a patch of the plate (sample box) in place of the blur, with grain
+                if len(sh) >= 7 and sh[6] == "clone":  # the patch itself, tiled mirrored (no joins): rows and
+                    from scipy import ndimage  # columns from their own, or, with the patch right above the shape,
+                    sx0, sy0, sx1, sy1 = sh[5]  # rows mirrored about the shape's top edge, so they meet seamlessly
+                    patch = src[sy0:sy1, sx0:sx1]  # (snow on a coat: a flat fill came back as a smooth block, log 31)
+                    ph, pw = patch.shape[:2]
+
+                    def refl(i, n):
+                        i = np.mod(i, 2 * n)
+                        return np.where(i < n, i, 2 * n - 1 - i)
+                    rows = np.arange(y0, y1)
+                    top = sh[2]
+                    ri = refl(2 * top - 1 - rows - sy0 if sy1 == top else rows - sy0, ph)
+                    tile = patch[ri][:, refl(np.arange(x0, x1) - sx0, pw)]
+                    if len(sh) == 8:  # each row's colour from a strip of the plate beside the shape: a coat lit
+                        ax0, _, ax1, _ = sh[7]  # warmer lower down, which a patch from one height gets wrong (log 31)
+                        want = ndimage.gaussian_filter1d(np.median(src[y0:y1, ax0:ax1], 1), 8, axis=0)
+                        have = ndimage.gaussian_filter1d(np.median(tile, 1), 8, axis=0)
+                        tile = tile + (want - have)[:, None, :]
+                elif len(sh) == 6:  # the colour of a patch of the plate (sample box) in place of the blur, with grain
                     from scipy import ndimage
                     sx0, sy0, sx1, sy1 = sh[5]
                     patch = src[sy0:sy1, sx0:sx1].reshape(-1, 3)
@@ -143,8 +166,10 @@ def crops():
                     grain = ndimage.gaussian_filter(rng.normal(size=(y1 - y0, x1 - x0)), 1.0)
                     grain = grain / (grain.std() + 1e-6) * min(4.0, float(patch.std(0).mean()))
                     tile = np.median(patch, 0)[None, None, :] + grain[..., None]
-                    a = ndimage.gaussian_filter(np.asarray(shapes([sh], r["box"]), np.float32) / 255, 2)[..., None]
-                    filled = filled * (1 - a) + tile * a
+                else:
+                    continue
+                a = ndimage.gaussian_filter(np.asarray(shapes([sh], r["box"]), np.float32) / 255, 2)[..., None]
+                filled = filled * (1 - a) + tile * a
             Image.fromarray(np.clip(filled + 0.5, 0, 255).astype(np.uint8)).save(crop)
         mask_path = None
         if r.get("mask") or r.get("clear"):
@@ -262,6 +287,21 @@ def layered(upto=None, cells=None):
             a[y0:y1, x0:x1, 0] = np.asarray(Image.open(spec.get("mask") or spec["compose_mask"]).convert("L"),
                                             np.float32) / 255
         out = out * (1 - a) + placed * a
+        for shape, like in r.get("recolour", []):  # a take's skin in its owner's colour: inside the shape (feathered),
+            import cv2  # its mean hue (Lab a*, b*) moved to that of the box "like" (her own skin), its chroma to the
+            from scipy import ndimage  # box's scaled by their lightness (a hand in shadow beside one in lantern light)
+            w = ndimage.gaussian_filter(np.asarray(shapes([shape], [0, 0, W, H]), np.float32) / 255, 3)
+            lab = cv2.cvtColor(np.clip(out + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+            lx0, ly0, lx1, ly1 = like
+            ref = lab[ly0:ly1, lx0:lx1].reshape(-1, 3).mean(0)
+            core = lab[w > 0.5].mean(0)  # the shape's core, not its feathered rim (a jacket round a hand)
+            have = core[1:]
+            want = 128 + (ref[1:] - 128) * min(1.0, core[0] / ref[0])
+            lab[..., 1:] += (want - have)[None, None, :] * w[..., None]
+            rgb = cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+            out = out * (1 - w[..., None]) + rgb * w[..., None]
+            if cells is not None:
+                print(f"{name}: recoloured {shape[:5]} a*, b* {np.round(have - 128, 1)} -> {np.round(want - 128, 1)}")
         if cells is not None:
             print(f"{name}: {stem}, box {r['box']}, shift dx {dx} dy {dy}")
             cells.append((name, Image.fromarray(plate[y0:y1, x0:x1].astype(np.uint8)),

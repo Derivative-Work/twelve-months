@@ -1,5 +1,5 @@
 {
-  "_doc": "Prop pass on the verse plate verse_08_v3_s1227 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's; what must go is cleared first.",
+  "_doc": "Prop pass on the verse plate verse_08_v3_s1227 (scripts/prop_pass.py; production log 23): regions boxed by hand where a lantern floats with no hand or the bells are not the prop's; what must go is cleared first. Retired by production log 31 (human interventions 25: the lead's right arm bent where no elbow could be, in verse 04 and 08; verse 05's raised hands): the plate is now verse_08_v5_s1228 (config/prop_pass/verse_08_v5.json). Its takes and this config stay.",
   "plate": "verse_08",
   "take": "verse_08_v3_s1227",
   "out": "verse_08_v3_s1227_pp",

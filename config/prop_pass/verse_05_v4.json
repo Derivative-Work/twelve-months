@@ -1,0 +1,90 @@
+{
+  "_doc": "Prop pass on the verse plate verse_05_v4_s1225 (scripts/prop_pass.py; production log 31; human interventions 25): the maintainer's open-padlock pin also on the lapel of the man in the teal beanie; her bells three round bells on a short leather loop, not the prop's strap; a leather tab in the twin's fist. Region names carry v4 so that their items (pp_verse_05_v4_...) stay apart from the v3 plate's (config/prop_pass/verse_05.json).",
+  "plate": "verse_05",
+  "take": "verse_05_v4_s1225",
+  "out": "verse_05_v4_s1225_pp",
+  "takes": 4,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "v4_pin": {
+      "_note": "The pin is hers (cast); she wears it, dark, at (715-730, 450-480).",
+      "box": [
+        640,
+        180,
+        900,
+        440
+      ],
+      "clear": [
+        [
+          "rect",
+          769,
+          266,
+          805,
+          307,
+          [
+            765,
+            308,
+            785,
+            328
+          ]
+        ]
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The lapel of the camel wool overcoat of the man in the teal beanie is plain, with nothing pinned on it: the same fine camel wool and the soft fold of the lapel, lit warmly from below. Nothing else changes."
+    },
+    "v4_twin_tab": {
+      "box": [
+        140,
+        420,
+        380,
+        660
+      ],
+      "clear": [
+        [
+          "rect",
+          236,
+          514,
+          268,
+          560
+        ]
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The woman in the dove-grey coat holds her glowing paper lantern by the top of its thin dark wire handle, the wire rising into her fist; nothing else is in her hand, and behind and below her fist is her grey wool coat. Nothing else changes."
+    },
+    "v4_bells": {
+      "_note": "An edit in bells_big's box (config/prop_pass/verse_05.json), her face in it, since small crops of a coat drew new scenes (production log 26); only the mask is laid back.",
+      "box": [
+        330,
+        150,
+        880,
+        720
+      ],
+      "mask": [
+        [
+          "rect",
+          500,
+          565,
+          625,
+          720
+        ]
+      ],
+      "mask_feather": 10,
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The three round brass bells on a short leather loop that hang from her right hand are gone, and in their place hangs the strap of sleigh bells from {prop_bells}: the silver-haired woman in the olive-green waxed jacket holds its leather loop in her right hand together with her lantern's wire handle, and the dark leather strap with its seven round brass bells in one row hangs straight down from her fist in front of the glowing paper lantern. Nothing else changes."
+    }
+  }
+}

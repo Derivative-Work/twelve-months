@@ -1,0 +1,17 @@
+=== 20:15:34 .venv/bin/python -I scripts/stills.py verse_04 verse_05 verse_08
+verse_04 seed 1225: assets/gen/stills/verse_04/verse_04_v4_s1225.png (345.7 s)
+verse_04 seed 1226: assets/gen/stills/verse_04/verse_04_v4_s1226.png (343.6 s)
+verse_04 seed 1227: assets/gen/stills/verse_04/verse_04_v4_s1227.png (345.8 s)
+verse_04 seed 1228: assets/gen/stills/verse_04/verse_04_v4_s1228.png (345.8 s)
+verse_05 seed 1225: assets/gen/stills/verse_05/verse_05_v4_s1225.png (345.6 s)
+verse_05 seed 1226: assets/gen/stills/verse_05/verse_05_v4_s1226.png (344.5 s)
+verse_05 seed 1227: assets/gen/stills/verse_05/verse_05_v4_s1227.png (343.5 s)
+verse_05 seed 1228: assets/gen/stills/verse_05/verse_05_v4_s1228.png (344.5 s)
+verse_08 seed 1225: assets/gen/stills/verse_08/verse_08_v4_s1225.png (344.5 s)
+verse_08 seed 1226: assets/gen/stills/verse_08/verse_08_v4_s1226.png (344.5 s)
+verse_08 seed 1227: assets/gen/stills/verse_08/verse_08_v4_s1227.png (345.5 s)
+verse_08 seed 1228: assets/gen/stills/verse_08/verse_08_v4_s1228.png (343.5 s)
+Memory: lowest available 32.1 GB, peak swap 2.0 GB, peak VRAM 29.5 GB
+After stop: 36407 MB available
+Power, whole run: 4154 s; GPU 613.757 Wh, mean 531.7 W, peak 573.89 W, peak 30224.0 MiB; UPS 822.287 Wh, mean 719.7 W, peak 756.0 W, ONLINE, 20 failed
+  stage 1: 4137 s; GPU 613.357 Wh, mean 533.8 W, peak 573.89 W, peak 30224.0 MiB; UPS 821.373 Wh, mean 721.2 W, peak 756.0 W, ONLINE, 20 failed

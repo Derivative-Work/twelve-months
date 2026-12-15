@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass15",
+  "run": {
+    "window": [
+      "2026-12-14T22:19:05-05:00",
+      "2026-12-14T22:42:25-05:00"
+    ],
+    "seconds": 1399.8,
+    "gpu": {
+      "energy_wh": 197.952,
+      "samples": 1400,
+      "peak_power_w": 584.71,
+      "mean_power_w": 508.7,
+      "peak_mem_mib": 32096.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 273.755,
+      "samples": 1331,
+      "failed_samples": 21,
+      "peak_power_w": 774.0,
+      "mean_power_w": 719.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T22:19:14-05:00",
+        "2026-12-14T22:42:17-05:00"
+      ],
+      "seconds": 1383.0,
+      "gpu": {
+        "energy_wh": 197.582,
+        "samples": 1382,
+        "peak_power_w": 584.71,
+        "mean_power_w": 514.6,
+        "peak_mem_mib": 32096.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 273.345,
+        "samples": 1322,
+        "failed_samples": 20,
+        "peak_power_w": 774.0,
+        "mean_power_w": 723.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_05_v4_pin_m100 pp_verse_05_v4_twin_tab_m100 pp_verse_05_v4_bells_e100 pp_verse_08_v5_lead_hand_m100 pp_verse_08_v5_maint_bells_m100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

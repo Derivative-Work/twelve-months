@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-14T23:14:30-05:00	2026-12-14T23:14:39-05:00	for t in verse_04_v4_s1226 verse_05_v4_s1225_pp verse_08_v5_s1228_pp; do p=${t%%_v[0-9]_*}; .venv/bin/python -I scripts/face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 --config config/face_pass/$p.json || exit 1; done

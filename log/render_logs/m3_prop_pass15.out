@@ -1,0 +1,25 @@
+=== 22:19:14 .venv/bin/python -I scripts/stills.py pp_verse_05_v4_pin_m100 pp_verse_05_v4_twin_tab_m100 pp_verse_05_v4_bells_e100 pp_verse_08_v5_lead_hand_m100 pp_verse_08_v5_maint_bells_m100 --seeds 1225,1226,1227,1228
+pp_verse_05_v4_pin_m100 seed 1225: assets/gen/stills/pp_verse_05_v4_pin_m100/pp_verse_05_v4_pin_m100_s1225.png (60.1 s)
+pp_verse_05_v4_pin_m100 seed 1226: assets/gen/stills/pp_verse_05_v4_pin_m100/pp_verse_05_v4_pin_m100_s1226.png (55.1 s)
+pp_verse_05_v4_pin_m100 seed 1227: assets/gen/stills/pp_verse_05_v4_pin_m100/pp_verse_05_v4_pin_m100_s1227.png (55.1 s)
+pp_verse_05_v4_pin_m100 seed 1228: assets/gen/stills/pp_verse_05_v4_pin_m100/pp_verse_05_v4_pin_m100_s1228.png (55.1 s)
+pp_verse_05_v4_twin_tab_m100 seed 1225: assets/gen/stills/pp_verse_05_v4_twin_tab_m100/pp_verse_05_v4_twin_tab_m100_s1225.png (58.1 s)
+pp_verse_05_v4_twin_tab_m100 seed 1226: assets/gen/stills/pp_verse_05_v4_twin_tab_m100/pp_verse_05_v4_twin_tab_m100_s1226.png (57.1 s)
+pp_verse_05_v4_twin_tab_m100 seed 1227: assets/gen/stills/pp_verse_05_v4_twin_tab_m100/pp_verse_05_v4_twin_tab_m100_s1227.png (56.1 s)
+pp_verse_05_v4_twin_tab_m100 seed 1228: assets/gen/stills/pp_verse_05_v4_twin_tab_m100/pp_verse_05_v4_twin_tab_m100_s1228.png (56.1 s)
+pp_verse_05_v4_bells_e100 seed 1225: assets/gen/stills/pp_verse_05_v4_bells_e100/pp_verse_05_v4_bells_e100_s1225.png (91.2 s)
+pp_verse_05_v4_bells_e100 seed 1226: assets/gen/stills/pp_verse_05_v4_bells_e100/pp_verse_05_v4_bells_e100_s1226.png (89.4 s)
+pp_verse_05_v4_bells_e100 seed 1227: assets/gen/stills/pp_verse_05_v4_bells_e100/pp_verse_05_v4_bells_e100_s1227.png (89.2 s)
+pp_verse_05_v4_bells_e100 seed 1228: assets/gen/stills/pp_verse_05_v4_bells_e100/pp_verse_05_v4_bells_e100_s1228.png (89.4 s)
+pp_verse_08_v5_lead_hand_m100 seed 1225: assets/gen/stills/pp_verse_08_v5_lead_hand_m100/pp_verse_08_v5_lead_hand_m100_s1225.png (57.1 s)
+pp_verse_08_v5_lead_hand_m100 seed 1226: assets/gen/stills/pp_verse_08_v5_lead_hand_m100/pp_verse_08_v5_lead_hand_m100_s1226.png (55.2 s)
+pp_verse_08_v5_lead_hand_m100 seed 1227: assets/gen/stills/pp_verse_08_v5_lead_hand_m100/pp_verse_08_v5_lead_hand_m100_s1227.png (55.1 s)
+pp_verse_08_v5_lead_hand_m100 seed 1228: assets/gen/stills/pp_verse_08_v5_lead_hand_m100/pp_verse_08_v5_lead_hand_m100_s1228.png (56.1 s)
+pp_verse_08_v5_maint_bells_m100 seed 1225: assets/gen/stills/pp_verse_08_v5_maint_bells_m100/pp_verse_08_v5_maint_bells_m100_s1225.png (88.1 s)
+pp_verse_08_v5_maint_bells_m100 seed 1226: assets/gen/stills/pp_verse_08_v5_maint_bells_m100/pp_verse_08_v5_maint_bells_m100_s1226.png (86.1 s)
+pp_verse_08_v5_maint_bells_m100 seed 1227: assets/gen/stills/pp_verse_08_v5_maint_bells_m100/pp_verse_08_v5_maint_bells_m100_s1227.png (86.1 s)
+pp_verse_08_v5_maint_bells_m100 seed 1228: assets/gen/stills/pp_verse_08_v5_maint_bells_m100/pp_verse_08_v5_maint_bells_m100_s1228.png (86.2 s)
+Memory: lowest available 32.2 GB, peak swap 2.0 GB, peak VRAM 31.3 GB
+After stop: 36410 MB available
+Power, whole run: 1400 s; GPU 197.952 Wh, mean 508.7 W, peak 584.71 W, peak 32096.0 MiB; UPS 273.755 Wh, mean 719.3 W, peak 774.0 W, ONLINE, 21 failed
+  stage 1: 1383 s; GPU 197.582 Wh, mean 514.6 W, peak 584.71 W, peak 32096.0 MiB; UPS 273.345 Wh, mean 723.1 W, peak 774.0 W, ONLINE, 20 failed

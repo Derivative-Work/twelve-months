@@ -1,0 +1,348 @@
+{
+  "_doc": "Prop pass on the verse plate verse_08_v5_s1228 (scripts/prop_pass.py; production log 31; human interventions 25): the strap of bells hangs from the lead's left hand; it goes to the maintainer's left hand, which hangs below the frame. Region names carry v5 so that their items (pp_verse_08_v5_...) stay apart from the v3 plate's (config/prop_pass/verse_08.json).",
+  "plate": "verse_08",
+  "take": "verse_08_v5_s1228",
+  "out": "verse_08_v5_s1228_pp",
+  "takes": 4,
+  "ramp": 24,
+  "mask_feather": 6,
+  "regions": {
+    "v5_lead_hand": {
+      "_note": "The fist, the strap and the bells cleared to the colour of his coat (sampled left of them), so image 1 holds nothing for the inpaint to copy back; the clear stops at x 795, short of her lantern (805).",
+      "box": [
+        560,
+        380,
+        860,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          672,
+          452,
+          795,
+          720,
+          [
+            600,
+            560,
+            650,
+            640
+          ]
+        ]
+      ],
+      "mask_feather": 4,
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The young man's left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; around it his charcoal wool overcoat dusted with snow. Nothing else changes.",
+      "skip": "replaced by v5_lead_hand2: the flat fill came back as a smooth dark block, its straight top and left edges a step against the coat's snow flecks (production log 31)"
+    },
+    "v5_maint_bells": {
+      "_note": "Her left arm hangs straight down past the frame's foot; the inpaint bends it at the elbow (y about 580) so that the hand and the bells show.",
+      "box": [
+        960,
+        380,
+        1280,
+        720
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              1100,
+              560
+            ],
+            [
+              1185,
+              552
+            ],
+            [
+              1238,
+              600
+            ],
+            [
+              1250,
+              720
+            ],
+            [
+              1088,
+              720
+            ]
+          ]
+        ]
+      ],
+      "mask_feather": 8,
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The older woman's left arm, in the sleeve of her olive-green field jacket, comes down at her side and bends at the elbow, and her left hand, brown like her face, holds the leather loop of the strap of sleigh bells from {prop_bells} beside her hip, the dark leather strap with its seven round brass bells in one row hanging straight down from her fist. Nothing else changes.",
+      "skip": "replaced by v5_maint_bells2 s1225: here a second, tan strap (s1226) or a hand orange beside her face's brown (s1225, s1228; production log 31)"
+    },
+    "v5_lead_hand2": {
+      "_note": "As v5_lead_hand, the clear filled with the coat beside it (x 615-680, below the lapel at y 545), snow flecks and all ('clone'), and a wider feather, so that the take keeps the coat's texture to its edges.",
+      "box": [
+        560,
+        380,
+        860,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          672,
+          450,
+          792,
+          720,
+          [
+            615,
+            545,
+            680,
+            720
+          ],
+          "clone"
+        ]
+      ],
+      "mask_feather": 10,
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The young man's left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; around it his charcoal wool overcoat flecked all over with snow, as it is around it. Nothing else changes.",
+      "skip": "replaced by v5_lead_hand3: the clone came from the coat low down, lit warm by his lantern, and every take was a brown block against the cooler coat above it (production log 31)"
+    },
+    "v5_maint_bells2": {
+      "_note": "As v5_maint_bells, said again: v5_maint_bells' takes held a second, tan strap (s1226) or a hand orange beside her face's brown (s1225, s1228). Picked s1225; its hand came out maroon beside her right hand's brown, so its colour is moved to her right hand's skin ('recolour').",
+      "box": [
+        960,
+        380,
+        1280,
+        720
+      ],
+      "mask": [
+        [
+          "poly",
+          [
+            [
+              1100,
+              560
+            ],
+            [
+              1185,
+              552
+            ],
+            [
+              1238,
+              600
+            ],
+            [
+              1250,
+              720
+            ],
+            [
+              1088,
+              720
+            ]
+          ]
+        ]
+      ],
+      "mask_feather": 8,
+      "props": [
+        "prop_bells"
+      ],
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The older woman's left arm, in the sleeve of her olive-green field jacket, comes down at her side and bends at the elbow, and her left hand, the same deep brown as her face, in the cool blue light of the street, holds in its fist the leather loop at the top of the strap of sleigh bells from {prop_bells}, beside her hip; the one dark leather strap with its seven round brass bells in one row hangs straight down from her fist, and nothing else hangs from her hand. Nothing else changes.",
+      "recolour": [
+        [
+          [
+            "ellipse",
+            1106,
+            564,
+            1160,
+            630
+          ],
+          [
+            845,
+            452,
+            895,
+            490
+          ]
+        ]
+      ]
+    },
+    "v5_lead_hand3": {
+      "_note": "As v5_lead_hand2, each row of the clone coloured as the coat just left of the clear at that height (x 645-672), and the mask 12 px wider than the clear on the left and the top, so the take draws its own way into the plate's coat.",
+      "box": [
+        560,
+        380,
+        860,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          672,
+          450,
+          792,
+          720,
+          [
+            615,
+            545,
+            680,
+            720
+          ],
+          "clone",
+          [
+            645,
+            380,
+            672,
+            720
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "rect",
+          660,
+          438,
+          792,
+          720
+        ]
+      ],
+      "mask_feather": 10,
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The young man's left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; around it his charcoal wool overcoat flecked all over with snow, as it is around it. Nothing else changes.",
+      "skip": "replaced by v5_lead_hand4: the colours met, but the clone, from the coat low down, had fewer snow flecks than the coat just above it, and every take kept that edge at y 450 (production log 31)"
+    },
+    "v5_lead_hand4": {
+      "_note": "As v5_lead_hand3, the clone from the coat right above the clear (x 704-762, y 395-450, right of the lapel's edge), mirrored about the clear's top edge, so its flecks meet the coat's; each row's colour still from x 645-672.",
+      "box": [
+        560,
+        380,
+        860,
+        720
+      ],
+      "clear": [
+        [
+          "rect",
+          672,
+          450,
+          792,
+          720,
+          [
+            704,
+            395,
+            762,
+            450
+          ],
+          "clone",
+          [
+            645,
+            380,
+            672,
+            720
+          ]
+        ]
+      ],
+      "mask": [
+        [
+          "rect",
+          660,
+          438,
+          792,
+          720
+        ]
+      ],
+      "mask_feather": 10,
+      "passes": {
+        "m100": 1.0
+      },
+      "edit": "The young man's left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; around it his charcoal wool overcoat flecked all over with snow, as it is around it. Nothing else changes.",
+      "skip": "not made: mirrored across the shape's width, the 58-px patch tiled into a diamond pattern in image 1 (production log 31)"
+    },
+    "v5_lead_e": {
+      "_note": "An edit of a crop with his face in it (bells_big's way on verse 05, production log 29), so that FLUX redraws the coat round the fix as it is; only the mask goes back, colour-matched.",
+      "box": [
+        440,
+        150,
+        900,
+        720
+      ],
+      "mask": [
+        [
+          "rect",
+          668,
+          446,
+          796,
+          720
+        ]
+      ],
+      "mask_feather": 10,
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "edit_e": "The strap of brass sleigh bells in the young man's left hand is gone. His left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; where the bells were is his charcoal wool overcoat flecked with snow like the rest of it. Nothing else changes."
+    },
+    "v5_lead_ec": {
+      "_note": "As v5_lead_e, with image 1 cleared as v5_lead_hand3 was (the coat low down, each row coloured as the coat beside it), so that there are no bells to copy back.",
+      "box": [
+        440,
+        150,
+        900,
+        720
+      ],
+      "mask": [
+        [
+          "rect",
+          668,
+          446,
+          796,
+          720
+        ]
+      ],
+      "mask_feather": 10,
+      "keep_highlights": [
+        185,
+        235
+      ],
+      "passes": {
+        "e100": 1.0
+      },
+      "clear": [
+        [
+          "rect",
+          672,
+          450,
+          792,
+          720,
+          [
+            615,
+            545,
+            680,
+            720
+          ],
+          "clone",
+          [
+            645,
+            380,
+            672,
+            720
+          ]
+        ]
+      ],
+      "edit_from_clear": true,
+      "edit_e": "His left arm hangs straight down at his side in the sleeve of his charcoal overcoat, and his empty left hand hangs relaxed by his hip, fingers loosely curled, holding nothing; where the bells were is his charcoal wool overcoat flecked with snow like the rest of it. Nothing else changes.",
+      "skip": "not picked: as clean as v5_lead_e in s1226 and s1228, no better; v5_lead_e s1226 kept (production log 31)"
+    }
+  }
+}

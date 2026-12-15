@@ -1,0 +1,13 @@
+=== 22:46:53 .venv/bin/python -I scripts/stills.py pp_verse_08_v5_lead_hand2_m100 pp_verse_08_v5_maint_bells2_m100 --seeds 1225,1226,1227,1228
+pp_verse_08_v5_lead_hand2_m100 seed 1225: assets/gen/stills/pp_verse_08_v5_lead_hand2_m100/pp_verse_08_v5_lead_hand2_m100_s1225.png (62.5 s)
+pp_verse_08_v5_lead_hand2_m100 seed 1226: assets/gen/stills/pp_verse_08_v5_lead_hand2_m100/pp_verse_08_v5_lead_hand2_m100_s1226.png (55.2 s)
+pp_verse_08_v5_lead_hand2_m100 seed 1227: assets/gen/stills/pp_verse_08_v5_lead_hand2_m100/pp_verse_08_v5_lead_hand2_m100_s1227.png (55.1 s)
+pp_verse_08_v5_lead_hand2_m100 seed 1228: assets/gen/stills/pp_verse_08_v5_lead_hand2_m100/pp_verse_08_v5_lead_hand2_m100_s1228.png (56.1 s)
+pp_verse_08_v5_maint_bells2_m100 seed 1225: assets/gen/stills/pp_verse_08_v5_maint_bells2_m100/pp_verse_08_v5_maint_bells2_m100_s1225.png (91.4 s)
+pp_verse_08_v5_maint_bells2_m100 seed 1226: assets/gen/stills/pp_verse_08_v5_maint_bells2_m100/pp_verse_08_v5_maint_bells2_m100_s1226.png (86.2 s)
+pp_verse_08_v5_maint_bells2_m100 seed 1227: assets/gen/stills/pp_verse_08_v5_maint_bells2_m100/pp_verse_08_v5_maint_bells2_m100_s1227.png (86.2 s)
+pp_verse_08_v5_maint_bells2_m100 seed 1228: assets/gen/stills/pp_verse_08_v5_maint_bells2_m100/pp_verse_08_v5_maint_bells2_m100_s1228.png (86.1 s)
+Memory: lowest available 32.6 GB, peak swap 2.7 GB, peak VRAM 31.1 GB
+After stop: 36597 MB available
+Power, whole run: 596 s; GPU 82.174 Wh, mean 495.4 W, peak 583.85 W, peak 32032.0 MiB; UPS 113.073 Wh, mean 681.7 W, peak 783.0 W, ONLINE, 12 failed
+  stage 1: 578 s; GPU 81.549 Wh, mean 509.2 W, peak 583.85 W, peak 32032.0 MiB; UPS 112.606 Wh, mean 700.7 W, peak 783.0 W, ONLINE, 11 failed

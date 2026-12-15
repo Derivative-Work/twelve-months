@@ -1,0 +1,56 @@
+{
+  "name": "m3_prop_pass17",
+  "run": {
+    "window": [
+      "2026-12-14T22:58:14-05:00",
+      "2026-12-14T23:02:19-05:00"
+    ],
+    "seconds": 244.3,
+    "gpu": {
+      "energy_wh": 31.407,
+      "samples": 245,
+      "peak_power_w": 584.57,
+      "mean_power_w": 461.3,
+      "peak_mem_mib": 32080.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 46.246,
+      "samples": 175,
+      "failed_samples": 9,
+      "peak_power_w": 765.0,
+      "mean_power_w": 704.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-14T22:58:23-05:00",
+        "2026-12-14T23:02:10-05:00"
+      ],
+      "seconds": 227.0,
+      "gpu": {
+        "energy_wh": 30.869,
+        "samples": 226,
+        "peak_power_w": 584.57,
+        "mean_power_w": 492.6,
+        "peak_mem_mib": 32080.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 44.383,
+        "samples": 169,
+        "failed_samples": 8,
+        "peak_power_w": 765.0,
+        "mean_power_w": 720.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_08_v5_lead_hand3_m100 --seeds 1225,1226,1227,1228"
+    }
+  ]
+}

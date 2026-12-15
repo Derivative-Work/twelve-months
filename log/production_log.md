@@ -960,3 +960,83 @@ in) for listening.
   - verse 06's maintainer wears a dark leather glove on one hand and a knit one on the other;
   - verse 10 a faint pale edge where the back lantern was;
   - verse 12 the dark gap between the young man's coat and the twin's, below the coat fix, plain shadow.
+
+## 31. 2026-12-14 — Verse 04, 05 and 08 made again; each arm with an elbow it could bend (GPU: FLUX.2, SAM 3.1)
+
+- Human interventions 25: a new take of verse 05 (its hands raised), and verse 04 and 08's lead with "an impossibly
+  bent right arm": the prop pass had put his hand at his chest beside his shoulder, no room for an elbow (verse 04),
+  and his wrist folded back into his coat (verse 08). Both came from the plates' own holds: the v3 prompt said each
+  lantern was "held by its wire handle in front of the chest" and the bells "held up by its leather loop".
+- **Version 4** of `verse_04`, `verse_05` and `verse_08` (`config/stills.json`): each lantern "hanging from the top of
+  its wire handle in one hand at waist height, the arm relaxed at the side"; the bells "in her other hand low at her
+  side ... hanging straight down"; verse 05 framed from the waist up; the v3 ending ("five different people in all
+  ...") on all three. `scripts/comfy_batch.sh m3_verse_plates4 '.venv/bin/python -I scripts/stills.py verse_04 verse_05
+  verse_08'`: 12 takes, about 343 s each; 4154 s, GPU 613.8 Wh, UPS 822.3 Wh, peak 756 W (20 failed UPS readings);
+  lowest 32.1 GB RAM available. Reviewed at full size, person by person, shoulder, elbow and wrist:
+  - verse 04: **s1226** picked: the twin, the lead and the maintainer each hold a lantern by the top of the handle at
+    the waist, forearms coming forward from sleeves at their sides; her bells hang from a looped strap low in her
+    other hand; her padlock pin on her lapel. The back two's lanterns are out of sight. s1225 the twin with two
+    lanterns; s1227 the lead with two; s1228 the bells in the lead's hand.
+  - verse 05: s1225 the closest (below); s1226 hands raised to the shoulders again; s1227 the bells in the twin's hand
+    and her hand at her shoulder; s1228 the bells in the twin's hand, the maintainer with two lanterns.
+  - verse 08: s1225 the lead holds the strap of bells in both hands; s1226 the maintainer's lantern hand raised beside
+    her shoulder; s1227 the lead's right hand comes straight out of his coat's front, no cuff or forearm (the fault
+    the human named), and his left hand and hers on one handle; s1228 the bells in the twin's hand.
+- **Version 5** of `verse_05` and `verse_08`: which hand holds what, person by person ("his lantern hanging from his
+  right hand by his right hip, his arm straight down ..., his left hand empty"), the bells described as the prop's
+  strap, the back row's lanterns out of sight, "one lantern to a hand and no one holding two".
+  `scripts/comfy_batch.sh m3_verse_plates5 '... stills.py verse_05 verse_08'`: 8 takes; 2788 s, GPU 411.7 Wh, UPS
+  552.6 Wh, peak 774 W (17 failed); lowest 32.0 GB. None clean: verse 05 s1225 the bells and the padlock pinned to
+  the lead's coat; s1226 hands raised; s1227 the bells in the lead's hand; s1228 the bells in the twin's and two
+  lanterns in the maintainer's. Verse 08 s1225 the bells in the lead's left hand; s1226 gloved hands at the
+  shoulders; s1227 the lead with two lanterns. **s1228** right except the bells, in the lead's left hand.
+- **Prop passes** on the two nearest takes (`config/prop_pass/verse_05_v4.json`, `config/prop_pass/verse_08_v5.json`;
+  region names carry the version, so that their items stay apart from the v3 plates'). `scripts/prop_pass.py crops`,
+  then `scripts/comfy_batch.sh m3_prop_pass15 '... stills.py <5 items> --seeds 1225,1226,1227,1228'` (1400 s; GPU
+  198.0 Wh; UPS 273.8 Wh, peak 774 W, 21 failed; lowest 32.2 GB):
+  - verse 05 (v4 s1225) `v4_pin` s1225: the open-padlock pin, the maintainer's (she wears her own), off the lapel of
+    the man in the teal beanie: cleared with the lapel's colour and grain, then inpainted (m100). Some seeds left an
+    embossed outline; s1225's does not show at 1:1.
+  - verse 05 `v4_twin_tab` s1226: a leather tab hanging from the twin's fist, gone; the handle's wire kept.
+  - verse 05 `v4_bells` **s1228**: her three round bells on a short loop replaced by the prop's strap, an edit in
+    `bells_big`'s box (her face in it), only the mask laid back: a dark leather strap, seven slotted brass bells in one
+    row, its top closed in her fist with the lantern's wire. s1227 as close, but its lantern panel came back whiter.
+    She holds the lantern and the bells in one hand (her other hand is behind the lead).
+  - verse 08 (v5 s1228) `v5_lead_hand`: the lead's fist and the bells cleared (a flat fill of his coat's colour) and
+    inpainted as his left arm hanging, the hand empty: all four seeds drew the arm, but the clear came back a smooth
+    dark block, its straight top and left edges plain against the coat's snow flecks.
+  - verse 08 `v5_maint_bells`: her left forearm bent at the elbow to a hand on the bells' loop: s1226 a second, tan
+    strap beside the bells; s1225 and s1228 the hand orange.
+- `scripts/prop_pass.py`: a clear shape's sample box with a seventh item "clone" fills it with the patch itself,
+  tiled mirrored (rows from their own rows, or, with the patch right above the shape, mirrored about its top edge);
+  an eighth, a box beside the shape, gives each row the colour of that box's columns at the same height. A region's
+  "recolour" moves a shape's mean hue (Lab) to a box's, its chroma to the box's scaled by their lightness.
+- Again for verse 08: `m3_prop_pass16` (596 s; GPU 82.2 Wh; UPS 113.1 Wh, peak 783 W, 12 failed),
+  `m3_prop_pass17` (244 s; GPU 31.4 Wh; UPS 46.2 Wh, peak 765 W, 9 failed), `m3_prop_pass18` (465 s; GPU 62.5 Wh;
+  UPS 89.3 Wh, peak 765 W, 11 failed); 4 takes a region:
+  - `v5_lead_hand2`, the clear cloned from the coat low down: a brown block (that coat is lit warm by his lantern).
+    `v5_lead_hand3`, each row coloured as the coat beside it: the colours met, but the clone had fewer snow flecks
+    than the coat above it, and every take kept that edge. An inpaint draws image 1's clear edge back exactly, inside
+    its own mask. `v5_lead_hand4` (the coat right above, mirrored) not made: tiled across the shape it made a diamond
+    pattern.
+  - `v5_lead_e` **s1226**: an edit of a crop with his face in it, "the strap of brass sleigh bells in the young man's
+    left hand is gone; his left arm hangs straight down ... his empty left hand hangs relaxed by his hip", only the
+    mask laid back, colour-matched (phase shift dx -5, dy 13): the coat's flecks run on across where the bells were,
+    no edge at 1:1 or 2.5x; the sleeve hangs to a hand at the frame's foot. The small brass pin on his lapel, in the
+    mask, went too. s1225 a blur; s1227 a ring on his finger; `v5_lead_ec` (the same from a cleared image 1) as
+    clean, no better.
+  - `v5_maint_bells2` **s1225** (the edit said again: "the same deep brown as her face ... nothing else hangs from her
+    hand"): her left sleeve bends at the elbow to a fist at her hip on the loop of a dark strap, one row of bells.
+    The hand came out maroon beside her lantern hand's brown; `recolour` moves it to that hand's hue at its own
+    lightness (a*, b* 17.0, 10.2 to 6.4, 6.7): dark brown skin in shadow. s1226 a loop hanging beside the bells; s1227
+    no hand; s1228 orange.
+- Composed: `scripts/prop_pass.py compose --config config/prop_pass/verse_05_v4.json` →
+  `assets/gen/stills/verse_05/verse_05_v4_s1225_pp.png`; `... verse_08_v5.json` →
+  `assets/gen/stills/verse_08/verse_08_v5_s1228_pp.png`; reviews `review/m3/<out>.jpg`.
+- `scripts/comfy_batch.sh m3_verse_plates45_measure 'for t in verse_04_v4_s1226 verse_05_v4_s1225_pp
+  verse_08_v5_s1228_pp; do ... face_pass.py measure --take $t --draft --threshold 0.1 --letterbox --people 5 ...'`
+  (27 s; GPU 0.9 Wh): five people and five faces on each, each face inside its own person;
+  `review/m3/<take>_measure.jpg`.
+- **Picks** (`config/picks.json`): verse_04_v4_s1226, verse_05_v4_s1225 (prop-passed), verse_08_v5_s1228
+  (prop-passed). The v3 prop-pass configs of the three are marked retired; their takes stay. Sheet of the nine:
+  `review/m3/verse_plates_pp2.jpg`.
