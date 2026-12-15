@@ -13,7 +13,10 @@ stain   {"prompt": SAM 3.1's text, "like": [x0, y0, x1, y1] of clean cloth, "lif
         browner than the clean cloth (Lab b* above its by 3 to 13) takes the cloth's hue (chroma scaled by the square root
         of L / L_like), its lightness mapped from [0, L_like] to [f x L_like, L_like] (the cores lifted, their
         texture kept): sweat darkens a pale blue shirt to a deeper blue,
-        and the takes drew it brown to black, which read as blood or soot.
+        and the takes drew it brown to black, which read as blood or soot. "drops": {"region", "keep"} boxes: inside
+        region but outside keep (the damp patches), small compact drops darker than the cloth round them (6 to 600
+        px, no longer than 4 to 1, filling a quarter of their box), away from the matte's edge, healed from round them
+        (TELEA): scattered drops read as spatter, a blood cue (human interventions 29).
 matte   (run inside scripts/comfy_batch.sh) SAM 3.1 "<prompt>" on each take with a stain, the take letterboxed to a
         square as face_pass's measure does; the best mask: assets/gen/set_fix/<take>/matte.png.
 fix     writes assets/gen/stills/<item>/<out>.png and review/m3/<out>.jpg (the take, then before and after at each fix).
@@ -95,6 +98,27 @@ def stain(img, st, matte):
     new[..., 1:] = 128 + (ref[1:] - 128)[None, None, :] * k
     lab = lab * (1 - w[..., None]) + new * w[..., None]
     rgb = cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+    if st.get("drops"):  # spatter reads as blood (human interventions 29): small compact dark drops outside the damp
+        dr = st["drops"]  # patches healed from the cloth round them (TELEA); the matte's edge, seams and folds left
+        orig = cv2.cvtColor(np.clip(img + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+        Lo = orig[..., 0]
+        cand = ((orig[..., 2] - ref[2] - 3) / 10 > 0.3) & (Lo < ndimage.median_filter(Lo, 25) - 10)
+        cand &= ndimage.binary_erosion(matte, iterations=10)
+        zone = np.zeros(cand.shape, bool)
+        zone[dr["region"][1]:dr["region"][3], dr["region"][0]:dr["region"][2]] = True
+        zone[dr["keep"][1]:dr["keep"][3], dr["keep"][0]:dr["keep"][2]] = False
+        lbl, _ = ndimage.label(ndimage.binary_closing(cand & zone, iterations=1))
+        drops = np.zeros_like(cand)
+        for i, sl in enumerate(ndimage.find_objects(lbl)):
+            comp = lbl[sl] == i + 1
+            a, (ch, cw) = int(comp.sum()), comp.shape
+            if 6 <= a <= 600 and max(ch, cw) / max(1, min(ch, cw)) <= 4 and a / (ch * cw) >= 0.25:
+                drops[sl] |= comp
+        drops = ndimage.binary_dilation(drops, iterations=2)
+        rgb = cv2.inpaint(np.clip(rgb + 0.5, 0, 255).astype(np.uint8), drops.astype(np.uint8) * 255, 5,
+                          cv2.INPAINT_TELEA).astype(np.float32)
+        w = np.maximum(w, drops.astype(np.float32))
+        print(f"  drops: {ndimage.label(drops)[1]} healed ({int(drops.sum())} px), outside {dr['keep']}")
     print(f"  stain: like {st['like']} L a* b* {np.round(ref - [0, 128, 128], 1)}, {int((w > 0.5).sum())} px "
           f"recoloured, lift to {st.get('lift', 0.0) * ref[0]:.0f}")
     return rgb, w > 0.05

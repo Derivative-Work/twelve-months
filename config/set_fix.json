@@ -147,7 +147,7 @@
   "shirt_s1225": {
     "item": "shirt",
     "out": "shirt_s1225_fix",
-    "note": "The sweat stains came out brown to black (blood or soot): a deeper shade of the shirt's own blue, in the SAM 3.1 matte of the shirt. The marks like a line of text on the collar's label cleared.",
+    "note": "The sweat stains came out brown to black (blood or soot): a deeper shade of the shirt's own blue, in the SAM 3.1 matte of the shirt. The marks like a line of text on the collar's label cleared. Small dark drops below the chest patches healed: spatter reads as blood (human interventions 29).",
     "clear": [
       [
         "rect",
@@ -165,7 +165,21 @@
         1045,
         470
       ],
-      "lift": 0.45
+      "lift": 0.45,
+      "drops": {
+        "region": [
+          800,
+          200,
+          1070,
+          745
+        ],
+        "keep": [
+          860,
+          210,
+          1025,
+          470
+        ]
+      }
     }
   }
 }

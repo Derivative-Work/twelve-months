@@ -1152,3 +1152,15 @@ in) for listening.
   defaults of both (`default_faces`, `default_puffs` in `config/verse_clips.json`, written with the clips' entry); a
   plate entry with "plate_mattes" keeps the plate's own mattes though it names its image.
 - Nine state items added (stage `set_states`), made next (production log 34).
+
+## 34. 2026-12-15 — The shirt: no spatter (CPU)
+
+- Human interventions 29: the takes' stains read as blood. The pick's (s1225, recoloured in code to the shirt's own
+  blue, production log 33) still had small scattered dark drops below the chest patches, and spatter is a blood cue.
+- `scripts/set_fix.py` stain `"drops"` (new): inside a region but outside a box round the damp patches, small compact
+  drops darker than the cloth round them (6 to 600 px, no longer than 4 to 1, filling a quarter of their box, more
+  than 10 px inside the matte's edge) healed from round them (TELEA), before the recolour's result is written. A first
+  try without the size and shape tests and the edge margin caught the shirt's outline, seams and collar and softened
+  them. `config/set_fix.json`: region [800, 200, 1070, 745], keep [860, 210, 1025, 470]; 29 drops healed (3963 px).
+- `.venv/bin/python -I scripts/set_fix.py fix shirt_s1225`: `assets/gen/stills/shirt/shirt_s1225_fix.png` (the pick),
+  `review/m3/shirt_s1225_fix.jpg`, and the take beside the pick, `review/m3/shirt_s1225_fix_close.jpg`.

@@ -301,3 +301,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
     (b), and the maintainer mouths the drum hits as sung consonants (c) (decisions 14). The 13 verse clips can start.
   - The nine face-passed plates read as the same five people: they stand as the verse plates.
   - The licences: MIT for the code, CC BY-NC-SA 4.0 for the video and assets, confirmed (decisions 2).
+
+## 29. 2026-12-15 — The shirt must read as sweat, not blood
+
+- **What:** on the shirt's takes (`review/m3/shirt_takes.jpg`): "Careful with the shirt: many of those are reading as
+  blood-soaked, not sweat".
+- **Effect:** all four takes drew the stains dark brown to black; the pick (s1225) had already been recoloured in code
+  to a deeper shade of the shirt's own blue (production log 33). On a closer look its small scattered drops below the
+  chest still read as spatter, a blood cue: healed from the cloth round them, leaving only the damp patches on the
+  chest (production log 34; `review/m3/shirt_s1225_fix_close.jpg`). Every later shot of the shirt (D5, S1 at M4) is to
+  be checked for brown or red stains and for spatter.
