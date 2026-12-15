@@ -1202,5 +1202,8 @@ in) for listening.
   windows than July's openings, and October's seven lit windows of thirteen are more than "some rooms". Version 2 of
   October and December: edits of the July pick, the windows fitted in its openings, two lit in October, all but one
   in December.
+- The street (`set_street`, production log 33) was made before the buildings' picks, and on the sheet of the picks
+  (`review/m3/sets_m3.jpg`) its old house, shed, hall and new house are other buildings than theirs: version 2 with
+  the four picks as images 1 to 4, the new house a two-storey frame.
 - Made after the verse clips (the GPU is theirs now): `scripts/comfy_batch.sh m3_set_states2 '.venv/bin/python -I
-  scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12'`.
+  scripts/stills.py tree_g1d tree_g1f set_new_house_10 set_new_house_12 set_street'`.
