@@ -13,7 +13,7 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   siblings stay untouched.
 - The project's main seed is 1225 (`config/seeds.json`).
 
-## 2. 2026-12-13 — Licences: the series default (agent; for the human to confirm)
+## 2. 2026-12-13 — Licences: the series default (agent; confirmed by the human, human interventions 28)
 
 - MIT for code (`LICENSE`) and CC BY-NC-SA 4.0 for the video and assets (`LICENSE-media.md`), as in the rest of the
   series. The Suno record carries no ownership field, and the brief leaves open whether the human's plan covers
@@ -183,3 +183,22 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **Effect:** the verse plates are made again with five people (version 2; production log 15 kept version 1's seven
   takes), and every group clip gains her face, driven by the percussion in whatever form the experiments find LongCat
   can follow.
+
+## 13. 2026-12-15 — The sets: one street, made to match the verse plates (agent, for the human at M3)
+
+- The brief's M3 stills (the cul-de-sac, old house, new house, neighbour's house, shed and hall; the six tree states;
+  the shirt on its hook; the nursery tag) are designed in `docs/sets.md` to match what the verse plates already show
+  from the old house's door: grey-blue clapboard, white trim, a porch of white columns, the new house across the street.
+- Every state of a set (the new house's five, the tree's six) is an edit of one pick, so the house and the tree stay
+  the same from verse to verse; the old house's windows go dark in code and edits at M4.
+- Every sign, plaque and tag is prompted blank (CLAUDE.md: words on screen come from code). The hall has no steeple or
+  cross (secular imagery); the parcels carry no labels.
+- A new still style, `set`: the film style's night, film stock and grain, with nobody in the picture.
+
+## 14. 2026-12-15 — The pilot hums, the maintainer mouths the beat (human, from the agent's four pairings)
+
+- Round 3 (human interventions 17 and 28): option 3, `x3_v02_bc`. The pilot's part is the bass, hummed with his lips
+  closed (`copilot_hum`: the bass stem, "hums the low bass part of a Christmas carol with his lips closed") with a breath
+  puff on each bass note; the maintainer's is the vocal percussion as sung consonants (`oss_psyll`:
+  `audio/stems/derived/perc_syll.wav`), the only drive that has moved her mouth in time with the drums. The breath
+  puffs stay a prototype (`scripts/breath_puffs.py`) until the code layer at M5.

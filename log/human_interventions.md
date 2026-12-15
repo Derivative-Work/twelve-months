@@ -291,3 +291,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   `x3_v02_grid_close.mp4`; options 1-4 = `x3_v02_ac`, `_ad`, `_bc`, `_bd`, the agent's suggestion 3), the nine
   face-passed plates (`review/m3/verse_plates_fp2.jpg`) and the licences (decisions 2). M3 goes on with the sets, the
   tree's states, the shirt and the nursery tag.
+
+## 28. 2026-12-15 — Round 3 picked; the plates and the licences approved
+
+- **What:** on the items sent again (human interventions 27): "Yes option 3 is good. They are reading as the same
+  people. Licenses are correct."
+- **Effect:**
+  - Round 3: option 3, `x3_v02_bc`: the pilot hums the bass with his lips closed, with a breath puff on each bass note
+    (b), and the maintainer mouths the drum hits as sung consonants (c) (decisions 14). The 13 verse clips can start.
+  - The nine face-passed plates read as the same five people: they stand as the verse plates.
+  - The licences: MIT for the code, CC BY-NC-SA 4.0 for the video and assets, confirmed (decisions 2).

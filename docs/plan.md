@@ -22,7 +22,7 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 
 ## Open questions for the human
 
-1. Licences: the series default (decisions 2)?
+1. ~~Licences~~: confirmed, the series default (decisions 2; human interventions 28).
 2. ~~The singers' look~~: decided (decisions 7). The four carolers are the makers' agents, Claude's a Claudia recast;
    the cast is drafted in `docs/cast.md` for M3.
 
