@@ -5951,9 +5951,24 @@
         "tree_g1a",
         "prop_lantern"
       ],
-      "_note": "G1f (December): full again, bowing onto the roof, a third time (production log 38): version 2's branches stayed up or bowed to the snow, not onto the porch roof. Now the roof's front edge, at the top right of the frame, is named. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree's trunk and roots, the same snow, night sky and light, except for what follows: its branches may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree is full again: well over a hundred of the same glowing paper lanterns hang crowded on its branches, each by its wire handle, and under their weight the long branches that reach over the porch bend down until they rest on the snowy front edge of the porch roof at the top right of the picture, their lanterns lying on the roof's edge and hanging down over it in front of the porch posts, the branches thick and bowed, not drooping twigs",
-      "v": 3
+      "_note": "G1f (December): full again, bowing onto the roof, a fourth time (human interventions 32): version 3's trunk rose behind the porch roof's edge, so the tree read as growing through the roof, not falling onto it. Now the whole tree leans over toward the house and its crown lies on top of the porch roof, and the camera may tilt up to show the roof. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
+      "subject": "Image 1 is a photograph: keep the same old grey-blue clapboard house with its white trim and porch posts, the same pear tree's gnarled trunk, bark and roots, the same snow, night sky and light, except for what follows: the camera tilts up a little, so the whole porch roof and the wall above it are in the top of the picture, and the tree may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree has fallen over onto the house under the weight of its lanterns: well over a hundred of the same glowing paper lanterns hang crowded on its branches, each by its wire handle, and the whole tree leans hard over toward the porch, its trunk tilted at a steep slant, its roots torn half out of the snow on the far side, and its heavy crown has come down on top of the snowy porch roof and lies across it, the thick branches resting on the roof, the lanterns lying on the snow on the roof and dangling over the roof's front edge, the roof's gutter bent down under the weight",
+      "v": 4
+    },
+    "tree_g1f_wide": {
+      "stage": "set_states",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tree_g1a",
+        "prop_lantern"
+      ],
+      "_note": "G1f wide (TM73: 'G1f wide, the tree bowing onto the roof'; human interventions 32): the same December state seen from further back, so the whole porch roof is in frame with the tree fallen onto it. An edit of the G1a pick, from noise, the pick as image 1 and the lantern as image 2.",
+      "subject": "Image 1 is a photograph: keep the same old grey-blue clapboard house with its white trim, porch and stone foundation, the same pear tree's gnarled trunk, bark and roots, the same snow, night sky and light, except for what follows: the camera has pulled back across the snowy front yard, so the whole front of the house is in the picture, its porch, the porch roof and the windows of the storey above, and the tree may move. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now the pear tree has fallen over onto the house under the weight of its lanterns: well over a hundred of the same glowing paper lanterns hang crowded on its branches, each by its wire handle, and the whole tree leans hard over toward the porch, its trunk tilted at a steep slant, its roots torn half out of the snow on the far side, and its heavy crown has come down on top of the snowy porch roof and lies across it, the thick branches resting on the roof, the lanterns lying on the snow on the roof and dangling over the roof's front edge, the roof's gutter bent down under the weight"
     },
     "set_new_house_04": {
       "stage": "set_states",

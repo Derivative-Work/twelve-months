@@ -1,0 +1,56 @@
+{
+  "name": "m3_g1f4",
+  "run": {
+    "window": [
+      "2026-12-15T19:28:16-05:00",
+      "2026-12-15T19:41:37-05:00"
+    ],
+    "seconds": 801.3,
+    "gpu": {
+      "energy_wh": 115.65,
+      "samples": 802,
+      "peak_power_w": 581.13,
+      "mean_power_w": 519.0,
+      "peak_mem_mib": 31488.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 156.038,
+      "samples": 415,
+      "failed_samples": 8,
+      "peak_power_w": 783.0,
+      "mean_power_w": 697.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-15T19:28:25-05:00",
+        "2026-12-15T19:41:29-05:00"
+      ],
+      "seconds": 784.0,
+      "gpu": {
+        "energy_wh": 115.209,
+        "samples": 784,
+        "peak_power_w": 581.13,
+        "mean_power_w": 529.2,
+        "peak_mem_mib": 31488.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 155.432,
+        "samples": 405,
+        "failed_samples": 7,
+        "peak_power_w": 783.0,
+        "mean_power_w": 709.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py tree_g1f tree_g1f_wide"
+    }
+  ]
+}

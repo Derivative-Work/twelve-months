@@ -13,7 +13,7 @@ M4 (decisions 13). No people, no brands; every sign, plaque and tag is blank, it
 | `set_neighbor` | E | The side yard between the old house and the neighbour's, the orange extension cord running in at a side window | From verse 6 on; a version without the cord by edit if a shot needs it |
 | `set_shed` | TM03 | The garden shed piled with plain parcels, a blank SOLD sign before it | One |
 | `set_hall` | TM04 | The community hall at the street's end, low and brick, a small blank brass plaque by its door; secular: no steeple, no cross | One |
-| `tree_g1a` | G1a-G1f | The pear tree in the old house's front yard, its branches over the porch roof and its roots heaving the path toward the house, one lantern (`prop_lantern`) | A handful, dozens, overloaded and bowing, one branch broken and half dark, full again on the roof: edits of the G1a pick |
+| `tree_g1a` | G1a-G1f | The pear tree in the old house's front yard, its branches over the porch roof and its roots heaving the path toward the house, one lantern (`prop_lantern`) | A handful, dozens, overloaded and bowing, one branch broken and half dark, full again and fallen onto the porch roof, its roots torn up (G1f is `tree_g1f_wide`, seen from further back for TM73 and TM71's tilt down the trunk; human interventions 32): edits of the G1a pick |
 | `shirt` | S1, D5 | The sweat-darkened dress shirt on a brass hook just inside the front door, empty, never worn | Lit; in the dark for the interlude (in grade, or an edit) |
 | `nursery_tag` | TM71 | The trunk's foot with a blank white nursery tag wired round it | One (its words in code: "Planted June 2021 · technical preview") |
 

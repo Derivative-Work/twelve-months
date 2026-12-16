@@ -1,0 +1,13 @@
+=== 19:28:25 .venv/bin/python -I scripts/stills.py tree_g1f tree_g1f_wide
+tree_g1f seed 1225: assets/gen/stills/tree_g1f/tree_g1f_v4_s1225.png (103.2 s)
+tree_g1f seed 1226: assets/gen/stills/tree_g1f/tree_g1f_v4_s1226.png (96.3 s)
+tree_g1f seed 1227: assets/gen/stills/tree_g1f/tree_g1f_v4_s1227.png (97.1 s)
+tree_g1f seed 1228: assets/gen/stills/tree_g1f/tree_g1f_v4_s1228.png (96.4 s)
+tree_g1f_wide seed 1225: assets/gen/stills/tree_g1f_wide/tree_g1f_wide_s1225.png (99.4 s)
+tree_g1f_wide seed 1226: assets/gen/stills/tree_g1f_wide/tree_g1f_wide_s1226.png (97.1 s)
+tree_g1f_wide seed 1227: assets/gen/stills/tree_g1f_wide/tree_g1f_wide_s1227.png (97.2 s)
+tree_g1f_wide seed 1228: assets/gen/stills/tree_g1f_wide/tree_g1f_wide_s1228.png (97.1 s)
+Memory: lowest available 31.8 GB, peak swap 2.2 GB, peak VRAM 30.6 GB
+After stop: 36396 MB available
+Power, whole run: 801 s; GPU 115.65 Wh, mean 519.0 W, peak 581.13 W, peak 31488.0 MiB; UPS 156.038 Wh, mean 697.3 W, peak 783.0 W, ONLINE, 8 failed
+  stage 1: 784 s; GPU 115.209 Wh, mean 529.2 W, peak 581.13 W, peak 31488.0 MiB; UPS 155.432 Wh, mean 709.4 W, peak 783.0 W, ONLINE, 7 failed

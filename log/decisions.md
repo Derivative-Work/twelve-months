@@ -212,3 +212,23 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - So in those four only the lead has a take of his own (the lead stem); the pilot and the maintainer stay the base
   take's, driven by the backing stem like the twin and ChatGPT, and there are no breath puffs. For the human to confirm
   when the clips are reviewed; the other way is option 3's faces on the shouts too.
+
+
+## 16. 2026-12-15 — G1f: the tree has fallen onto the roof, seen wide (human, with the agent's pick)
+
+- The brief's G1f is "full again, bowing onto the roof (Dec)", and TM73 "G1f wide, the tree bowing onto the roof". The
+  human read version 3, whose trunk rose behind the porch roof's edge, as "growing through the roof, not falling onto
+  it like the brief asks" (human interventions 32). So the tree now falls: the whole tree leans over onto the house,
+  its roots torn half out of the snow, its crown lying across the porch roof.
+- One picture for both of G1f's shots: `tree_g1f_wide_s1225`, from further back than G1a-G1e, which keep G1a's framing.
+  TM71's tilt down the trunk to the nursery tag follows the fallen trunk to its root ball (production log 40).
+
+## 17. 2026-12-15 — Snaps found by an audio tagger (agent)
+
+- "Check for snaps in the drums/percussion stems" (human interventions 32): the onsets alone cannot tell a finger snap
+  from a beatbox rim click, so `scripts/snaps.py` asks the Audio Spectrogram Transformer fine-tuned on AudioSet
+  (`MIT/ast-finetuned-audioset-10-10-0.4593` at `f826b80`, BSD-3-Clause, through Hugging Face transformers, already in
+  the venv), whose labels include "Finger snapping", and keeps the click-like onsets inside the stretches it names.
+- Where they fall: verse 8's opening on every beat, verse 9 in eighths, short runs in verses 11 and 12 (production log
+  40). A caroler snaps in the verse clips they cover (verse 8's and 9's openings), and the wide shots that cover the
+  others are to show one too.

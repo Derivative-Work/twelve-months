@@ -1392,3 +1392,48 @@ in) for listening.
 - **The M3 sheet** (`review/m3/sets_m3.jpg`) rebuilt from the picks: the street; the old house; the new house in five
   states (January's frame, April's walls, July's roof, October, December); the side yard and the cord; the parcel
   shed; the hall; the nursery tag; the shirt; the tree's six states, G1a to G1f. Every sign, plaque and tag blank.
+
+
+## 40. 2026-12-15 — G1f falls onto the roof; the snaps in the drum stems (GPU: FLUX.2; the AudioSet tagger)
+
+Human interventions 32.
+
+**G1f**
+
+- `config/stills.json`: `tree_g1f` version 4 (the camera tilts up a little; the whole tree has fallen over onto the
+  house, its roots torn half out of the snow, its crown lying across the porch roof, lanterns on the roof and over its
+  edge, the gutter bent) and a new item, `tree_g1f_wide`: the same, the camera pulled back across the yard so the whole
+  porch roof is in the picture (TM73: "G1f wide"). Both are edits of the G1a pick, from noise, with the lantern.
+- `scripts/comfy_batch.sh m3_g1f4 '.venv/bin/python -I scripts/stills.py tree_g1f tree_g1f_wide'`: 8 takes, 96-103 s
+  each; 801 s; GPU 115.7 Wh, mean 519.0 W, peak 581.1 W; UPS 156.0 Wh, mean 697.3 W, peak 783 W (ONLINE; 8 failed
+  readings); lowest 31.8 GB available, peak swap 2.2 GB, peak VRAM 30.6 GB. Sheet `review/m3/tree_g1f_v4_wide_takes.jpg`
+  (G1a first, the pick framed).
+  - v4: s1225 lays the tree across the porch roof but redraws the porch; s1226 hands back G1a unchanged (as in every
+    tree state); s1227 draws a larger two-storey house; s1228's trunk leans into the porch and its crown goes in under
+    the roof's edge.
+  - wide: **pick** `tree_g1f_wide_s1225`. The root ball is torn out of the snow at the left and the trunk lies across
+    the porch roof, the crown on the roof with lanterns heaped in the snow there. The gutter is bent down and its
+    downspout pulled away. G1a's house is kept: grey-blue clapboard, white trim, porch posts, stone foundation. Nothing
+    is written anywhere, and the lanterns are the prop's (1:1). s1226 is G1a unchanged; s1227 falls onto the roof too,
+    but the house gains a chimney and a gable; s1228's trunk goes in behind the gutter with the crown above the roof,
+    growing through it again.
+- Picks (`config/picks.json`): `tree_g1f` (v3, which the human read as growing through the roof) removed;
+  `tree_g1f_wide` -> `tree_g1f_wide_s1225`, G1f for TM71 and TM73 (decisions 16). `docs/sets.md` updated.
+
+**The snaps**
+
+- `scripts/snaps.py` (new; decisions 17): the AudioSet tagger scores 2-second windows of the drum and percussion stems
+  every 0.5 s; the stems' onsets that sound like a snap (a click with almost nothing under 400 Hz, gone within 12 ms)
+  are kept inside the snapping stretches. `.venv/bin/python -I scripts/snaps.py` (12 s on the GPU) -> `timing/snaps.json`.
+  - The first rule ("Finger snapping" at least 0.2 and above every drum class) found only a few windows. Over time,
+    "Finger snapping" is the top class in every window of verse 8 at only 0.08-0.17 (a 2 s window holds three or four
+    snaps), and 0.76 at 125-127 s where they play alone. Rule now: at least 0.08 and the top class.
+  - Stretches: 117.5-128 s (verse 8; by the onsets one snap on every beat, 0.59 s apart, from 116.6 s to 126.4 s),
+    147-152 and 158-169.5 s (verse 9, in eighths), 214.5-218 s (verse 11), 238-242.5 and 251-254 s (verse 12); two lone
+    windows (16.5-18.5, 40-43 s) with no click among their onsets.
+  - In the verse clips: `v08_open` (TM30) 9 snaps, `v09_open` (TM46) 15, `v12_open` (TM66) and `v12_shout` (TM68) one
+    each, at their edges. Verse 8's and 9's openings get a caroler who snaps; the wide shots in the other stretches
+    will need one at M4.
+- `.venv/bin/python -I scripts/snaps.py --stem` -> `audio/stems/derived/snaps.wav`: the drum and percussion stems,
+  heard only round each of the 71 hits, as a drive for a caroler who snaps (drives "snaps" and "bsnaps" in
+  `config/verse_clips.json`, production log 41).
