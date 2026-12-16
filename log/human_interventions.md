@@ -325,3 +325,25 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **What:** on the shirt with pit stains (human interventions 30, production log 35): "Pit stains are much better now".
 - **Effect:** `shirt_s1225_fix` stands as the shirt (S1, D5). Its shots at M4 are checked for the same: blue damp
   patches with pit stains, no brown or red, no spatter.
+
+## 32. 2026-12-15 — G1f falls onto the roof; the masks; the lead split; snaps
+
+- **What:** on the M3 sheet and the 13 verse clips (production log 39; `review/m3/sets_m3.jpg`,
+  `review/m4/verse_clips_reel_send.mp4`):
+  - "Stills: G1f shows the tree growing through the roof, not falling onto it like the brief asks".
+  - "The video's masks aren't quite right in some spots": TM08 (v02_open), "the maintainer on ChatGPT's standin shows
+    ghosting, and Gemini's standin shows ghosting behind her"; TM13 (v04_open), "Copilot's standin shows motion behind
+    him, potentially from being cut out from a completely unrelated take"; TM20 (v06_open), "the maintainer has
+    ghosting behind her"; TM30 (v08_open), TM49 (v09_shout), TM54 (v10_open) and TM68 (v12_shout), behind Claude; TM62
+    (v11_open), "Gemini's, Copilot's, and ChatGPT's lanterns".
+  - "TM20: the lead audio should be split between different singers rather than giving it all to the Claude standin,
+    like an actual group would do in an arrangement".
+  - "Check for snaps in the drums/percussion stems - at least one person should be visibly snapping for these".
+  - Then, while the agent was looking: "you might need to do some motion tracking on the clips to get the masks right".
+- **Why:** G1f v3 drew the porch roof's edge in front of the trunk's upper limbs, so the trunk rose behind it. The
+  agent's first look at the masks found each face take's background sliding against the base take's (up to 12 px on
+  verse 8's lead), so the background that comes with each person's matte moves on its own; and the mattes kept the
+  other people out of a take's reach but not the lanterns they hold.
+- **Effect:** M3 and M4 are not approved yet; decision 15 (the shouts) is still open. G1f made again; the composite
+  reworked (each take aligned to the base, the base's own background behind each person, the other carolers' props
+  kept out); verse 6's lead line shared out among the carolers; the drum stems checked for snaps.
