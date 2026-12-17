@@ -1,0 +1,25 @@
+1/160 segments2/160 segments3/160 segments4/160 segments5/160 segments6/160 segments7/160 segments8/160 segments9/160 segments10/160 segments11/160 segments12/160 segments13/160 segments14/160 segments15/160 segments16/160 segments17/160 segments18/160 segments19/160 segments20/160 segments21/160 segments22/160 segments23/160 segments24/160 segments25/160 segments26/160 segments27/160 segments28/160 segments29/160 segments30/160 segments31/160 segments32/160 segments33/160 segments34/160 segments35/160 segments36/160 segments37/160 segments38/160 segments39/160 segments40/160 segments41/160 segments42/160 segments43/160 segments44/160 segments45/160 segments46/160 segments47/160 segments48/160 segments49/160 segments50/160 segments51/160 segments52/160 segments53/160 segments54/160 segments55/160 segments56/160 segments57/160 segments58/160 segments59/160 segments60/160 segments61/160 segments62/160 segments63/160 segments64/160 segments65/160 segments66/160 segments67/160 segments68/160 segments69/160 segments70/160 segments71/160 segments72/160 segments73/160 segments74/160 segments75/160 segments76/160 segments77/160 segments78/160 segments79/160 segments80/160 segments81/160 segments82/160 segments83/160 segments84/160 segments85/160 segments86/160 segments87/160 segments88/160 segments89/160 segments90/160 segments91/160 segments92/160 segments93/160 segments94/160 segments95/160 segments96/160 segments97/160 segments98/160 segments99/160 segments100/160 segments101/160 segments102/160 segments103/160 segments104/160 segments105/160 segments106/160 segments107/160 segments108/160 segments109/160 segments110/160 segments111/160 segments112/160 segments113/160 segments114/160 segments115/160 segments116/160 segments117/160 segments118/160 segments119/160 segments120/160 segments121/160 segments122/160 segments123/160 segments124/160 segments125/160 segments126/160 segments127/160 segments128/160 segments129/160 segments130/160 segments131/160 segments132/160 segments133/160 segments134/160 segments135/160 segments136/160 segments137/160 segments138/160 segments139/160 segments140/160 segments141/160 segments142/160 segments143/160 segments144/160 segments145/160 segments146/160 segments147/160 segments148/160 segments149/160 segments150/160 segments151/160 segments152/160 segments153/160 segments154/160 segments155/160 segments156/160 segments157/160 segments158/160 segments159/160 segments160/160 segments
+160 events, 213 overlay spans, 62 marks, 340.80 s -> /home/antiai-aiclub/Projects/twelve-months/review/m5/rough_cut_v1.mp4
+	Command being timed: ".venv/bin/python -I scripts/rough_cut.py v1"
+	User time (seconds): 533.52
+	System time (seconds): 33.61
+	Percent of CPU this job got: 1046%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 811504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 7687929
+	Voluntary context switches: 2791102
+	Involuntary context switches: 48124
+	Swaps: 0
+	File system inputs: 75904
+	File system outputs: 920920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

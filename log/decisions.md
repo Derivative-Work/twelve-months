@@ -293,3 +293,19 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   The shots that change state, move a person through the frame or move the camera keep their own guides or none.
 - **G10 unrolls from the old house's pick,** not from a rolled-up banner: the banner is an edit of that pick, and the
   rolled-up takes hung the roll lower than the banner's top edge.
+
+## 21. 2026-12-17 — Rough cut 1 on the take as it is (agent, for the human)
+
+- "Make me a rough cut with what you have, marking what needs to change" (human interventions 37). The cut lays every
+  shot on the Suno take unedited: nothing is retimed, so the 13 verse clips stay lip-synced, and the cut list's times
+  come from WhisperX's words on the take. Where the brief needs room the take does not give (the intro's hum, the
+  one-beat rests, the whisper, the storm's build and hard cut, the three seconds of silence, the "Shh!", the held
+  chord, the slowdown, the coda's phrases), the shots are squeezed and an AUDIO mark says what the edit needs.
+- **What the take forced:** the lantern switches on (TM05) before the carolers reach the door, since "on" comes at
+  5.1 s; the door handle's rests and TM71's tilt have no room, so they go in an appendix after the end; the storm's
+  23 s are cut on its shouts, the doors on each "Developers!", the tree on each "Agents!"; D6's 2 s clip is filled
+  with D5's gust; verse 6's "six degraded" stays on ChatGPT, whose line it is (decisions 18), and the cut goes to G6
+  for "(doesn't count)".
+- **Placeholders in code:** the verse cards, the title, the black cards, the end cards, verse 11's ghost text and
+  stacked updates are drawn plainly, as text, to time the cut; their design is M5's. The closing footage, the credit
+  line and the disclosure card are slates.

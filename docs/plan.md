@@ -11,7 +11,7 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 | M1 | Waiting for the human's edits | The post-filter, the human's edit and overdubs; the stems split by voice; the timing map; the cut list retimed | Approve the audio and the retimed list | WhisperX |
 | M3 | **For approval** (production logs 9-39; the sheet `review/m3/sets_m3.jpg`) | The cast: four stand-ins for the makers' agents (`docs/cast.md`, decisions 7), then the sets, the tree states, the shirt, the nursery tag | Approve the look | FLUX.2 |
 | M4 | **Generated, for review** (production logs 37-43: the 13 verse clips, `review/m4/verse_clips_reel.mp4`; log 44: the other 49 shots' stills and clips, `review/m4/shot_clips_reel.mp4`, picks in `config/picks.json`) | Every generated shot, the three lip-sync close-ups | Approve takes | LTX-2.3, the lip-sync winner |
-| M5 | — | Cards, captions, breath clouds, ghost text, the stacked updates; the cut | Review the full cut | No |
+| M5 | **Started** (production log 45: rough cut 1 on the take as it is, `review/m5/rough_cut_v1.mp4`, its marks in `review/m5/rough_cut_v1_marks.md`) | Cards, captions, breath clouds, ghost text, the stacked updates; the cut | Review the full cut | No |
 | M6 | — | Real footage, credit and disclosure cards, the end-card branch, the fact-card check, the cross-lab audit | Release | No |
 
 ## The take against the brief

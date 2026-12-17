@@ -2296,3 +2296,65 @@ moved, at 1:1)
   calendar's grid over the marks FLUX.2 drew; the stopwatch's 7:47; the envelopes' corner marks if they show.
 - For the human at M4: the reader's face (more lit than asked); G10's banner, thrown rather than unrolled; the door
   handle, which does not turn; the picks above.
+
+## 45. 2026-12-17 — Rough cut 1: every shot on the Suno take as it is, marked; G1d's passer-by found (CPU)
+
+Human interventions 37 ("make me a rough cut with what you have, marking what needs to change"); decisions 21.
+
+**New**
+
+- `config/rough_cut.json`: the cut list as 160 events, each from its start (seconds of the take; negative before it)
+  to the next: a source (a clip pick by its `config/picks.json` key, a verse clip, a still, or a slate), an optional
+  in-point, a label, a placeholder card and its marks (`A:` audio, `C:` code, `R:` check, `G:` gap). The cut times
+  are WhisperX's words on the take (`timing/whisper_song.json`, `_lead`, `_backing`) a frame or two early; a verse
+  clip's in-point is the event's time less its clip's start, so it stays lip-synced. In-points for the actions from
+  each clip's frames: G1a's lantern lights at frame 21, the doors burst open at 14 and slam at 12, the bang at 15,
+  D5's gust peaks at 32-40, the branch cracks at 58; G9 starts after its pages blow over (frame 65); G7's first use
+  plays at twice the speed so the wing goes dark within the line.
+- `scripts/rough_cut.py`: (1) each event's frames, raw yuv420p, piped into one x264 encoder (CRF 14) ->
+  `renders/rough/v1/picture.mp4`; a `pan` source crops a moving 16:9 window from the 1920x672 street, a `clean`
+  source joins a pick's clean frame ranges and plays them forward and back (G1d), `loop` sources loop their guided
+  clips; (2) a layer drawn with Pillow: the event's label and source, the placeholder cards (the verse cards for one
+  bar, 2.4 s, in a serif on a cream panel, from the cut list's text), the slates, verse 11's ghost text and four
+  stacked updates, and the marks, each held at least 4 s and stacked, nine lines at most -> 213 spans, 199 distinct
+  PNGs -> `overlay.ffconcat` -> `overlay.mov` (qtrle, argb); (3) the two with the take delayed 9.000 s and padded
+  with silence, a running timecode (cut and take) -> `review/m5/rough_cut_v1.mp4` (CRF 18, AAC 192k) and
+  `review/m5/rough_cut_v1_send.mp4` (CRF 29, `slow`, AAC 128k: CRF 27 made 31.1 MiB, over the 30 MiB the
+  session's file sending takes); the marks listed in `review/m5/rough_cut_v1_marks.md`.
+- `scripts/intruder_scan.py`: per clip pick, the largest blob that differs from the clip's median frame, frame by
+  frame -> `review/m4/clips/intruders.json`.
+
+**The cut** (5:40.80, 8520 frames): a 6 s legend, TM01's title (3 s), the take from 0:09.00 (TM02-TM80), a 2 s hold
+on the dark house past its end, the end cards (7.5 s), slates for TM82-TM85 (27 s), and an appendix of what is made but
+has no room in the take (11.7 s: the door handle for the six rests, TM71's tilt and the tag). 62 marks: 25 AUDIO,
+20 CODE, 11 CHECK, 6 GAP.
+
+**Found on the way**
+
+- **G1d's pick has a passer-by.** `g1d_l_s1225`, picked at M4, has a figure in a white jacket crossing in front of the
+  tree in frames 15-79; `g1d_l_s1226` has one in a dark coat, and `g1d_l_s1227` pulls the focus (sharp 0.08). The
+  four-frame sheet showed it (`review/m4/shot_clips_frames_a.jpg`) and the agent missed it. The cut uses frames 80-120
+  and 0-14 (continuous across the guided loop), forward and back; a retake, or G1d's still with the flashes in code,
+  for the human. The scan over all 49 picks (`scripts/intruder_scan.py`) found no other: the runs in the street
+  (frames 100-140) and C1 verses 1 and 7 are snowflakes near the lens, G9's (11-63) its pages blowing over, and the
+  rest the action each was asked for.
+
+**The first render** (`archive/m5/rough_cut_v1_try1/`) joined per-event x264 segments by stream copy: the joins
+decoded wrong frames (the arrival from 15 s at frames 221-226, where the title is), and the PNG layer overlaid
+straight from the concat demuxer was missing from 8.92 to 12.40 s. Now one encode and the layer as a video of its own;
+the first try's intermediates were removed (regenerable).
+
+**Checked:** the label on 8520 of 8520 frames; six verse clips (`v02_open`, `v05_open`, `v06_open`, `v08_shout`,
+`v11_open`, `v12_shout`) match their own frames best at an offset of 0 (mean difference 1.1-1.3 of 255, against
+1.5-3.3 a frame or two off); the take's 60 s found at 69.000 s of the cut (correlation 0.999); silence before 0:09.00
+and after 4:52.60; frames across the cut on a sheet, every join in place.
+
+**Run:** `.venv/bin/python -I scripts/rough_cut.py v1 > log/render_logs/rough_cut_v1.out` (CPU only, 56 s, peak RSS
+735 MB); `.venv/bin/python -I scripts/intruder_scan.py`. `review/m5/rough_cut_v1.mp4` 106.0 MB,
+`rough_cut_v1_send.mp4` 25.5 MB (24.3 MiB); intermediates in `renders/rough/v1/` (298 MB).
+
+**For the human:** the AUDIO marks are the edit list the brief asks of the take (the intro's hum, the six rests, the
+whisper, the hard cuts in verses 7, 8, 11 and 12, the storm's build, the three seconds and the click, D9's spacing and
+"Shh!", D10's and D12's spacing and "Developers?", "(agents)" and the held chord, the slowdown, the coda's phrases and
+the last line); the CHECK marks are the calls (decisions 15 and 18 on camera, the reader's face, the banner, the door
+handle, G1d, D6's length, TM05's order).

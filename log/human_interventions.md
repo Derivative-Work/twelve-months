@@ -441,3 +441,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   gifts G2 to G12, C1, the arrival, the doors, the coda, the interlude's reader) had no stills or clips yet.
 - **Effect:** every generated shot the verse clips do not cover, as FLUX.2 stills and then LTX-2.3 clips (decisions
   20; `docs/shots.md`; production log 44). The agent picks the takes for the human at M4.
+
+## 37. 2026-12-17 — A rough cut with what there is
+
+- **What:** after M4's other shots (production log 44): "I know I still owe you audio: make me a rough cut with what
+  you have, marking what needs to change".
+- **Why:** the human's audio edit of the Suno take (cuts, rests, holds, overdubs) is still to come, and every
+  generated shot now has a pick.
+- **Effect:** rough cut 1, on the take as it is, with the marks for the audio edit, the code to come at M5, the
+  human's calls and the gaps (decisions 21; production log 45; `review/m5/rough_cut_v1.mp4`).

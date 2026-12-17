@@ -26,7 +26,7 @@ its clip is named with `_l` (`w_lit_l`) where a first round without the guide ca
 | The arrival | TM05 | `tm05_arrive` (an edit of `set_old_house`), then `tm05_arrive_lead` (the lead added) | `tm05_arrive` | The tree's lantern unlit |
 | G1a switches on | TM05 | `tree_g1a_off` -> `tree_g1a` | `g1a_on` | |
 | C1 | TM06, TM11, TM26 | `c1_v01`, `c1_v03`, `c1_v07` | the same | Verse 3 with the house in view; snow builds |
-| G1a-G1f | TM07 and every "pear tree" | the M3 picks | `g1a`-`g1e`, `g1f_wide` | `g1d_crack` for TM39 |
+| G1a-G1f | TM07 and every "pear tree" | the M3 picks | `g1a`-`g1e`, `g1f_wide` | `g1d_crack` for TM39; G1d's steady takes have a passer-by (the pick's frames 15-79), so the rough cut uses its clean frames (production log 45) |
 | G2 | TM09 and on | `g2_window` -> `g2_cards` | `g2_flood` | The cards flood against the glass |
 | G3 | TM12 and on | `g3_slot` | `g3_slot` | The lead's hand catches them |
 | N | TM13 and the verse plates | the M3 picks | `n_01`-`n_12` | |
