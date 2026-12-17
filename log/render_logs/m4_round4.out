@@ -1,0 +1,14 @@
+=== 08:28:07 .venv/bin/python -I scripts/shot_clips.py --group retry2
+w_dark_2 seed 1225: assets/gen/clips/w_dark_2/w_dark_2_s1225.mp4 (33.1 s)
+w_dark_2 seed 1226: assets/gen/clips/w_dark_2/w_dark_2_s1226.mp4 (25.0 s)
+w_dark_2 seed 1227: assets/gen/clips/w_dark_2/w_dark_2_s1227.mp4 (25.3 s)
+g3_slot_2 seed 1225: assets/gen/clips/g3_slot_2/g3_slot_2_s1225.mp4 (25.2 s)
+g3_slot_2 seed 1226: assets/gen/clips/g3_slot_2/g3_slot_2_s1226.mp4 (24.0 s)
+g3_slot_2 seed 1227: assets/gen/clips/g3_slot_2/g3_slot_2_s1227.mp4 (24.0 s)
+c1_v03_2 seed 1225: assets/gen/clips/c1_v03_2/c1_v03_2_s1225.mp4 (27.1 s)
+c1_v03_2 seed 1226: assets/gen/clips/c1_v03_2/c1_v03_2_s1226.mp4 (25.0 s)
+c1_v03_2 seed 1227: assets/gen/clips/c1_v03_2/c1_v03_2_s1227.mp4 (25.0 s)
+Memory: lowest available 28.1 GB, peak swap 4.1 GB, peak VRAM 31.1 GB
+After stop: 36186 MB available
+Power, whole run: 252 s; GPU 33.246 Wh, mean 472.8 W, peak 582.96 W, peak 31835.0 MiB; UPS 45.237 Wh, mean 617.2 W, peak 774.0 W, ONLINE, 8 failed
+  stage 1: 235 s; GPU 32.914 Wh, mean 504.2 W, peak 582.96 W, peak 31835.0 MiB; UPS 44.054 Wh, mean 650.7 W, peak 774.0 W, ONLINE, 8 failed

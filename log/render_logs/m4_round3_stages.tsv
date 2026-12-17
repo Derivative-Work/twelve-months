@@ -1,0 +1,5 @@
+start	end	stage
+2026-12-17T08:04:32-05:00	2026-12-17T08:07:15-05:00	.venv/bin/python -I scripts/shot_clips.py --group retry
+2026-12-17T08:07:18-05:00	2026-12-17T08:15:11-05:00	.venv/bin/python -I scripts/shot_clips.py --group edits
+2026-12-17T08:15:14-05:00	2026-12-17T08:23:28-05:00	.venv/bin/python -I scripts/shot_clips.py --group shots2
+2026-12-17T08:23:31-05:00	2026-12-17T08:27:29-05:00	.venv/bin/python -I scripts/shot_clips.py --group holds

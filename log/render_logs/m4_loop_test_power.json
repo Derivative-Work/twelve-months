@@ -1,0 +1,56 @@
+{
+  "name": "m4_loop_test",
+  "run": {
+    "window": [
+      "2026-12-17T06:21:41-05:00",
+      "2026-12-17T06:30:30-05:00"
+    ],
+    "seconds": 529.4,
+    "gpu": {
+      "energy_wh": 74.553,
+      "samples": 530,
+      "peak_power_w": 582.82,
+      "mean_power_w": 506.1,
+      "peak_mem_mib": 32082.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 97.788,
+      "samples": 455,
+      "failed_samples": 21,
+      "peak_power_w": 765.0,
+      "mean_power_w": 715.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-17T06:21:51-05:00",
+        "2026-12-17T06:30:22-05:00"
+      ],
+      "seconds": 511.0,
+      "gpu": {
+        "energy_wh": 74.192,
+        "samples": 511,
+        "peak_power_w": 582.82,
+        "mean_power_w": 522.5,
+        "peak_mem_mib": 32082.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 96.642,
+        "samples": 451,
+        "failed_samples": 20,
+        "peak_power_w": 765.0,
+        "mean_power_w": 719.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group loop_test"
+    }
+  ]
+}

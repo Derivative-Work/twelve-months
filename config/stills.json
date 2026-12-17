@@ -6560,6 +6560,491 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the pose of a hand about to snap its fingers, raised with the back of the hand toward the viewer, the fingers curled and the middle finger pressed against the thumb; only its pose is used, not its skin, size or light; its backdrop and studio light are not used. The young man at the back, in the camel overcoat, the teal knit beanie and the thin wire-rimmed glasses, between the woman with the braid and the young man with the orange streak in his hair, raises his right hand to snap his fingers. His right elbow stays low at his side, hidden behind the shoulder of the woman with the braid; from there his forearm, in its camel coat sleeve, comes up across the front of his coat at a slant, and his right hand is held up in front of the middle of his chest, below his chin, against his dark shirt, as in image 2, the middle finger pressed against the thumb, ready to snap. The forearm is plainly an arm lying across his body, not part of the coat: a soft shadow under the sleeve outlines it against the coat behind it, and his black shirt cuff shows at the wrist. It is plainly his own hand at the end of his own camel sleeve, life-size, as large as his face, the same warm skin as his face, lit warmly by the lanterns. Only he raises a hand: the young man with the orange streak and the woman with the braid stay just as they are, and his face, glasses and beanie are unchanged. Nothing else changes",
       "v": 1,
       "compose_mask": "assets/gen/prop_pass/verse_08_v5_s1228_pp_fp/snap_arm2_mask.png"
+    },
+    "c1_v01": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern",
+        "set_old_house"
+      ],
+      "_note": "C1 for verse 1 (TM06; brief, Recurring shots): over the carolers' shoulders toward the door, lanterns in hand, a dusting of snow. From behind, so no face pass and no lip sync (decisions 11: verses 1, 3 and 7 stay C1). The five from the sheets' full-length backs as one reference (scripts/cast_refs.py; production log 44).",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, over the shoulders of the five people from image 1 as they stand on the snowy porch of the old house from image 3, looking past them to its closed pair of front doors: the five stand together facing the doors at different depths, not in a line, a little apart, all of them seen from behind with their faces turned away from the camera, no face visible, the nearest two large in the foreground at the left and right edges of the picture, cut off at the waist, the others further in; each holds a glowing paper lantern like the one in image 2 low at their side by its wire handle, and the silver-haired woman holds a plain strap of small brass sleigh bells in her other hand; warm light from the transom window and the lit windows either side of the doors falls on them; a light dusting of snow on their shoulders, snow falling past the porch columns, a camera at shoulder height behind them"
+    },
+    "c1_v03": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern",
+        "set_old_house",
+        "prop_bells"
+      ],
+      "_note": "C1 for verse 3 (TM11): the house in view (decisions 11): the five from behind on the front path, the whole lit front of the house ahead, more snow on them. Version 2: version 1's pick (s1226) gave the maintainer brass bells on a raised crook and left a lantern standing on its own on the path; now the bells of prop_bells (image 4), one lantern each. Version 1's takes kept.",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, the whole front of the old house from image 3 seen from its snowy front path, its porch and its tall windows all lit warm yellow, and in the foreground the five people from image 1 standing on the path below the porch steps, looking up at the house, all of them seen from behind with their faces turned away from the camera, no face visible, at different depths, not in a line, a little apart, the nearest one large at the bottom edge of the picture; each holds one glowing paper lantern like the one in image 2 by its wire handle, low at their side, and the silver-haired woman holds in her other hand, low at her side, the short strap of small brass sleigh bells of image 4; snow on their shoulders, hats and hair, deep snow banked either side of the path, the old pear tree's bare black branches at the left edge, snow falling, a low camera behind them; image 4 is a studio photograph, only a reference for the strap of sleigh bells: keep its design exactly; its backdrop is not used",
+      "v": 2
+    },
+    "c1_v07": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern",
+        "set_old_house"
+      ],
+      "_note": "C1 for verse 7 (TM26, July's hard cut): closer, a low camera between them, thick snow on them.",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night on the snowy porch of the old house from image 3, a close low shot from just behind the five people from image 1, between them, looking up past their shoulders to its closed pair of front doors with the lit transom window above: the backs of their heads and shoulders large in the picture, the young man with glossy black hair and the woman with the long black braid nearest, the leather aviator cap, the teal beanie and the short silver hair further in, all of them seen from behind with their faces turned away from the camera, no face visible; their glowing paper lanterns like the one in image 2 held at their sides light their coats from below; thick snow lies on their shoulders, hats and hair, snow falling"
+    },
+    "tm05_arrive": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_old_house",
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern"
+      ],
+      "_note": "TM05: the carolers reach the old house's door. An edit of the old house's pick (W), so it is the same house and view; the tree's lantern unlit (G1a switches it on: tree_g1a_off).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, white columns, doors and lit windows, the same pear tree, the same snow, night sky and light, except for what follows. Image 2 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their backdrops are not used. From left to right: a young man with glossy black hair in a charcoal overcoat and an oatmeal scarf; a broad-shouldered older man in a brown leather aviator cap and a long black overcoat; a trim man in a teal-green beanie and a camel overcoat; a woman with a long black braid, a blue-to-violet ombre scarf and a dove-grey coat; a silver-haired older woman in an olive-green waxed jacket and a patchwork scarf. Image 3 is a studio photograph, only a reference for the paper lantern: keep its design exactly. Now the five people from image 2 walk up the snowy front path toward the porch steps in a loose group, small in the picture, seen from behind, their faces turned away toward the house, each carrying a glowing paper lantern like the one in image 3 by its wire handle; and from one low branch of the pear tree hangs a single paper lantern like the one in image 3, unlit and dark"
+    },
+    "g4_peer": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs4.png",
+        "prop_lantern",
+        "set_old_house"
+      ],
+      "_note": "G4, 'four April fools' (TM14, TM19, TM25, TM61, TM72): the Search window dark, the four peer in with their lanterns. Four, not five: the fact card's four fools are the four carolers, and the four makers' agents are the four (cast_backs4, without the maintainer).",
+      "subject": "Image 1 is a row of four studio photographs of four people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night on the snowy porch of the old house from image 3: one of its tall ground-floor sash windows is completely dark, black glass with nothing visible inside, while the windows either side of it still glow warm yellow; the four people from image 1 crowd close round the dark window, seen from behind and a little to one side, leaning in to peer through the glass with their faces turned away from the camera toward the window, no face visible, each raising a glowing paper lantern like the one in image 2 up to the black pane, the lanterns reflected in it; snow on their shoulders, a porch column at the edge of the picture, snow falling"
+    },
+    "g8_wait": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern",
+        "set_old_house"
+      ],
+      "_note": "G8, 'eight hours a-waiting' (TM31, TM57, TM67): the carolers in time-lapse as snow piles on their hats. This is the start; its end, deep snow on them, is an edit of the pick (g8_wait_snow), and LTX-2.3 runs between the two.",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night on the snowy porch of the old house from image 3, the five people from image 1 wait before its closed pair of front doors, seen from behind and a little above, standing still in a loose group, not in a line, all of them seen from behind with their faces turned away from the camera, no face visible, their glowing paper lanterns like the one in image 2 hanging low from their hands, the silver-haired woman's strap of small brass sleigh bells hanging still; the doors closed, warm light in the transom window above them; a little snow on the leather aviator cap, the teal beanie, their hair and shoulders, snow falling"
+    },
+    "d5_backs": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "shirt",
+        "set_old_house"
+      ],
+      "_note": "D5 (TM18): the door bursts open on the downbeat, warm light pours out, the shirt hangs on its hook, and the shouts blow the carolers' scarves back. The shirt is never worn: a take with anyone in it or wearing it is rejected; its stains blue damp patches with pit stains, never brown or red, no spatter (human interventions 29-31).",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Image 3 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night on the snowy porch of the old house from image 3, its pair of front doors has burst wide open inward and warm golden light pours out of the doorway over the five people from image 1, who stand before it at different depths, not in a line, all of them seen from behind with their faces turned away from the camera, no face visible; a gust from the doorway blows their scarves, the braid and their coat tails back toward the camera and swirls the snow round them; just inside the doorway, on a plain brass hook on the wall, hangs the empty shirt from image 2, nobody wearing it, nobody inside, the hall behind it empty and lamp-lit"
+    },
+    "coda_dark": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern",
+        "tree_g1f_wide"
+      ],
+      "_note": "The coda (TM76-TM79): the carolers in the dark, lit only by the tree's lanterns; one goes out per phrase (in code), the last at TM79, from behind. Four lanterns lit (brief: 'then only the four lanterns in the dark'), the house dark.",
+      "subject": "Image 1 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their grey backdrops and studio light are not used. From left to right in image 1: a young man with glossy black hair, in a charcoal wool overcoat and an oatmeal knit scarf; a broad-shouldered older man in a brown leather aviator cap with sheepskin ear flaps, a long black wool overcoat and a white knit scarf; a trim man in a teal-green knit beanie and a camel overcoat; a woman with a long black braid, a long blue-to-violet ombre scarf and a dove-grey wool coat; a silver-haired older woman with short cropped hair, in a worn olive-green waxed field jacket with darned elbows and a long patchwork scarf of mismatched wool. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 3 is a photograph, only a reference for the place: keep the design of the old grey-blue clapboard house with its porch, and of the old pear tree fallen over onto its porch roof, its roots torn out of the snow; its light is not used. In deep darkness at night, the five people from image 1 stand together in the snowy front yard of the house from image 3, close together at different depths, not in a line, all of them seen from behind with their faces turned away from the camera, no face visible, facing the dark house; every window of the house is dark; the fallen pear tree lies across the porch roof with its lanterns like the one in image 2 hanging all over it, all of them dark except four that still glow, and those four lanterns are the only light, a soft warm glow on the snow and on the edges of their coats, hair and hats; the five hold no lanterns; the rest of the picture almost black, faint snow falling"
+    },
+    "g3_slot": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "_note": "G3, 'three post-mortems' (TM12 and on): three envelopes push through the mail slot one after another, and a caroler catches them. The lead's hand (the narrator), in his charcoal sleeve. The envelopes blank.",
+      "subject": "A close-up at night on the snowy porch of an old house: the lower half of a white-painted panelled front door, a worn brass letter slot set in it at waist height, its hinged flap pushed open from inside, and a plain cream paper envelope, blank with nothing written or printed on it, sliding out through the slot; just below the slot a young man's open hand with pale skin, in the cuff of a charcoal wool overcoat sleeve, is held ready to catch it, palm up; warm light from inside glows through the slot's gap, snow on the porch boards and in the door's mouldings"
+    },
+    "g8_stopwatch": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "_note": "G8's insert (TM32): the prim one holds up a stopwatch reading 7:47; the digits in code (brief), so its screen is blank. His sleeve only.",
+      "subject": "A close-up at night on the snowy porch of an old house: a man's hand, in the sleeve of a camel wool overcoat with a dark shirt cuff, holds up a plain silver digital stopwatch toward the camera, its small grey screen blank and empty with nothing on it, no digits, no letters, its three small buttons along the top; behind it, out of focus, warm lit windows and falling snow; warm lantern light on his hand and the stopwatch"
+    },
+    "reader": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/stills/sheet_chatgpt_full_front/sheet_chatgpt_full_front_s1225.png",
+        "shirt"
+      ],
+      "_note": "The interlude (TM41, TM43, TM45): the reader at a music stand in the snow, backlit, the flashlight on the page, the face in shadow; the shirt hangs in the dark behind (brief, Video brief). The prim one, whose voice in the cast is the creator's asides (docs/cast.md): an agent's choice for the human. Version 2: every version 1 take lit his face from the flashlight (one drew a moustache; he is clean-shaven), and one drew the shirt's stains brown; now in profile against the snow, a dark silhouette, the shirt long-sleeved and its stains blue (human interventions 29-31). Version 1's takes kept.",
+      "subject": "Image 1 is a studio photograph, only a reference for who the man is: keep his build and clothes, his teal-green knit beanie, thin silver wire-rimmed glasses and camel overcoat; he is clean-shaven; its backdrop and studio light are not used. Image 2 is a photograph, only a reference for the shirt: an empty pale blue long-sleeved dress shirt hanging by its collar on a plain brass hook, darker blue damp sweat patches on its chest and under its arms; its light is not used. At night in near darkness, seen from the side, the man from image 1 stands in profile behind a plain black metal music stand in the snow on an old house's front path, his head bowed over an open folder of blank white pages on the stand, nothing written on them; he holds a small flashlight low, its hard white pool of light only on the blank pages; his face is turned down to the pages and away from the light, in deep shadow, a dark silhouette against the faint cold blue glow of the snow behind him, only the outline of his beanie, nose and glasses rim showing; behind him the house is dark, its front doors open on a black doorway, and in the dark doorway, faint and barely visible, the empty long-sleeved shirt from image 2 hangs on its hook, nobody wearing it; snow falling, every window dark",
+      "v": 2
+    },
+    "g11_mover": {
+      "stage": "m4_stills",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_new_house_12"
+      ],
+      "_note": "G11, 'eleven still migrating' (TM63, TM67): always eleven boxes on the porch, and a mover carrying one across the street to the new house. The mover is seen from behind: no face, no logo, no brand.",
+      "subject": "Image 1 is a photograph, only a reference for the new house: keep its design exactly, the white clapboard two-storey house with its windows, chain-link fence, lamppost and work light; its framing is not used. At night, seen from the snowy front porch of an old house looking out across the street: in the foreground on the porch boards beside a white porch column, exactly eleven plain brown cardboard moving boxes, taped shut, nothing written or printed on them, stacked in a low pile, snow on their tops; below the porch steps a mover seen from behind, a man in a plain dark work jacket, dark trousers and a plain grey knit cap, no logo or writing on anything, walks away down the snowy front path carrying one more plain cardboard box in both arms toward the street; across the snowy street, the new house from image 1 with warm light in its windows; snow falling"
+    },
+    "g12_van": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G12, 'twelve months, deadline coming' (TM67): the moving van at the curb. Plain: no lettering, no logo.",
+      "subject": "Image 1 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night in front of the old house from image 1, at the snowy curb of the street, a plain white box moving van, its box body plain white with nothing written on it, no lettering, no logo, its rear roll-up door half open and a loading ramp down onto the snow, its tail lights glowing red and exhaust drifting in the cold; a low view from the street, the van large on the left, the old house on the right behind its snowy front yard with its porch and lit windows; snow falling"
+    },
+    "g12_calendar": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "_note": "G12's insert (TM67): a wall calendar in the front window with December 31 circled; the dates and the circle in code (brief), so its grid is blank.",
+      "subject": "At night, seen from the snowy porch of an old house through a tall sash window with white trim, a little frost in the corners of the glass and snow on the sill: inside, on the wall of a warm lamp-lit front room, hangs a plain paper wall calendar, large and sharp in the middle of the picture, its top half a plain photograph of a snowy field, its lower half a grid of seven columns and five rows of empty squares, every square blank, nothing printed anywhere, no numbers, no words, no letters; a table lamp glowing beside it"
+    },
+    "g2_window": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G2, 'two cache stampedes' (TM09 and on): index cards flood against an upstairs window, twice. This is the window before; the flood is an edit of the pick (g2_cards), and LTX-2.3 runs between them.",
+      "subject": "Image 1 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, one upstairs window of the old house from image 1 seen close from outside, as if from the snowy porch roof below it: a tall white-trimmed sash window in the faded grey-blue clapboard, snow on its sill and on the porch roof in the foreground, warm light inside, plain curtains pulled back, a lamp-lit room behind the glass; snow falling"
+    },
+    "g6_gauge": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G6, 'six degraded (doesn't count)' (TM21 and on): six windows dim to half, and a gauge on the porch doesn't move. This is the start; the dimmed end is an edit of the pick (g6_dim). The gauge's face blank but for ticks: no numbers, no words.",
+      "subject": "Image 1 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, a view across the snowy front yard toward the old house from image 1: in the foreground on the left, mounted at eye level on a white porch column, a round brass dial gauge like an old pressure gauge, with a plain white face marked only with tick marks round its edge, no numbers, no words, and one black needle pointing straight up; behind it, the front of the old house, its tall sash windows lit warm yellow, in focus; snow falling"
+    },
+    "g7_wing": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G7, 'seven hours of nothing' (TM27 and on): a side wing goes fully dark, snow building on its sills in time-lapse. This is the start; the dark end is an edit of the pick (g7_dark).",
+      "subject": "Image 1 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, a long single-storey side wing of the old house from image 1, the same faded grey-blue clapboard and white trim, seen at an angle across its snowy side yard: seven tall sash windows in a row along it, every one lit warm yellow behind plain curtains, a little snow on their sills, snow on its roof, the corner of the main house at the right edge of the picture; snow falling"
+    },
+    "g9_guestbook": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "_note": "G9, 'nine-tenths of signups' (TM47 and on): a guestbook on a stand by the gate, where the pen skips nine lines in ten. The pages blank; the one line in ten that is signed is drawn in code (words on screen come from code).",
+      "subject": "At night by the front gate of an old house: a white wooden picket gate in a snowy picket fence, and beside it a wooden lectern stand holding a large open guestbook, its cream pages ruled with many fine horizontal lines, every line empty, nothing written anywhere, a black pen on a thin beaded chain lying across the pages, a little snow on the book's edges and on the stand; behind, out of focus, the snowy front path leading to the lit porch of a grey-blue clapboard house; snow falling"
+    },
+    "g10_rolled": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G10, '(Now generally available!)' (TM56, TM67): a banner unrolls over the porch; its words in code (brief). The start: an edit of the old house's pick, the banner rolled under the porch roof's edge; g10_banner the end.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, white columns, doors and lit windows, the same pear tree, the same snow, night sky and light, except for what follows. Now a long banner of plain white cloth, rolled up tight into a long roll, is tied up under the front edge of the porch roof, running across the whole width of the porch above the columns, held by cords at both ends"
+    },
+    "g10_banner": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "G10's end: the banner unrolled over the porch, blank; its words in code (brief).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, white columns, doors and lit windows, the same pear tree, the same snow, night sky and light, except for what follows. Now a long banner of plain white cloth hangs unrolled from the front edge of the porch roof, running across the whole width of the porch in front of the tops of the columns, a deep band of plain white cloth with nothing written or printed on it, blank, its bottom edge weighted by a pole, held by cords at both ends"
+    },
+    "door_closed": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "The door (D5-D12, TM17 and the other rests): the old house's front doors from the porch, closed. Their opening is an edit of the pick (door_open) and LTX-2.3 runs between the two, both ways. The eaves above for D6's snow.",
+      "subject": "Image 1 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night on the snowy porch of the old house from image 1, its pair of tall white-painted panelled front doors seen straight on, closed, a medium shot from the porch at eye level: the doors fill the middle of the picture, the grey-blue clapboard wall and white trim either side, the porch ceiling and the snow-laden edge of the porch roof at the top; warm light glows in the transom window above the doors and in thin lines at their edges; brass knobs, a worn brass letter slot in the right-hand door; snow on the porch boards and a little drift against the doors; snow falling"
+    },
+    "door_handle": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "_note": "The rests (TM17, TM23, TM36, TM50, TM59, TM69): the door handle turns.",
+      "subject": "A close-up at night of the worn brass doorknob and keyhole plate of a white-painted panelled front door, warm light from inside glowing through the keyhole and the gap at the door's edge, a little snow on the door's moulding and the porch boards below, shallow depth of field"
+    },
+    "tree_g1a_off": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "tree_g1a"
+      ],
+      "_note": "TM05: 'On \"on,\" one lantern in the pear tree switches on by itself (G1a)': the G1a pick with the lantern unlit, an edit; LTX-2.3 runs from it to the pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house and porch, the same pear tree with its trunk, roots and branches, the same lit windows, the same snow, night sky and light, except for what follows. Now the one paper lantern hanging in the pear tree is unlit: its paper panels dim and grey, no glow, no light falling from it on the branches or the snow. Nothing else changes"
+    },
+    "set_old_house_dark": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "set_old_house"
+      ],
+      "_note": "W, the old house dark (TM44, TM80; the storm's windows going dark one by one, the half-lit and frozen states, in code from this and the lit pick): an edit of the old house's pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, white columns, doors, windows and trim, the same pear tree and its roots, the same snow, night sky and light, except for what follows. Now no light is on anywhere in the house: every window is dark, black glass behind the same white sash bars, curtains and trim, the transom above the doors dark, the porch unlit, the rooms behind unlit. Nothing else changes"
+    },
+    "shirt_dark": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "shirt"
+      ],
+      "_note": "S1 in the interlude (TM42): the shirt alone on its hook in the dark doorway. An edit of the shirt's pick; its stains must stay blue damp patches with pit stains, never brown or red, no spatter (human interventions 29-31).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same hall, doorway, floorboards and brass hook, the same empty pale blue dress shirt with its darker blue damp patches on the chest and its sweat stains under both arms, the same snow, night sky and light, except for what follows. Now the lamp inside is off and the hall is dark: only a faint cold blue light from the open front doorway falls on the shirt, the hall behind it black. Nobody is in the picture; the shirt hangs empty"
+    },
+    "nursery_tag_fallen": {
+      "stage": "m4_stills",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "tree_g1f_wide",
+        "nursery_tag"
+      ],
+      "_note": "TM71: the tilt down the trunk to the nursery tag follows the fallen trunk to its root ball (decisions 16). The tag blank; its words in code.",
+      "subject": "Image 1 is a photograph of an old pear tree that has fallen over onto a house, its roots torn half out of the snow: keep the tree's design, its gnarled dark trunk, bark and roots, and the snow; its framing is not used. Image 2 is a photograph, only a reference for the nursery tag: keep the tag's design exactly, a small blank rectangle of white plastic tied round the trunk with a twist of wire. A close-up at night at the foot of the fallen pear tree from image 1: its thick trunk lies at a steep slant across the picture, rising out of the snow toward the top right, and its root ball is torn half out of the snow on the left, dark roots and frozen earth ripped up; tied round the trunk just above the roots with a twist of wire, the small blank white nursery tag from image 2, nothing written on it, catching the warm glow of lanterns out of the picture above; snow on the bark and the roots"
+    },
+    "g2_cards": {
+      "stage": "m4_edits",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_window"
+      ],
+      "_note": "G2's end: the index cards flooded against the glass; an edit of the g2_window pick, the last frame of g2_flood.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same window, its white trim and sash bars, the grey-blue clapboard, the snowy sill and porch roof, the same snow, night sky and light, except for what follows. Now a flood of plain white index cards fills the room behind the glass and presses against the inside of the window panes, hundreds of blank cards jammed flat and tumbling against the glass, nothing written or printed on any of them, the warm light still glowing behind them"
+    },
+    "g6_dim": {
+      "stage": "m4_edits",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g6_gauge"
+      ],
+      "_note": "G6's end: six windows dimmed to half, the gauge unchanged; an edit of the g6_gauge pick, the last frame of g6_dim.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house, porch and column, the same brass gauge with its blank white face and its needle pointing straight up, the same snow, night sky and light, except for what follows. Now six of the house's lit windows are dimmed to half: their warm light much fainter, a dull amber, the rooms behind them half dark, while the other windows stay as bright as before. The gauge and its needle are unchanged"
+    },
+    "g7_dark": {
+      "stage": "m4_edits",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_wing"
+      ],
+      "_note": "G7's end: the side wing dark, the snow deep on its sills; an edit of the g7_wing pick, the last frame of g7_dark.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its clapboard, trim, windows and curtains, the same corner of the main house, the same snow, night sky and light, except for what follows. Now every window of the side wing is dark, black glass behind the same white sash bars and curtains, the rooms behind unlit, and snow has piled up deep on each sill and on the wing's roof"
+    },
+    "g8_wait_snow": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "g8_wait"
+      ],
+      "_note": "G8's end: hours later, deep snow piled on them; an edit of the g8_wait pick, the last frame of g8_timelapse.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are in the same poses with their backs to the camera, the same porch, doors and lanterns, the same snow, night sky and light, except for what follows. Now it is hours later: deep snow has piled up on the five as they stand waiting, thick heaps of snow on the leather aviator cap, the teal beanie, their hair, their shoulders and the tops of their lanterns, and snow banked against the closed doors and across the porch boards; they have not moved"
+    },
+    "door_open": {
+      "stage": "m4_edits",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "door_closed",
+        "shirt"
+      ],
+      "_note": "The door open (D5-D12): an edit of the door_closed pick, with the shirt on its hook inside. The shirt is never worn, nobody is in the picture, and its stains stay blue damp patches with pit stains, never brown or red (human interventions 29-31).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, clapboard wall, white trim, transom window, eaves and doorframe, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Now the pair of front doors has swung wide open inward, and warm golden lamplight pours out of the doorway onto the snowy porch; inside, just past the doorway, on a plain brass hook on the wall of the hall, hangs the empty shirt from image 2, nobody wearing it; the hall behind it empty and lamp-lit, nobody inside"
+    },
+    "tm05_arrive_lead": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "tm05_arrive",
+        "assets/gen/stills/sheet_claude_full_back/sheet_claude_full_back_s1225.png",
+        "prop_lantern"
+      ],
+      "_note": "TM05 again: the take that kept the house exactly (tm05_arrive s1228) has four of the five; the others moved the camera or lit the tree's lantern. An edit of that take that adds the lead (an add, which FLUX.2 does, where it will not remove: production log 25).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, columns, doors and lit windows, the same pear tree, the same four people walking up the path with their lanterns, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph of a young man seen from behind, only a reference for who he is: keep his glossy black hair, charcoal wool overcoat, oatmeal knit scarf and dark trousers; its backdrop is not used. Image 3 is a studio photograph, only a reference for the paper lantern: keep its design exactly. Now the young man from image 2 walks with them too, at the front of the group nearest the porch steps, a little to the left of the others, seen from behind, his face turned away toward the house, the same size as the others, carrying a glowing paper lantern like the one in image 3 by its wire handle"
+    },
+    "coda_night": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "coda_dark"
+      ],
+      "_note": "The coda (TM76-TM79): every take of coda_dark lit the house and every lantern. An edit of the pick: the house dark, all the tree's lanterns dark but four, as the brief asks ('then only the four lanterns in the dark').",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are with their backs to the camera, the same house, the same fallen pear tree across the porch roof and its lanterns, the same snow, night sky and light, except for what follows. Now it is deep dark: every window of the house is dark, black glass, the porch light off, and every paper lantern in the fallen tree is dark and unlit, grey paper, except four lanterns spread across the tree that still glow warm; those four lanterns are the only light, a soft warm glow on the snow and on the edges of the five people's coats, hats and hair, and the rest of the picture is almost black"
+    },
+    "g11_eleven": {
+      "stage": "m4_edits",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "g11_mover"
+      ],
+      "_note": "G11 again: 'always eleven boxes' (brief). The pick (g11_mover s1225) has ten on the porch and the mover carrying two. An edit: one more box on the pile, the mover carrying one.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, column, window, street, new house and pile of plain cardboard boxes, the same mover walking away down the path, the same snow, night sky and light, except for what follows. Now the mover carries a single plain cardboard box in both arms, held in front of him, and one more plain brown cardboard box, taped shut, nothing written on it, snow on its top, stands on the porch boards at the front left of the pile, so the pile on the porch has eleven boxes"
     }
   }
 }

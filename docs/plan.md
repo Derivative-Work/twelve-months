@@ -10,7 +10,7 @@ test (M2) runs first, on the draft take (human interventions 4; decisions 4).
 | M2 | **Done** 2026-12-13 (production log 4–8; decisions 6) | LongCat-Video-Avatar 1.6 installed in the existing ComfyUI (decisions 3); verse 10's opening as the test line (decisions 5); seven LongCat takes (production log 7). The human picked LongCat, ungated | Picked: LongCat, ungated | ComfyUI (FLUX.2, LongCat) |
 | M1 | Waiting for the human's edits | The post-filter, the human's edit and overdubs; the stems split by voice; the timing map; the cut list retimed | Approve the audio and the retimed list | WhisperX |
 | M3 | **For approval** (production logs 9-39; the sheet `review/m3/sets_m3.jpg`) | The cast: four stand-ins for the makers' agents (`docs/cast.md`, decisions 7), then the sets, the tree states, the shirt, the nursery tag | Approve the look | FLUX.2 |
-| M4 | **Started** (production logs 37-39: the 13 verse clips, `review/m4/verse_clips_reel.mp4`) | Every generated shot, the three lip-sync close-ups | Approve takes | LTX-2.3, the lip-sync winner |
+| M4 | **Generated, for review** (production logs 37-43: the 13 verse clips, `review/m4/verse_clips_reel.mp4`; log 44: the other 49 shots' stills and clips, `review/m4/shot_clips_reel.mp4`, picks in `config/picks.json`) | Every generated shot, the three lip-sync close-ups | Approve takes | LTX-2.3, the lip-sync winner |
 | M5 | — | Cards, captions, breath clouds, ghost text, the stacked updates; the cut | Review the full cut | No |
 | M6 | — | Real footage, credit and disclosure cards, the end-card branch, the fact-card check, the cross-lab audit | Release | No |
 

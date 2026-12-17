@@ -1,0 +1,19 @@
+=== 06:21:51 .venv/bin/python -I scripts/shot_clips.py --group loop_test
+w_lit_l seed 1225: assets/gen/clips/w_lit_l/w_lit_l_s1225.mp4 (33.1 s)
+w_lit_l seed 1226: assets/gen/clips/w_lit_l/w_lit_l_s1226.mp4 (25.0 s)
+w_lit_l seed 1227: assets/gen/clips/w_lit_l/w_lit_l_s1227.mp4 (25.3 s)
+n_01_l seed 1225: assets/gen/clips/n_01_l/n_01_l_s1225.mp4 (27.0 s)
+n_01_l seed 1226: assets/gen/clips/n_01_l/n_01_l_s1226.mp4 (25.0 s)
+n_01_l seed 1227: assets/gen/clips/n_01_l/n_01_l_s1227.mp4 (25.2 s)
+e_cord_l seed 1225: assets/gen/clips/e_cord_l/e_cord_l_s1225.mp4 (27.1 s)
+e_cord_l seed 1226: assets/gen/clips/e_cord_l/e_cord_l_s1226.mp4 (25.0 s)
+e_cord_l seed 1227: assets/gen/clips/e_cord_l/e_cord_l_s1227.mp4 (25.2 s)
+street_l seed 1225: assets/gen/clips/street_l/street_l_s1225.mp4 (98.1 s)
+street_l seed 1226: assets/gen/clips/street_l/street_l_s1226.mp4 (96.1 s)
+g1a_l seed 1225: assets/gen/clips/g1a_l/g1a_l_s1225.mp4 (27.1 s)
+g1a_l seed 1226: assets/gen/clips/g1a_l/g1a_l_s1226.mp4 (25.0 s)
+g1a_l seed 1227: assets/gen/clips/g1a_l/g1a_l_s1227.mp4 (25.3 s)
+Memory: lowest available 23.4 GB, peak swap 4.0 GB, peak VRAM 31.3 GB
+After stop: 35995 MB available
+Power, whole run: 529 s; GPU 74.553 Wh, mean 506.1 W, peak 582.82 W, peak 32082.0 MiB; UPS 97.788 Wh, mean 715.3 W, peak 765.0 W, ONLINE, 21 failed
+  stage 1: 511 s; GPU 74.192 Wh, mean 522.5 W, peak 582.82 W, peak 32082.0 MiB; UPS 96.642 Wh, mean 719.7 W, peak 765.0 W, ONLINE, 20 failed

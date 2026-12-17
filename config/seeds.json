@@ -1,6 +1,7 @@
 {
-  "_doc": "Every random process reads its seed here (CLAUDE.md). main: the project's seed (December 25). stills: FLUX.2 takes, one seed a take. lipsync_test: LongCat takes; segment n of a take draws its noise from seed + n.",
+  "_doc": "Every random process reads its seed here (CLAUDE.md). main: the project's seed (December 25). stills: FLUX.2 takes, one seed a take. lipsync_test: LongCat takes; segment n of a take draws its noise from seed + n. clips: LTX-2.3 clips of the M4 shots (scripts/shot_clips.py), one seed a take.",
   "main": 1225,
   "stills": [1225, 1226, 1227, 1228],
-  "lipsync_test": [1225, 1226, 1227]
+  "lipsync_test": [1225, 1226, 1227],
+  "clips": [1225, 1226, 1227]
 }

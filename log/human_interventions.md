@@ -432,3 +432,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** `scripts/mask_scan.py` (new) checks every frame of the 13 clips for edges the composite has that
   neither the base nor any take laid there has; the faults it found came from the fills behind the faces, whose
   rules were mended, and every clip was composited again (production log 43).
+
+## 36. 2026-12-17 — Generate the rest of what can be generated
+
+- **What:** after the mask check (production log 43): "After that's done/once the GPU is idle, generate the rest of
+  what else can be generated at this point".
+- **Why:** M4's verse clips were done; the cut list's other generated shots (the sets, the pear tree's states, the
+  gifts G2 to G12, C1, the arrival, the doors, the coda, the interlude's reader) had no stills or clips yet.
+- **Effect:** every generated shot the verse clips do not cover, as FLUX.2 stills and then LTX-2.3 clips (decisions
+  20; `docs/shots.md`; production log 44). The agent picks the takes for the human at M4.

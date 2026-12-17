@@ -1,0 +1,56 @@
+{
+  "name": "m4_round4",
+  "run": {
+    "window": [
+      "2026-12-17T08:27:58-05:00",
+      "2026-12-17T08:32:10-05:00"
+    ],
+    "seconds": 252.2,
+    "gpu": {
+      "energy_wh": 33.246,
+      "samples": 253,
+      "peak_power_w": 582.96,
+      "mean_power_w": 472.8,
+      "peak_mem_mib": 31835.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 45.237,
+      "samples": 105,
+      "failed_samples": 8,
+      "peak_power_w": 774.0,
+      "mean_power_w": 617.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-17T08:28:07-05:00",
+        "2026-12-17T08:32:02-05:00"
+      ],
+      "seconds": 235.0,
+      "gpu": {
+        "energy_wh": 32.914,
+        "samples": 235,
+        "peak_power_w": 582.96,
+        "mean_power_w": 504.2,
+        "peak_mem_mib": 31835.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 44.054,
+        "samples": 97,
+        "failed_samples": 8,
+        "peak_power_w": 774.0,
+        "mean_power_w": 650.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group retry2"
+    }
+  ]
+}

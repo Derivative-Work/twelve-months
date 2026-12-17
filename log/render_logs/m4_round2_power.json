@@ -1,0 +1,108 @@
+{
+  "name": "m4_round2",
+  "run": {
+    "window": [
+      "2026-12-17T06:34:43-05:00",
+      "2026-12-17T08:04:06-05:00"
+    ],
+    "seconds": 5363.2,
+    "gpu": {
+      "energy_wh": 766.589,
+      "samples": 5360,
+      "peak_power_w": 582.31,
+      "mean_power_w": 514.5,
+      "peak_mem_mib": 32087.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 1037.723,
+      "samples": 4931,
+      "failed_samples": 98,
+      "peak_power_w": 837.0,
+      "mean_power_w": 649.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-17T06:34:52-05:00",
+        "2026-12-17T07:34:02-05:00"
+      ],
+      "seconds": 3550.0,
+      "gpu": {
+        "energy_wh": 511.703,
+        "samples": 3547,
+        "peak_power_w": 582.31,
+        "mean_power_w": 519.0,
+        "peak_mem_mib": 31953.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 696.831,
+        "samples": 3247,
+        "failed_samples": 29,
+        "peak_power_w": 792.0,
+        "mean_power_w": 700.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage m4_edits"
+    },
+    {
+      "window": [
+        "2026-12-17T07:34:05-05:00",
+        "2026-12-17T07:47:11-05:00"
+      ],
+      "seconds": 786.0,
+      "gpu": {
+        "energy_wh": 112.315,
+        "samples": 786,
+        "peak_power_w": 579.99,
+        "mean_power_w": 514.3,
+        "peak_mem_mib": 32085.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 149.117,
+        "samples": 654,
+        "failed_samples": 36,
+        "peak_power_w": 837.0,
+        "mean_power_w": 715.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group loop_sets"
+    },
+    {
+      "window": [
+        "2026-12-17T07:47:14-05:00",
+        "2026-12-17T08:03:58-05:00"
+      ],
+      "seconds": 1004.0,
+      "gpu": {
+        "energy_wh": 141.794,
+        "samples": 1003,
+        "peak_power_w": 581.76,
+        "mean_power_w": 508.6,
+        "peak_mem_mib": 32087.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 189.821,
+        "samples": 1018,
+        "failed_samples": 32,
+        "peak_power_w": 837.0,
+        "mean_power_w": 453.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py c1_v01 c1_v07 g1a_on g4_peer g3_slot g8_stopwatch d5_gust door_handle shirt_dark w_dark g9 g12_van g12_calendar g10_unroll tm71_tilt tag_fallen"
+    }
+  ]
+}

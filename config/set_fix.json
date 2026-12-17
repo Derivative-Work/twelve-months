@@ -276,5 +276,102 @@
         ]
       ]
     ]
+  },
+  "d5_backs_s1226": {
+    "item": "d5_backs",
+    "out": "d5_backs_s1226_fix",
+    "review": "review/m4/stills",
+    "note": "The shirt on the door leaf drew its stain navy, like ink, with dark spots below it: the navy lifted to a deeper shade of the shirt's own blue and the spots taken into it, in a matte keyed on colour (the pale blue shirt against the warm door), and a pit stain at each armpit, so it reads as sweat as the shirt's pick does (human interventions 29 and 30; production log 44).",
+    "stain": {
+      "prompt": "shirt",
+      "key": {
+        "box": [
+          828,
+          268,
+          972,
+          520
+        ],
+        "b_below": 2
+      },
+      "like": [
+        900,
+        470,
+        940,
+        510
+      ],
+      "lift": 0.55,
+      "dark": 15,
+      "pits": [
+        [
+          864,
+          350,
+          7,
+          10,
+          38,
+          -3
+        ],
+        [
+          950,
+          350,
+          7,
+          10,
+          38,
+          3
+        ]
+      ],
+      "pit_dark": 0.3
+    }
+  },
+  "door_open_s1227": {
+    "item": "door_open",
+    "out": "door_open_s1227_fix",
+    "review": "review/m4/stills",
+    "note": "The shirt in the open doorway drew its chest stain brown to black, with drips below it: recoloured to a deeper shade of the shirt's own blue and the drips healed, in a matte keyed on colour (the pale blue shirt against the warm wall); its blue pit stains were already there (human interventions 29 and 30; production log 44). The take whose stains came out blue (s1228) drew a doubled left door leaf.",
+    "stain": {
+      "prompt": "shirt",
+      "key": {
+        "box": [
+          763,
+          362,
+          896,
+          598
+        ],
+        "b_below": 25
+      },
+      "like": [
+        815,
+        500,
+        840,
+        530
+      ],
+      "lift": 0.45,
+      "drops": {
+        "region": [
+          770,
+          470,
+          885,
+          590
+        ],
+        "keep": [
+          772,
+          410,
+          880,
+          478
+        ]
+      },
+      "dark": -8,
+      "hue": [
+        772,
+        430,
+        788,
+        465
+      ],
+      "dark_box": [
+        760,
+        415,
+        885,
+        565
+      ]
+    }
   }
 }

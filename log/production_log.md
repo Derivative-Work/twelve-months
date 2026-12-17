@@ -2083,3 +2083,216 @@ config/lipsync_verse/<id>.json --composite-only`, CPU, the old composite archive
 - `.venv/bin/python -I scripts/mask_scan_fixes.py` (new) -> `review/m4/mask_scan_fixes.jpg`: the main fixes, before
   and now.
 - `.venv/bin/python -I scripts/mask_scan.py <id>` on all 13 -> `review/m4/mask_scan/`.
+
+## 44. 2026-12-17 — M4's other shots: 125 FLUX.2 stills and 217 LTX-2.3 clips; a still camera held; two shirts' stains mended (GPU: FLUX.2, LTX-2.3; CPU)
+
+Human interventions 36 ("generate the rest of what else can be generated at this point"); decisions 20; the plan,
+shot by shot, in `docs/shots.md`.
+
+**New**
+
+- `scripts/cast_refs.py`: the five carolers' full-length backs from the sheets, the centre 560 px of each side by
+  side, as one reference image: `assets/gen/refs/cast_backs5.png` (2800x1248) and `cast_backs4.png` (2240x1248, the
+  maintainer left out, for G4). Order: the lead, the pilot, the prim one, the twin, the maintainer (the picks
+  `sheet_claude_full_back_s1225`, `sheet_copilot_full_back_s1225`, `sheet_chatgpt_full_back_s1225`,
+  `sheet_gemini_full_back_s1227`, `sheet_oss_full_back_v2_s1226`).
+- `scripts/shot_clips.py` and `config/shot_clips.json`: an LTX-2.3 image-to-video clip per shot, from a pick or a
+  repo path, fitted (scaled to cover and centre-cropped) to the clip's size; the graph is `scripts/ltx_take.py`'s
+  (the distilled fp8 checkpoint, 8 steps, CFG 1, `euler_ancestral`, `linear_quadratic`, an empty audio latent), the
+  first frame in place, a last frame (an edit of the still) as a guide at frame -1 where the shot changes state.
+  25 fps, 8k+1 frames. Seeds from `config/seeds.json` `"clips"` (new: 1225, 1226, 1227); takes resumable
+  (`assets/gen/clips/<id>/<id>_s<seed>.mp4`); each prompt verbatim in `log/prompts/clips/<id>.txt`, a row a take
+  in `log/prompts/clips.md`. `"loop"`: the last frame guided back to the first (below).
+- `scripts/clip_check.py`: per take, a sheet of five frames (`review/m4/clips/<id>_takes.jpg`) and two measures
+  (`review/m4/clips/clip_check.json`): `sharp`, the Laplacian's variance as a share of the first frame's (its
+  lowest), and the camera's move, the largest offset (px) and scale of a frame from the first by ORB features and a
+  RANSAC similarity (phase correlation found no peak through the falling snow).
+- `config/stills.json`: stage `m4_stills` (26 items, 88 takes) and `m4_edits` (10 items, 37 takes). People are seen
+  from behind (decisions 20); every sign, card, page and screen asked blank.
+
+**Run 1: `m4_shots`** (`scripts/comfy_batch.sh m4_shots '.venv/bin/python -I scripts/stills.py --stage m4_stills'
+'.venv/bin/python -I scripts/shot_clips.py --group sets'`; 03:43 to 06:21)
+
+- Stills: 88 takes in 7930 s (90 s a take: 135 to 142 s with three references, 40 s with none). Clips: the 19 set
+  clips, 56 takes in 1504 s (27 s a take; the street's 241 frames at 1920x672, 97 s).
+- 9462 s; GPU 1354.9 Wh (mean 515 W, peak 583 W, peak 32.0 GB); UPS 1834.8 Wh (mean 703 W, peak 864 W); stage 1
+  7931 s, GPU 1142.7 Wh, UPS 1552.0 Wh; stage 2 1510 s, GPU 211.4 Wh, UPS 280.5 Wh. Lowest available RAM 23.5 GB,
+  peak swap 4.0 GB, peak VRAM 31.3 GB; 36.1 GB available after.
+
+**The stills, picked** (each at 1:1, hands, sleeves and held props by hand; `review/m4/stills/*_takes.jpg`;
+`config/picks.json`)
+
+- `c1_v01` s1227: five at different depths before the doors. s1226 drew a sixth person; s1225 and s1228 stand in a
+  line. The maintainer's bells are hand bells on a ring, not the prop.
+- `c1_v03` s1226, for now: the maintainer's bells on a raised crook, the lead's hand on the pilot's back, a lone
+  lantern on the path; s1225 lost the prim one, s1227 is a line, s1228 has nobody. A second version (below).
+- `c1_v07` s1227: close and low, five, the lanterns' handles behind their shoulders.
+- `tm05_arrive`: none usable alone. s1228 keeps the house as it was but has four people, the lead missing; s1225
+  moved the camera and lit the tree's lantern; s1226 is a line, the lantern lit; s1227 one lantern lit, one dark.
+  s1228 is the base of `tm05_arrive_lead` (below).
+- `g4_peer` s1227: four at a dark window (s1226 has five, s1228 three).
+- `g8_wait` s1226: depth; the others are lines.
+- `d5_backs` s1226: the gust, the door wide open, the shirt on the door leaf; its stain drawn navy, like ink, with
+  dark spots below (mended in code, below). The maintainer's profile shows in part.
+- `coda_dark`: every take lit the house and every lantern; s1225 has nobody. s1227 is the base of `coda_night`.
+- `g3_slot` s1226 (the hand ready, palm up); `g8_stopwatch` s1226 (its blank display to the camera).
+- `reader`: none. s1225 drew the stain brown to red and a ghost figure; s1226 and s1227 lit his face; s1228's face
+  shows in half, with a moustache, faint lines on the pages, and a short-sleeved shirt. A second version (below).
+- `g11_mover` s1225: ten boxes on the porch, the mover carrying two; s1228's count is about twelve. The base of
+  `g11_eleven`.
+- `g12_van` s1225 (no lettering, checked at the rear); `g12_calendar` s1227 (seven columns). Every calendar take drew
+  small marks like text and numbers in its grid: the grid and its dates in code at M5 must cover it.
+- `g2_window` s1226 (one lit window); `g6_gauge` s1226 (ticks, no numbers, checked at 1:1); `g7_wing` s1226 (seven
+  lit windows); `g9_guestbook` s1226 (blank ruled pages).
+- `g10_banner` s1227. The `g10_rolled` takes hang the roll lower than any banner's top edge, so G10 unrolls from
+  `set_old_house` instead (decisions 20); `g10_rolled` is unused.
+- `door_closed` s1225 (the pair of white doors, the letter slot; s1226 and s1227 alike); `door_handle` s1226 (the
+  knob and its plate, the keyhole lit from inside); `tree_g1a_off` s1225 (the lantern hanging dark; s1226 lit the
+  snow under the tree); `set_old_house_dark` s1225 (every window dark; s1227 lit the door's lamp).
+- `shirt_dark` s1226: blue damp patches over the chest and under the arms. s1225 drew them brown, with spatter;
+  s1227 a brown spot low on the front.
+- `nursery_tag_fallen` s1227: the blank tag wired round the trunk above the torn roots (s1226 alike; s1225 drew the
+  tree on the roof, no tag).
+
+**D5's shirt** (`scripts/set_fix.py`; `config/set_fix.json` `d5_backs_s1226`)
+
+- The stain recolouring took only cloth browner than the shirt; this take drew it navy. New: `"dark"`, also each
+  pixel darker than the clean cloth by more than a set step, whatever its hue; `"key"`, the matte from colour rather
+  than SAM 3.1 (the pale blue shirt against the warm door: Lab b* below 2 in a box, closed, filled, its largest part).
+  The review sheet goes where `"review"` says.
+- `.venv/bin/python -I scripts/set_fix.py fix d5_backs_s1226` -> `assets/gen/stills/d5_backs/d5_backs_s1226_fix.png`
+  (the pick), `review/m4/stills/d5_backs_s1226_fix.jpg`. Three tries: the clean cloth sampled at its brightest
+  (L 193) whitened the whole shirt; sampled at mid-tone (`like` [900, 470, 940, 510], L 158, b* -20) with `dark` 15
+  and `lift` 0.55, the navy became a deeper shade of the shirt's blue (11273 px); round pits at the shoulders read
+  as blots, so the pits run narrow down each side from the sleeve seams ([864, 350, 7, 10, 38, -3], [950, 350, 7, 10,
+  38, 3], `pit_dark` 0.3). Its matte's box stops short of the door frame, whose shadow it took at first.
+
+**The second round of stills** (stage `m4_edits`: the edits of the picks that a guided clip ends on, and second
+versions; each edit takes its pick as image 1 and keeps it except for what it names)
+
+- Edits that keep the framing, measured by ORB and a RANSAC similarity against the pick (the thumbnails misled: the
+  people and the cards change, the house does not): `g2_cards` s1227 (the window packed with cards; 2 px), `g6_dim`
+  s1227 (six windows dark, the needle where it was; 5 px), `g7_dark` s1226 (the wing dark, snow on the sills; 0.1
+  px), `g8_wait_snow` s1227 (snow piled on all five, the steps buried; 6 px), `door_open` s1227 (3.5 px), all picked.
+- `g6_dim` s1226 changed nothing (the windows' mean light 222 before, 219 after); the brief's "dim to half their
+  light" is done in code at M5 from the gauge's pick, as the other window states are, and the dark take is the
+  clip's guide.
+- `door_open`: s1225 left the doors shut. s1226 and s1227 drew the shirt's stain brown to black, with drips; s1228's
+  is blue, but it drew a doubled left door leaf. s1227's shirt mended in code (below) and picked
+  (`door_open_s1227_fix`).
+- `c1_v03` v2 (the bells as image 4, one lantern each): no better than v1. s1225 has four, the twin in the prim one's
+  beanie; s1226 six, two maintainers; s1227 five in a line; s1228 nobody. v1 s1226 stays the pick.
+- `reader` v2: s1226 picked (in profile, his face dim and turned down, the flashlight's pool on the blank pages, the
+  shirt faint and blue in the dark doorway). s1225 put him inside by the shirt, its stains brown; s1227 and s1228 lit
+  his face.
+- `tm05_arrive_lead` s1226: the lead walks up the path last, close to the camera, his back as on his sheet, his
+  lantern in his left hand; the house and the four ahead as they were. s1225 drew him too large for where he stands;
+  s1227 lost the pilot; s1228 added nobody.
+- `coda_night` s1228: the house dark, about ten of the tree's lanterns still lit, the rest dark; the others left most
+  lit. Down to four in code at M5, where they go out one a phrase.
+- `g11_eleven` s1227: the mover carrying one box, one box set down by the steps; the porch shows ten, not eleven
+  (s1226 and s1228 alike; s1225 unchanged). The eleventh goes in at M5 in code, a copy of one of the pile's boxes, as
+  the camera is still.
+- 37 takes; per take 184 to 210 s with four references, 97 to 138 s with two or three, 68 s with one.
+
+**The door's shirt** (`config/set_fix.json` `door_open_s1227`; `scripts/set_fix.py`)
+
+- In the doorway's warm light the clean cloth reads near neutral (b* +6), and the stain no browner than it, so
+  neither test took it. New: `"hue"`, a box whose a* b* the stain takes (the shirt's own blue damp patch under its
+  left arm, b* -3); `"dark_box"`, `"dark"` only inside a box, negative there to take the cloth round the stain too
+  (its flecks and drips) to the blue. Keyed matte b* below 25 in [763, 362, 896, 598]; `like` [815, 500, 840, 530];
+  `dark` -8 in [760, 415, 885, 565]; `lift` 0.45; one drip healed.
+- `.venv/bin/python -I scripts/set_fix.py fix door_open_s1227` -> `assets/gen/stills/door_open/door_open_s1227_fix.png`,
+  `review/m4/stills/door_open_s1227_fix.jpg`: the chest a deeper blue, the drips faint blue runs, no brown at 1:1.
+
+**The set clips, first round** (`--group sets`, 19 clips, 3 takes each, 2 for the street; `.venv/bin/python -I
+scripts/clip_check.py <id>` -> `review/m4/clips/<id>_takes.jpg`, `clip_check.json`)
+
+- Asked for a locked-off camera, LTX-2.3 moved it on most takes: the old house lit (`w_lit`) pushed in 10% and slid
+  73 px on s1226, 8% and 58 px on s1227, and s1225 held still but softened to 16% of the still's detail at its
+  worst; the new house (`n_01`) the same; the street slid 110 px; the hall pushed in 18% (asked for a slow dolly, it
+  is one); the tree (`g1a`) pushed in 24 to 43%; `g1c` and `g1d` grew lanterns out of nothing and floated them off
+  the branches. Phase correlation found no peak (the snow), so the move is measured by matched features.
+- **The guide back to the first frame** (`"loop"`, decisions 20): run `m4_loop_test`
+  (`scripts/comfy_batch.sh m4_loop_test '.venv/bin/python -I scripts/shot_clips.py --group loop_test'`: `w_lit_l`,
+  `n_01_l`, `e_cord_l`, `street_l`, `g1a_l`, the prompts without "a few flakes drift close past the lens"; 529 s;
+  GPU 74.6 Wh; UPS 97.8 Wh; lowest available RAM 23.4 GB). s1225 and s1227 held within a pixel at the still's
+  sharpness (0.91 to 1.00) on four of five; s1226 pulled the focus on all five (0.31 to 0.37). The snow still falls
+  (frame-to-frame change 0.2 to 0.4 levels on the house, 1.5 on the side yard), so the takes are not frozen.
+- Picks: `w_lit_l` s1225; `n_01_l` s1225; `e_cord_l` s1227 (s1225's window sash closes a little); `street_l` s1225
+  (s1226 brings a car in from the right); `g1a_l` s1225; `shed` s1226 (s1225 shut the shed's doors on its parcels);
+  `hall` s1226 (the dolly); `g1d_crack` s1227 (one big branch breaks and falls with its lanterns, the rest stay lit,
+  as G1e follows; s1225 brought the whole crown down, s1226 dropped every lantern like snow); `tm52_shush` s1226
+  (all five shush, a finger to the lips, at 1:1; the frowns the prompt asked for read best on s1226, the twin
+  smiles in all three).
+
+**Run 2: `m4_round2`** (`scripts/comfy_batch.sh m4_round2 '.venv/bin/python -I scripts/stills.py --stage m4_edits'
+'.venv/bin/python -I scripts/shot_clips.py --group loop_sets' '.venv/bin/python -I scripts/shot_clips.py c1_v01
+c1_v07 g1a_on g4_peer g3_slot g8_stopwatch d5_gust door_handle shirt_dark w_dark g9 g12_van g12_calendar g10_unroll
+tm71_tilt tag_fallen'`; 06:34 to 08:04): 5363 s; GPU 766.6 Wh (mean 515 W, peak 582 W); UPS 1037.7 Wh; stage 1 (37
+stills) 3550 s, 511.7 Wh, 696.8 Wh; stage 2 (the other ten set clips guided back to their first frame, `_l`) 786 s,
+112.3 Wh, 149.1 Wh; stage 3 (16 shot clips) 1004 s, 141.8 Wh, 189.8 Wh. Lowest available RAM 28.9 GB, peak swap
+6.9 GB, peak VRAM 31.3 GB.
+
+**Run 3: `m4_round3`** (the groups `retry`, `edits`, `shots2`, `holds`; 08:04 to 08:27): 1396 s; GPU 193.8 Wh; UPS
+259.6 Wh; lowest available RAM 27.0 GB, peak VRAM 31.3 GB. **Run 4: `m4_round4`** (`retry2`; 08:28 to 08:32): 252 s;
+GPU 33.2 Wh; UPS 45.2 Wh; 28.1 GB.
+
+**The clips, picked** (`config/picks.json` `"clips"`, in cut order; each at its five frames and, where anything
+moved, at 1:1)
+
+- The guided set clips: s1225 held on all ten (sharpness 0.95 to 1.00 of the still, under 0.2 px), the others pulled
+  the focus or drifted on most. Picked: `g1b_l` to `g1f_wide_l`, `n_04_l` to `n_12_l`, `shirt_lit_l`, all s1225.
+  The tree's lanterns sway (a gust on `g1d_l`: a tenth of the frame changes); the new house barely moves (0.02 to 0.08
+  levels a frame): a plate.
+- `c1_v01` s1227, `c1_v07` s1227 (s1225 of both drew a pale blue van behind them, s1226 lost the focus or sent a
+  white shape across); `g1a_on` s1227 (the lantern switches on); `g8_stopwatch` s1225 (all three held still, the
+  blank display steady for the time in code); `shirt_dark` s1225 (s1227 walked a figure through); `g9` s1226 (the
+  wind turns the blank ruled pages; s1225 and s1227 brought a hand in); `g12_van` s1225; `g12_calendar` s1225 (s1226
+  snowed inside the room); `g10_unroll` s1225 (no take unrolls the banner down from the porch roof: each throws it
+  in from above like a sheet; s1225 comes closest, a roll at the top that drops and hangs); `tm71_tilt` s1225 (from
+  the wide down the trunk to the roots; the tag is clearer on `tag_fallen`); `tag_fallen` s1225.
+- Second tries (`retry`, `retry2`; each prompt verbatim in `log/prompts/clips/`): `g4_peer` turned the carolers round
+  to the camera on every first take, faces and all, so `g4_peer_l`, guided back to its first frame: s1226 (backs
+  only; s1225 froze, s1227 lost the focus). `d5_gust` drew the gust as white cartoon clouds on all three, so
+  `d5_gust_2`, "the air is clear: no smoke, no steam, no cloud": s1225 (a burst of blown snow, the scarves and coat
+  tails streaming; s1226 a grey swirl, s1227 clouds again). `door_handle`: no take turns the knob without a hand
+  coming in or the door opening, and the second try froze, so `door_handle_2` s1225 is a still close-up with the
+  keyhole lit (the turn, if wanted, in code). `g3_slot`: the first takes drew labels like writing on the envelopes
+  (s1227), a face (s1225) or envelopes stuck in the slot (s1226), so `g3_slot_2` s1227: three envelopes through the
+  slot into the hand; a small mark at one corner of each, to paint out at M5 if it shows. `c1_v03`: s1225 drove a
+  white van behind them, s1226 and s1227 lost the focus, so `c1_v03_2` s1227 (s1225 and s1226 drove the van through
+  again, though the prompt said no van).
+- `w_dark`: no clean take. s1225 drove a car across, s1227 walked a man with a camera tripod through, s1226 lost the
+  focus; `w_dark_2` ("nobody comes, no person, no car") did the same three things. The dark house is made in code at
+  M5 from `w_lit_l` s1225 and the dark still's windows, as the window states are.
+- The guided edits: `g2_flood` s1227 (the cards fill the window from inside; s1225 threw them outside, s1226 put a
+  figure in the window); `g6_dim` s1227; `g7_dark` s1225 (s1227 a tripod-like stand appears); `g8_timelapse` s1226
+  (s1225 and s1227 a puff of snow mid-clip); `door_burst` s1227 (s1226 burst into pure white light); `door_slam`
+  s1225; `door_bang` s1227 (s1225 and s1226 an explosion of snow with a spar flying); `door_slow` s1225 (the
+  windows' light stutters as it opens, as asked; s1226 a flash like fire).
+- The second round's shots: `tm05_arrive` s1227 (the lead walks up the path and grows smaller toward the others, the
+  camera pushing in 7%; s1225 keeps him the same size as he goes, s1226 sends the others walking back down the
+  path); `coda` s1226 (still, about ten lanterns lit; s1225 a breath cloud, in code at M5); `g11` s1226 (the mover
+  walks away across the street, the porch's boxes still); `reader_read` s1227 (he reads and turns a page; the camera
+  pushes in 19%); `reader_close` s1226 (he closes the folder; the others follow the flashlight down to the snow).
+  His face shows in profile in both, lit by the pages more than the brief's "in shadow": darker at M5's grade, or
+  another try, for the human.
+- The holds (`g2_hold`, `g6_hold`, `g7_hold`, guided back to their first frame, "nothing else moves"): LTX-2.3
+  walked a passer-by through eight of nine (a man with a camera tripod, a cartoon figure in a hat). `g6_hold` s1225
+  is clean and picked; G2's and G7's later returns use the last frames of `g2_flood` and `g7_dark` at M5.
+
+**Review** (`scripts/shot_review.py`, new)
+
+- `.venv/bin/python -I scripts/shot_review.py frames reel`: `review/m4/shot_clips_frames_{a..e}.jpg` (four frames a
+  pick) and `review/m4/shot_clips_reel.mp4` (the 49 picks in cut order at 1280x720, labelled, silent; 215.4 s, 75.7
+  MB) with the copy to send at CRF 26 (`shot_clips_reel_send.mp4`, 15.1 MB).
+- In all: 125 stills (88 + 37) and 217 clips (56 set takes, 14 loop tests, 147 others) in about 4.7 hours of GPU
+  time; GPU 2.42 kWh, UPS 3.28 kWh across the five runs.
+
+**For M5 and the human**
+
+- In code: the eleventh box on G11's porch; the coda's lanterns down to four; G6's half-light; the dark house; the
+  calendar's grid over the marks FLUX.2 drew; the stopwatch's 7:47; the envelopes' corner marks if they show.
+- For the human at M4: the reader's face (more lit than asked); G10's banner, thrown rather than unrolled; the door
+  handle, which does not turn; the picks above.

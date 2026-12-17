@@ -20,7 +20,15 @@ stain   {"prompt": SAM 3.1's text, "like": [x0, y0, x1, y1] of clean cloth, "lif
         ry_down, angle], ...] and "pit_dark": a pit stain at each armpit seam (px, py), its wet core darkest there and
         running down the side, its edge ragged (smooth noise from config/seeds.json main), a faint dried line at the
         edge, lightness down by up to pit_dark and the hue moved part way to the cloth's (its chroma times "pit_chroma",
-        default 1: at 1.15 the pits looked dyed) (human interventions 30).
+        default 1: at 1.15 the pits looked dyed) (human interventions 30). "dark": d, also each pixel darker than the
+        clean cloth by more than d (L), whatever its hue: D5's take drew the stain navy, like ink (production log 44);
+        with "dark_box": [x0, y0, x1, y1], only inside that box (a negative d there takes the cloth round a stain too,
+        its brown flecks and drips, to the stain's blue).
+        "key": {"box": [x0, y0, x1, y1], "b_below": t}, the matte from colour instead of SAM 3.1, for a pale blue shirt
+        against a warm door: in the box, Lab b* below t, closed, its holes filled, its largest part
+        (assets/gen/set_fix/<take>/matte.png, written by fix). "hue": [x0, y0, x1, y1], the box whose a* b* the
+        stain takes instead of the clean cloth's: under the warm light of a doorway the clean cloth reads near neutral,
+        and the shirt's own blue damp patches give the blue (production log 44).
 relight {"from": [item, take], "windows": [[x0, y0, x1, y1], ...]}: each window (its glass, bars and trim) taken from
         the other take of the same set (the new house with no light on, set_new_house_dark), aligned to this one by
         phase correlation over the whole picture (round a window alone, lit and dark glass differ too much: it found
@@ -101,11 +109,22 @@ def stain(img, st, matte):
     ref = lab[y0:y1, x0:x1].reshape(-1, 3).mean(0)
     m = ndimage.gaussian_filter(ndimage.binary_erosion(matte, iterations=2).astype(np.float32), 1.5)
     w = ndimage.gaussian_filter(np.clip((b - ref[2] - 3) / 10, 0, 1), 3) * m
+    if st.get("dark") is not None:  # a stain drawn navy, like ink: lift it whatever its hue (production log 44)
+        wd = np.clip((ref[0] - st["dark"] - L) / 12, 0, 1)
+        if st.get("dark_box"):
+            bx = np.zeros_like(wd)
+            bx[st["dark_box"][1]:st["dark_box"][3], st["dark_box"][0]:st["dark_box"][2]] = 1
+            wd *= ndimage.gaussian_filter(bx, 6)
+        w = np.maximum(w, ndimage.gaussian_filter(wd, 2) * m)
     new = lab.copy()
     lo = st.get("lift", 0.0) * ref[0]  # lightness mapped from [0, L_like] to [lo, L_like]: the cores lifted, their
     new[..., 0] = np.where(L < ref[0], lo + (ref[0] - lo) * L / ref[0], L)  # weave and grain kept (a floor flattened them)
     k = np.sqrt(np.clip(new[..., 0] / ref[0], 0, 1))[..., None]  # wet cloth is a deeper blue, not a greyer one
-    new[..., 1:] = 128 + (ref[1:] - 128)[None, None, :] * k
+    hue = ref[1:]
+    if st.get("hue"):
+        hx0, hy0, hx1, hy1 = st["hue"]
+        hue = lab[hy0:hy1, hx0:hx1].reshape(-1, 3).mean(0)[1:]
+    new[..., 1:] = 128 + (hue - 128)[None, None, :] * k
     lab = lab * (1 - w[..., None]) + new * w[..., None]
     rgb = cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
     if st.get("drops"):  # spatter reads as blood (human interventions 29): small compact dark drops outside the damp
@@ -188,11 +207,21 @@ def relight(img, rl):
     return out
 
 
+def key_matte(img, key):
+    lab = cv2.cvtColor(np.clip(img + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    x0, y0, x1, y1 = key["box"]
+    m = np.zeros(lab.shape[:2], bool)
+    m[y0:y1, x0:x1] = lab[y0:y1, x0:x1, 2] - 128 < key["b_below"]
+    m = ndimage.binary_fill_holes(ndimage.binary_closing(m, iterations=2))
+    lbl, n = ndimage.label(m)
+    return lbl == 1 + int(np.argmax(ndimage.sum(m, lbl, range(1, n + 1)))) if n else m
+
+
 def matte_step():
     import comfy_client as cc
     for take in TAKES:
         st = CFG[take].get("stain")
-        if not st:
+        if not st or st.get("key"):
             continue
         work = WORK / take
         work.mkdir(parents=True, exist_ok=True)
@@ -240,7 +269,13 @@ def fix_step():
                 boxes.append([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1])
             print(f"{take}: cleared {len(c['clear'])} shapes")
         if c.get("stain"):
-            matte = np.asarray(Image.open(WORK / take / "matte.png").convert("L")) > 127
+            if c["stain"].get("key"):
+                matte = key_matte(src, c["stain"]["key"])
+                (WORK / take).mkdir(parents=True, exist_ok=True)
+                Image.fromarray(matte.astype(np.uint8) * 255).save(WORK / take / "matte.png")
+                print(f"  matte by colour: {int(matte.sum())} px")
+            else:
+                matte = np.asarray(Image.open(WORK / take / "matte.png").convert("L")) > 127
             out, where = stain(out, c["stain"], matte)
             ys, xs = np.nonzero(where)
             boxes.append([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1])
@@ -267,7 +302,7 @@ def fix_step():
         for im in row:
             sheet.paste(im, (x, full.height + 6))
             x += im.width + 6
-        rev = Path("review/m3") / f"{c['out']}.jpg"
+        rev = Path(c.get("review", "review/m3")) / f"{c['out']}.jpg"
         sheet.save(rev, quality=88)
         print(f"  review: {rev}")
 

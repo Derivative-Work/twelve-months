@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-17T06:21:51-05:00	2026-12-17T06:30:22-05:00	.venv/bin/python -I scripts/shot_clips.py --group loop_test

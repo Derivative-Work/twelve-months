@@ -264,3 +264,32 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - Left as they are, for the human: on verse 9 the hand turns from the plate's palm-out pinch to the human's
   back-of-hand curl over the first snap and back at the end; on verse 8 his take is LTX's seed 1226 (eight of the nine
   snaps within a frame of their hits, the last 3.7 frames early).
+
+
+## 20. 2026-12-17 — M4's other shots: stills, then LTX-2.3 clips; the carolers from behind (agent, for the human at M4)
+
+- "Generate the rest of what else can be generated at this point" (human interventions 36): every generated shot of
+  the cut list that the verse clips do not cover (`docs/shots.md`). Each is an LTX-2.3 clip from a FLUX.2 still, as
+  the brief's plan has it; a shot that changes state (a door opening, windows going dark, snow piling up, a banner
+  unrolling) is guided from its still to an edit of that still, so the change lands where the stills say.
+- **The carolers from behind.** Outside the verse clips they are seen from behind (C1, the arrival, G4, G8, D5, the
+  coda), as the brief's C1 is, so no face is generated and none needs the face pass; their full-length backs from the
+  sheets go in as one reference image (`scripts/cast_refs.py`), not five. The shush (TM52) is seen from the door, from
+  verse 9's plate, as the shout before it.
+- **Four at the dark window (G4).** The fact card says "the four fools are the four carolers"; with five, the four
+  makers' agents peer in and the maintainer is not in the shot.
+- **The interlude's reader is the prim one,** whose voice in the cast is the creator's asides (`docs/cast.md`), his face
+  in shadow as the brief asks; the shirt hangs in the dark doorway behind him.
+- **The coda's four lanterns** are four still lit in the fallen tree (the brief: "then only the four lanterns in the
+  dark"), the carolers holding none; one goes out a phrase in code at M5.
+- **In code at M5, not in a model:** every word (the signs, the plaque, the tag, the stopwatch's 7:47, the calendar's
+  date and circle, the banner, the guestbook's signatures, one line in ten), the old house's window states (from the
+  lit and the dark picks), the lanterns' flashes, and the opening pan, a moving 16:9 window over a still-camera clip of
+  the street, so it can be timed to the human's edit.
+- **A still camera, held.** Asked for a locked-off shot, LTX-2.3 pushed in, slid or pulled the focus on most takes of
+  the set clips (the old house: a 10% push-in and 62 px of slide; seed 1225 softened to a sixth of the still's
+  detail). A clip may guide its last frame back to its first (`"loop"` in `config/shot_clips.json`): on the test, two
+  seeds of three held within a pixel at the still's sharpness, the snow still falling; the third pulled the focus.
+  The shots that change state, move a person through the frame or move the camera keep their own guides or none.
+- **G10 unrolls from the old house's pick,** not from a rolled-up banner: the banner is an edit of that pick, and the
+  rolled-up takes hung the roll lower than the banner's top edge.

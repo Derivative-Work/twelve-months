@@ -1,0 +1,585 @@
+{
+  "_doc": "M4's shots as LTX-2.3 clips from the picked stills (scripts/shot_clips.py; production log 44). Prompt = the clip's camera sentence (or the default) + its prompt. Groups: 'sets' from the M3 picks, 'shots' from the M4 stills, 'edits' from an M4 still and an edit of it as the last frame. Frames are 8k+1 at 25 fps; the cut trims them, so each runs longer than its shot (the human's audio edits are still to come). Nothing is prompted with a word to draw: signs, cards, the stopwatch, the calendar, the banner and the guestbook stay blank, their words in code at M5. A take with writing, a logo, anyone wearing the shirt, or a face like a real person's is rejected.",
+  "camera": "A locked-off shot on a tripod: the camera does not move, zoom or pan. ",
+  "negative": "camera shake, text, letters, numbers, writing, watermark, logo, brand, distorted hands, extra fingers, morphing faces, person wearing the shirt",
+  "size": [
+    1280,
+    736
+  ],
+  "takes": 3,
+  "last_strength": 0.7,
+  "clips": {
+    "w_lit": {
+      "group": "sets",
+      "image": "set_old_house",
+      "frames": 121,
+      "for": "W, all lit (TM06, the verse 1 house; every later W lit)",
+      "prompt": "At night, snow falls steadily through the cold blue night light over a large old grey-blue clapboard house with white trim and a deep porch of white columns; every one of its tall sash windows glows warm and steady behind its curtains; the bare old pear tree in the front yard stands still; a few flakes drift close past the lens. Nothing else moves."
+    },
+    "n_01": {
+      "group": "sets",
+      "image": "set_new_house",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month)",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a bare pale timber frame of studs and rafters, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves."
+    },
+    "n_04": {
+      "group": "sets",
+      "image": "set_new_house_04",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month)",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a two-storey house of pale sheathing boards with dark window openings, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves."
+    },
+    "n_07": {
+      "group": "sets",
+      "image": "set_new_house_07",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month)",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a two-storey house of pale sheathing boards under a new dark roof, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves."
+    },
+    "n_10": {
+      "group": "sets",
+      "image": "set_new_house_10",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month)",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a finished white clapboard house, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves."
+    },
+    "n_12": {
+      "group": "sets",
+      "image": "set_new_house_12",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month)",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a finished white clapboard house, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves."
+    },
+    "e_cord": {
+      "group": "sets",
+      "image": "set_neighbor",
+      "frames": 121,
+      "for": "E, the extension cord (TM20's cutaway; from verse 6 on)",
+      "prompt": "At night in the narrow snowy side yard between two houses, snow falls steadily through the cold blue night light; the bright orange extension cord lies still in its long sagging loop across the snow and in at the old house's propped-open side window; the lit window and the neighbour's lit side door glow steadily. Nothing else moves."
+    },
+    "shed": {
+      "group": "sets",
+      "image": "set_shed",
+      "frames": 121,
+      "for": "TM03: the pan passes the parcel shed's SOLD 2020 sign (the sign's words in code)",
+      "camera": "A slow, smooth sideways dolly move to the right; the camera does not zoom. ",
+      "prompt": "At night, snow falls steadily through the cold blue night light past a weathered wooden garden shed with its doors open, piled high with plain brown cardboard parcels, warm light inside it, a blank white sign on a wooden post in front of it in the snow."
+    },
+    "hall": {
+      "group": "sets",
+      "image": "set_hall",
+      "frames": 121,
+      "for": "TM04: the community hall's plaque (its words in code)",
+      "camera": "A slow, smooth sideways dolly move to the right; the camera does not zoom. ",
+      "prompt": "At night at the end of a snowy street, snow falls steadily through the cold blue night light in front of a low red-brick community hall, its glass doors lit warm, a small blank brass plaque beside them, an old iron street lamp glowing."
+    },
+    "street": {
+      "group": "sets",
+      "image": "set_street",
+      "size": [
+        1920,
+        672
+      ],
+      "frames": 241,
+      "takes": 2,
+      "for": "TM02-TM04, the opening pan: made in code at M5 as a moving 16:9 window over this clip",
+      "prompt": "At night along a quiet snowy cul-de-sac, snow falls steadily through the cold blue night light over the old grey-blue house with its lit windows and porch, the shed piled with parcels, the neighbour's cream house, the low red-brick hall at the far end and the bare timber frame of a new house across the street; the old street lamps glow; every window's light stays steady. The street is empty and nothing else moves."
+    },
+    "g1a": {
+      "group": "sets",
+      "image": "tree_g1a",
+      "frames": 121,
+      "for": "G1a (TM07)",
+      "prompt": "At night, a single glowing paper lantern hangs by its wire handle from a branch of an old bare pear tree in front of a grey-blue clapboard house; a light wind sways the lantern gently on its handle, its glow steady; the branches barely move; snow falls steadily through the cold blue night light."
+    },
+    "g1b": {
+      "group": "sets",
+      "image": "tree_g1b",
+      "frames": 121,
+      "for": "G1b (TM10, TM12, TM14)",
+      "prompt": "At night, a handful of glowing paper lanterns hang by their wire handles from the branches of an old bare pear tree in front of a grey-blue clapboard house; a light wind sways them gently, each a little differently, their glow steady; snow falls steadily through the cold blue night light."
+    },
+    "g1c": {
+      "group": "sets",
+      "image": "tree_g1c",
+      "frames": 121,
+      "for": "G1c (TM19, TM25)",
+      "prompt": "At night, dozens of glowing paper lanterns hang by their wire handles all through the branches of an old pear tree in front of a grey-blue clapboard house; a light wind sways them gently, their glow steady; snow falls steadily through the cold blue night light."
+    },
+    "g1d": {
+      "group": "sets",
+      "image": "tree_g1d",
+      "frames": 121,
+      "for": "G1d (TM38: the lanterns flash on each 'Agents!' in code)",
+      "prompt": "At night, an old pear tree overloaded with crowded glowing paper lanterns, its branches bowing low under their weight in front of a grey-blue clapboard house; a gust sways the heavy branches and the lanterns swing and bump against each other; snow falls steadily through the cold blue night light."
+    },
+    "g1d_crack": {
+      "group": "sets",
+      "image": "tree_g1d",
+      "frames": 121,
+      "for": "G1d, a branch cracks (TM39)",
+      "prompt": "At night, an old pear tree overloaded with crowded glowing paper lanterns, its branches bowing low under their weight; suddenly one heavy branch cracks near the trunk and drops, sagging down toward the snow, its lanterns swinging wildly, snow shaken off the branches in a burst; then it hangs there, still swaying."
+    },
+    "g1e": {
+      "group": "sets",
+      "image": "tree_g1e",
+      "frames": 121,
+      "for": "G1e (TM43: the broken branch hanging; TM53, TM61)",
+      "prompt": "At night, an old pear tree full of paper lanterns, half of them dark grey and half still glowing; one big branch has broken from the trunk and hangs down to the snow; the broken branch sways a little in the wind, its dark lanterns turning on their handles; snow falls steadily through the cold blue night light."
+    },
+    "g1f_wide": {
+      "group": "sets",
+      "image": "tree_g1f_wide",
+      "frames": 121,
+      "for": "G1f wide (TM73)",
+      "prompt": "At night, an old pear tree has fallen over onto a grey-blue clapboard house, its roots torn out of the snow, its crown lying across the porch roof, covered in glowing paper lanterns; the lanterns sway a little in the wind and the bent gutter creaks; snow falls steadily through the cold blue night light."
+    },
+    "shirt_lit": {
+      "group": "sets",
+      "image": "shirt",
+      "frames": 121,
+      "for": "S1 lit (D5's cut-in on the second shout, TM18)",
+      "prompt": "Inside the front hall of an old house at night, seen from the open front doorway: an empty pale blue dress shirt hangs by its collar on a plain brass hook just inside the door, nobody wearing it; a cold draught from the doorway stirs its sleeves a little; the lamp further down the hall glows steadily; a few snowflakes drift in over the threshold. Nobody is in the hall."
+    },
+    "tm52_shush": {
+      "group": "sets",
+      "image": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png",
+      "frames": 73,
+      "for": "TM52: the carolers turn and shush the door; from verse 9's plate (the shout's, TM49), seen from the door",
+      "prompt": "Five carolers stand together on a snowy front path at night holding glowing paper lanterns, seen from an open front doorway; all at once they look straight at the doorway with a frown, and each raises one finger to their lips, shushing, then they hold still with their fingers on their lips. Their faces stay the same people; snow falls."
+    },
+    "c1_v01": {
+      "group": "shots",
+      "image": "c1_v01",
+      "frames": 121,
+      "for": "C1, verse 1 (TM06); the breath clouds in code",
+      "prompt": "At night, five carolers stand still with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns at their sides; they breathe and shift their weight a little, their lanterns sway slightly on their handles, and snow falls steadily through the cold blue night light past them. They do not turn round.",
+      "loop": 1.0
+    },
+    "c1_v03": {
+      "group": "shots2",
+      "image": "c1_v03",
+      "frames": 121,
+      "for": "C1, verse 3 (TM11); the breath clouds in code",
+      "prompt": "At night, five carolers stand still with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns at their sides; they breathe and shift their weight a little, their lanterns sway slightly on their handles, and snow falls steadily through the cold blue night light past them. They do not turn round.",
+      "loop": 1.0
+    },
+    "c1_v07": {
+      "group": "shots",
+      "image": "c1_v07",
+      "frames": 121,
+      "for": "C1, verse 7 (TM26); the breath clouds in code",
+      "prompt": "At night, five carolers stand still with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns at their sides; they breathe and shift their weight a little, their lanterns sway slightly on their handles, and snow falls steadily through the cold blue night light past them. They do not turn round.",
+      "loop": 1.0
+    },
+    "tm05_arrive": {
+      "group": "shots2",
+      "image": "tm05_arrive_lead",
+      "frames": 121,
+      "for": "TM05: the carolers reach the door",
+      "prompt": "At night, five carolers carrying glowing paper lanterns walk slowly up the snowy front path toward the porch steps of an old grey-blue clapboard house, seen from behind, walking away from the camera, their lanterns swinging gently; the house's windows glow steady; snow falls steadily through the cold blue night light."
+    },
+    "g1a_on": {
+      "group": "shots",
+      "image": "tree_g1a_off",
+      "last": "tree_g1a",
+      "last_strength": 0.8,
+      "frames": 49,
+      "for": "TM05: on 'on', the tree's lantern switches on by itself (G1a)",
+      "prompt": "At night, a single dark paper lantern hangs from a branch of an old bare pear tree in front of a grey-blue clapboard house; suddenly it switches on by itself and glows warm, its light falling on the branches and the snow; snow falls."
+    },
+    "g4_peer": {
+      "group": "shots",
+      "image": "g4_peer",
+      "frames": 121,
+      "for": "G4 (TM14 and on)",
+      "prompt": "At night on a snowy porch, four carolers seen from behind lean in closer to a dark window, raising their glowing paper lanterns to the black glass and peering in; the lantern light wavers on the pane; they keep their faces to the window; snow falls."
+    },
+    "g3_slot": {
+      "group": "shots",
+      "image": "g3_slot",
+      "frames": 121,
+      "for": "G3 (TM12 and on)",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door: one after another, three plain cream envelopes push out through the brass letter slot, its flap snapping open each time, and the young man's hand below catches each envelope as it drops; warm light glows through the slot."
+    },
+    "g8_stopwatch": {
+      "group": "shots",
+      "image": "g8_stopwatch",
+      "frames": 73,
+      "for": "G8's insert (TM32): the digits 7:47 in code",
+      "prompt": "At night on a snowy porch, a man's hand in a camel coat sleeve holds a silver digital stopwatch up toward the camera, steady, with only a slight tremble; its blank screen faces the camera; behind it, out of focus, warm windows and falling snow.",
+      "loop": 1.0
+    },
+    "reader_read": {
+      "group": "shots2",
+      "image": "reader",
+      "frames": 121,
+      "for": "The interlude: 'Lessons.' and the lessons (TM41, TM43)",
+      "prompt": "At night in near darkness, a man stands behind a music stand in the snow reading from an open folder in the hard white pool of his small flashlight; he reads, his head bowed, and turns one page; his face stays in shadow; snow falls through the flashlight's beam; behind him the dark doorway."
+    },
+    "reader_close": {
+      "group": "shots2",
+      "image": "reader",
+      "frames": 97,
+      "for": "The interlude: 'Availability, then capacity, then features.' (TM45): he closes the folder, the flashlight dips",
+      "prompt": "At night in near darkness, a man behind a music stand in the snow closes the folder he was reading, and the beam of his small flashlight dips down to the snow at his feet; his face stays in shadow; snow falls."
+    },
+    "coda": {
+      "group": "shots2",
+      "image": "coda_night",
+      "frames": 161,
+      "for": "The coda (TM76-TM79): one lantern goes out per phrase, in code",
+      "prompt": "In deep darkness at night, five carolers stand still in a snowy front yard with their backs to the camera, facing a dark house; four paper lanterns in a fallen tree glow softly and steadily on the snow and the edges of their coats; their breath rises faintly in the glow; snow falls. They do not move away.",
+      "loop": 1.0
+    },
+    "d5_gust": {
+      "group": "shots",
+      "image": "d5_backs",
+      "frames": 73,
+      "for": "D5 (TM18): the shouts blow the carolers' scarves back; the shirt on its hook",
+      "prompt": "At night, five carolers stand with their backs to the camera before a wide-open front doorway full of warm light; blast after blast of warm air bursts from the doorway, whipping their scarves, the braid and their coat tails back toward the camera and swirling the snow; they lean into it and hold their ground. Inside the doorway the empty shirt on its hook flutters; nobody is inside.",
+      "loop": 1.0
+    },
+    "door_handle": {
+      "group": "shots",
+      "image": "door_handle",
+      "frames": 49,
+      "for": "The rests (TM17 and on): the door handle turns",
+      "prompt": "A close view at night of a worn brass doorknob on a white panelled front door: the knob turns slowly from inside, as if someone is about to open the door; warm light glows through the keyhole."
+    },
+    "shirt_dark": {
+      "group": "shots",
+      "image": "shirt_dark",
+      "frames": 121,
+      "for": "S1 in the interlude (TM42)",
+      "prompt": "In a dark front hall at night, seen from the open doorway, an empty pale blue dress shirt hangs on a brass hook in a faint cold blue light; nothing moves but a faint draught stirring its sleeves; the hall behind it is black. Nobody is in the picture.",
+      "loop": 1.0
+    },
+    "w_dark": {
+      "group": "shots",
+      "image": "set_old_house_dark",
+      "frames": 121,
+      "for": "W, all dark (TM44, TM80)",
+      "prompt": "At night, snow falls steadily through the cold blue night light over a large old grey-blue clapboard house with every window dark, its porch unlit; the bare pear tree stands still. Nothing else moves.",
+      "loop": 1.0
+    },
+    "g9": {
+      "group": "shots",
+      "image": "g9_guestbook",
+      "frames": 121,
+      "for": "G9 (TM47 and on): the signatures, one line in ten, in code",
+      "prompt": "At night by a snowy picket gate, an open guestbook on a wooden stand: snow falls on its empty ruled pages, the pen on its beaded chain sways a little, and the corner of a page lifts in the wind and settles.",
+      "loop": 1.0
+    },
+    "g11": {
+      "group": "shots2",
+      "image": "g11_eleven",
+      "frames": 161,
+      "for": "G11 (TM63, TM67)",
+      "prompt": "At night, seen from a snowy porch with a pile of plain cardboard boxes in the foreground: a mover carries one more box down the front path and away across the snowy street toward the lit new house opposite, walking away from the camera the whole time; the boxes on the porch stay where they are; snow falls."
+    },
+    "g12_van": {
+      "group": "shots",
+      "image": "g12_van",
+      "frames": 121,
+      "for": "G12 (TM67)",
+      "prompt": "At night, a plain white moving van idles at the snowy curb in front of an old grey-blue house, its tail lights glowing red, its exhaust drifting in the cold air; the house's windows glow steady; snow falls.",
+      "loop": 1.0
+    },
+    "g12_calendar": {
+      "group": "shots",
+      "image": "g12_calendar",
+      "frames": 73,
+      "for": "G12's insert (TM67): the date and its circle in code",
+      "prompt": "At night through a frosted window, a plain wall calendar hangs on the wall of a lamp-lit room; nothing moves but the snowflakes falling outside the glass and a faint flicker of the lamp.",
+      "loop": 1.0
+    },
+    "g10_unroll": {
+      "group": "shots",
+      "image": "set_old_house",
+      "last": "g10_banner",
+      "frames": 73,
+      "for": "G10 (TM56): the banner unrolls over the porch; its words in code; from the old house's pick, as g10_banner is an edit of it (the rolled takes hung the roll lower than the banner's top)",
+      "prompt": "At night, a long rolled-up white cloth banner under the front edge of an old house's porch roof comes loose and unrolls downward all at once across the whole porch, falling open into a long blank white banner that swings and settles; snow falls."
+    },
+    "tm71_tilt": {
+      "group": "shots",
+      "image": "tree_g1f_wide",
+      "last": "nursery_tag_fallen",
+      "last_strength": 0.6,
+      "frames": 121,
+      "for": "TM71: the tilt down the fallen trunk to the nursery tag (its words in code)",
+      "camera": "The camera tilts down and moves in along the fallen trunk, smoothly. ",
+      "prompt": "At night, from an old pear tree fallen across a porch roof full of glowing lanterns, the camera tilts down and moves in along its slanting trunk to the foot of the tree, where its roots are torn out of the snow and a small blank white nursery tag is wired round the trunk; snow falls."
+    },
+    "tag_fallen": {
+      "group": "shots",
+      "image": "nursery_tag_fallen",
+      "frames": 73,
+      "for": "TM71's end, held (its words in code)",
+      "prompt": "At night, a close view of a small blank white nursery tag wired round the trunk of a fallen pear tree just above its torn-up roots; the tag turns a little on its wire in the wind; snow falls on the bark.",
+      "loop": 1.0
+    },
+    "g2_flood": {
+      "group": "edits",
+      "image": "g2_window",
+      "last": "g2_cards",
+      "frames": 73,
+      "for": "G2 (TM09 and on): the cards flood against the glass; twice in the cut",
+      "prompt": "At night, an upstairs window of an old grey-blue house, warm light inside: all at once a flood of blank white index cards bursts against the inside of the glass, slapping flat against the panes and piling up until they fill the window; snow falls outside."
+    },
+    "g6_dim": {
+      "group": "edits",
+      "image": "g6_gauge",
+      "last": "g6_dim",
+      "frames": 97,
+      "for": "G6 (TM21 and on): six windows dim; the gauge does not move",
+      "prompt": "At night, a brass gauge on a porch column in front of an old house with lit windows: six of the windows slowly dim to half their light, one after another, while the gauge's needle stays exactly where it is, pointing straight up, and does not move at all; snow falls."
+    },
+    "g7_dark": {
+      "group": "edits",
+      "image": "g7_wing",
+      "last": "g7_dark",
+      "frames": 121,
+      "for": "G7 (TM27 and on): time-lapse",
+      "prompt": "Time-lapse at night: the lit windows of a long side wing of an old house go dark one after another, and snow piles up fast on their sills and on the roof as the hours pass; the camera does not move."
+    },
+    "g8_timelapse": {
+      "group": "edits",
+      "image": "g8_wait",
+      "last": "g8_wait_snow",
+      "frames": 121,
+      "for": "G8 (TM31 and on): time-lapse; the stopwatch insert is g8_stopwatch",
+      "prompt": "Time-lapse at night: five carolers stand still on a porch with their backs to the camera, waiting before closed doors, as hours pass in seconds and snow piles up fast on their hats, hair and shoulders; they barely move, only shifting a little; the camera does not move."
+    },
+    "door_burst": {
+      "group": "edits",
+      "image": "door_closed",
+      "last": "door_open",
+      "frames": 49,
+      "for": "D5, D9, D10, D12's first two (TM18 and on): the doors burst open; retimed in the cut",
+      "prompt": "At night on a snowy porch: the pair of white front doors bursts open inward all at once, flung wide, and warm golden light floods out onto the porch and the snow; inside, an empty shirt hangs on a hook; nobody is in the doorway."
+    },
+    "door_slam": {
+      "group": "edits",
+      "image": "door_open",
+      "last": "door_closed",
+      "frames": 49,
+      "for": "D8 (TM37-TM39): open and shut, retimed to the storm's subdivisions in the cut",
+      "prompt": "At night on a snowy porch: the wide-open pair of white front doors slams shut all at once, cutting off the warm light from inside; snow puffs off the porch roof's edge."
+    },
+    "door_bang": {
+      "group": "edits",
+      "image": "door_closed",
+      "last": "door_open",
+      "frames": 49,
+      "for": "D6 (TM24): the doors bang open twice as hard, snow shakes off the eaves",
+      "prompt": "At night on a snowy porch: the pair of white front doors bangs open violently inward, slamming against the walls, and the jolt shakes a heavy shower of snow off the eaves above, falling in front of the doorway; warm golden light floods out; nobody is in the doorway."
+    },
+    "door_slow": {
+      "group": "edits",
+      "image": "door_closed",
+      "last": "door_open",
+      "frames": 121,
+      "for": "D12 (TM70): the slow third opening on 'Developers?', the light inside flickering",
+      "prompt": "At night on a snowy porch: the pair of white front doors creaks open slowly inward, and the warm light from inside flickers and stutters as they open; inside, an empty shirt hangs on a hook; nobody is in the doorway."
+    },
+    "w_lit_l": {
+      "group": "loop_test",
+      "image": "set_old_house",
+      "frames": 121,
+      "for": "W, all lit (TM06, the verse 1 house; every later W lit); the last frame guided back to the first",
+      "prompt": "At night, snow falls steadily through the cold blue night light over a large old grey-blue clapboard house with white trim and a deep porch of white columns; every one of its tall sash windows glows warm and steady behind its curtains; the bare old pear tree in the front yard stands still. Nothing else moves.",
+      "loop": 1.0
+    },
+    "n_01_l": {
+      "group": "loop_test",
+      "image": "set_new_house",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month); the last frame guided back to the first",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a bare pale timber frame of studs and rafters, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves.",
+      "loop": 1.0
+    },
+    "e_cord_l": {
+      "group": "loop_test",
+      "image": "set_neighbor",
+      "frames": 121,
+      "for": "E, the extension cord (TM20's cutaway; from verse 6 on); the last frame guided back to the first",
+      "prompt": "At night in the narrow snowy side yard between two houses, snow falls steadily through the cold blue night light; the bright orange extension cord lies still in its long sagging loop across the snow and in at the old house's propped-open side window; the lit window and the neighbour's lit side door glow steadily. Nothing else moves.",
+      "loop": 1.0
+    },
+    "street_l": {
+      "group": "loop_test",
+      "image": "set_street",
+      "size": [
+        1920,
+        672
+      ],
+      "frames": 241,
+      "takes": 2,
+      "for": "TM02-TM04, the opening pan: made in code at M5 as a moving 16:9 window over this clip; the last frame guided back to the first",
+      "prompt": "At night along a quiet snowy cul-de-sac, snow falls steadily through the cold blue night light over the old grey-blue house with its lit windows and porch, the shed piled with parcels, the neighbour's cream house, the low red-brick hall at the far end and the bare timber frame of a new house across the street; the old street lamps glow; every window's light stays steady. The street is empty and nothing else moves.",
+      "loop": 1.0
+    },
+    "g1a_l": {
+      "group": "loop_test",
+      "image": "tree_g1a",
+      "frames": 121,
+      "for": "G1a (TM07); the last frame guided back to the first",
+      "prompt": "At night, a single glowing paper lantern hangs by its wire handle from a branch of an old bare pear tree in front of a grey-blue clapboard house; a light wind sways the lantern gently on its handle, its glow steady; the branches barely move; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "g1b_l": {
+      "group": "loop_sets",
+      "image": "tree_g1b",
+      "frames": 121,
+      "for": "G1b (TM10, TM12, TM14); the last frame guided back to the first",
+      "prompt": "At night, a handful of glowing paper lanterns hang by their wire handles from the branches of an old bare pear tree in front of a grey-blue clapboard house; a light wind sways them gently, each a little differently, their glow steady; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "g1c_l": {
+      "group": "loop_sets",
+      "image": "tree_g1c",
+      "frames": 121,
+      "for": "G1c (TM19, TM25); the last frame guided back to the first",
+      "prompt": "At night, dozens of glowing paper lanterns hang by their wire handles all through the branches of an old pear tree in front of a grey-blue clapboard house; a light wind sways them gently, their glow steady; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "g1d_l": {
+      "group": "loop_sets",
+      "image": "tree_g1d",
+      "frames": 121,
+      "for": "G1d (TM38: the lanterns flash on each 'Agents!' in code); the last frame guided back to the first",
+      "prompt": "At night, an old pear tree overloaded with crowded glowing paper lanterns, its branches bowing low under their weight in front of a grey-blue clapboard house; a gust sways the heavy branches and the lanterns swing and bump against each other; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "g1e_l": {
+      "group": "loop_sets",
+      "image": "tree_g1e",
+      "frames": 121,
+      "for": "G1e (TM43: the broken branch hanging; TM53, TM61); the last frame guided back to the first",
+      "prompt": "At night, an old pear tree full of paper lanterns, half of them dark grey and half still glowing; one big branch has broken from the trunk and hangs down to the snow; the broken branch sways a little in the wind, its dark lanterns turning on their handles; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "g1f_wide_l": {
+      "group": "loop_sets",
+      "image": "tree_g1f_wide",
+      "frames": 121,
+      "for": "G1f wide (TM73); the last frame guided back to the first",
+      "prompt": "At night, an old pear tree has fallen over onto a grey-blue clapboard house, its roots torn out of the snow, its crown lying across the porch roof, covered in glowing paper lanterns; the lanterns sway a little in the wind and the bent gutter creaks; snow falls steadily through the cold blue night light.",
+      "loop": 1.0
+    },
+    "n_04_l": {
+      "group": "loop_sets",
+      "image": "set_new_house_04",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month); the last frame guided back to the first",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a two-storey house of pale sheathing boards with dark window openings, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves.",
+      "loop": 1.0
+    },
+    "n_07_l": {
+      "group": "loop_sets",
+      "image": "set_new_house_07",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month); the last frame guided back to the first",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a two-storey house of pale sheathing boards under a new dark roof, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves.",
+      "loop": 1.0
+    },
+    "n_10_l": {
+      "group": "loop_sets",
+      "image": "set_new_house_10",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month); the last frame guided back to the first",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a finished white clapboard house, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves.",
+      "loop": 1.0
+    },
+    "n_12_l": {
+      "group": "loop_sets",
+      "image": "set_new_house_12",
+      "frames": 121,
+      "for": "N, the new house (TM13's cutaway and the verse plates' month); the last frame guided back to the first",
+      "prompt": "At night across a snowy street, snow falls steadily through the cold blue night light over a house going up, a finished white clapboard house, behind a chain-link fence; the work light on its tripod shines steadily, the old street lamp glows, the windows' light stays steady, a tarp over a pile of lumber stirs a little in the wind. Nothing else moves.",
+      "loop": 1.0
+    },
+    "shirt_lit_l": {
+      "group": "loop_sets",
+      "image": "shirt",
+      "frames": 121,
+      "for": "S1 lit (D5's cut-in on the second shout, TM18); the last frame guided back to the first",
+      "prompt": "Inside the front hall of an old house at night, seen from the open front doorway: an empty pale blue dress shirt hangs by its collar on a plain brass hook just inside the door, nobody wearing it; a cold draught from the doorway stirs its sleeves a little; the lamp further down the hall glows steadily; a few snowflakes drift in over the threshold. Nobody is in the hall.",
+      "loop": 1.0
+    },
+    "g2_hold": {
+      "group": "holds",
+      "image": "g2_cards",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G2 after the flood (TM09's later returns); the last frame guided back to the first",
+      "prompt": "At night, an old house's window seen from outside, packed from inside with blank white index cards pressed flat against the glass, warm light glowing round their edges; snow falls steadily through the cold blue night light; nothing else moves."
+    },
+    "g6_hold": {
+      "group": "holds",
+      "image": "g6_dim",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G6 after the dimming (TM21's later returns; the half-light also in code from g6_gauge); the last frame guided back to the first",
+      "prompt": "At night, a brass gauge on a white porch column in the foreground, its needle still, and behind it an old grey-blue clapboard house with some windows lit and six dark; snow falls steadily through the cold blue night light; nothing else moves."
+    },
+    "g7_hold": {
+      "group": "holds",
+      "image": "g7_dark",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G7 after the wing goes dark (TM27's later returns); the last frame guided back to the first",
+      "prompt": "At night, the long side wing of an old grey-blue clapboard house with every window dark and snow on the sills, the main house's porch light still on; snow falls steadily through the cold blue night light; nothing else moves."
+    },
+    "g4_peer_l": {
+      "group": "retry",
+      "image": "g4_peer",
+      "frames": 121,
+      "for": "G4 (TM14 and on); again, guided back to the first frame: every first take turned them round",
+      "prompt": "At night on a snowy porch, four carolers seen from behind stand close together at a dark window, holding their glowing paper lanterns up to the black glass and peering in, their backs to the camera the whole time, not turning round; they lean a little closer to the glass and back; the lantern light wavers on the pane; snow falls. Only their backs, hats and hair are seen.",
+      "loop": 1.0
+    },
+    "d5_gust_2": {
+      "group": "retry",
+      "image": "d5_backs",
+      "frames": 73,
+      "for": "D5 (TM18): the shouts blow the carolers' scarves back; the shirt on its hook; again: every first take drew the gust as white clouds",
+      "prompt": "At night, five carolers stand with their backs to the camera before a wide-open front doorway full of warm light; a strong warm wind gusts out of the doorway in bursts, whipping their scarves, the braid, their hair and their coat tails back toward the camera and blowing the falling snow back with it; they lean into the wind and hold their ground. The air is clear: no smoke, no steam, no cloud. Inside the doorway the empty shirt on its hook flutters; nobody is inside.",
+      "loop": 1.0
+    },
+    "door_handle_2": {
+      "group": "retry",
+      "image": "door_handle",
+      "frames": 49,
+      "for": "The rests (TM17 and on): the door handle turns; again: the first takes drew a hand from outside or opened the door",
+      "prompt": "A close view at night of a worn brass doorknob on a white panelled front door, the door shut: the knob turns a little from inside, slowly, and turns back, as if someone inside thought about opening the door and did not; the door stays shut; warm light glows through the keyhole; no hand is seen.",
+      "loop": 1.0
+    },
+    "w_dark_2": {
+      "group": "retry2",
+      "image": "set_old_house_dark",
+      "frames": 121,
+      "for": "W, all dark (TM44, TM80); again: every first take brought a car or a man through, or lost the focus",
+      "prompt": "At night, snow falls steadily through the cold blue night light over a large old grey-blue clapboard house with every window dark, its porch unlit; the empty front yard and the street before it stay empty: nobody comes, no person, no car, no animal; only the snow falls.",
+      "loop": 1.0
+    },
+    "g3_slot_2": {
+      "group": "retry2",
+      "image": "g3_slot",
+      "frames": 121,
+      "for": "G3 (TM12 and on); again: the first takes drew labels like writing on the envelopes, a face, or envelopes that stuck in the slot",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into the young man's open hand waiting below the slot, which closes on it; only his hand and coat sleeve are seen; warm light glows through the slot."
+    },
+    "c1_v03_2": {
+      "group": "retry2",
+      "image": "c1_v03",
+      "frames": 121,
+      "for": "C1, verse 3 (TM11); the breath clouds in code; again: s1225 drove a white van through behind them, s1226 and s1227 lost the focus",
+      "prompt": "At night, five carolers stand still with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns at their sides; they breathe and shift their weight a little, their lanterns sway slightly on their handles, and snow falls steadily through the cold blue night light past them. They do not turn round; the street and yard behind them stay empty: no vehicle, no van, no other person comes.",
+      "loop": 1.0
+    }
+  }
+}

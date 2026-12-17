@@ -1,0 +1,4 @@
+start	end	stage
+2026-12-17T06:34:52-05:00	2026-12-17T07:34:02-05:00	.venv/bin/python -I scripts/stills.py --stage m4_edits
+2026-12-17T07:34:05-05:00	2026-12-17T07:47:11-05:00	.venv/bin/python -I scripts/shot_clips.py --group loop_sets
+2026-12-17T07:47:14-05:00	2026-12-17T08:03:58-05:00	.venv/bin/python -I scripts/shot_clips.py c1_v01 c1_v07 g1a_on g4_peer g3_slot g8_stopwatch d5_gust door_handle shirt_dark w_dark g9 g12_van g12_calendar g10_unroll tm71_tilt tag_fallen
