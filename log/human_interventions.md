@@ -347,3 +347,78 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** M3 and M4 are not approved yet; decision 15 (the shouts) is still open. G1f made again; the composite
   reworked (each take aligned to the base, the base's own background behind each person, the other carolers' props
   kept out); verse 6's lead line shared out among the carolers; the drum stems checked for snaps.
+
+## 33. 2026-12-16 — The human's own snaps drive ChatGPT's hand; composited arms dropped
+
+- **What:** on ChatGPT's standin snapping in verse 8's and 9's openings (production log 41):
+  - On the takes where LTX-2.3 raised his hand by itself: "uh none of these are reading as snaps". Asked what to do,
+    the human filmed their own snaps: "I filmed a snap for you to drive the generated hand - it's at
+    ~/Downloads/20261216_083855-clean.mp4. Handheld selfie camera only unfortunately, but you might be able to
+    register using my face and/or the chalkboard behind me. Snaps start at ~6s, and correlate to the snaps at ~3:54 in
+    Suno's unedited take."
+  - "Sugar Push may have some useful research into getting generated hands -- check there".
+  - On the hand matte of that clip, made with the human's face greyed out: "that's mask is still covering my hand a
+    bit"; then, on the first guided take: "I see the problem -- the angles are far too different for them to match
+    correctly".
+  - "Refilmed. See ~/Downloads/20261216_090807-clean.mp4 instead. Snapping starts roughly at 3 seconds (might want to
+    skip the first one or two to find where the view and focus are stable)." And: "(don't worry too much about my face
+    leaking into anything committed; I've already done a face reveal on the channel)".
+  - On take snap_h (`review/m4/snap_h_v08.mp4`): "no, he has two thumbs in this take. maybe try different hand angles
+    that more closely match my videos? the snaps should match the audio."
+  - On take snap_i (`review/m4/snap_i_v08.mp4`): "Yes, but the hand is positioned weirdly relative to the jacket - it
+    looks like his arm is absurdly short".
+  - On the snap_j start stills (the hand lower, a forearm rising straight up his side): "From the stills, the angle
+    still
+    seems a little harsh"; on the elbow-out stills at FLUX.2 denoise 0.75 (`review/m4/snap_start_lean_picks.jpg`): "None
+    of them drew right unfortunately but the geometry would otherwise make sense"; on the arm redrawn at 0.85-0.95
+    (`review/m4/snap_start_arm_picks.jpg`): "Much better, but it still needs to re-angle the upper arm too, which would
+    expose the background behind him a little".
+  - On take snap_j5 (`review/m4/snap_j5_v08.mp4`): "Much better placement and hand wise, but the arm is too narrow".
+  - On take snap_j6 (`review/m4/snap_j6_v08.mp4`, from start frame 1 of `review/m4/snap_start_wide_arm.jpg`): "Much
+    better, just clean up the masks around him and Gemini".
+  - On snap_j7 (`review/m4/snap_j7_v08.mp4`, `review/m4/snap_j7_masks.jpg`: the same take, composited with the band to
+    those in front closed): "There's a little of his sleeve left over next to his torso".
+  - On snap_j8 (`review/m4/snap_j8_v08.mp4`, `review/m4/snap_j8_arm.jpg`: a new start frame and take, the forearm
+    running out to an elbow behind the back of Gemini's head and the night below it): "Now it's reading as disconnected;
+    just go back to the previous one and keep going for now".
+  - On verse 9's snapper, snap_q3 (`review/m4/snap_q3_v09.mp4`, `review/m4/snap_q3_arm.jpg`: verse 8's arm and hand, his
+    crop scaled so that his head is verse 8's size, the elbow rounded and in the open): "No, the size is way off
+    compared to his other arm and it's also reading disconnected".
+  - On snap_r (`review/m4/snap_r_v09.mp4`, `review/m4/snap_r_arm.jpg`: the arm at his own arm's size, from the shoulder
+    seam to an elbow at his waist, the hand at his chest; start frame `review/m4/snap_r_start.jpg`): "much better, but
+    check the masks especially to the right of him and the background layer below him".
+  - On the mask fixes (`review/m4/snap_r_masks.jpg`, `review/m4/snap_r_masks_v09.mp4`): "I don't think this approach of
+    re
+    compositing the arm is working at all, they've all looked unnatural to some extent. It's probably worth just
+    remaking
+    the plates with the arm in the right place to begin with and try again. How many cuts need this?"
+  - Answered: two cuts, TM30 (verse 8's opening, 9 snaps; its last two in "eight hours a-waiting", G8's words, so TM30
+    runs to its clip's end) and TM46 (verse 9's, 15); the other 47 of 71 snaps fall on shots with no carolers. Asked
+    whether to draw his raised arm into the existing plates rather than make fresh ones: "Yes go ahead"
+    (production log 41: the snap plates).
+- **Why:** LTX-2.3 alone raised an open palm or held a pinch that never flicked. The first clip showed the back of the
+  hand at the chest, which the guide turned 90 degrees to fit beside his face. snap_h started from a still whose hand
+  was a side-on pinch and LTX made up a digit between it and the guide's front-on hand. In snap_i the hand sat beside
+  his cheek with its sleeve running sideways into his shoulder, so no forearm fitted between them. The composited arms
+  that followed (snap_j to snap_r: a sleeve painted into a start frame, redrawn by FLUX.2, laid over the plate) were
+  too narrow, disconnected, the wrong size or ragged round their masks, one after another.
+- **Effect:** the human's footage is reference only and stays out of git (`assets/human/`, git-ignored); only their
+  hand's edges and matte reach a take, as an IC-LoRA guide (scripts/snap_guide.py). Their face is no longer greyed
+  before SAM. The snaps are retimed onto the clicks in the drum and percussion stems (timing/snaps.json). snap_i
+  read as a snap. snap_j7 (snap_j6's take with the band to those in front closed) went into verse 8's opening as
+  the human's "keep going for now"; verse 9's composited arm (snap_q to snap_r) never went in. Then composited arms
+  were dropped altogether: his arm is drawn into the plate (human interventions 34; production log 41).
+
+## 34. 2026-12-16 — The snap plates; verse 8's arm drawn again; both openings switched
+
+- **What:** on the snap-plate clips, his raised arm drawn into verse 8's and verse 9's final plates by FLUX.2
+  (`review/m4/snapplate_v08.mp4`, `snapplate_v09.mp4`, `snapplate_frames.jpg`; production log 41): "The arm is merging
+  into the torso in the verse 8 take..."; and, while the second arm was being drawn: "Like I said earlier: the verse 8
+  clip has the arm merged into the torso". On the second verse 8 arm (`review/m4/snap_plate_v08_arm2.jpg`, the clip
+  `review/m4/snapplate_v08.mp4` on LTX seed 1226, `snapplate_v08_frames.jpg`), asked whether to switch the verse 8 and
+  verse 9 opening clips (TM30, TM46) to the snap-plate versions: "Yes, and keep going".
+- **Why:** the first verse 8 arm (snap_arm s1228) rose out of his coat front in the coat's own camel, with no edge or
+  shadow against his body, so it read as a cuff on his coat; LTX softened it further.
+- **Effect:** verse 8's plate redrawn (snap_arm2 s1226: the forearm across his coat with its own outline, cuff and
+  shadow, the elbow low behind Gemini's shoulder), its clip made again; `v08_open` and `v09_open` now take the snap
+  plates and the snapper (`config/verse_clips.json`); the composited-arm takes and the superseded composites archived.
