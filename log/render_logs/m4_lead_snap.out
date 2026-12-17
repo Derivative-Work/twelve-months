@@ -1,0 +1,20 @@
+=== 23:54:30 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v06_lead_b.json --takes-only
+verse_06_v06_open claude_part_b_s1225: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_b_s1225.mp4 (296.3 s)
+mattes claude_part_b: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_b_s1225_mattes.npz (2, 252, 864, 624), people found: 2 (16.4 s)
+props claude_part_b: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_b_s1225_props.npz (11, 252, 864, 624), found: ['paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (46.1 s)
+=== 00:00:48 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v06_lead_bs.json --takes-only
+verse_06_v06_open claude_part_bs_s1225: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_bs_s1225.mp4 (296.6 s)
+mattes claude_part_bs: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_bs_s1225_mattes.npz (2, 252, 864, 624), people found: 2 (15.7 s)
+props claude_part_bs: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_bs_s1225_props.npz (8, 252, 864, 624), found: ['paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (43.1 s)
+=== 00:07:02 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_l.json
+verse_08_v08_open chatgpt_snap_l_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l_s1225.mp4 (28.1 s)
+=== 00:07:34 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_l.json --takes-only
+mattes chatgpt_snap_l: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l_s1225_mattes.npz (3, 177, 1056, 480), people found: 3 (12.3 s)
+props chatgpt_snap_l: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l_s1225_props.npz (2, 177, 1056, 480), found: ['paper lantern', 'sleigh bells'] (31.1 s)
+Memory: lowest available 21.8 GB, peak swap 2.3 GB, peak VRAM 31.3 GB
+After stop: 36562 MB available
+Power, whole run: 856 s; GPU 112.605 Wh, mean 473.3 W, peak 583.95 W, peak 31881.0 MiB; UPS 153.3 Wh, mean 682.7 W, peak 828.0 W, ONLINE, 19 failed
+  stage 1: 375 s; GPU 51.977 Wh, mean 498.9 W, peak 583.04 W, peak 31843.0 MiB; UPS 70.439 Wh, mean 698.8 W, peak 828.0 W, ONLINE
+  stage 2: 371 s; GPU 52.612 Wh, mean 510.3 W, peak 583.95 W, peak 31881.0 MiB; UPS 70.251 Wh, mean 713.4 W, peak 783.0 W, ONLINE, 16 failed
+  stage 3: 29 s; GPU 2.832 Wh, mean 353.5 W, peak 578.26 W, peak 31874.0 MiB; UPS 3.823 Wh, mean 451.3 W, peak 747.0 W, ONLINE, 1 failed
+  stage 4: 54 s; GPU 4.808 Wh, mean 322.0 W, peak 577.03 W, peak 5058.0 MiB; UPS 7.502 Wh, mean 479.1 W, peak 810.0 W, ONLINE, 1 failed

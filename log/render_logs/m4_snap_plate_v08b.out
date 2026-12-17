@@ -1,0 +1,9 @@
+=== 21:52:35 .venv/bin/python -I scripts/stills.py pp_verse_08_snap_arm2_e100
+pp_verse_08_snap_arm2_e100 seed 1225: assets/gen/stills/pp_verse_08_snap_arm2_e100/pp_verse_08_snap_arm2_e100_s1225.png (102.8 s)
+pp_verse_08_snap_arm2_e100 seed 1226: assets/gen/stills/pp_verse_08_snap_arm2_e100/pp_verse_08_snap_arm2_e100_s1226.png (89.3 s)
+pp_verse_08_snap_arm2_e100 seed 1227: assets/gen/stills/pp_verse_08_snap_arm2_e100/pp_verse_08_snap_arm2_e100_s1227.png (89.2 s)
+pp_verse_08_snap_arm2_e100 seed 1228: assets/gen/stills/pp_verse_08_snap_arm2_e100/pp_verse_08_snap_arm2_e100_s1228.png (89.2 s)
+Memory: lowest available 32.5 GB, peak swap 5.1 GB, peak VRAM 31.1 GB
+After stop: 36448 MB available
+Power, whole run: 387 s; GPU 52.851 Wh, mean 490.1 W, peak 579.77 W, peak 32080.0 MiB; UPS 72.662 Wh, mean 662.5 W, peak 756.0 W, ONLINE, 7 failed
+  stage 1: 370 s; GPU 52.317 Wh, mean 509.6 W, peak 579.77 W, peak 32080.0 MiB; UPS 71.178 Wh, mean 688.2 W, peak 756.0 W, ONLINE, 6 failed

@@ -12,7 +12,10 @@ its draft mouth), when it exists, unless the plate's entry has mouths measured b
 words in the lead's WhisperX transcript that start with m, p or b. Takes go to assets/gen/lipsync/faces/<plate>/<clip id>/
 (the config's "out"; the front_test plate's stay in <clip id>/, where production logs 16 and 17 put them). An entry's
 "puffs" (caroler:drive[:gap]) is copied for scripts/breath_puffs.py; an entry with neither "faces" nor "puffs" takes
-the defaults of both ("default_faces", "default_puffs": round 3's pick, option 3).
+the defaults of both ("default_faces", "default_puffs": round 3's pick, option 3). A face with "parts" ([[start, end],
+...] in song seconds) is driven by its drive only in those stretches, silent between them (lipsync_faces.cut): a line
+shared out among the singers (verse 6's opening; human interventions 32). The clip's or the config's "track" (true)
+makes the composite the tracked one (lipsync_faces.py).
 Usage: .venv/bin/python -I scripts/verse_clips.py [id ...]   (default: every clip and experiment whose plate is ready)
 """
 import json
@@ -29,6 +32,7 @@ OUT = Path("config/lipsync_verse")
 BUDGET = 0.7e6
 NUMBER = {4: "four", 5: "five"}
 SCALES = ((2, 8), (1.5, 32), (1.25, 64), (1, 16), (0.75, 64))  # scale, crop multiple that gives whole 16s
+LTX_SCALES = ((2, 16), (1.5, 64), (1, 32))  # an "engine": "ltx" face (scripts/ltx_take.py): whole 32s
 
 
 def words():
@@ -57,11 +61,11 @@ def bbox(mask):
     return int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1
 
 
-def crop_for(mask, W, H):
+def crop_for(mask, W, H, scales=SCALES):
     x0, y0, x1, _ = bbox(mask)
     x0, y0, x1 = max(0, x0 - 24), max(0, y0 - 24), min(W, x1 + 24)
     cw, ch = x1 - x0, H - y0
-    for s, m in SCALES:
+    for s, m in scales:
         w2, h2 = -(-cw // m) * m, -(-ch // m) * m
         if w2 <= W and h2 <= H and w2 * h2 * s * s <= BUDGET:
             break
@@ -96,16 +100,36 @@ def config(entry, clip):
             near = min(faces_found, key=lambda f: (f["centre"][0] - pp["point"][0]) ** 2 + (f["centre"][1] - pp["point"][1]) ** 2)
             mouths[name] = near.get("lips", near["mouth"])  # SAM 3.1's lips (face_pass.py lips), else the draft
     faces = []
-    for f in sorted(entry.get("faces", V["default_faces"]), key=lambda f: people[f["caroler"]]["point"][1]):
+    # back to front: by how low each head is, unless the clip gives the order (verse 5 and 10: the lead stands in front of
+    # the shorter maintainer, his lantern hand across her coat; production log 41)
+    order = entry.get("order")
+    for f in sorted(entry.get("faces", V["default_faces"]),
+                    key=lambda f: order.index(f["name"]) if order else people[f["caroler"]]["point"][1]):
         c = V["cast"][f["caroler"]]
         his = c["his"]
-        crop, s = crop_for(mattes[person_at(mattes, *people[f["caroler"]]["point"])], W, H)
-        faces.append({"name": f["name"], "caroler": f["caroler"], "drive": V["drives"][f["drive"]], "crop": crop, "scale": s,
-                      "prompt": V["face_prompt"].format(desc=c["desc"], action=V["actions"][f["action"]].format(his=his.lower()),
-                                                        His=his, snow=p["snow"].replace("their", his.lower()), shot=p["shot"]),
+        crop, s = (f["crop"], f.get("scale", 2)) if "crop" in f else crop_for(  # a crop given by hand, else round the person
+            mattes[person_at(mattes, *people[f["caroler"]]["point"])], W, H, LTX_SCALES if f.get("engine") == "ltx" else SCALES)
+        drive = [{"path": d, "gate": f["parts"]} for d in V["drives"][f["drive"]]] if "parts" in f else V["drives"][f["drive"]]
+        faces.append({"name": f["name"], "caroler": f["caroler"], "drive": drive, "crop": crop, "scale": s,
+                      **({"engine": f["engine"]} if "engine" in f else {}),
+                      **({"start": f["start"]} if "start" in f else {}),
+                      **({"guide": f["guide"]} if "guide" in f else {}),
+                      **({"end": f["end"]} if "end" in f else {}),
+                      **({"seed": f["seed"]} if "seed" in f else {}),  # its own take's seed (lipsync_faces.py fseed)
+                      "prompt": V[f.get("template", "face_prompt" if f.get("lantern", True) else "face_prompt_bare")].format(
+                          desc=c["desc"], action=V["actions"][f["action"]].format(his=his.lower()), his=his.lower(),
+                                                        His=his, snow=p["snow"].replace("their", his.lower()), shot=p["shot"],
+                                                        front=f.get("front", "")),
                       "point": people[f["caroler"]]["point"], "matte": {"dilate": 6, "feather": 1.5, "people": 3, **({"props": V["props"]} if V.get("props") else {}),
                                                              **({"grow": V["grow"], "grow_top": V.get("grow_top", 0)} if V.get("grow") else {}),
-                                                             **({"include": entry["include"][f["name"]]} if f["name"] in entry.get("include", {}) else {})}})
+                                                             **({"include": entry["include"][f["name"]]} if f["name"] in entry.get("include", {}) else {}),
+                                                             **({"keep": entry["keep"][f["name"]]} if f["name"] in entry.get("keep", {}) else {}),
+                                                             **({"follow": f["follow"]} if "follow" in f else {}),
+                                                             **({"over_ring": f["over_ring"]} if "over_ring" in f else {}),
+                                                             **({"close": f["close"]} if "close" in f else {}),
+                                                             **({"reach": entry["reach"][f["name"]]} if f["name"] in entry.get("reach", {}) else {}),
+                                                             **({"drop": entry["drop"][f["name"]]} if f["name"] in entry.get("drop", {}) else {}),
+                                                             **({"still": entry["still"][f["name"]]} if f["name"] in entry.get("still", {}) else {})}})
     onsets = {f"{w.strip('.,!?')} ({w.strip('.,!?')[0].lower()})": round(t, 2) for w, t in words()
               if clip["start"] <= t < clip["end"] and w.strip('.,!?"')[:1].lower() in "mpb"}
     return {
@@ -116,7 +140,10 @@ def config(entry, clip):
                  "sings": clip["sings"], "m_onsets": onsets},
         "out": p.get("out", "{plate}/{clip}").format(plate=plate_name, clip=clip["id"]),
         **({"comp": entry["comp"]} if "comp" in entry else {}),
+        **({"track": True} if entry.get("track", V.get("track")) else {}),
         **({"paint": entry["paint"]} if "paint" in entry else {}),
+        **({"patch": entry["patch"]} if "patch" in entry else {}),
+        **({"hold": entry["hold"]} if "hold" in entry else {}),
         **({"puffs": entry["puffs"]} if "puffs" in entry else
            {"puffs": V["default_puffs"]} if "faces" not in entry and "default_puffs" in V else {}),
         "plate": str(image), "people": len(people),
@@ -125,7 +152,10 @@ def config(entry, clip):
                  "prompt": (f"At night, {NUMBER[len(people)]} carolers stand together {p['where']}, and sing a "
                             f"Christmas carol: {V['base_cast'][str(len(people))]}. Paper lanterns light their faces warmly from below, {p['snow']}, and "
                             f"{p['behind']}. {p['shot']}, still camera."),
-                 **({"seed": entry["base_seed"]} if "base_seed" in entry else {})},
+                 # an experiment takes its clip's base seed (verse 9's snapper was laid over seed 1225's base, whose
+                 # twin holds an orange paper bag)
+                 **({"seed": entry.get("base_seed", clip.get("base_seed"))}
+                    if "base_seed" in entry or "base_seed" in clip else {})},
         "faces": faces, "mouths": mouths, "model": LIPSYNC["model"]}
 
 

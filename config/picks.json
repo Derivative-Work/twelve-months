@@ -120,6 +120,9 @@
     "set_new_house_12": "set_new_house_12_v2_s1227_fix",
     "set_new_house_dark": "set_new_house_dark_s1227",
     "pp_set_street_sign_c100": "pp_set_street_sign_c100_v2_s1228",
-    "tree_g1f_wide": "tree_g1f_wide_s1225"
+    "tree_g1f_wide": "tree_g1f_wide_s1225",
+    "pp_verse_09_snap_arm_e100": "pp_verse_09_snap_arm_e100_s1227",
+    "pp_verse_08_snap_arm_e100": "pp_verse_08_snap_arm_e100_s1228",
+    "pp_verse_08_snap_arm2_e100": "pp_verse_08_snap_arm2_e100_s1226"
   }
 }

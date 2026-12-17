@@ -11,6 +11,7 @@
     "m_onsets": {}
   },
   "out": "verse_10/v10_shout",
+  "track": true,
   "plate": "assets/gen/stills/verse_10/verse_10_v5_s1225_pp_fp.png",
   "people": 5,
   "plate_mattes": "assets/gen/face_pass/verse_10_v5_s1225_pp/mattes.npz",

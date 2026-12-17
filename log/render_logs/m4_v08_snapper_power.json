@@ -1,0 +1,56 @@
+{
+  "name": "m4_v08_snapper",
+  "run": {
+    "window": [
+      "2026-12-16T16:32:32-05:00",
+      "2026-12-16T16:38:56-05:00"
+    ],
+    "seconds": 384.2,
+    "gpu": {
+      "energy_wh": 1.957,
+      "samples": 385,
+      "peak_power_w": 65.14,
+      "mean_power_w": 18.3,
+      "peak_mem_mib": 776.0,
+      "peak_util_pct": 58.0
+    },
+    "ups": {
+      "energy_wh": 16.109,
+      "samples": 385,
+      "failed_samples": 0,
+      "peak_power_w": 288.0,
+      "mean_power_w": 149.8,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T16:32:40-05:00",
+        "2026-12-16T16:38:48-05:00"
+      ],
+      "seconds": 368.0,
+      "gpu": {
+        "energy_wh": 1.846,
+        "samples": 368,
+        "peak_power_w": 65.14,
+        "mean_power_w": 18.2,
+        "peak_mem_mib": 776.0,
+        "peak_util_pct": 58.0
+      },
+      "ups": {
+        "energy_wh": 15.411,
+        "samples": 368,
+        "failed_samples": 0,
+        "peak_power_w": 261.0,
+        "mean_power_w": 150.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_open.json --composite-only"
+    }
+  ]
+}

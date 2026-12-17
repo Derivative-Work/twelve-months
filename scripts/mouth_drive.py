@@ -87,7 +87,8 @@ def main():
         open_ = -(lum - lum.mean()) / (lum.std() + 1e-6)
         corr = {k: best_corr(open_, v) for k, v in loud.items()}
         drive = drive_of.get(name, cfg["base"]["drive"])
-        own = next((k for k, v in STEMS.items() if v == drive), "+".join(Path(p).stem for p in drive))
+        paths = [d["path"] if isinstance(d, dict) else d for d in drive]  # a gated drive (verse_clips.py "parts") is its stems'
+        own = next((k for k, v in STEMS.items() if v == paths), "+".join(Path(p).stem for p in paths))
         table.append(f"| {name} | {own} | {lum.std():.1f} | " + " | ".join(f"{r:+.2f} ({lag:+d})" for r, lag in corr.values()) + " |")
         thumbs = [Image.fromarray(fr[i, cy - 22:cy + 22, cx - 32:cx + 32]).resize((64, 44)) for i in range(0, n, 2)]
         own_loud = loud.get(own)

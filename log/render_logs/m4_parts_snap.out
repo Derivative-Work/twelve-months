@@ -1,0 +1,24 @@
+=== 22:07:29 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json --takes-only
+verse_06_v06_open chatgpt_part_s1225: assets/gen/lipsync/faces/verse_06/v06_open/chatgpt_part_s1225.mp4 (277.2 s)
+verse_06_v06_open gemini_part_s1225: assets/gen/lipsync/faces/verse_06/v06_open/gemini_part_s1225.mp4 (222.4 s)
+verse_06_v06_open claude_part_s1225: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_s1225.mp4 (292.8 s)
+mattes chatgpt_part: assets/gen/lipsync/faces/verse_06/v06_open/chatgpt_part_s1225_mattes.npz (2, 252, 1120, 464), people found: 2 (16.4 s)
+mattes gemini_part: assets/gen/lipsync/faces/verse_06/v06_open/gemini_part_s1225_mattes.npz (3, 252, 1088, 416), people found: 3 (16.2 s)
+mattes claude_part: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_s1225_mattes.npz (2, 252, 864, 624), people found: 2 (15.0 s)
+props chatgpt_part: assets/gen/lipsync/faces/verse_06/v06_open/chatgpt_part_s1225_props.npz (5, 252, 1120, 464), found: ['paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (45.1 s)
+props gemini_part: assets/gen/lipsync/faces/verse_06/v06_open/gemini_part_s1225_props.npz (4, 252, 1088, 416), found: ['paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells'] (42.1 s)
+props claude_part: assets/gen/lipsync/faces/verse_06/v06_open/claude_part_s1225_props.npz (12, 252, 864, 624), found: ['paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (42.1 s)
+=== 22:24:24 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_b.json --takes-only
+verse_08_v08_open chatgpt_snap_b_s1225: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_b_s1225.mp4 (299.6 s)
+mattes chatgpt_snap_b: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_b_s1225_mattes.npz (3, 172, 1296, 528), people found: 3 (13.7 s)
+props chatgpt_snap_b: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_b_s1225_props.npz (2, 172, 1296, 528), found: ['paper lantern', 'sleigh bells'] (34.1 s)
+=== 22:30:29 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_bs.json --takes-only
+verse_08_v08_open chatgpt_snap_bs_s1225: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_bs_s1225.mp4 (299.5 s)
+mattes chatgpt_snap_bs: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_bs_s1225_mattes.npz (3, 172, 1296, 528), people found: 3 (13.7 s)
+props chatgpt_snap_bs: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_bs_s1225_props.npz (2, 172, 1296, 528), found: ['paper lantern', 'sleigh bells'] (34.1 s)
+Memory: lowest available 20.0 GB, peak swap 2.7 GB, peak VRAM 31.3 GB
+After stop: 36645 MB available
+Power, whole run: 1759 s; GPU 246.225 Wh, mean 503.7 W, peak 586.12 W, peak 32099.0 MiB; UPS 329.019 Wh, mean 712.4 W, peak 819.0 W, ONLINE, 42 failed
+  stage 1: 1012 s; GPU 142.546 Wh, mean 507.4 W, peak 586.12 W, peak 32099.0 MiB; UPS 190.354 Wh, mean 712.0 W, peak 819.0 W, ONLINE, 12 failed
+  stage 2: 362 s; GPU 51.708 Wh, mean 513.9 W, peak 581.44 W, peak 31853.0 MiB; UPS 68.555 Wh, mean 724.1 W, peak 783.0 W, ONLINE, 19 failed
+  stage 3: 362 s; GPU 51.768 Wh, mean 514.6 W, peak 584.12 W, peak 31957.0 MiB; UPS 69.028 Wh, mean 719.5 W, peak 774.0 W, ONLINE, 11 failed

@@ -1,0 +1,13 @@
+=== 01:19:42 .venv/bin/python -I scripts/stills.py snap_start_v08_open snap_start_v09_open
+snap_start_v08_open seed 1225: assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1225.png (46.1 s)
+snap_start_v08_open seed 1226: assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1226.png (37.1 s)
+snap_start_v08_open seed 1227: assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png (38.1 s)
+snap_start_v08_open seed 1228: assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1228.png (38.1 s)
+snap_start_v09_open seed 1225: assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1225.png (42.1 s)
+snap_start_v09_open seed 1226: assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1226.png (38.1 s)
+snap_start_v09_open seed 1227: assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1227.png (38.1 s)
+snap_start_v09_open seed 1228: assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1228.png (38.1 s)
+Memory: lowest available 32.4 GB, peak swap 2.4 GB, peak VRAM 31.3 GB
+After stop: 36519 MB available
+Power, whole run: 333 s; GPU 41.556 Wh, mean 447.8 W, peak 550.85 W, peak 32048.0 MiB; UPS 57.807 Wh, mean 610.7 W, peak 765.0 W, ONLINE, 1 failed
+  stage 1: 316 s; GPU 40.99 Wh, mean 469.1 W, peak 550.85 W, peak 32048.0 MiB; UPS 56.712 Wh, mean 639.6 W, peak 765.0 W, ONLINE, 1 failed

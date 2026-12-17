@@ -1,0 +1,13 @@
+=== 20:06:31 .venv/bin/python -I scripts/stills.py pp_verse_09_snap_arm_e100 pp_verse_08_snap_arm_e100
+pp_verse_09_snap_arm_e100 seed 1225: assets/gen/stills/pp_verse_09_snap_arm_e100/pp_verse_09_snap_arm_e100_s1225.png (99.5 s)
+pp_verse_09_snap_arm_e100 seed 1226: assets/gen/stills/pp_verse_09_snap_arm_e100/pp_verse_09_snap_arm_e100_s1226.png (85.2 s)
+pp_verse_09_snap_arm_e100 seed 1227: assets/gen/stills/pp_verse_09_snap_arm_e100/pp_verse_09_snap_arm_e100_s1227.png (85.1 s)
+pp_verse_09_snap_arm_e100 seed 1228: assets/gen/stills/pp_verse_09_snap_arm_e100/pp_verse_09_snap_arm_e100_s1228.png (85.1 s)
+pp_verse_08_snap_arm_e100 seed 1225: assets/gen/stills/pp_verse_08_snap_arm_e100/pp_verse_08_snap_arm_e100_s1225.png (100.2 s)
+pp_verse_08_snap_arm_e100 seed 1226: assets/gen/stills/pp_verse_08_snap_arm_e100/pp_verse_08_snap_arm_e100_s1226.png (88.3 s)
+pp_verse_08_snap_arm_e100 seed 1227: assets/gen/stills/pp_verse_08_snap_arm_e100/pp_verse_08_snap_arm_e100_s1227.png (88.3 s)
+pp_verse_08_snap_arm_e100 seed 1228: assets/gen/stills/pp_verse_08_snap_arm_e100/pp_verse_08_snap_arm_e100_s1228.png (89.1 s)
+Memory: lowest available 31.7 GB, peak swap 4.6 GB, peak VRAM 31.3 GB
+After stop: 35776 MB available
+Power, whole run: 736 s; GPU 102.987 Wh, mean 502.8 W, peak 581.47 W, peak 32048.0 MiB; UPS 141.896 Wh, mean 678.8 W, peak 792.0 W, ONLINE, 5 failed
+  stage 1: 721 s; GPU 102.65 Wh, mean 512.5 W, peak 581.47 W, peak 32048.0 MiB; UPS 140.785 Wh, mean 691.4 W, peak 792.0 W, ONLINE, 5 failed

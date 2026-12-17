@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_start",
+  "run": {
+    "window": [
+      "2026-12-16T01:19:33-05:00",
+      "2026-12-16T01:25:07-05:00"
+    ],
+    "seconds": 333.2,
+    "gpu": {
+      "energy_wh": 41.556,
+      "samples": 334,
+      "peak_power_w": 550.85,
+      "mean_power_w": 447.8,
+      "peak_mem_mib": 32048.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 57.807,
+      "samples": 194,
+      "failed_samples": 1,
+      "peak_power_w": 765.0,
+      "mean_power_w": 610.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T01:19:42-05:00",
+        "2026-12-16T01:24:58-05:00"
+      ],
+      "seconds": 316.0,
+      "gpu": {
+        "energy_wh": 40.99,
+        "samples": 315,
+        "peak_power_w": 550.85,
+        "mean_power_w": 469.1,
+        "peak_mem_mib": 32048.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 56.712,
+        "samples": 182,
+        "failed_samples": 1,
+        "peak_power_w": 765.0,
+        "mean_power_w": 639.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py snap_start_v08_open snap_start_v09_open"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+=== 09:36:26 .venv/bin/python -I scripts/stills.py snap_paste_chatgpt_snap_i_d60 snap_paste_chatgpt_snap_i_d75
+snap_paste_chatgpt_snap_i_d60 seed 1225: assets/gen/stills/snap_paste_chatgpt_snap_i_d60/snap_paste_chatgpt_snap_i_d60_s1225.png (31.1 s)
+snap_paste_chatgpt_snap_i_d60 seed 1226: assets/gen/stills/snap_paste_chatgpt_snap_i_d60/snap_paste_chatgpt_snap_i_d60_s1226.png (22.3 s)
+snap_paste_chatgpt_snap_i_d60 seed 1227: assets/gen/stills/snap_paste_chatgpt_snap_i_d60/snap_paste_chatgpt_snap_i_d60_s1227.png (23.1 s)
+snap_paste_chatgpt_snap_i_d60 seed 1228: assets/gen/stills/snap_paste_chatgpt_snap_i_d60/snap_paste_chatgpt_snap_i_d60_s1228.png (23.1 s)
+snap_paste_chatgpt_snap_i_d75 seed 1225: assets/gen/stills/snap_paste_chatgpt_snap_i_d75/snap_paste_chatgpt_snap_i_d75_s1225.png (28.2 s)
+snap_paste_chatgpt_snap_i_d75 seed 1226: assets/gen/stills/snap_paste_chatgpt_snap_i_d75/snap_paste_chatgpt_snap_i_d75_s1226.png (28.2 s)
+snap_paste_chatgpt_snap_i_d75 seed 1227: assets/gen/stills/snap_paste_chatgpt_snap_i_d75/snap_paste_chatgpt_snap_i_d75_s1227.png (28.4 s)
+snap_paste_chatgpt_snap_i_d75 seed 1228: assets/gen/stills/snap_paste_chatgpt_snap_i_d75/snap_paste_chatgpt_snap_i_d75_s1228.png (28.2 s)
+Memory: lowest available 31.7 GB, peak swap 2.3 GB, peak VRAM 31.3 GB
+After stop: 36119 MB available
+Power, whole run: 229 s; GPU 27.969 Wh, mean 437.6 W, peak 550.26 W, peak 32080.0 MiB; UPS 39.057 Wh, mean 609.9 W, peak 801.0 W, ONLINE, 1 failed
+  stage 1: 213 s; GPU 27.575 Wh, mean 467.0 W, peak 550.26 W, peak 32080.0 MiB; UPS 38.559 Wh, mean 636.1 W, peak 801.0 W, ONLINE

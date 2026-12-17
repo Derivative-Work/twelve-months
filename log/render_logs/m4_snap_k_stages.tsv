@@ -1,0 +1,5 @@
+start	end	stage
+2026-12-16T01:25:45-05:00	2026-12-16T01:26:09-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_k.json
+2026-12-16T01:26:12-05:00	2026-12-16T01:26:34-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_kb.json
+2026-12-16T01:26:37-05:00	2026-12-16T01:27:00-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v09_snap_k.json
+2026-12-16T01:27:03-05:00	2026-12-16T01:27:26-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v09_snap_kb.json

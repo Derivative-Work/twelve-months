@@ -1,0 +1,18 @@
+=== 18:52:50 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v09_snap_r.json --composite-only
+Traceback (most recent call last):
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_faces.py", line 1076, in <module>
+    main()
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_faces.py", line 1072, in main
+    composite(cfg, out_dir, a.seed)
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_faces.py", line 988, in composite
+    base, n = tracked(cfg, out_dir, seed, base)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_faces.py", line 593, in tracked
+    on = [i for i in range(pbase.shape[1]) if pbase[:, i, y, x].any()]
+                                              ~~~~~^^^^^^^^^^^^
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
+Stopped at this stage (exit 1)
+Memory: lowest available 30.6 GB, peak swap 2.6 GB, peak VRAM 0.8 GB
+After stop: 34914 MB available
+Power, whole run: 37 s; GPU 0.398 Wh, mean 38.2 W, peak 65.23 W, peak 798.0 MiB; UPS 2.331 Wh, mean 226.2 W, peak 297.0 W, ONLINE
+  stage 1: 23 s; GPU 0.293 Wh, mean 47.6 W, peak 65.23 W, peak 798.0 MiB; UPS 1.414 Wh, mean 241.4 W, peak 297.0 W, ONLINE

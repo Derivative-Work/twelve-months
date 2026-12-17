@@ -1,0 +1,293 @@
+{
+  "_doc": "x_v08_snap_j2: x_v08_snap_j with his elbow out to his side (behind the woman in the blue scarf) and his forearm leaning at about 54 degrees rather than rising almost straight up his side, the hand turned 10 degrees to follow it: the human found snap_j's angle \"a little harsh\" (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v08_open",
+    "shot": "TM30",
+    "line": "In the eighth month of outage, my true love gave to me",
+    "start": 116.1,
+    "end": 122.98,
+    "sings": "all",
+    "m_onsets": {
+      "month (m)": 117.53,
+      "my (m)": 119.01,
+      "me (m)": 120.47
+    }
+  },
+  "out": "verse_08/v08_open",
+  "comp": "comp_snap_j2",
+  "track": true,
+  "plate": "assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_08_v5_s1228_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together huddled together outside a house's open front door in a hard wind, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, wind drives the snow sideways, and a roofed new house stands dark across the street. Medium shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_hum",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/suno/3 Bass.wav"
+      ],
+      "crop": [
+        636,
+        48,
+        956,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and wind drives the snow sideways. Medium shot, still camera.",
+      "point": [
+        777,
+        169
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "chatgpt_snap_j2",
+      "caroler": "chatgpt",
+      "drive": [
+        "audio/stems/derived/snaps.wav"
+      ],
+      "crop": [
+        305,
+        40,
+        561,
+        424
+      ],
+      "scale": 2,
+      "engine": "ltx",
+      "start": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+      "guide": {
+        "ref": "snap_ref2",
+        "hand": [
+          168,
+          390,
+          85
+        ],
+        "angle": -10,
+        "ramp": [
+          0,
+          4
+        ],
+        "from_snap": 1,
+        "strength": 1.0,
+        "ic": 1.0,
+        "paste": {
+          "base": "assets/gen/snap_start/v08_open_crop.png",
+          "skin_from": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+          "skin_box": [
+            92,
+            200,
+            250,
+            352
+          ],
+          "sleeve": {
+            "poly": [
+              [
+                118,
+                398
+              ],
+              [
+                186,
+                410
+              ],
+              [
+                62,
+                592
+              ],
+              [
+                6,
+                548
+              ]
+            ],
+            "upper": [
+              [
+                78,
+                428
+              ],
+              [
+                124,
+                440
+              ],
+              [
+                56,
+                588
+              ],
+              [
+                10,
+                556
+              ]
+            ],
+            "coat": [
+              100,
+              460,
+              180,
+              560
+            ],
+            "his": [
+              300,
+              520
+            ],
+            "shade": 14,
+            "shadow": 0.35
+          },
+          "grow": 12,
+          "protect": [
+            [
+              252,
+              150,
+              420,
+              420
+            ]
+          ],
+          "arm": {
+            "starts": [
+              "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png"
+            ],
+            "grow": 20,
+            "wrist": 12,
+            "boxes": [
+              [
+                50,
+                385,
+                190,
+                470
+              ],
+              [
+                40,
+                460,
+                140,
+                620
+              ]
+            ]
+          }
+        }
+      },
+      "prompt": "Medium close-up, still camera. A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat, stands in the back row of a group of carolers outdoors on a snowy street at night and snaps the fingers of his raised right hand on every beat: on each snap his middle finger slips off his thumb and strikes the heel of his palm as the thumb springs out and his wrist gives a small bounce, then thumb and middle finger press together again; his elbow stays low at his side and his forearm rises from it in his coat sleeve toward the viewer, his hand held up in front of his shoulder beside his chin. At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are. His face is lit warmly from below by their lanterns, and wind drives the snow sideways.",
+      "point": [
+        465,
+        182
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        365,
+        112,
+        813,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and wind drives the snow sideways. Medium shot, still camera.",
+      "point": [
+        608,
+        290
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "oss_psyll",
+      "caroler": "oss",
+      "drive": [
+        "audio/stems/derived/perc_syll.wav"
+      ],
+      "crop": [
+        767,
+        144,
+        1215,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and wind drives the snow sideways. Medium shot, still camera.",
+      "point": [
+        993,
+        301
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    }
+  ],
+  "mouths": {
+    "gemini": [
+      0.208,
+      0.465
+    ],
+    "chatgpt": [
+      0.362,
+      0.273
+    ],
+    "claude": [
+      0.467,
+      0.409
+    ],
+    "copilot": [
+      0.606,
+      0.243
+    ],
+    "oss": [
+      0.778,
+      0.455
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

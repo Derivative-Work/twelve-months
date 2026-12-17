@@ -15,6 +15,15 @@
     }
   },
   "out": "verse_06/v06_open",
+  "track": true,
+  "hold": {
+    "gemini_part": [
+      [
+        648,
+        520
+      ]
+    ]
+  },
   "puffs": [
     "copilot:bass:0.35"
   ],
@@ -63,6 +72,90 @@
       }
     },
     {
+      "name": "chatgpt_part",
+      "caroler": "chatgpt",
+      "drive": [
+        {
+          "path": "audio/stems/suno/0 Lead Vocals.wav",
+          "gate": [
+            [
+              87.05,
+              88.9
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        }
+      ],
+      "crop": [
+        580,
+        160,
+        812,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        699,
+        260
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "gemini_part",
+      "caroler": "gemini",
+      "drive": [
+        {
+          "path": "audio/stems/suno/0 Lead Vocals.wav",
+          "gate": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        }
+      ],
+      "crop": [
+        476,
+        176,
+        684,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A woman in her mid-forties with a long black braid, blue-violet bead earrings, a dove-grey coat and a blue-to-violet ombre scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies on her shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        580,
+        269
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
       "name": "oss_psyll",
       "caroler": "oss",
       "drive": [
@@ -89,14 +182,42 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "drop": [
+          {
+            "shape": [
+              "rect",
+              340,
+              326,
+              402,
+              414,
+              3
+            ],
+            "frames": [
+              154,
+              182
+            ]
+          }
+        ]
       }
     },
     {
-      "name": "claude",
+      "name": "claude_part_bs",
       "caroler": "claude",
       "drive": [
-        "audio/stems/suno/0 Lead Vocals.wav"
+        {
+          "path": "audio/stems/suno/0 Lead Vocals.wav",
+          "gate": [
+            [
+              82.3,
+              85.03
+            ],
+            [
+              89.2,
+              92.28
+            ]
+          ]
+        }
       ],
       "crop": [
         13,
@@ -105,7 +226,7 @@
         720
       ],
       "scale": 1.5,
-      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, sings a Christmas carol, standing still with his head steady, outdoors on a snowy street at night, his hands at his sides. His face is lit warmly from below by the lanterns the others hold, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
       "point": [
         345,
         303
@@ -119,7 +240,8 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "follow": 64
       }
     }
   ],

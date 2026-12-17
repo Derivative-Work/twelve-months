@@ -1,0 +1,15 @@
+=== 01:25:45 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_k.json
+verse_08_v08_open chatgpt_snap_k_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_k_s1225.mp4 (23.1 s)
+=== 01:26:12 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_kb.json
+verse_08_v08_open chatgpt_snap_kb_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_kb_s1225.mp4 (22.3 s)
+=== 01:26:37 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v09_snap_k.json
+verse_09_v09_open chatgpt_snap_k_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_09/v09_open/chatgpt_snap_k_s1225.mp4 (22.2 s)
+=== 01:27:03 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v09_snap_kb.json
+verse_09_v09_open chatgpt_snap_kb_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_09/v09_open/chatgpt_snap_kb_s1225.mp4 (22.2 s)
+Memory: lowest available 30.6 GB, peak swap 2.4 GB, peak VRAM 31.1 GB
+After stop: 36469 MB available
+Power, whole run: 118 s; GPU 9.27 Wh, mean 280.6 W, peak 576.93 W, peak 32090.0 MiB; UPS 14.955 Wh, mean 419.1 W, peak 756.0 W, ONLINE, 4 failed
+  stage 1: 24 s; GPU 2.135 Wh, mean 328.5 W, peak 576.46 W, peak 31834.0 MiB; UPS 3.181 Wh, mean 450.0 W, peak 747.0 W, ONLINE, 1 failed
+  stage 2: 22 s; GPU 2.057 Wh, mean 349.7 W, peak 575.71 W, peak 32090.0 MiB; UPS 3.227 Wh, mean 510.0 W, peak 756.0 W, ONLINE, 1 failed
+  stage 3: 23 s; GPU 2.146 Wh, mean 343.6 W, peak 576.93 W, peak 31834.0 MiB; UPS 3.04 Wh, mean 450.0 W, peak 738.0 W, ONLINE, 1 failed
+  stage 4: 23 s; GPU 2.168 Wh, mean 345.1 W, peak 575.79 W, peak 31674.0 MiB; UPS 2.929 Wh, mean 435.0 W, peak 738.0 W, ONLINE, 1 failed

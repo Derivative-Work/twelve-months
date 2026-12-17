@@ -15,6 +15,7 @@
     }
   },
   "out": "verse_04/v04_open",
+  "track": true,
   "puffs": [
     "copilot:bass:0.35"
   ],
@@ -59,7 +60,23 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "keep": [
+          {
+            "shape": [
+              "rect",
+              355,
+              60,
+              392,
+              190,
+              3
+            ],
+            "frames": [
+              112,
+              124
+            ]
+          }
+        ]
       }
     },
     {

@@ -1,0 +1,359 @@
+{
+  "_doc": "x_v09_snap_q2: as x_v09_snap_q, with the arm bent: from verse 8's geometry, shifted, FLUX.2 drew the forearm cut off flat at the elbow, which in verse 9 is in the open (in verse 8 it was behind the woman in front), with no upper arm back to the shoulder: a rounded elbow (sleeve \"elbow\"), the upper arm from the shoulder's edge down to it and drawn darker behind the forearm (\"upper_dark\") (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "song": "audio/song/twelve-months-suno.wav",
+  "clip": {
+    "id": "v09_open",
+    "shot": "TM46",
+    "line": "In the ninth month of outage, my true love gave to me",
+    "start": 160.9,
+    "end": 167.78,
+    "sings": "all",
+    "m_onsets": {
+      "month (m)": 162.41,
+      "my (m)": 163.96,
+      "me (m)": 165.4
+    }
+  },
+  "out": "verse_09/v09_open",
+  "comp": "comp_snap_q2",
+  "track": true,
+  "plate": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png",
+  "people": 5,
+  "plate_mattes": "assets/gen/face_pass/verse_09_v3_s1225_pp/mattes.npz",
+  "base": {
+    "drive": [
+      "audio/stems/suno/1 Backing Vocals.wav"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "prompt": "At night, five carolers stand together on a snowy front path, seen through an open front door, and sing a Christmas carol: a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool. Paper lanterns light their faces warmly from below, snow lies thick on their shoulders and hats, and a roofed new house stands dark across the street. Medium wide shot, still camera."
+  },
+  "faces": [
+    {
+      "name": "copilot_hum",
+      "caroler": "copilot",
+      "drive": [
+        "audio/stems/suno/3 Bass.wav"
+      ],
+      "crop": [
+        223,
+        48,
+        575,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium wide shot, still camera.",
+      "point": [
+        411,
+        171
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "chatgpt_snap_q2",
+      "caroler": "chatgpt",
+      "drive": [
+        "audio/stems/derived/snaps.wav"
+      ],
+      "crop": [
+        700,
+        70,
+        1020,
+        470
+      ],
+      "scale": 2.4,
+      "engine": "ltx",
+      "start": "assets/gen/stills/snap_arm_chatgpt_snap_q2_d90/snap_arm_chatgpt_snap_q2_d90_s1228.png",
+      "guide": {
+        "ref": "snap_ref2",
+        "hand": [
+          290,
+          443,
+          85
+        ],
+        "angle": -10,
+        "ramp": [
+          0,
+          4
+        ],
+        "from_snap": 1,
+        "strength": 1.0,
+        "ic": 1.0,
+        "paste": {
+          "base": "assets/gen/snap_start/chatgpt_snap_q_crop.png",
+          "clear_poly": [
+            [
+              [
+                232,
+                512
+              ],
+              [
+                250,
+                600
+              ],
+              [
+                258,
+                660
+              ],
+              [
+                262,
+                760
+              ],
+              [
+                264,
+                960
+              ],
+              [
+                140,
+                960
+              ],
+              [
+                146,
+                840
+              ],
+              [
+                150,
+                760
+              ],
+              [
+                158,
+                700
+              ],
+              [
+                166,
+                640
+              ],
+              [
+                174,
+                580
+              ],
+              [
+                186,
+                530
+              ],
+              [
+                198,
+                496
+              ],
+              [
+                218,
+                476
+              ]
+            ]
+          ],
+          "fill_col": 4,
+          "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+          "hand_from_at": [
+            122,
+            53
+          ],
+          "sleeve": {
+            "upper": [
+              [
+                196,
+                474
+              ],
+              [
+                262,
+                508
+              ],
+              [
+                165,
+                692
+              ],
+              [
+                91,
+                652
+              ]
+            ],
+            "poly": [
+              [
+                230,
+                449
+              ],
+              [
+                318,
+                467
+              ],
+              [
+                168,
+                700
+              ],
+              [
+                92,
+                650
+              ]
+            ],
+            "elbow": [
+              128,
+              672,
+              44
+            ],
+            "upper_dark": 10,
+            "coat": [
+              262,
+              513,
+              312,
+              613
+            ],
+            "his": [
+              360,
+              504
+            ],
+            "shade": 14,
+            "shadow": 0.35
+          },
+          "grow": 12,
+          "protect": [
+            [
+              374,
+              203,
+              542,
+              473
+            ]
+          ],
+          "arm": {
+            "starts": [
+              "assets/gen/snap_start/chatgpt_snap_q2_paste.png"
+            ],
+            "grow": 20,
+            "wrist": 12,
+            "boxes": [
+              [
+                162,
+                453,
+                322,
+                523
+              ]
+            ],
+            "keep_clear": true,
+            "edge": 6,
+            "suffix": "_gap"
+          }
+        },
+        "hold": 25
+      },
+      "end": 0.8,
+      "prompt": "Medium close-up, still camera. A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat, stands in the back row of a group of carolers outdoors on a snowy street at night and snaps the fingers of his raised right hand on every beat: on each snap his middle finger slips off his thumb and strikes the heel of his palm as the thumb springs out and his wrist gives a small bounce, then thumb and middle finger press together again; his elbow stays low at his side and his forearm rises from it in his coat sleeve toward the viewer, his hand held up in front of his shoulder beside his chin. At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is. His face is lit warmly from below by their lanterns, and snow lies thick on his shoulders and hats.",
+      "point": [
+        884,
+        209
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360,
+        "over_ring": 2,
+        "close": 10
+      }
+    },
+    {
+      "name": "oss_psyll",
+      "caroler": "oss",
+      "drive": [
+        "audio/stems/derived/perc_syll.wav"
+      ],
+      "crop": [
+        475,
+        200,
+        803,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A South Asian woman in her early sixties with short cropped silver hair, a worn olive-green waxed jacket, a patchwork scarf of mismatched wool and a small brass open-padlock pin on her lapel, holds a glowing paper lantern and beatboxes for a Christmas carol, making drum and percussion sounds with her mouth, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies thick on her shoulders and hats. Medium wide shot, still camera.",
+      "point": [
+        640,
+        306
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        225,
+        224,
+        513,
+        720
+      ],
+      "scale": 2,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium wide shot, still camera.",
+      "point": [
+        354,
+        339
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    }
+  ],
+  "mouths": {
+    "claude": [
+      0.269,
+      0.476
+    ],
+    "copilot": [
+      0.317,
+      0.248
+    ],
+    "oss": [
+      0.501,
+      0.448
+    ],
+    "chatgpt": [
+      0.69,
+      0.312
+    ],
+    "gemini": [
+      0.722,
+      0.518
+    ]
+  },
+  "model": {
+    "unet": "longcat-video-avatar/longcat_video_avatar_1.6_int8_convrot.safetensors",
+    "dmd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_dmd_lora_bf16.safetensors",
+    "opsd_lora": "longcat-video-avatar/longcat_video_avatar_1.6_opsd_lora_bf16.safetensors",
+    "clip": "umt5_xxl_fp16.safetensors",
+    "vae": "wan_2.1_vae.safetensors",
+    "audio_encoder": "whisper_large_v3_encoder_fp16.safetensors"
+  }
+}

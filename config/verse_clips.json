@@ -9,6 +9,8 @@
   "grow_note": "lipsync_faces.py matte 'grow' (production log 39): SAM's 'sleigh bells' mostly finds the lanterns and lost the strand, so the matte also takes what lies within 40 px of the person, off the others, where the two takes disagree: whatever the hand holds.",
   "grow_top": 360,
   "grow_top_note": "The growth stops above the frame's middle row: the hands and what they hold are below it on every plate, and above it the pilot's take on verse 4 walked a passer-by past his head (production log 39).",
+  "track": true,
+  "track_note": "The composite is lipsync_faces.py's tracked one (human interventions 32; production log 41): each take aligned to the base on their shared background; behind each base person, the base's own pixels from other frames, else the take's own view where it agrees with the base round the hole, else inpainted; then only the take's person and what they hold, the faces and base people in front owning the band round them.",
   "base_cast": {
     "4": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf",
     "5": "a man in his late twenties with black hair, one clay-orange streak and a small clay-orange star clip; an older man in a leather aviator cap with goggles; a man in a teal-green beanie and thin silver wire-rimmed glasses; a woman with a long black braid and a blue-to-violet scarf; a silver-haired older woman in an olive-green jacket and a patchwork scarf of mismatched wool"
@@ -41,7 +43,16 @@
     "bass": "sings the low bass part of a Christmas carol",
     "beatbox": "beatboxes for a Christmas carol, making drum and percussion sounds with {his} mouth",
     "hum": "hums the low bass part of a Christmas carol with {his} lips closed",
-    "keep": "keeps the beat for a Christmas carol with {his} lips closed, nodding in time"
+    "keep": "keeps the beat for a Christmas carol with {his} lips closed, nodding in time",
+    "sing_snap": "sings a Christmas carol, snapping the fingers of {his} other hand on every beat, that hand raised beside {his} shoulder",
+    "snap_raised": "sings a Christmas carol and keeps time with {his} free hand raised beside {his} face, snapping {his} fingers on every beat: thumb and middle finger press together and flick apart in a crisp snap",
+    "sing_still": "sings a Christmas carol, standing still with {his} head steady",
+    "snap_close": "snaps the fingers of {his} empty right hand, raised beside {his} face, on every beat: thumb and middle finger press together, then the middle finger snaps down onto the palm, again and again",
+    "sing_snap_close": "sings a Christmas carol and snaps the fingers of {his} empty right hand, raised beside {his} face, on every beat: thumb and middle finger press together, then the middle finger snaps down onto the palm, again and again",
+    "snap_pinch": "holds {his} empty right hand up beside {his} face, its fingers loosely curled and {his} thumb pinched against {his} middle finger, and snaps {his} fingers in quick time: the middle finger slips off the thumb and clicks down onto the palm, then pinches back, again and again",
+    "snap_side": "snaps the fingers of {his} raised right hand on every beat: on each snap {his} middle finger slips off {his} thumb and strikes the heel of {his} palm as the thumb springs out and {his} wrist gives a small bounce, then thumb and middle finger press together again; {his} hand stays up beside {his} face",
+    "sing_snap_side": "sings a Christmas carol and snaps the fingers of {his} raised right hand on every beat: on each snap {his} middle finger slips off {his} thumb and strikes the heel of {his} palm as the thumb springs out and {his} wrist gives a small bounce, then thumb and middle finger press together again; {his} hand stays up beside {his} face",
+    "snap_forearm": "snaps the fingers of {his} raised right hand on every beat: on each snap {his} middle finger slips off {his} thumb and strikes the heel of {his} palm as the thumb springs out and {his} wrist gives a small bounce, then thumb and middle finger press together again; {his} elbow stays low at {his} side and {his} forearm rises from it in {his} coat sleeve toward the viewer, {his} hand held up in front of {his} shoulder beside {his} chin"
   },
   "drives": {
     "lead": [
@@ -69,6 +80,13 @@
     ],
     "psyll": [
       "audio/stems/derived/perc_syll.wav"
+    ],
+    "snaps": [
+      "audio/stems/derived/snaps.wav"
+    ],
+    "bsnaps": [
+      "audio/stems/suno/1 Backing Vocals.wav",
+      "audio/stems/derived/snaps.wav"
     ]
   },
   "default_faces": [
@@ -211,6 +229,28 @@
       "snow": "heavy snow is falling and piled on their hats and shoulders",
       "behind": "a lit new house and a white moving van stand across the street",
       "shot": "Medium wide shot"
+    },
+    "verse_09_snap": {
+      "where": "on a snowy front path, seen through an open front door",
+      "snow": "snow lies thick on their shoulders and hats",
+      "behind": "a roofed new house stands dark across the street",
+      "shot": "Medium wide shot",
+      "image": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp_snap_fix.png",
+      "work": "verse_09_v3_s1225_pp_fp_snap",
+      "face_pass": "config/face_pass/verse_09_snap.json",
+      "plate_mattes": true,
+      "note": "verse 9's plate with ChatGPT's right hand raised to snap, drawn into the final plate by FLUX.2 (config/prop_pass/verse_09_snap.json; production log 41), after the human's \"I don't think this approach of re compositing the arm is working at all\" (human interventions 33): its own mattes and lips (face_pass.py measure, lips), its clips in verse_09_snap/; the image is the set_fix'd one (config/set_fix.json: the tip of his old hanging hand left at the twin's coat edge, cleared), its mattes the snap take's (the fix is 458 px inside her edge)"
+    },
+    "verse_08_snap": {
+      "where": "huddled together outside a house's open front door in a hard wind",
+      "snow": "wind drives the snow sideways",
+      "behind": "a roofed new house stands dark across the street",
+      "shot": "Medium shot",
+      "image": "assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp_snap.png",
+      "work": "verse_08_v5_s1228_pp_fp_snap",
+      "face_pass": "config/face_pass/verse_08_snap.json",
+      "plate_mattes": true,
+      "note": "verse 8's, as verse_09_snap's (config/prop_pass/verse_08_snap.json): his hand raised beside his face"
     }
   },
   "clips": [
@@ -221,7 +261,32 @@
       "start": 19.3,
       "end": 26.18,
       "sings": "all",
-      "line": "In the second month of outage, my true love gave to me"
+      "line": "In the second month of outage, my true love gave to me",
+      "patch": [
+        {
+          "box": [
+            800,
+            375,
+            935,
+            560
+          ],
+          "frames": [
+            [
+              9,
+              46
+            ],
+            [
+              68,
+              115
+            ]
+          ],
+          "person": [
+            860,
+            330
+          ]
+        }
+      ],
+      "patch_note": "The base take itself has a translucent hand gesturing over ChatGPT's coat beside the maintainer's lantern hand, frames 10-44 and 70-112, and into the maintainer's matte beside it (human interventions 32: \"the maintainer on ChatGPT's standin shows ghosting\"); ChatGPT has no face take, so the coat there comes from the clean frames either side of each run (lipsync_faces.py \"patch\")."
     },
     {
       "id": "v04_open",
@@ -230,7 +295,26 @@
       "start": 45.0,
       "end": 51.88,
       "sings": "all",
-      "line": "In the fourth month of outage, my true love gave to me"
+      "line": "In the fourth month of outage, my true love gave to me",
+      "keep": {
+        "copilot_hum": [
+          {
+            "shape": [
+              "rect",
+              355,
+              60,
+              392,
+              190,
+              3
+            ],
+            "frames": [
+              112,
+              124
+            ]
+          }
+        ]
+      },
+      "keep_note": "The pilot's take walks a passer-by in a blue hat behind him, frames 116-120, and SAM folds a strip of the hat into the pilot's matte at his hat's left edge; there the base stays as it is (human interventions 32: \"motion behind him\"; lipsync_faces.py matte \"keep\")."
     },
     {
       "id": "v05_open",
@@ -239,7 +323,13 @@
       "start": 61.3,
       "end": 68.18,
       "sings": "all",
-      "line": "In the fifth month of outage, my true love gave to me: FIVE HUNDREDS!"
+      "line": "In the fifth month of outage, my true love gave to me: FIVE HUNDREDS!",
+      "order": [
+        "copilot_hum",
+        "oss_psyll",
+        "claude"
+      ],
+      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last."
     },
     {
       "id": "v06_open",
@@ -248,16 +338,199 @@
       "start": 82.2,
       "end": 92.28,
       "sings": "lead",
-      "line": "In the sixth month of outage, my true love gave to me: six degraded (doesn't count), FIVE HUNDREDS!"
+      "line": "In the sixth month of outage, my true love gave to me: six degraded (doesn't count), FIVE HUNDREDS!",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing_still",
+          "name": "claude_part_bs",
+          "parts": [
+            [
+              82.3,
+              85.03
+            ],
+            [
+              89.2,
+              92.28
+            ]
+          ],
+          "lantern": false,
+          "follow": 64
+        },
+        {
+          "caroler": "gemini",
+          "drive": "lead",
+          "action": "sing",
+          "name": "gemini_part",
+          "parts": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "lead",
+          "action": "sing",
+          "name": "chatgpt_part",
+          "parts": [
+            [
+              87.05,
+              88.9
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ],
+      "faces_note": "The lead line shared out as a group would sing it (human interventions 32): the lead stem drives Claude on 'In the sixth month of outage,' (82.52-85.00 s in the lead's WhisperX words), the twin on 'my true love gave to me:' (85.06-86.97), ChatGPT on 'six degraded' (87.11-88.51), the three of them on 'FIVE HUNDREDS!' (89.40-90.70) and Claude on the 'Developers!' after it, as in the shout clips; each face take is silent between its parts. The pilot hums the bass and the maintainer mouths the beat, as on every opening (decisions 14). The lead's part take is the third (production log 41): no lantern in the prompt, his hands at his sides, his head steady, and laid with \"follow\" onto the base's lead, who leans towards the others and back by up to 60 px (the first leaned away and left the fill behind him to smear).",
+      "hold": {
+        "gemini_part": [
+          [
+            648,
+            520
+          ]
+        ]
+      },
+      "hold_note": "The twin's lantern hangs from her glove, but its top edge lies against ChatGPT's coat, so the top-third rule gave it to ChatGPT, whose take would then have drawn it; here it is hers (lipsync_faces.py \"hold\"; production log 41).",
+      "drop": {
+        "oss_psyll": [
+          {
+            "shape": [
+              "rect",
+              340,
+              326,
+              402,
+              414,
+              3
+            ],
+            "frames": [
+              154,
+              182
+            ]
+          }
+        ]
+      },
+      "drop_note": "The maintainer's take paints a crimson collar under the lead's chin, frames 158-178, and her matte's grow band took it into her layer; there nothing of her take is used, and what lies behind comes from other frames or is inpainted (human interventions 32: TM20; lipsync_faces.py matte \"drop\"; production log 41). A \"keep\" box first left the base's own coat collar there, in fragments."
     },
     {
       "id": "v08_open",
       "shot": "TM30",
-      "plate": "verse_08",
+      "plate": "verse_08_snap",
       "start": 116.1,
       "end": 122.98,
       "sings": "all",
-      "line": "In the eighth month of outage, my true love gave to me"
+      "line": "In the eighth month of outage, my true love gave to me",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude",
+          "crop": [
+            365,
+            112,
+            813,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum",
+          "crop": [
+            636,
+            48,
+            956,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll",
+          "crop": [
+            767,
+            144,
+            1215,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              212,
+              376,
+              128
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "seed": 1226
+        }
+      ],
+      "faces_note": "The snap plate (human interventions 33; production log 41): the prim one (ChatGPT) with his snapping arm drawn into the plate (verse_08_snap), snapping on the clicks in the drum and percussion stems through the human's filmed snaps (an LTX-2.3 IC-LoRA guide); the other faces as before. From x_v08_snapplate, approved by the human (\"Yes, and keep going\"). Before: plate verse_08, faces ['claude', 'copilot_hum', 'oss_psyll', 'chatgpt_snap_j6']; snap_j6's composited arm, which the human found unnatural, like every composited arm.",
+      "puffs": [
+        "copilot:bass:0.35"
+      ],
+      "puffs_note": "The default breath puffs: the prim one snaps and does not sing.",
+      "note": "verse 8's opening on the snap plate (verse_08_snap), as x_v09_snapplate: the guide on the plate's hand, centre (399.7, 211.3) plate px, size 52.9, in crop px at 2; the crop and the rest as x_v08_snap_j7's face",
+      "crops_note": "the three LongCat faces' crops pinned to v08_open's (the new plate's SAM mattes put their automatic crops 1 px left): copilot_hum's and oss_psyll's hold none of the changed pixels, so their takes are v08_open's, copied (the video and crop only: their mattes and props made again against the new plate's people); claude's holds 7661 changed px (his raised arm), so it is made again",
+      "hand_note": "the snap plate's second arm (snap_arm2 s1226, the forearm across his coat): hand centre (411.1, 228.2), size 63.8 plate px, from its skin (Lab a*-b* > -1, L > 70, a* > 8, inside [372,150,452,290], closed, opened, filled): x 2 in the crop. The first (snap_arm s1228, the arm merged into his coat): (399.7, 211.3), 52.9, traced by hand",
+      "seed_note": "chatgpt_snap's LTX take at seed 1226 (config/seeds.json lipsync_test): motion peaks within a frame of 8 of the 9 hits (the last 3.7 frames early); 1225 had 4 (hit 95 6.4 frames early, 125/139/154 about 5 late); 1227 9 of 9 but turned his head away to his left over frames 40-95, eyes shut at 40, and the framing drifted"
     },
     {
       "id": "v08_shout",
@@ -282,13 +555,134 @@
     {
       "id": "v09_open",
       "shot": "TM46",
-      "plate": "verse_09",
+      "plate": "verse_09_snap",
       "start": 160.9,
       "end": 167.78,
       "sings": "all",
       "line": "In the ninth month of outage, my true love gave to me",
       "base_seed": 1226,
-      "base_seed_note": "The base take again, alone, on the next LongCat seed (config/seeds.json lipsync_test; production log 37): seed 1225's gave the twin an orange paper bag with a doodled face from 1.8 s, a prop she does not hold on the plate."
+      "base_seed_note": "The base take again, alone, on the next LongCat seed (config/seeds.json lipsync_test; production log 37): seed 1225's gave the twin an orange paper bag with a doodled face from 1.8 s, a prop she does not hold on the plate.",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            630
+          ],
+          "scale": 2.4,
+          "front": "In front of him stand a woman in a blue scarf and a grey coat with a long black braid, and at the left edge an older woman in an olive-green jacket; they stay where they are.",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              271,
+              605,
+              144
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10
+        }
+      ],
+      "note": "verse 9's opening on the snap plate (verse_09_snap): his hand already raised in the plate, so his take starts from the plate's own crop (no start frame, no pasted arm) and the snap guide (the human's hand, snap_ref2) is placed on the plate's hand: centre (812.9, 322.3) plate px, size 59.9 (the square root of its area, traced by hand on the plate), in crop px at 2.4. The rest as x_v09_snap_r's face; the base on the new plate (the clip's seed 1226)",
+      "takes_note": "claude's and copilot_hum's crops hold none of the changed pixels and their faces are v09_open's, so their takes are v09_open's, copied (the video and crop only: mattes and props made again against the new plate's people); oss_psyll's crop holds 19970 changed px (his old hanging arm, the cleared path), so it is made again",
+      "patch": [
+        {
+          "box": [
+            735,
+            330,
+            815,
+            640
+          ],
+          "frames": [
+            [
+              123,
+              171
+            ]
+          ],
+          "person": [
+            884,
+            209
+          ]
+        },
+        {
+          "box": [
+            796,
+            540,
+            816,
+            645
+          ],
+          "frames": [
+            [
+              123,
+              171
+            ]
+          ],
+          "person": [
+            884,
+            209
+          ],
+          "through": [
+            [
+              925,
+              348
+            ]
+          ]
+        }
+      ],
+      "patch_note": "the base (LongCat, seed 1226) lowered his raised arm over its last frames (from 125, down by 137: the hand hanging by the twin again), and the maintainer's \"behind\" fill took his brown sleeve from those frames into earlier ones: thin brown arcs along her right edge from frame 60 (first composite, archived). The box beside him held from frame 122 to the end (patch_base: a run to the last frame holds a - 1; the twin, who has no face take, is left out of it); and a strip along the twin's edge, her included (\"through\"): SAM gave her the edge of the lowered hand, which the first patch left as broken dark bits by her coat in frames 150-171 (her left edge moves at most 4 px over those frames: 805-815)",
+      "include": {
+        "chatgpt_snap": [
+          [
+            "ellipse",
+            768,
+            446,
+            792,
+            474,
+            2
+          ]
+        ]
+      },
+      "include_note": "a speck of dark fill beside the maintainer's shoulder under his elbow (about 779, 460), frames 60-120: behind both him and her, no frame of the base clear there (his base elbow moves over it), so inpainted dark from her jacket and his coat; his take shows the plain background there, laid in (she is laid over it after)",
+      "puffs": [
+        "copilot:bass:0.35"
+      ],
+      "puffs_note": "The default breath puffs: the prim one snaps and does not sing.",
+      "faces_note": "The snap plate (human interventions 33; production log 41): the prim one (ChatGPT) with his snapping arm drawn into the plate (verse_09_snap), snapping on the clicks in the drum and percussion stems through the human's filmed snaps (an LTX-2.3 IC-LoRA guide); the other faces as before. From x_v09_snapplate, approved by the human (\"Yes, and keep going\"). Before: plate verse_09, faces the default faces; no snapper (the composited-arm takes, snap_q to snap_r, never went in)."
     },
     {
       "id": "v09_shout",
@@ -306,7 +700,16 @@
           "name": "claude"
         }
       ],
-      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs.",
+      "reach": {
+        "claude": [
+          [
+            392,
+            240
+          ]
+        ]
+      },
+      "reach_note": "The pilot stands behind the lead, his white scarf against the lead's hair; SAM leaves the fringe of the base's hair out of its matte, and the hole behind the lead, kept off the pilot, left that fringe as a dark ring above the take's hair (human interventions 32: TM49 \"behind Claude\"); here the hole may reach into the pilot's edge (lipsync_faces.py matte \"reach\"; production log 41)."
     },
     {
       "id": "v10_open",
@@ -344,7 +747,13 @@
           798,
           720
         ]
-      ]
+      ],
+      "order": [
+        "copilot_hum",
+        "oss_psyll",
+        "claude"
+      ],
+      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last."
     },
     {
       "id": "v10_shout",
@@ -663,9 +1072,3396 @@
         "oss:perc"
       ],
       "plate": "verse_02_s1227"
+    },
+    {
+      "id": "x_v08_snap_b",
+      "clip": "v08_open",
+      "comp": "comp_snap_b",
+      "track": true,
+      "note": "a caroler who snaps (human interventions 32: verse 8's opening snaps on every beat, timing/snaps.json): ChatGPT, in the back row, sings and snaps his raised hand; driven by the backing stem, as the base take sings him, and the prompt asks for the snaps. The other faces are the clip's (option 3)",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "backing",
+          "action": "sing_snap",
+          "name": "chatgpt_snap_b"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v08_snap_bs",
+      "clip": "v08_open",
+      "comp": "comp_snap_bs",
+      "track": true,
+      "note": "a caroler who snaps (human interventions 32: verse 8's opening snaps on every beat, timing/snaps.json): ChatGPT, in the back row, sings and snaps his raised hand; driven by the backing stem and the snaps (scripts/snaps.py --stem: the drum and percussion stems only round each snap). The other faces are the clip's (option 3)",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "bsnaps",
+          "action": "sing_snap",
+          "name": "chatgpt_snap_bs"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v08_snap_l",
+      "clip": "v08_open",
+      "comp": "comp_snap_l",
+      "track": true,
+      "note": "a caroler who snaps (human interventions 32: verse 8's opening snaps on every beat, timing/snaps.json): ChatGPT, in the back row, sings and snaps his raised hand; LongCat's two takes (x_v08_snap_b, x_v08_snap_bs) held the hand at his chest and never snapped, so this take is LTX-2.3's, image and audio to video, with the backing stem and the snaps frozen in its audio latent (scripts/ltx_take.py; production log 41). The other faces are the clip's (option 3)",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "bsnaps",
+          "action": "snap_raised",
+          "name": "chatgpt_snap_l",
+          "engine": "ltx"
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v08_snap_l2",
+      "clip": "v08_open",
+      "comp": "comp_snap_l2",
+      "track": true,
+      "note": "a caroler who snaps (human interventions 32): ChatGPT, in the back row, LTX-2.3 again (production log 41), the first having dropped the carolers in front, floated a lantern to his face and never snapped: his head and shoulders only, the two in front named in the prompt, his empty hand and the snap spelled out; driven by the backing stem and the snaps, as the first. The other faces are the clip's (option 3)",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "bsnaps",
+          "action": "sing_snap_close",
+          "name": "chatgpt_snap_l2",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are."
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v08_snap_l3",
+      "clip": "v08_open",
+      "comp": "comp_snap_l3",
+      "track": true,
+      "note": "a caroler who snaps (human interventions 32): ChatGPT, in the back row, LTX-2.3 again (production log 41), the first having dropped the carolers in front, floated a lantern to his face and never snapped: his head and shoulders only, the two in front named in the prompt, his empty hand and the snap spelled out; driven by the snaps alone: he keeps the rhythm instead of singing the backing. The other faces are the clip's (option 3)",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_close",
+          "name": "chatgpt_snap_l3",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are."
+        }
+      ],
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v06_lead_b",
+      "clip": "v06_open",
+      "comp": "comp_lead_b",
+      "track": true,
+      "note": "verse 6's lead again (production log 41): his part take leaned some 60 px left of the base between his parts, so the fill behind him smeared where the base never shows the background, and drew a bare hand with a lantern he does not hold over the maintainer's gloves; this take is with the lantern-free prompt and his hands at his sides. The other faces are the clip's; laid with \"follow\" (64 px): the base's lead leans towards the others and back by up to 60 px while every take of him stands still",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude_part_b",
+          "parts": [
+            [
+              82.3,
+              85.03
+            ],
+            [
+              89.2,
+              92.28
+            ]
+          ],
+          "lantern": false,
+          "follow": 64
+        },
+        {
+          "caroler": "gemini",
+          "drive": "lead",
+          "action": "sing",
+          "name": "gemini_part",
+          "parts": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "lead",
+          "action": "sing",
+          "name": "chatgpt_part",
+          "parts": [
+            [
+              87.05,
+              88.9
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        }
+      ],
+      "hold": {
+        "gemini_part": [
+          [
+            648,
+            520
+          ]
+        ]
+      },
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v06_lead_bs",
+      "clip": "v06_open",
+      "comp": "comp_lead_bs",
+      "track": true,
+      "note": "verse 6's lead again (production log 41): his part take leaned some 60 px left of the base between his parts, so the fill behind him smeared where the base never shows the background, and drew a bare hand with a lantern he does not hold over the maintainer's gloves; this take is with the lantern-free prompt, his hands at his sides, and standing still with his head steady. The other faces are the clip's; laid with \"follow\" (64 px): the base's lead leans towards the others and back by up to 60 px while every take of him stands still",
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing_still",
+          "name": "claude_part_bs",
+          "parts": [
+            [
+              82.3,
+              85.03
+            ],
+            [
+              89.2,
+              92.28
+            ]
+          ],
+          "lantern": false,
+          "follow": 64
+        },
+        {
+          "caroler": "gemini",
+          "drive": "lead",
+          "action": "sing",
+          "name": "gemini_part",
+          "parts": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "lead",
+          "action": "sing",
+          "name": "chatgpt_part",
+          "parts": [
+            [
+              87.05,
+              88.9
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        }
+      ],
+      "hold": {
+        "gemini_part": [
+          [
+            648,
+            520
+          ]
+        ]
+      },
+      "puffs": [
+        "copilot:bass:0.35"
+      ]
+    },
+    {
+      "id": "x_v08_snap_p",
+      "clip": "v08_open",
+      "comp": "comp_snap_p",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_pinch",
+          "name": "chatgpt_snap_p",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are."
+        }
+      ],
+      "note": "a caroler who snaps (human interventions 32), LTX-2.3 again (production log 41): the snaps-only takes opened the hand flat between snaps, so it reads as a wave (verse 9's curled on only 6 of its 15 snaps); here the hand is held in a pinch, thumb against the middle finger. The other faces are the clip's"
+    },
+    {
+      "id": "x_v09_snap_p",
+      "clip": "v09_open",
+      "comp": "comp_snap_p",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_pinch",
+          "name": "chatgpt_snap_p",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            752,
+            80,
+            1008,
+            464
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is."
+        }
+      ],
+      "note": "a caroler who snaps (human interventions 32), LTX-2.3 again (production log 41): the snaps-only takes opened the hand flat between snaps, so it reads as a wave (verse 9's curled on only 6 of its 15 snaps); here the hand is held in a pinch, thumb against the middle finger. The other faces are the clip's"
+    },
+    {
+      "id": "x_v08_snap_k",
+      "clip": "v08_open",
+      "comp": "comp_snap_k",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_side",
+          "name": "chatgpt_snap_k",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png"
+        }
+      ],
+      "note": "a caroler who snaps, again (production log 41): the human read none of the LTX takes from the plate as a snap (an open palm whose fingers bend). Here the take starts from a FLUX.2 still of his hand already raised in the snapping pose (scripts/snap_start.py, snap_start_v08_open_s1227); driven by the snaps alone. The other faces are the clip's"
+    },
+    {
+      "id": "x_v08_snap_kb",
+      "clip": "v08_open",
+      "comp": "comp_snap_kb",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "bsnaps",
+          "action": "sing_snap_side",
+          "name": "chatgpt_snap_kb",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png"
+        }
+      ],
+      "note": "a caroler who snaps, again (production log 41): the human read none of the LTX takes from the plate as a snap (an open palm whose fingers bend). Here the take starts from a FLUX.2 still of his hand already raised in the snapping pose (scripts/snap_start.py, snap_start_v08_open_s1227); driven by the backing and the snaps, so he sings too. The other faces are the clip's"
+    },
+    {
+      "id": "x_v09_snap_k",
+      "clip": "v09_open",
+      "comp": "comp_snap_k",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_side",
+          "name": "chatgpt_snap_k",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            752,
+            80,
+            1008,
+            464
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is.",
+          "start": "assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1227.png"
+        }
+      ],
+      "note": "a caroler who snaps, again (production log 41): the human read none of the LTX takes from the plate as a snap (an open palm whose fingers bend). Here the take starts from a FLUX.2 still of his hand already raised in the snapping pose (scripts/snap_start.py, snap_start_v09_open_s1227); driven by the snaps alone. The other faces are the clip's"
+    },
+    {
+      "id": "x_v09_snap_kb",
+      "clip": "v09_open",
+      "comp": "comp_snap_kb",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "bsnaps",
+          "action": "sing_snap_side",
+          "name": "chatgpt_snap_kb",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            752,
+            80,
+            1008,
+            464
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is.",
+          "start": "assets/gen/stills/snap_start_v09_open/snap_start_v09_open_s1227.png"
+        }
+      ],
+      "note": "a caroler who snaps, again (production log 41): the human read none of the LTX takes from the plate as a snap (an open palm whose fingers bend). Here the take starts from a FLUX.2 still of his hand already raised in the snapping pose (scripts/snap_start.py, snap_start_v09_open_s1227); driven by the backing and the snaps, so he sings too. The other faces are the clip's"
+    },
+    {
+      "id": "x_v08_snap_g",
+      "clip": "v08_open",
+      "comp": "comp_snap_g",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_side",
+          "name": "chatgpt_snap_g",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+          "guide": {
+            "hand": [
+              175,
+              318,
+              95
+            ],
+            "angle": 90,
+            "ramp": [
+              0,
+              30
+            ],
+            "from_snap": 5,
+            "strength": 1.0,
+            "ic": 1.0
+          }
+        }
+      ],
+      "note": "a caroler who snaps, with the human's own snaps as the hand's guide (human interventions 33; production log 41): the edges of the human's snapping hand, steadied, retimed onto the clip's snaps and turned up beside his face (scripts/snap_guide.py), steer LTX-2.3's union-control IC-LoRA only round his hand; the start frame is the FLUX.2 still of his raised hand (snap_start_v08_open_s1227) and the snaps drive the take. The other faces are the clip's. Rejected: the human's clip saw the back of the hand at the chest, too far an angle from a raised hand (the human's call); turned 90 degrees, the guide made a bunched fist pointing at the camera"
+    },
+    {
+      "id": "x_v08_snap_h",
+      "clip": "v08_open",
+      "comp": "comp_snap_h",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_side",
+          "name": "chatgpt_snap_h",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              175,
+              318,
+              95
+            ],
+            "angle": 0,
+            "ramp": [
+              0,
+              30
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0
+          }
+        }
+      ],
+      "note": "x_v08_snap_g again from the human's refilm (snap_ref2): the hand raised toward the camera, as a listener sees a raised snap, so the guide needs no turn; snaps 1-9 of the clip (3.14-8.13 s, every 0.6 s), the first skipped while the view and focus settle (the human's note). Rejected: two thumbs from frame 63 (the human's call): the start still's hand, a curled pinch turned side-on, is not the guide's hand, seen from the front with its knuckles forward, and LTX made up a digit between them"
+    },
+    {
+      "id": "x_v08_snap_i",
+      "clip": "v08_open",
+      "comp": "comp_snap_i",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_side",
+          "name": "chatgpt_snap_i",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_paste_chatgpt_snap_i_d75/snap_paste_chatgpt_snap_i_d75_s1225.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              335,
+              85
+            ],
+            "angle": 0,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+              "clear": [
+                [
+                  92,
+                  200,
+                  250,
+                  352
+                ],
+                [
+                  190,
+                  340,
+                  250,
+                  400
+                ]
+              ],
+              "keep": [
+                110,
+                352,
+                190,
+                440
+              ],
+              "grow": 12,
+              "fill": "assets/gen/snap_start/v08_open_crop.png",
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ]
+            }
+          },
+          "start_note": "picked from 8 (denoise 0.6 and 0.75, seeds 1225-1228): s1225 at both kept the human's pose with one hand's digits (the index hooked on top, the thumb under the middle finger); 1226 and 1228 came out flat and orange, d60 s1227 darker than his face, d75 s1226 and s1227 drifted into other poses; d75 the crisper fingers"
+        }
+      ],
+      "note": "x_v08_snap_h with a start frame that is the guide's own first hand: the human's hand as the guide places it, pasted over the start still's hand (scripts/snap_start.py paste) and redrawn as his by FLUX.2 at a partial denoise, so that the start frame and the guide show one hand (Sugar Push's keys); the hand a little smaller (85)"
+    },
+    {
+      "id": "x_v08_snap_j",
+      "clip": "v08_open",
+      "comp": "comp_snap_j",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_paste_chatgpt_snap_j_d75/snap_paste_chatgpt_snap_j_d75_s1226.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              170,
+              390,
+              85
+            ],
+            "angle": 0,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "skin_from": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+              "skin_box": [
+                92,
+                200,
+                250,
+                352
+              ],
+              "sleeve": {
+                "poly": [
+                  [
+                    120,
+                    398
+                  ],
+                  [
+                    184,
+                    408
+                  ],
+                  [
+                    150,
+                    700
+                  ],
+                  [
+                    58,
+                    680
+                  ]
+                ],
+                "coat": [
+                  100,
+                  460,
+                  180,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ]
+            }
+          },
+          "start_note": "picked from 8 (denoise 0.75 and 0.85, seeds 1225-1228): d75 s1226 kept the guide's first hand (the index hooked on top, three fingers curled, the thumb behind) with his black shirt cuff at the wrist and the camel sleeve running down to his elbow behind the woman in the blue scarf; d75 s1227, d85 s1225 and s1227 drew a coat cuff with buttons but a fifth finger, d75 s1225 and s1228 left the painted sleeve flat, d85 s1226 and s1228 moved the hand further from the guide's"
+        }
+      ],
+      "note": "x_v08_snap_i with the hand lower, in front of his shoulder beside his chin (the guide's hand at y 390, not 335), and a forearm: the start frame is the plate (his arm down) with a coat sleeve painted from his side, below the woman in the blue scarf, up to the wrist, then the human's hand pasted on it (scripts/snap_start.py paste), both redrawn by FLUX.2; in snap_i the sleeve ran sideways into his shoulder and the human read his arm as absurdly short"
+    },
+    {
+      "id": "x_v08_snap_j2",
+      "clip": "v08_open",
+      "comp": "comp_snap_j2",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j2",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "skin_from": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+              "skin_box": [
+                92,
+                200,
+                250,
+                352
+              ],
+              "sleeve": {
+                "poly": [
+                  [
+                    118,
+                    398
+                  ],
+                  [
+                    186,
+                    410
+                  ],
+                  [
+                    62,
+                    592
+                  ],
+                  [
+                    6,
+                    548
+                  ]
+                ],
+                "upper": [
+                  [
+                    78,
+                    428
+                  ],
+                  [
+                    124,
+                    440
+                  ],
+                  [
+                    56,
+                    588
+                  ],
+                  [
+                    10,
+                    556
+                  ]
+                ],
+                "coat": [
+                  100,
+                  460,
+                  180,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    50,
+                    385,
+                    190,
+                    470
+                  ],
+                  [
+                    40,
+                    460,
+                    140,
+                    620
+                  ]
+                ]
+              }
+            }
+          },
+          "start_note": "picked from 4 (denoise 0.75, seeds 1225-1228): s1227 kept the guide's first hand (the index hooked on top, three fingers curled, the thumb behind) and drew a real coat sleeve with a cuff, slanting down to his elbow behind the woman's hair; 1225, 1226 and 1228 left the painted sleeve flat"
+        }
+      ],
+      "note": "x_v08_snap_j with his elbow out to his side (behind the woman in the blue scarf) and his forearm leaning at about 54 degrees rather than rising almost straight up his side, the hand turned 10 degrees to follow it: the human found snap_j's angle \"a little harsh\""
+    },
+    {
+      "id": "x_v08_snap_j3",
+      "clip": "v08_open",
+      "comp": "comp_snap_j3",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j3",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_paste_chatgpt_snap_j3_d75/snap_paste_chatgpt_snap_j3_d75_s1227.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              395,
+              85
+            ],
+            "angle": -5,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "skin_from": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+              "skin_box": [
+                92,
+                200,
+                250,
+                352
+              ],
+              "sleeve": {
+                "poly": [
+                  [
+                    120,
+                    404
+                  ],
+                  [
+                    184,
+                    416
+                  ],
+                  [
+                    80,
+                    600
+                  ],
+                  [
+                    24,
+                    576
+                  ]
+                ],
+                "upper": [
+                  [
+                    80,
+                    428
+                  ],
+                  [
+                    124,
+                    440
+                  ],
+                  [
+                    76,
+                    600
+                  ],
+                  [
+                    28,
+                    580
+                  ]
+                ],
+                "coat": [
+                  100,
+                  460,
+                  180,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/stills/snap_paste_chatgpt_snap_j3_d75/snap_paste_chatgpt_snap_j3_d75_s1227.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    50,
+                    385,
+                    190,
+                    470
+                  ],
+                  [
+                    40,
+                    460,
+                    140,
+                    620
+                  ]
+                ]
+              }
+            }
+          },
+          "start_note": "picked from 4 (denoise 0.75, seeds 1225-1228): s1227 kept the guide's first hand and drew a real coat sleeve with a cuff and a seam; 1225, 1226 and 1228 left the painted sleeve flat"
+        }
+      ],
+      "note": "x_v08_snap_j with his elbow out to his side (behind the woman in the blue scarf) and his forearm leaning at about 60 degrees rather than rising almost straight up his side, the hand turned 5 degrees to follow it: the human found snap_j's angle \"a little harsh\""
+    },
+    {
+      "id": "x_v08_snap_j4",
+      "clip": "v08_open",
+      "comp": "comp_snap_j4",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j4",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_j2_d95/snap_arm_chatgpt_snap_j2_d95_s1228.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "skin_from": "assets/gen/stills/snap_start_v08_open/snap_start_v08_open_s1227.png",
+              "skin_box": [
+                92,
+                200,
+                250,
+                352
+              ],
+              "sleeve": {
+                "poly": [
+                  [
+                    118,
+                    398
+                  ],
+                  [
+                    186,
+                    410
+                  ],
+                  [
+                    62,
+                    592
+                  ],
+                  [
+                    6,
+                    548
+                  ]
+                ],
+                "upper": [
+                  [
+                    78,
+                    428
+                  ],
+                  [
+                    124,
+                    440
+                  ],
+                  [
+                    56,
+                    588
+                  ],
+                  [
+                    10,
+                    556
+                  ]
+                ],
+                "coat": [
+                  100,
+                  460,
+                  180,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    50,
+                    385,
+                    190,
+                    470
+                  ],
+                  [
+                    40,
+                    460,
+                    140,
+                    620
+                  ]
+                ]
+              }
+            }
+          },
+          "start_note": "x_v08_snap_j2's start still (snap_paste_chatgpt_snap_j2_d75_s1227, its hand kept) with his arm and shoulder redrawn (snap_arm_chatgpt_snap_j2_d95, mask by scripts/snap_start.py arm); picked from 12 (j2 at denoise 0.85 and 0.95, j3 at 0.9, seeds 1225-1228): s1228 at 0.95 drew one coat sleeve from the elbow behind the woman's hair to a buttoned black shirt cuff, the coat's shoulder rising with the arm; j3 d90 s1228 left a faint ghosted patch on the sleeve, d95 s1225 a black band round the forearm, the rest a smoother sleeve or a wide dark opening at the wrist"
+        }
+      ],
+      "note": "x_v08_snap_j2 (the elbow out to his side, the forearm at about 54 degrees) with its arm drawn by FLUX.2 at 0.95 over the picked start, the hand kept: the human found that none of the 0.75 redraws \"drew right\", though \"the geometry would otherwise make sense\""
+    },
+    {
+      "id": "x_v08_snap_j5",
+      "clip": "v08_open",
+      "comp": "comp_snap_j5",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j5",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_j5b_d90/snap_arm_chatgpt_snap_j5b_d90_s1228.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    92,
+                    426
+                  ],
+                  [
+                    124,
+                    444
+                  ],
+                  [
+                    126,
+                    768
+                  ],
+                  [
+                    40,
+                    768
+                  ],
+                  [
+                    56,
+                    625
+                  ],
+                  [
+                    70,
+                    540
+                  ],
+                  [
+                    80,
+                    470
+                  ]
+                ]
+              ],
+              "fill_row": 400,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "sleeve": {
+                "upper": [
+                  [
+                    86,
+                    420
+                  ],
+                  [
+                    130,
+                    455
+                  ],
+                  [
+                    55,
+                    605
+                  ],
+                  [
+                    8,
+                    568
+                  ]
+                ],
+                "poly": [
+                  [
+                    120,
+                    398
+                  ],
+                  [
+                    186,
+                    412
+                  ],
+                  [
+                    62,
+                    606
+                  ],
+                  [
+                    8,
+                    560
+                  ]
+                ],
+                "coat": [
+                  140,
+                  460,
+                  190,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_j5_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    60,
+                    400,
+                    200,
+                    470
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              },
+              "arm_note": "snap_arm_chatgpt_snap_j5_d90/d95 used the mask without keep_clear (FLUX painted coat over the cleared gap in all 8); snap_arm_chatgpt_snap_j5b_* use chatgpt_snap_j5_arm_mask_gap.png"
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_j5b, denoise 0.9 and 0.95, seeds 1225-1228; the gap kept out of the mask): s1228 at 0.9 drew one coat sleeve from behind the woman's hair to a buttoned black shirt cuff, its colour the coat's, with the background showing between the arm and his side; d95 s1228 much the same, d90/d95 s1227 a darker brown sleeve, d95 s1225 a black band at the wrist, s1225 at 0.9 a yellower sleeve with a large button, s1226 a wide black cuff"
+        }
+      ],
+      "note": "x_v08_snap_j2 with the upper arm swung out from his side too: the plate's arm hanging at his side taken away (background carried down from above his shoulder), the upper arm painted from the shoulder out to the elbow behind the woman's hair and scarf, the forearm back up to the hand as j2's start redrew it, then the arm redrawn by FLUX.2 at a high denoise (the hand kept): the human on the arm redraws: \"Much better, but it still needs to re-angle the upper arm too, which would expose the background behind him a little\"; the hand's slow drift taken out of the guide (\"hold\": 25 frames) and the last frame guided back to the start (\"end\": 0.8), as LTX pushed in on him by 21-31% in snap_i and snap_j4"
+    },
+    {
+      "id": "x_v08_snap_j6",
+      "clip": "v08_open",
+      "comp": "comp_snap_j6",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j6",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_j6_d90/snap_arm_chatgpt_snap_j6_d90_s1226.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    92,
+                    426
+                  ],
+                  [
+                    124,
+                    444
+                  ],
+                  [
+                    126,
+                    768
+                  ],
+                  [
+                    40,
+                    768
+                  ],
+                  [
+                    56,
+                    625
+                  ],
+                  [
+                    70,
+                    540
+                  ],
+                  [
+                    80,
+                    470
+                  ]
+                ]
+              ],
+              "fill_row": 400,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "sleeve": {
+                "upper": [
+                  [
+                    66,
+                    418
+                  ],
+                  [
+                    150,
+                    458
+                  ],
+                  [
+                    74,
+                    610
+                  ],
+                  [
+                    -10,
+                    566
+                  ]
+                ],
+                "poly": [
+                  [
+                    108,
+                    396
+                  ],
+                  [
+                    196,
+                    414
+                  ],
+                  [
+                    78,
+                    615
+                  ],
+                  [
+                    -4,
+                    560
+                  ]
+                ],
+                "coat": [
+                  140,
+                  460,
+                  190,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_j6_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    40,
+                    400,
+                    200,
+                    470
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_j6, denoise 0.9 and 0.95, seeds 1225-1228): s1226 at 0.9 drew a sleeve as wide as his hand, its black shirt cuff at the wrist, with the upper arm's outline leaving his shoulder and the background between the arm and his side; s1227 a broader, cleaner sleeve hiding the upper arm, s1228 flatter, s1225 a mustard sleeve"
+        }
+      ],
+      "note": "x_v08_snap_j5 with the arm painted about 90 px wide, not 55-68 (a coat sleeve about as wide as his hand, some 0.8 of his face's width): the human on snap_j5: \"Much better placement and hand wise, but the arm is too narrow\""
+    },
+    {
+      "id": "x_v08_snap_j7",
+      "clip": "v08_open",
+      "comp": "comp_snap_j7",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j6",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_j6_d90/snap_arm_chatgpt_snap_j6_d90_s1226.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    92,
+                    426
+                  ],
+                  [
+                    124,
+                    444
+                  ],
+                  [
+                    126,
+                    768
+                  ],
+                  [
+                    40,
+                    768
+                  ],
+                  [
+                    56,
+                    625
+                  ],
+                  [
+                    70,
+                    540
+                  ],
+                  [
+                    80,
+                    470
+                  ]
+                ]
+              ],
+              "fill_row": 400,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "sleeve": {
+                "upper": [
+                  [
+                    66,
+                    418
+                  ],
+                  [
+                    150,
+                    458
+                  ],
+                  [
+                    74,
+                    610
+                  ],
+                  [
+                    -10,
+                    566
+                  ]
+                ],
+                "poly": [
+                  [
+                    108,
+                    396
+                  ],
+                  [
+                    196,
+                    414
+                  ],
+                  [
+                    78,
+                    615
+                  ],
+                  [
+                    -4,
+                    560
+                  ]
+                ],
+                "coat": [
+                  140,
+                  460,
+                  190,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_j6_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    40,
+                    400,
+                    200,
+                    470
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_j6, denoise 0.9 and 0.95, seeds 1225-1228): s1226 at 0.9 drew a sleeve as wide as his hand, its black shirt cuff at the wrist, with the upper arm's outline leaving his shoulder and the background between the arm and his side; s1227 a broader, cleaner sleeve hiding the upper arm, s1228 flatter, s1225 a mustard sleeve",
+          "over_ring": 2,
+          "close": 10
+        }
+      ],
+      "note": "x_v08_snap_j6's take (chatgpt_snap_j6), composited again: the base's band round Gemini (a base person in front of him with no take) 2 px, not 6, and the band between him and those in front closed from his own take (\"close\" 10): the base draws Gemini 4-6 px inside his take's drawing of her as she leans in (frames 80-120), and Claude's take sits inside the band kept off Claude's base, so the hole's fill showed as a dark edge along her shoulder and hair and a grey arc across his coat; the human on snap_j6: \"Much better, just clean up the masks around him and Gemini\""
+    },
+    {
+      "id": "x_v08_snap_j8",
+      "clip": "v08_open",
+      "comp": "comp_snap_j8",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_j8",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_j8_d90/snap_arm_chatgpt_snap_j8_d90_s1225.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              168,
+              390,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/v08_open_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    92,
+                    426
+                  ],
+                  [
+                    124,
+                    444
+                  ],
+                  [
+                    126,
+                    768
+                  ],
+                  [
+                    0,
+                    768
+                  ],
+                  [
+                    0,
+                    560
+                  ],
+                  [
+                    42,
+                    546
+                  ]
+                ]
+              ],
+              "fill_row": 400,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "sleeve": {
+                "upper": [
+                  [
+                    80,
+                    418
+                  ],
+                  [
+                    128,
+                    452
+                  ],
+                  [
+                    40,
+                    530
+                  ],
+                  [
+                    0,
+                    490
+                  ]
+                ],
+                "poly": [
+                  [
+                    108,
+                    396
+                  ],
+                  [
+                    196,
+                    414
+                  ],
+                  [
+                    42,
+                    546
+                  ],
+                  [
+                    -12,
+                    474
+                  ]
+                ],
+                "coat": [
+                  140,
+                  460,
+                  190,
+                  560
+                ],
+                "his": [
+                  300,
+                  520
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  252,
+                  150,
+                  420,
+                  420
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_j8_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    40,
+                    400,
+                    200,
+                    470
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_j8, denoise 0.9 and 0.95, seeds 1225-1228): in all 8 the night and the pillar show below the forearm down to Gemini's scarf; s1225 at 0.9 drew the sleeve in one camel cloth with a cuff button, the hand as it was; s1226 a hollow, dark sleeve opening, s1227 a long black under-sleeve, s1228 a greyer cloth; 0.95 much the same"
+        }
+      ],
+      "note": "x_v08_snap_j6 with the arm re-angled out to the side: the forearm (still about 90 px wide, the same hand) runs from the wrist to an elbow hidden behind the back of Gemini's head, not down to her scarf, and everything below it beside his torso is cleared to the night and the pillar; composited as x_v08_snap_j7 (over_ring 2, close 10). The human on snap_j7: \"There's a little of his sleeve left over next to his torso\" (the forearm's lower end, painted down to an elbow behind her scarf, showed between her scarf and the pillar)"
+    },
+    {
+      "id": "x_v09_snap_q",
+      "clip": "v09_open",
+      "comp": "comp_snap_q",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_q",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            470
+          ],
+          "scale": 2.4,
+          "front": "At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is.",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              290,
+              443,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/chatgpt_snap_q_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    232,
+                    512
+                  ],
+                  [
+                    250,
+                    600
+                  ],
+                  [
+                    258,
+                    660
+                  ],
+                  [
+                    262,
+                    760
+                  ],
+                  [
+                    264,
+                    960
+                  ],
+                  [
+                    140,
+                    960
+                  ],
+                  [
+                    146,
+                    840
+                  ],
+                  [
+                    150,
+                    760
+                  ],
+                  [
+                    158,
+                    700
+                  ],
+                  [
+                    166,
+                    640
+                  ],
+                  [
+                    174,
+                    580
+                  ],
+                  [
+                    186,
+                    530
+                  ],
+                  [
+                    198,
+                    496
+                  ],
+                  [
+                    218,
+                    476
+                  ]
+                ]
+              ],
+              "fill_col": 4,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "hand_from_at": [
+                122,
+                53
+              ],
+              "sleeve": {
+                "upper": [
+                  [
+                    188,
+                    471
+                  ],
+                  [
+                    272,
+                    511
+                  ],
+                  [
+                    196,
+                    663
+                  ],
+                  [
+                    112,
+                    619
+                  ]
+                ],
+                "poly": [
+                  [
+                    230,
+                    449
+                  ],
+                  [
+                    318,
+                    467
+                  ],
+                  [
+                    200,
+                    668
+                  ],
+                  [
+                    118,
+                    613
+                  ]
+                ],
+                "coat": [
+                  262,
+                  513,
+                  312,
+                  613
+                ],
+                "his": [
+                  360,
+                  504
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  374,
+                  203,
+                  542,
+                  473
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_q_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    162,
+                    453,
+                    322,
+                    523
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10
+        }
+      ],
+      "note": "verse 9's snapper, made as verse 8's (x_v08_snap_j7; the human on snap_j8: \"just go back to the previous one and keep going for now\"): his crop framed so that his head is verse 8's size (eye to eye 64 px at 2.4x), so that verse 8's picked hand and arm fit him, shifted by [122, 53]; the guide snaps on each of verse 9's 15 clicks (about 0.3 s apart, so the human's snaps run about twice as fast); the band to those in front closed as in verse 8"
+    },
+    {
+      "id": "x_v09_snap_q2",
+      "clip": "v09_open",
+      "comp": "comp_snap_q2",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_q2",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            470
+          ],
+          "scale": 2.4,
+          "front": "At the bottom of the frame the head of the caroler in front of him, a woman in a blue scarf, stays where it is.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_q2_d90/snap_arm_chatgpt_snap_q2_d90_s1228.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              290,
+              443,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/chatgpt_snap_q_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    232,
+                    512
+                  ],
+                  [
+                    250,
+                    600
+                  ],
+                  [
+                    258,
+                    660
+                  ],
+                  [
+                    262,
+                    760
+                  ],
+                  [
+                    264,
+                    960
+                  ],
+                  [
+                    140,
+                    960
+                  ],
+                  [
+                    146,
+                    840
+                  ],
+                  [
+                    150,
+                    760
+                  ],
+                  [
+                    158,
+                    700
+                  ],
+                  [
+                    166,
+                    640
+                  ],
+                  [
+                    174,
+                    580
+                  ],
+                  [
+                    186,
+                    530
+                  ],
+                  [
+                    198,
+                    496
+                  ],
+                  [
+                    218,
+                    476
+                  ]
+                ]
+              ],
+              "fill_col": 4,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "hand_from_at": [
+                122,
+                53
+              ],
+              "sleeve": {
+                "upper": [
+                  [
+                    196,
+                    474
+                  ],
+                  [
+                    262,
+                    508
+                  ],
+                  [
+                    165,
+                    692
+                  ],
+                  [
+                    91,
+                    652
+                  ]
+                ],
+                "poly": [
+                  [
+                    230,
+                    449
+                  ],
+                  [
+                    318,
+                    467
+                  ],
+                  [
+                    168,
+                    700
+                  ],
+                  [
+                    92,
+                    650
+                  ]
+                ],
+                "elbow": [
+                  128,
+                  672,
+                  44
+                ],
+                "upper_dark": 10,
+                "coat": [
+                  262,
+                  513,
+                  312,
+                  613
+                ],
+                "his": [
+                  360,
+                  504
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  374,
+                  203,
+                  542,
+                  473
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_q2_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    162,
+                    453,
+                    322,
+                    523
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_q2, denoise 0.9 and 0.95, seeds 1225-1228): s1228 at 0.9 drew a folded arm, a crease running up from the rounded elbow where the upper arm lies behind the forearm, his black shirt cuff at the wrist and the hand as it was, with the night between the elbow and his side; s1226 and s1227 put coat buttons at the cuff and drew the forearm alone, s1225 a narrower sleeve; 0.95 much the same. snap_arm_chatgpt_snap_q's eight, before the elbow was painted, all cut the forearm off flat at the elbow"
+        }
+      ],
+      "note": "as x_v09_snap_q, with the arm bent: from verse 8's geometry, shifted, FLUX.2 drew the forearm cut off flat at the elbow, which in verse 9 is in the open (in verse 8 it was behind the woman in front), with no upper arm back to the shoulder: a rounded elbow (sleeve \"elbow\"), the upper arm from the shoulder's edge down to it and drawn darker behind the forearm (\"upper_dark\")"
+    },
+    {
+      "id": "x_v09_snap_q3",
+      "clip": "v09_open",
+      "comp": "comp_snap_q3",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_q3",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            630
+          ],
+          "scale": 2.4,
+          "front": "In front of him stand a woman in a blue scarf and a grey coat with a long black braid, and at the left edge an older woman in an olive-green jacket; they stay where they are.",
+          "start": "assets/gen/snap_start/chatgpt_snap_q3_paste.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              290,
+              443,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/chatgpt_snap_q3_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    232,
+                    512
+                  ],
+                  [
+                    250,
+                    600
+                  ],
+                  [
+                    258,
+                    660
+                  ],
+                  [
+                    262,
+                    760
+                  ],
+                  [
+                    264,
+                    960
+                  ],
+                  [
+                    266,
+                    1344
+                  ],
+                  [
+                    140,
+                    1344
+                  ],
+                  [
+                    140,
+                    960
+                  ],
+                  [
+                    146,
+                    840
+                  ],
+                  [
+                    150,
+                    760
+                  ],
+                  [
+                    158,
+                    700
+                  ],
+                  [
+                    166,
+                    640
+                  ],
+                  [
+                    174,
+                    580
+                  ],
+                  [
+                    186,
+                    530
+                  ],
+                  [
+                    198,
+                    496
+                  ],
+                  [
+                    218,
+                    476
+                  ]
+                ]
+              ],
+              "fill_col": 4,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "hand_from_at": [
+                122,
+                53
+              ],
+              "sleeve": {
+                "upper": [
+                  [
+                    196,
+                    474
+                  ],
+                  [
+                    262,
+                    508
+                  ],
+                  [
+                    165,
+                    692
+                  ],
+                  [
+                    91,
+                    652
+                  ]
+                ],
+                "poly": [
+                  [
+                    230,
+                    449
+                  ],
+                  [
+                    318,
+                    467
+                  ],
+                  [
+                    168,
+                    700
+                  ],
+                  [
+                    92,
+                    650
+                  ]
+                ],
+                "elbow": [
+                  128,
+                  672,
+                  44
+                ],
+                "upper_dark": 10,
+                "coat": [
+                  262,
+                  513,
+                  312,
+                  613
+                ],
+                "his": [
+                  360,
+                  504
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  374,
+                  203,
+                  542,
+                  473
+                ]
+              ],
+              "top_from": {
+                "image": "assets/gen/stills/snap_arm_chatgpt_snap_q2_d90/snap_arm_chatgpt_snap_q2_d90_s1228.png",
+                "rows": 940,
+                "feather": 20
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "start_note": "snap_arm_chatgpt_snap_q2_d90_s1228 (picked for x_v09_snap_q2: a folded arm, a crease up from the rounded elbow, his black shirt cuff, the night between elbow and side) for the top 940 rows; below, the plate's crop with his hanging sleeve and hand cleared to the snow behind them (scripts/snap_start.py paste \"top_from\")"
+        }
+      ],
+      "note": "as x_v09_snap_q2, on the clip's base (seed 1226: the experiments took seed 1225's, whose twin holds an orange paper bag, until verse_clips.py passed the clip's base seed on), and with his crop taken down to y 630, past his hanging hand: on q2's crop, which ended at y 470, the base's hanging sleeve and hand stayed below his raised arm in the composite"
+    },
+    {
+      "id": "x_v09_snap_r",
+      "clip": "v09_open",
+      "comp": "comp_snap_r",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap_r",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            630
+          ],
+          "scale": 2.4,
+          "front": "In front of him stand a woman in a blue scarf and a grey coat with a long black braid, and at the left edge an older woman in an olive-green jacket; they stay where they are.",
+          "start": "assets/gen/stills/snap_arm_chatgpt_snap_r_d90/snap_arm_chatgpt_snap_r_d90_s1225.png",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              280,
+              628,
+              85
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "paste": {
+              "base": "assets/gen/snap_start/chatgpt_snap_r_crop.png",
+              "clear_poly": [
+                [
+                  [
+                    232,
+                    512
+                  ],
+                  [
+                    250,
+                    600
+                  ],
+                  [
+                    258,
+                    660
+                  ],
+                  [
+                    262,
+                    760
+                  ],
+                  [
+                    264,
+                    960
+                  ],
+                  [
+                    266,
+                    1344
+                  ],
+                  [
+                    140,
+                    1344
+                  ],
+                  [
+                    140,
+                    960
+                  ],
+                  [
+                    146,
+                    840
+                  ],
+                  [
+                    150,
+                    760
+                  ],
+                  [
+                    158,
+                    700
+                  ],
+                  [
+                    166,
+                    640
+                  ],
+                  [
+                    174,
+                    580
+                  ],
+                  [
+                    186,
+                    530
+                  ],
+                  [
+                    198,
+                    496
+                  ],
+                  [
+                    218,
+                    476
+                  ]
+                ]
+              ],
+              "fill_col": 4,
+              "hand_from": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+              "hand_from_at": [
+                112,
+                238
+              ],
+              "hand_from_erode": 2,
+              "sleeve": {
+                "upper": [
+                  [
+                    169,
+                    489
+                  ],
+                  [
+                    273,
+                    523
+                  ],
+                  [
+                    174,
+                    821
+                  ],
+                  [
+                    70,
+                    787
+                  ]
+                ],
+                "poly": [
+                  [
+                    222,
+                    628
+                  ],
+                  [
+                    300,
+                    660
+                  ],
+                  [
+                    164,
+                    840
+                  ],
+                  [
+                    80,
+                    768
+                  ]
+                ],
+                "elbow": [
+                  122,
+                  804,
+                  56
+                ],
+                "upper_dark": 10,
+                "coat": [
+                  262,
+                  513,
+                  312,
+                  613
+                ],
+                "his": [
+                  360,
+                  504
+                ],
+                "shade": 14,
+                "shadow": 0.35
+              },
+              "grow": 12,
+              "protect": [
+                [
+                  374,
+                  203,
+                  542,
+                  473
+                ]
+              ],
+              "arm": {
+                "starts": [
+                  "assets/gen/snap_start/chatgpt_snap_r_paste.png"
+                ],
+                "grow": 20,
+                "wrist": 12,
+                "boxes": [
+                  [
+                    162,
+                    453,
+                    322,
+                    523
+                  ]
+                ],
+                "keep_clear": true,
+                "edge": 6,
+                "suffix": "_gap",
+                "hand_ring": 4
+              },
+              "bg": {
+                "suffix": "_bg",
+                "bg_only": true,
+                "fill_blur": 10,
+                "fill_feather": 5,
+                "heal": {
+                  "from_row": 500,
+                  "feather": 35,
+                  "sigma": 8,
+                  "detail_shift": 105,
+                  "detail_sigma": 3,
+                  "boxes": [
+                    [
+                      804,
+                      556,
+                      812,
+                      589
+                    ]
+                  ]
+                },
+                "_note": "the background held in the composite (matte \"still\"), not a start: snap_start.py paste --variant bg"
+              }
+            },
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "start_note": "picked from 8 (snap_arm_chatgpt_snap_r, denoise 0.9 and 0.95, seeds 1225-1228, with the hand's rim fixed): s1225 at 0.9 drew the sleeve out of the shoulder seam, hanging a little out from his side to the elbow bent at his waist, the forearm forward to the hand at his chest, cuff buttons and his black shirt cuff at the wrist; s1226 a button at the elbow, s1227 a bulky sleeve, s1228 a second, waving hand (at both denoises)"
+        }
+      ],
+      "note": "verse 9's snapper at his own arm's size and with the hand in front of his chest: the human on snap_q3 (verse 8's arm and hand, his head scaled to verse 8's): \"No, the size is way off compared to his other arm and it's also reading disconnected\". On the plate his hanging arm runs about 290 px from shoulder to wrist and is about 47 px wide; q3's raised arm was about 70% as long and 80% as wide, and with the hand beside his shoulder the forearm folded back over the upper arm, hiding the shoulder joint. Here the upper arm (131 px, 46 px wide) hangs from the shoulder's seam, angled a little out, to the elbow beside his waist, and the forearm comes forward and up (foreshortened) to the hand at his chest; the guide's hand and verse 8's picked hand moved down with it",
+      "keep": {
+        "chatgpt_snap_r": [
+          {
+            "shape": [
+              "rect",
+              988,
+              250,
+              1020,
+              400,
+              3
+            ]
+          }
+        ]
+      },
+      "still": {
+        "chatgpt_snap_r": [
+          {
+            "shape": [
+              "poly",
+              [
+                [
+                  745,
+                  425
+                ],
+                [
+                  762,
+                  426
+                ],
+                [
+                  768,
+                  422
+                ],
+                [
+                  772,
+                  420
+                ],
+                [
+                  776,
+                  416
+                ],
+                [
+                  780,
+                  410
+                ],
+                [
+                  784,
+                  404
+                ],
+                [
+                  788,
+                  399
+                ],
+                [
+                  792,
+                  393
+                ],
+                [
+                  796,
+                  386
+                ],
+                [
+                  800,
+                  384
+                ],
+                [
+                  810,
+                  384
+                ],
+                [
+                  810,
+                  555
+                ],
+                [
+                  813,
+                  570
+                ],
+                [
+                  813,
+                  630
+                ],
+                [
+                  745,
+                  630
+                ]
+              ],
+              1.5
+            ],
+            "image": "assets/gen/snap_start/chatgpt_snap_r_paste_bg.png",
+            "lift": {
+              "points": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "keys": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  0
+                ],
+                [
+                  24,
+                  -4
+                ],
+                [
+                  28,
+                  -6
+                ],
+                [
+                  32,
+                  -8
+                ],
+                [
+                  40,
+                  -10
+                ],
+                [
+                  44,
+                  -12
+                ],
+                [
+                  52,
+                  -14
+                ],
+                [
+                  60,
+                  -14
+                ],
+                [
+                  64,
+                  -10
+                ],
+                [
+                  132,
+                  -9
+                ],
+                [
+                  136,
+                  -7
+                ],
+                [
+                  140,
+                  -4
+                ],
+                [
+                  144,
+                  -2
+                ],
+                [
+                  152,
+                  0
+                ],
+                [
+                  171,
+                  0
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "masks_note": "the human on snap_r: \"much better, but check the masks especially to the right of him and the background layer below him\": the take draws his right side about 17 px narrower in frames 40-120 than in frame 0 and the base (his coat's edge at x 993, not 1010), so the base is kept there (\"keep\", his right sleeve, which hangs still behind the twin); below his elbow the take swells his coat into the cleared background and back, and where the composite could not use it the fill was inpainted in streaks, and the start's own fill there was banded (one colour a row from the snowy ground beside it): the background refilled smoothly (paste \"fill_blur\" 10, \"fill_feather\" 5, written as chatgpt_snap_r_paste_hold.png) and held there in every frame (\"still\"); the first hold (a rect from row 425, x 745-803) cut the take's coat, which it swells by about 18 px to x 792 in frames 45-130, into a notch at its top corner: the shape now follows the forearm's lower edge in frame 0, 1 to 2 px below it, and runs to the coat's edge there (x 810), so the gap under the forearm holds the start's background too; that left a tooth where his take's coat meets the sleeve while he snaps, for his forearm rises about 10 px (14 at most) in frames 24-140 (its underside measured per frame at x 772-784): the shape's underside points now rise with it (\"lift\"), and the still is the cleared background alone (paste \"bg_only\", chatgpt_snap_r_paste_bg.png), without the paste's elbow and sleeve, which lie under the raised edge; and below his elbow the plate's snow: the still now ends where the plate's own snow shows (healed where his arm and hand were, paste \"heal\"), with no seam at the crop's edge (row 630), where the flat porch-blue fill had stopped against the plate's light snow; its lower right edge runs to the twin (x 813), where the take's coat showed in a 2-3 px strip mid-take, and the tip of his hanging hand, which showed past her edge, is healed away"
+    },
+    {
+      "id": "x_v09_snapplate",
+      "clip": "v09_open",
+      "plate": "verse_09_snap",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude"
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum"
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll"
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            700,
+            70,
+            1020,
+            630
+          ],
+          "scale": 2.4,
+          "front": "In front of him stand a woman in a blue scarf and a grey coat with a long black braid, and at the left edge an older woman in an olive-green jacket; they stay where they are.",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              271,
+              605,
+              144
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10
+        }
+      ],
+      "note": "verse 9's opening on the snap plate (verse_09_snap): his hand already raised in the plate, so his take starts from the plate's own crop (no start frame, no pasted arm) and the snap guide (the human's hand, snap_ref2) is placed on the plate's hand: centre (812.9, 322.3) plate px, size 59.9 (the square root of its area, traced by hand on the plate), in crop px at 2.4. The rest as x_v09_snap_r's face; the base on the new plate (the clip's seed 1226)",
+      "takes_note": "claude's and copilot_hum's crops hold none of the changed pixels and their faces are v09_open's, so their takes are v09_open's, copied (the video and crop only: mattes and props made again against the new plate's people); oss_psyll's crop holds 19970 changed px (his old hanging arm, the cleared path), so it is made again",
+      "patch": [
+        {
+          "box": [
+            735,
+            330,
+            815,
+            640
+          ],
+          "frames": [
+            [
+              123,
+              171
+            ]
+          ],
+          "person": [
+            884,
+            209
+          ]
+        },
+        {
+          "box": [
+            796,
+            540,
+            816,
+            645
+          ],
+          "frames": [
+            [
+              123,
+              171
+            ]
+          ],
+          "person": [
+            884,
+            209
+          ],
+          "through": [
+            [
+              925,
+              348
+            ]
+          ]
+        }
+      ],
+      "patch_note": "the base (LongCat, seed 1226) lowered his raised arm over its last frames (from 125, down by 137: the hand hanging by the twin again), and the maintainer's \"behind\" fill took his brown sleeve from those frames into earlier ones: thin brown arcs along her right edge from frame 60 (first composite, archived). The box beside him held from frame 122 to the end (patch_base: a run to the last frame holds a - 1; the twin, who has no face take, is left out of it); and a strip along the twin's edge, her included (\"through\"): SAM gave her the edge of the lowered hand, which the first patch left as broken dark bits by her coat in frames 150-171 (her left edge moves at most 4 px over those frames: 805-815)",
+      "include": {
+        "chatgpt_snap": [
+          [
+            "ellipse",
+            768,
+            446,
+            792,
+            474,
+            2
+          ]
+        ]
+      },
+      "include_note": "a speck of dark fill beside the maintainer's shoulder under his elbow (about 779, 460), frames 60-120: behind both him and her, no frame of the base clear there (his base elbow moves over it), so inpainted dark from her jacket and his coat; his take shows the plain background there, laid in (she is laid over it after)"
+    },
+    {
+      "id": "x_v08_snapplate",
+      "clip": "v08_open",
+      "plate": "verse_08_snap",
+      "track": true,
+      "faces": [
+        {
+          "caroler": "claude",
+          "drive": "lead",
+          "action": "sing",
+          "name": "claude",
+          "crop": [
+            365,
+            112,
+            813,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "copilot",
+          "drive": "bass",
+          "action": "hum",
+          "name": "copilot_hum",
+          "crop": [
+            636,
+            48,
+            956,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "oss",
+          "drive": "psyll",
+          "action": "beatbox",
+          "name": "oss_psyll",
+          "crop": [
+            767,
+            144,
+            1215,
+            720
+          ],
+          "scale": 1.5
+        },
+        {
+          "caroler": "chatgpt",
+          "drive": "snaps",
+          "action": "snap_forearm",
+          "name": "chatgpt_snap",
+          "engine": "ltx",
+          "template": "face_prompt_ltx",
+          "crop": [
+            305,
+            40,
+            561,
+            424
+          ],
+          "scale": 2,
+          "front": "At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are.",
+          "guide": {
+            "ref": "snap_ref2",
+            "hand": [
+              212,
+              376,
+              128
+            ],
+            "angle": -10,
+            "ramp": [
+              0,
+              4
+            ],
+            "from_snap": 1,
+            "strength": 1.0,
+            "ic": 1.0,
+            "hold": 25
+          },
+          "end": 0.8,
+          "over_ring": 2,
+          "close": 10,
+          "seed": 1226
+        }
+      ],
+      "note": "verse 8's opening on the snap plate (verse_08_snap), as x_v09_snapplate: the guide on the plate's hand, centre (399.7, 211.3) plate px, size 52.9, in crop px at 2; the crop and the rest as x_v08_snap_j7's face",
+      "crops_note": "the three LongCat faces' crops pinned to v08_open's (the new plate's SAM mattes put their automatic crops 1 px left): copilot_hum's and oss_psyll's hold none of the changed pixels, so their takes are v08_open's, copied (the video and crop only: their mattes and props made again against the new plate's people); claude's holds 7661 changed px (his raised arm), so it is made again",
+      "hand_note": "the snap plate's second arm (snap_arm2 s1226, the forearm across his coat): hand centre (411.1, 228.2), size 63.8 plate px, from its skin (Lab a*-b* > -1, L > 70, a* > 8, inside [372,150,452,290], closed, opened, filled): x 2 in the crop. The first (snap_arm s1228, the arm merged into his coat): (399.7, 211.3), 52.9, traced by hand",
+      "seed_note": "chatgpt_snap's LTX take at seed 1226 (config/seeds.json lipsync_test): motion peaks within a frame of 8 of the 9 hits (the last 3.7 frames early); 1225 had 4 (hit 95 6.4 frames early, 125/139/154 about 5 late); 1227 9 of 9 but turned his head away to his left over frames 40-95, eyes shut at 40, and the framing drifted"
     }
   ],
   "default_puffs": [
     "copilot:bass:0.35"
-  ]
+  ],
+  "face_prompt_bare": "{desc} {action}, outdoors on a snowy street at night, {his} hands at {his} sides. {His} face is lit warmly from below by the lanterns the others hold, and {snow}. {shot}, still camera.",
+  "face_prompt_bare_note": "For a caroler who holds no lantern in the plate (verse 6's lead): his take with the usual prompt drew a bare hand holding one at the crop's edge, over the maintainer's gloves (production log 41).",
+  "face_prompt_ltx": "Medium close-up, still camera. {desc} stands in the back row of a group of carolers outdoors on a snowy street at night and {action}. {front} {His} face is lit warmly from below by their lanterns, and {snow}.",
+  "face_prompt_ltx_note": "For an LTX-2.3 take (scripts/ltx_take.py): the first, with the usual prompt and the whole figure, dropped the two carolers in front and floated a lantern up to his face, and never snapped (production log 41). {front} names who stands in front of him in the crop, so the take keeps them where they are."
 }

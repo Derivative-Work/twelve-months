@@ -1,0 +1,11 @@
+=== 13:47:03 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_j8.json
+verse_08_v08_open chatgpt_snap_j8_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_j8_s1225.mp4 (30.4 s)
+=== 13:47:37 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_j8.json --takes-only
+mattes chatgpt_snap_j8: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_j8_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.5 s)
+props chatgpt_snap_j8: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_j8_s1225_props.npz (2, 177, 768, 512), found: ['paper lantern', 'sleigh bells'] (29.1 s)
+Memory: lowest available 26.1 GB, peak swap 2.5 GB, peak VRAM 31.0 GB
+After stop: 35390 MB available
+Power, whole run: 99 s; GPU 8.176 Wh, mean 294.3 W, peak 577.34 W, peak 32090.0 MiB; UPS 11.793 Wh, mean 479.6 W, peak 774.0 W, ONLINE, 5 failed
+  stage 1: 31 s; GPU 3.186 Wh, mean 376.2 W, peak 576.38 W, peak 32090.0 MiB; UPS 4.423 Wh, mean 463.8 W, peak 738.0 W, ONLINE, 1 failed
+  stage 2: 49 s; GPU 4.602 Wh, mean 339.4 W, peak 577.34 W, peak 4928.0 MiB; UPS 6.424 Wh, mean 523.4 W, peak 774.0 W, ONLINE, 2 failed
+assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_j8_s1225.mp4: held to frame 0; scale taken out 0.939-1.001, shift x 0.0-2.8, y -0.4-22.9 px; inliers fewest 243, median 288

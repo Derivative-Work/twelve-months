@@ -1,0 +1,17 @@
+=== 22:38:34 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --takes-only
+mattes chatgpt_snap: assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1226_mattes.npz (3, 177, 768, 512), people found: 3 (12.3 s)
+props chatgpt_snap: assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1226_props.npz (2, 177, 768, 512), found: ['paper lantern', 'sleigh bells'] (27.2 s)
+=== 22:39:25 .venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1226.mp4: held to frame 0; scale taken out 0.999-1.000, shift x -0.1-0.4, y -0.3-0.0 px; inliers fewest 273, median 298
+=== 22:39:33 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --composite-only
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from other frames": 335285, "behind px from the face take, in view": 1387288, "behind px inpainted, in view": 1000932, "mean IoU base/face": 0.875, "min IoU": 0.844, "grown px (all frames)": 0}
+tracked chatgpt_snap: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 114563, "behind px from the face take, in view": 429153, "behind px inpainted, in view": 348527, "mean IoU base/face": 0.928, "min IoU": 0.877, "grown px (all frames)": 28, "closed px (all frames)": 521029}
+tracked claude: {"in front (base people)": [], "shift x": [-5.5, -2.2], "shift y": [-0.7, 2.4], "frames aligned by ECC": 129, "behind px from other frames": 361548, "behind px from the face take, in view": 537360, "behind px inpainted, in view": 691141, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 34668}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-2.7, -1.4], "shift y": [0.2, 2.0], "frames aligned by ECC": 95, "behind px from other frames": 458993, "behind px from the face take, in view": 1093718, "behind px inpainted, in view": 54531, "mean IoU base/face": 0.958, "min IoU": 0.917, "grown px (all frames)": 75067}
+composite: assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4 (172 frames)
+Memory: lowest available 26.2 GB, peak swap 4.0 GB, peak VRAM 4.8 GB
+After stop: 36305 MB available
+Power, whole run: 454 s; GPU 6.455 Wh, mean 51.2 W, peak 575.99 W, peak 4916.0 MiB; UPS 21.553 Wh, mean 166.2 W, peak 783.0 W, ONLINE, 8 failed
+  stage 1: 48 s; GPU 4.299 Wh, mean 323.9 W, peak 575.99 W, peak 4916.0 MiB; UPS 4.729 Wh, mean 547.8 W, peak 783.0 W, ONLINE, 3 failed
+  stage 2: 5 s; GPU 0.079 Wh, mean 68.4 W, peak 75.83 W, peak 1236.0 MiB; UPS 0.181 Wh, mean 258.0 W, peak 297.0 W, ONLINE
+  stage 3: 378 s; GPU 1.843 Wh, mean 17.6 W, peak 20.46 W, peak 1236.0 MiB; UPS 15.037 Wh, mean 144.4 W, peak 189.0 W, ONLINE, 5 failed

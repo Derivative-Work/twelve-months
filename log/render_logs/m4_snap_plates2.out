@@ -1,0 +1,5 @@
+=== 20:19:36 .venv/bin/python -I scripts/stills.py pp_verse_09_snap_arm_e100 pp_verse_08_snap_arm_e100
+Memory: lowest available 34.0 GB, peak swap 3.3 GB, peak VRAM 0.8 GB
+After stop: 35693 MB available
+Power, whole run: 17 s; GPU 0.269 Wh, mean 55.6 W, peak 75.52 W, peak 776.0 MiB; UPS 0.589 Wh, mean 202.5 W, peak 216.0 W, ONLINE, 1 failed
+  stage 1: 0 s; GPU 0.0 Wh, mean None W, peak None W, peak None MiB; UPS 0.0 Wh, mean None W, peak None W, no readings

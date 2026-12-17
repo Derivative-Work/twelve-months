@@ -15,6 +15,7 @@
     }
   },
   "out": "verse_05/v05_open",
+  "track": true,
   "puffs": [
     "copilot:bass:0.35"
   ],
@@ -63,36 +64,6 @@
       }
     },
     {
-      "name": "claude",
-      "caroler": "claude",
-      "drive": [
-        "audio/stems/suno/0 Lead Vocals.wav"
-      ],
-      "crop": [
-        623,
-        80,
-        1263,
-        720
-      ],
-      "scale": 1.25,
-      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and in his hair. Medium close shot, still camera.",
-      "point": [
-        945,
-        280
-      ],
-      "matte": {
-        "dilate": 6,
-        "feather": 1.5,
-        "people": 3,
-        "props": [
-          "paper lantern",
-          "sleigh bells"
-        ],
-        "grow": 40,
-        "grow_top": 360
-      }
-    },
-    {
       "name": "oss_psyll",
       "caroler": "oss",
       "drive": [
@@ -109,6 +80,36 @@
       "point": [
         637,
         324
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        623,
+        80,
+        1263,
+        720
+      ],
+      "scale": 1.25,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and in his hair. Medium close shot, still camera.",
+      "point": [
+        945,
+        280
       ],
       "matte": {
         "dilate": 6,

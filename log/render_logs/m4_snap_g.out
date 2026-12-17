@@ -1,0 +1,6 @@
+=== 09:05:06 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_g.json
+verse_08_v08_open chatgpt_snap_g_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_g_s1225.mp4 (29.1 s)
+Memory: lowest available 29.2 GB, peak swap 2.3 GB, peak VRAM 30.9 GB
+After stop: 36396 MB available
+Power, whole run: 45 s; GPU 3.263 Wh, mean 255.9 W, peak 571.41 W, peak 31786.0 MiB; UPS 5.149 Wh, mean 478.7 W, peak 738.0 W, ONLINE, 1 failed
+  stage 1: 29 s; GPU 2.9 Wh, mean 369.6 W, peak 571.41 W, peak 31786.0 MiB; UPS 4.287 Wh, mean 570.1 W, peak 738.0 W, ONLINE

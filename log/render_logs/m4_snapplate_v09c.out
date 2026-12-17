@@ -1,0 +1,12 @@
+=== 21:44:17 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v09_snapplate.json --composite-only
+patch [735, 330, 815, 640] frames 123-171: shift between the clean frames [-0.0, -0.0]
+patch [796, 540, 816, 645] frames 123-171: shift between the clean frames [-0.0, -0.0]
+tracked copilot_hum: {"in front (base people)": [1], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 11359, "behind px from the face take, in view": 771938, "behind px inpainted, in view": 831016, "mean IoU base/face": 0.937, "min IoU": 0.907, "grown px (all frames)": 1009}
+tracked chatgpt_snap: {"in front (base people)": [1], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 363723, "behind px from the face take, in view": 718923, "behind px inpainted, in view": 255836, "mean IoU base/face": 0.84, "min IoU": 0.751, "grown px (all frames)": 6074, "closed px (all frames)": 298247}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 27299, "behind px from the face take, in view": 1251166, "behind px inpainted, in view": 98709, "mean IoU base/face": 0.968, "min IoU": 0.948, "grown px (all frames)": 7933}
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 9, "behind px from other frames": 27276, "behind px from the face take, in view": 749697, "behind px inpainted, in view": 485160, "mean IoU base/face": 0.973, "min IoU": 0.956, "grown px (all frames)": 20261}
+composite: assets/gen/lipsync/faces/verse_09_snap/v09_open/comp_s1225.mp4 (172 frames)
+Memory: lowest available 30.0 GB, peak swap 4.0 GB, peak VRAM 0.8 GB
+After stop: 36236 MB available
+Power, whole run: 388 s; GPU 2.086 Wh, mean 19.3 W, peak 65.6 W, peak 776.0 MiB; UPS 15.705 Wh, mean 145.6 W, peak 288.0 W, ONLINE
+  stage 1: 369 s; GPU 1.936 Wh, mean 19.0 W, peak 65.6 W, peak 776.0 MiB; UPS 14.817 Wh, mean 145.0 W, peak 252.0 W, ONLINE

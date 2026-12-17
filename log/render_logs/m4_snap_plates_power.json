@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_plates",
+  "run": {
+    "window": [
+      "2026-12-16T20:06:24-05:00",
+      "2026-12-16T20:18:40-05:00"
+    ],
+    "seconds": 736.5,
+    "gpu": {
+      "energy_wh": 102.987,
+      "samples": 737,
+      "peak_power_w": 581.47,
+      "mean_power_w": 502.8,
+      "peak_mem_mib": 32048.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 141.896,
+      "samples": 380,
+      "failed_samples": 5,
+      "peak_power_w": 792.0,
+      "mean_power_w": 678.8,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T20:06:31-05:00",
+        "2026-12-16T20:18:32-05:00"
+      ],
+      "seconds": 721.0,
+      "gpu": {
+        "energy_wh": 102.65,
+        "samples": 721,
+        "peak_power_w": 581.47,
+        "mean_power_w": 512.5,
+        "peak_mem_mib": 32048.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 140.785,
+        "samples": 371,
+        "failed_samples": 5,
+        "peak_power_w": 792.0,
+        "mean_power_w": 691.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py pp_verse_09_snap_arm_e100 pp_verse_08_snap_arm_e100"
+    }
+  ]
+}

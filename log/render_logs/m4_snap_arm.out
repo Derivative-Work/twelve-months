@@ -1,0 +1,17 @@
+=== 11:39:29 .venv/bin/python -I scripts/stills.py snap_arm_chatgpt_snap_j2_d85 snap_arm_chatgpt_snap_j2_d95 snap_arm_chatgpt_snap_j3_d90
+snap_arm_chatgpt_snap_j2_d85 seed 1225: assets/gen/stills/snap_arm_chatgpt_snap_j2_d85/snap_arm_chatgpt_snap_j2_d85_s1225.png (40.1 s)
+snap_arm_chatgpt_snap_j2_d85 seed 1226: assets/gen/stills/snap_arm_chatgpt_snap_j2_d85/snap_arm_chatgpt_snap_j2_d85_s1226.png (32.1 s)
+snap_arm_chatgpt_snap_j2_d85 seed 1227: assets/gen/stills/snap_arm_chatgpt_snap_j2_d85/snap_arm_chatgpt_snap_j2_d85_s1227.png (32.2 s)
+snap_arm_chatgpt_snap_j2_d85 seed 1228: assets/gen/stills/snap_arm_chatgpt_snap_j2_d85/snap_arm_chatgpt_snap_j2_d85_s1228.png (32.3 s)
+snap_arm_chatgpt_snap_j2_d95 seed 1225: assets/gen/stills/snap_arm_chatgpt_snap_j2_d95/snap_arm_chatgpt_snap_j2_d95_s1225.png (36.1 s)
+snap_arm_chatgpt_snap_j2_d95 seed 1226: assets/gen/stills/snap_arm_chatgpt_snap_j2_d95/snap_arm_chatgpt_snap_j2_d95_s1226.png (36.2 s)
+snap_arm_chatgpt_snap_j2_d95 seed 1227: assets/gen/stills/snap_arm_chatgpt_snap_j2_d95/snap_arm_chatgpt_snap_j2_d95_s1227.png (37.1 s)
+snap_arm_chatgpt_snap_j2_d95 seed 1228: assets/gen/stills/snap_arm_chatgpt_snap_j2_d95/snap_arm_chatgpt_snap_j2_d95_s1228.png (37.1 s)
+snap_arm_chatgpt_snap_j3_d90 seed 1225: assets/gen/stills/snap_arm_chatgpt_snap_j3_d90/snap_arm_chatgpt_snap_j3_d90_s1225.png (34.1 s)
+snap_arm_chatgpt_snap_j3_d90 seed 1226: assets/gen/stills/snap_arm_chatgpt_snap_j3_d90/snap_arm_chatgpt_snap_j3_d90_s1226.png (34.1 s)
+snap_arm_chatgpt_snap_j3_d90 seed 1227: assets/gen/stills/snap_arm_chatgpt_snap_j3_d90/snap_arm_chatgpt_snap_j3_d90_s1227.png (33.3 s)
+snap_arm_chatgpt_snap_j3_d90 seed 1228: assets/gen/stills/snap_arm_chatgpt_snap_j3_d90/snap_arm_chatgpt_snap_j3_d90_s1228.png (34.1 s)
+Memory: lowest available 32.3 GB, peak swap 2.5 GB, peak VRAM 30.7 GB
+After stop: 36402 MB available
+Power, whole run: 435 s; GPU 56.432 Wh, mean 465.8 W, peak 550.29 W, peak 31408.0 MiB; UPS 76.529 Wh, mean 641.5 W, peak 765.0 W, ONLINE, 3 failed
+  stage 1: 419 s; GPU 55.889 Wh, mean 481.8 W, peak 550.29 W, peak 31408.0 MiB; UPS 75.65 Wh, mean 647.5 W, peak 765.0 W, ONLINE, 2 failed

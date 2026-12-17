@@ -1,0 +1,6 @@
+=== 09:01:34 .venv/bin/python -I scripts/snap_guide.py hand
+hand mattes: (2, 422, 760, 540), area per object [57699, 455] px a frame (24.1 s)
+Memory: lowest available 26.5 GB, peak swap 2.3 GB, peak VRAM 4.9 GB
+After stop: 35551 MB available
+Power, whole run: 43 s; GPU 3.151 Wh, mean 258.3 W, peak 576.62 W, peak 5012.0 MiB; UPS 5.535 Wh, mean 499.4 W, peak 855.0 W, ONLINE
+  stage 1: 27 s; GPU 2.901 Wh, mean 389.2 W, peak 576.62 W, peak 5012.0 MiB; UPS 4.619 Wh, mean 673.9 W, peak 855.0 W, ONLINE

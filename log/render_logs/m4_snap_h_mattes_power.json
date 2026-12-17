@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_h_mattes",
+  "run": {
+    "window": [
+      "2026-12-16T09:20:10-05:00",
+      "2026-12-16T09:21:16-05:00"
+    ],
+    "seconds": 66.1,
+    "gpu": {
+      "energy_wh": 4.693,
+      "samples": 67,
+      "peak_power_w": 575.64,
+      "mean_power_w": 252.3,
+      "peak_mem_mib": 5204.0,
+      "peak_util_pct": 99.0
+    },
+    "ups": {
+      "energy_wh": 7.365,
+      "samples": 29,
+      "failed_samples": 0,
+      "peak_power_w": 774.0,
+      "mean_power_w": 455.0,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T09:20:18-05:00",
+        "2026-12-16T09:21:07-05:00"
+      ],
+      "seconds": 49.0,
+      "gpu": {
+        "energy_wh": 4.431,
+        "samples": 49,
+        "peak_power_w": 575.64,
+        "mean_power_w": 326.9,
+        "peak_mem_mib": 5204.0,
+        "peak_util_pct": 99.0
+      },
+      "ups": {
+        "energy_wh": 6.637,
+        "samples": 24,
+        "failed_samples": 0,
+        "peak_power_w": 774.0,
+        "mean_power_w": 512.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_h.json --takes-only"
+    }
+  ]
+}

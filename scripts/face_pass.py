@@ -149,7 +149,8 @@ def measure():
     """People and faces on a plate take, numbered left to right by face, with a draft person entry for each face."""
     import comfy_client as cc
     take = sys.argv[sys.argv.index("--take") + 1] if "--take" in sys.argv else CFG["take"]
-    plate_name = re.sub(r"_v\d+$", "", take.rsplit("_s", 1)[0])  # verse_04_v2_s1226 is in verse_04/
+    # verse_04_v2_s1226 is in verse_04/; the config's own take in its plate (a take named ..._fp_snap, log 41)
+    plate_name = CFG["plate"] if CFG and CFG["take"] == take else re.sub(r"_v\d+$", "", take.rsplit("_s", 1)[0])
     paths({"plate": plate_name, "take": take})
     WORK.mkdir(parents=True, exist_ok=True)
     faces_path = WORK / "faces.npz"

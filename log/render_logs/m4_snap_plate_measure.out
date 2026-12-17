@@ -1,0 +1,41 @@
+=== 20:23:40 .venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_09_snap.json --threshold 0.1 --letterbox --people 5
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 7) (3.0 s)
+face0: face [311, 302, 398, 373] (87x71), person 3 (cover 1.0), person box [249, 253, 488, 720], draft {'box': [237, 242, 472, 426], 'point': [354, 337], 'fade': [369, 391]}
+face1: face [378, 132, 445, 217] (67x85), person 4 (cover 1.0), person box [262, 101, 536, 612], draft {'box': [321, 60, 502, 281], 'point': [411, 174], 'fade': [213, 238]}
+face2: face [600, 247, 686, 361] (86x114), person 0 (cover 1.0), person box [502, 230, 776, 720], draft {'box': [527, 150, 759, 446], 'point': [643, 304], 'fade': [355, 390]}
+face3: face [851, 170, 917, 251] (66x81), person 2 (cover 1.0), person box [754, 137, 1021, 644], draft {'box': [795, 101, 973, 312], 'point': [884, 210], 'fade': [247, 271]}
+face4: face [887, 300, 964, 396] (77x96), person 1 (cover 1.0), person box [808, 280, 1057, 720], draft {'box': [822, 218, 1029, 468], 'point': [925, 348], 'fade': [391, 420]}
+review: review/m3/verse_09_v3_s1225_pp_fp_snap_measure.jpg
+=== 20:23:47 .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_09_snap.json --threshold 0.2
+lips on assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp_snap.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (2.0 s)
+face at [354, 337]: lips [332, 339, 358, 347], centre [0.269, 0.476] (the draft mouth off by -10, -4 px)
+face at [411, 174]: lips [392, 173, 420, 185], centre [0.317, 0.248] (the draft mouth off by -6, -7 px)
+face at [643, 304]: lips [627, 318, 657, 328], centre [0.501, 0.448] (the draft mouth off by -1, 5 px)
+face at [884, 210]: lips [871, 219, 897, 231], centre [0.69, 0.312] (the draft mouth off by -1, 4 px)
+face at [925, 348]: lips [910, 369, 939, 380], centre [0.722, 0.518] (the draft mouth off by -1, 14 px)
+review: review/m3/verse_09_v3_s1225_pp_fp_snap_lips.jpg
+=== 20:23:53 .venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_08_snap.json --threshold 0.1 --letterbox --people 5
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 7) (2.0 s)
+face0: face [213, 233, 319, 365] (106x132), person 4 (cover 1.0), person box [86, 200, 409, 720], draft {'box': [123, 121, 409, 464], 'point': [266, 299], 'fade': [358, 398]}
+face1: face [426, 136, 502, 224] (76x88), person 2 (cover 1.0), person box [327, 96, 556, 436], draft {'box': [361, 61, 567, 290], 'point': [464, 180], 'fade': [220, 246]}
+face2: face [546, 224, 669, 349] (123x125), person 1 (cover 1.0), person box [401, 152, 775, 720], draft {'box': [441, 118, 774, 443], 'point': [607, 286], 'fade': [343, 380]}
+face3: face [736, 98, 818, 226] (82x128), person 3 (cover 1.0), person box [660, 76, 928, 718], draft {'box': [666, 0, 888, 322], 'point': [777, 162], 'fade': [220, 258]}
+face4: face [932, 221, 1053, 380] (121x159), person 0 (cover 1.0), person box [795, 196, 1185, 720], draft {'box': [829, 86, 1156, 499], 'point': [992, 300], 'fade': [372, 420]}
+review: review/m3/verse_08_v5_s1228_pp_fp_snap_measure.jpg
+=== 20:23:58 .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_snap.json --threshold 0.2
+lips on assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp_snap.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (2.0 s)
+face at [266, 299]: lips [249, 330, 284, 342], centre [0.208, 0.465] (the draft mouth off by 0, 20 px)
+face at [464, 180]: lips [449, 192, 478, 204], centre [0.362, 0.274] (the draft mouth off by 0, 6 px)
+face at [607, 286]: lips [581, 289, 617, 301], centre [0.467, 0.409] (the draft mouth off by -9, -7 px)
+face at [777, 162]: lips [756, 165, 799, 185], centre [0.606, 0.243] (the draft mouth off by -1, -2 px)
+face at [992, 300]: lips [976, 321, 1019, 336], centre [0.778, 0.455] (the draft mouth off by 4, 8 px)
+review: review/m3/verse_08_v5_s1228_pp_fp_snap_lips.jpg
+Memory: lowest available 32.5 GB, peak swap 3.3 GB, peak VRAM 2.9 GB
+After stop: 35814 MB available
+Power, whole run: 36 s; GPU 1.107 Wh, mean 108.6 W, peak 423.6 W, peak 3922.0 MiB; UPS 2.256 Wh, mean 224.5 W, peak 585.0 W, ONLINE
+  stage 1: 4 s; GPU 0.136 Wh, mean 184.0 W, peak 423.6 W, peak 2962.0 MiB; UPS 0.086 Wh, mean 207.0 W, peak 216.0 W, ONLINE
+  stage 2: 3 s; GPU 0.099 Wh, mean 172.9 W, peak 256.31 W, peak 3922.0 MiB; UPS 0.094 Wh, mean 342.0 W, peak 468.0 W, ONLINE
+  stage 3: 2 s; GPU 0.057 Wh, mean 203.6 W, peak 336.32 W, peak 3922.0 MiB; UPS 0.0 Wh, mean 180.0 W, peak 180.0 W, ONLINE
+  stage 4: 3 s; GPU 0.098 Wh, mean 183.7 W, peak 328.33 W, peak 3922.0 MiB; UPS 0.0 Wh, mean 189.0 W, peak 189.0 W, ONLINE

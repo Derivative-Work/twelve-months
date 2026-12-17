@@ -232,3 +232,35 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - Where they fall: verse 8's opening on every beat, verse 9 in eighths, short runs in verses 11 and 12 (production log
   40). A caroler snaps in the verse clips they cover (verse 8's and 9's openings), and the wide shots that cover the
   others are to show one too.
+
+## 18. 2026-12-15 — Verse 6's lead line shared out (human, with the agent's parts)
+
+- "TM20: the lead audio should be split between different singers rather than giving it all to the Claude standin,
+  like an actual group would do in an arrangement" (human interventions 32). Verse 6's opening is the lead stem alone
+  (the backing stem there is only its leakage), so the lead stem drives each singer only in their own stretch, by the
+  lead's WhisperX words: Claude "In the sixth month of outage," (82.3-85.03 s); the twin "my true love gave to me:"
+  (85.03-87.05); ChatGPT "six degraded" (87.05-88.9); all three "FIVE HUNDREDS!" (89.2-90.75); and Claude the
+  "Developers!" after it, as on the shout clips. The pilot keeps the bass and the maintainer the beat (decisions 14).
+  The voice is still Suno's one lead: the parts are seen, not heard.
+- For the human to confirm with the clip; the other verses whose opening is the lead stem alone (10, 11) could share
+  theirs the same way.
+- The lead's part take is the third (production log 41): no lantern in the prompt (he holds none on verse 6), his
+  hands at his sides, his head steady, laid with "follow" onto the base's lead, who leans towards the others and back.
+
+## 19. 2026-12-16 — ChatGPT snaps: his arm drawn into the plate, his hand moved by the human's own snaps (human, with the agent's takes)
+
+- "At least one person should be visibly snapping" (human interventions 32), in the verse clips the snaps cover
+  (decisions 17): ChatGPT, the prim one, at the back with room for a raised hand, on verse 8's and 9's openings (TM30,
+  TM46). The other 47 of the 71 hits fall on shots with no carolers. He snaps and does not sing those lines; the
+  others sing them.
+- The motion is the human's: LongCat-Video-Avatar moved no hand, and LTX-2.3 alone never read as a snap ("uh none of
+  these are reading as snaps", human interventions 33). The human filmed their own snaps; their hand's edges, retimed
+  onto the hits, guide his hand through LTX-2.3's IC-LoRA. The footage stays private (`assets/human/`, git-ignored)
+  and only the hand's edges and matte reach a take.
+- His raised arm is drawn into the final plate by FLUX.2 (`config/prop_pass/verse_0{8,9}_snap.json`; plates
+  `verse_08_snap`, `verse_09_snap`), and his LTX take starts from that plate. A sleeve painted into a start frame and
+  composited over the plate was the first way (snap_j to snap_r), and the human dropped it: "they've all looked
+  unnatural to some extent" (human interventions 33, 34).
+- Left as they are, for the human: on verse 9 the hand turns from the plate's palm-out pinch to the human's
+  back-of-hand curl over the first snap and back at the end; on verse 8 his take is LTX's seed 1226 (eight of the nine
+  snaps within a frame of their hits, the last 3.7 frames early).

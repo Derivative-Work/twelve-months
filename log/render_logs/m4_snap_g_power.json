@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_g",
+  "run": {
+    "window": [
+      "2026-12-16T09:04:59-05:00",
+      "2026-12-16T09:05:44-05:00"
+    ],
+    "seconds": 45.0,
+    "gpu": {
+      "energy_wh": 3.263,
+      "samples": 46,
+      "peak_power_w": 571.41,
+      "mean_power_w": 255.9,
+      "peak_mem_mib": 31786.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 5.149,
+      "samples": 37,
+      "failed_samples": 1,
+      "peak_power_w": 738.0,
+      "mean_power_w": 478.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T09:05:06-05:00",
+        "2026-12-16T09:05:35-05:00"
+      ],
+      "seconds": 29.0,
+      "gpu": {
+        "energy_wh": 2.9,
+        "samples": 29,
+        "peak_power_w": 571.41,
+        "mean_power_w": 369.6,
+        "peak_mem_mib": 31786.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 4.287,
+        "samples": 29,
+        "failed_samples": 0,
+        "peak_power_w": 738.0,
+        "mean_power_w": 570.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_g.json"
+    }
+  ]
+}

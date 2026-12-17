@@ -1,0 +1,17 @@
+=== 00:09:27 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_l2.json
+verse_08_v08_open chatgpt_snap_l2_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l2_s1225.mp4 (23.1 s)
+=== 00:09:53 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_l3.json
+verse_08_v08_open chatgpt_snap_l3_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l3_s1225.mp4 (21.4 s)
+=== 00:10:18 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_l2.json --takes-only
+mattes chatgpt_snap_l2: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l2_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.3 s)
+props chatgpt_snap_l2: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l2_s1225_props.npz (12, 177, 768, 512), found: ['paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (26.1 s)
+=== 00:11:08 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_l3.json --takes-only
+mattes chatgpt_snap_l3: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l3_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.3 s)
+props chatgpt_snap_l3: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_l3_s1225_props.npz (9, 177, 768, 512), found: ['paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (28.1 s)
+Memory: lowest available 26.2 GB, peak swap 2.3 GB, peak VRAM 31.3 GB
+After stop: 36521 MB available
+Power, whole run: 167 s; GPU 13.423 Wh, mean 287.5 W, peak 580.67 W, peak 32090.0 MiB; UPS 21.943 Wh, mean 513.8 W, peak 792.0 W, ONLINE, 3 failed
+  stage 1: 23 s; GPU 2.094 Wh, mean 334.8 W, peak 577.69 W, peak 31898.0 MiB; UPS 3.216 Wh, mean 523.4 W, peak 747.0 W, ONLINE
+  stage 2: 22 s; GPU 2.057 Wh, mean 350.3 W, peak 575.98 W, peak 32090.0 MiB; UPS 2.902 Wh, mean 444.3 W, peak 747.0 W, ONLINE, 1 failed
+  stage 3: 47 s; GPU 4.16 Wh, mean 320.2 W, peak 580.67 W, peak 5184.0 MiB; UPS 6.239 Wh, mean 594.5 W, peak 792.0 W, ONLINE, 1 failed
+  stage 4: 48 s; GPU 4.444 Wh, mean 334.6 W, peak 577.69 W, peak 5152.0 MiB; UPS 7.651 Wh, mean 548.5 W, peak 783.0 W, ONLINE, 1 failed

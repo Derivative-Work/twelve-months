@@ -16,6 +16,7 @@
     }
   },
   "out": "verse_10/v10_open",
+  "track": true,
   "paint": [
     [
       789,
@@ -58,36 +59,6 @@
       "point": [
         711,
         182
-      ],
-      "matte": {
-        "dilate": 6,
-        "feather": 1.5,
-        "people": 3,
-        "props": [
-          "paper lantern",
-          "sleigh bells"
-        ],
-        "grow": 40,
-        "grow_top": 360
-      }
-    },
-    {
-      "name": "claude",
-      "caroler": "claude",
-      "drive": [
-        "audio/stems/suno/0 Lead Vocals.wav"
-      ],
-      "crop": [
-        631,
-        80,
-        1079,
-        720
-      ],
-      "scale": 1.5,
-      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium shot from the side, still camera.",
-      "point": [
-        833,
-        242
       ],
       "matte": {
         "dilate": 6,
@@ -147,6 +118,36 @@
             2
           ]
         ]
+      }
+    },
+    {
+      "name": "claude",
+      "caroler": "claude",
+      "drive": [
+        "audio/stems/suno/0 Lead Vocals.wav"
+      ],
+      "crop": [
+        631,
+        80,
+        1079,
+        720
+      ],
+      "scale": 1.5,
+      "prompt": "A man in his late twenties with glossy black hair, a heavy fringe with one clay-orange streak and a small clay-orange star clip, a charcoal wool overcoat and an oatmeal knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies thick on his shoulders and hats. Medium shot from the side, still camera.",
+      "point": [
+        833,
+        242
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360
       }
     }
   ],

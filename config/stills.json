@@ -6059,6 +6059,507 @@
       "denoise": 1.0,
       "v": 2,
       "mask": "assets/gen/prop_pass/set_street_v2_s1225/sign_mask.png"
+    },
+    "snap_start_v08_open": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/v08_open_crop.png"
+      ],
+      "_note": "Start frame for the snapper's LTX take on v08_open (scripts/snap_start.py; production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, in the middle of the picture raises his right hand, on the left side of the picture, up beside his face at the height of his cheek, about to snap his fingers: the hand turned side-on, its thumb pressed against the tip of his middle finger, his index finger resting lightly above them, his ring and little fingers curled into his palm. His forearm is upright in its camel coat sleeve, his elbow bent down at his side. His bare hand is lit warmly from below. Nothing else changes",
+      "init": "assets/gen/snap_start/v08_open_crop.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/snap_start/v08_open_mask.png"
+    },
+    "snap_start_v09_open": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/v09_open_crop.png"
+      ],
+      "_note": "Start frame for the snapper's LTX take on v09_open (scripts/snap_start.py; production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, standing behind the woman in the blue scarf raises his right hand, on the left side of the picture, up beside his face at the height of his cheek, about to snap his fingers: the hand turned side-on, its thumb pressed against the tip of his middle finger, his index finger resting lightly above them, his ring and little fingers curled into his palm. His forearm is upright in its camel coat sleeve, his elbow bent down at his side. His bare hand is lit warmly from below. Nothing else changes",
+      "init": "assets/gen/snap_start/v09_open_crop.png",
+      "denoise": 1.0,
+      "v": 1,
+      "mask": "assets/gen/snap_start/v09_open_mask.png"
+    },
+    "snap_paste_chatgpt_snap_i_d60": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_i_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_i: the human's hand as the guide's first frame places it, pasted over snap_start_v08_open_s1227's hand (scripts/snap_start.py paste), redrawn as his at a partial denoise (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat holds up his right hand, on the left side of the picture, beside his face, toward the viewer, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist rising from his camel coat sleeve. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_i_paste.png",
+      "denoise": 0.6,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_i_paste_mask.png"
+    },
+    "snap_paste_chatgpt_snap_i_d75": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_i_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_i: the human's hand as the guide's first frame places it, pasted over snap_start_v08_open_s1227's hand (scripts/snap_start.py paste), redrawn as his at a partial denoise (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat holds up his right hand, on the left side of the picture, beside his face, toward the viewer, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist rising from his camel coat sleeve. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_i_paste.png",
+      "denoise": 0.75,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_i_paste_mask.png"
+    },
+    "snap_paste_chatgpt_snap_j_d75": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j: the plate's crop (his arm down) with a coat sleeve painted from his side, behind the woman in the blue scarf, up to the human's hand as the guide's first frame places it, lower than in snap_i, in front of his shoulder (scripts/snap_start.py paste), redrawn as his forearm and hand at a partial denoise: the human read snap_i's arm, its sleeve running sideways into his shoulder, as absurdly short (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat has raised his right forearm, on the left side of the picture: his elbow stays low at his side, hidden behind the woman in the blue scarf in front of him, and his forearm, in the sleeve of his camel overcoat, rises from it across the front of his coat toward the viewer, with the soft folds of a real wool coat sleeve, a little darker than the coat behind it where it turns from the light. His right hand is held up in front of his shoulder, beside his chin, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist coming out of the sleeve's cuff. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j_paste.png",
+      "denoise": 0.75,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j_paste_mask.png"
+    },
+    "snap_paste_chatgpt_snap_j_d85": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j: the plate's crop (his arm down) with a coat sleeve painted from his side, behind the woman in the blue scarf, up to the human's hand as the guide's first frame places it, lower than in snap_i, in front of his shoulder (scripts/snap_start.py paste), redrawn as his forearm and hand at a partial denoise: the human read snap_i's arm, its sleeve running sideways into his shoulder, as absurdly short (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat has raised his right forearm, on the left side of the picture: his elbow stays low at his side, hidden behind the woman in the blue scarf in front of him, and his forearm, in the sleeve of his camel overcoat, rises from it across the front of his coat toward the viewer, with the soft folds of a real wool coat sleeve, a little darker than the coat behind it where it turns from the light. His right hand is held up in front of his shoulder, beside his chin, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist coming out of the sleeve's cuff. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j_paste.png",
+      "denoise": 0.85,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j_paste_mask.png"
+    },
+    "snap_paste_chatgpt_snap_j2_d75": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j2_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j2: as snap_j's, with his elbow out to his side behind the woman in the blue scarf and his forearm on a slant (an upper arm and a forearm painted, scripts/snap_start.py paste): the human found snap_j's angle \"a little harsh\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat has raised his right forearm, on the left side of the picture, in a relaxed bend: his elbow is out a little to his side, hidden behind the head of the woman in the blue scarf in front of him, and his forearm, in the sleeve of his camel overcoat, rises from it on a slant toward his shoulder and toward the viewer, with the soft folds of a real wool coat sleeve, a little darker than the coat behind it where it turns from the light. His right hand is held up in front of his shoulder, beside his chin, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist coming out of the sleeve's cuff. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j2_paste.png",
+      "denoise": 0.75,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j2_paste_mask.png"
+    },
+    "snap_paste_chatgpt_snap_j3_d75": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j3_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j3: as snap_j's, with his elbow out to his side behind the woman in the blue scarf and his forearm on a slant (an upper arm and a forearm painted, scripts/snap_start.py paste): the human found snap_j's angle \"a little harsh\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, except for what follows. The man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat has raised his right forearm, on the left side of the picture, in a relaxed bend: his elbow is out a little to his side, hidden behind the head of the woman in the blue scarf in front of him, and his forearm, in the sleeve of his camel overcoat, rises from it on a slant toward his shoulder and toward the viewer, with the soft folds of a real wool coat sleeve, a little darker than the coat behind it where it turns from the light. His right hand is held up in front of his shoulder, beside his chin, about to snap his fingers: keep the hand's pose exactly as it is in image 1, the back of the hand and its knuckles toward the camera, the fingers curled toward the viewer, the thumb pressed against the middle finger at the top. It is one real hand, his own, with one thumb and four fingers, the same warm skin as his face, in focus and lit warmly from below, its wrist coming out of the sleeve's cuff. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j3_paste.png",
+      "denoise": 0.75,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j3_paste_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j2_d85": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j2, second pass: over the picked snap_paste_chatgpt_snap_j2_d75 still (its hand kept), his arm and shoulder redrawn at a higher denoise (mask: scripts/snap_start.py arm): at 0.75 the painted sleeve stayed a smooth tube with no shoulder or elbow, and the human found that none of them \"drew right\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm angles out and down from his shoulder to his elbow, which is hidden behind the head of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+      "denoise": 0.85,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j2_arm_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j2_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j2, second pass: over the picked snap_paste_chatgpt_snap_j2_d75 still (its hand kept), his arm and shoulder redrawn at a higher denoise (mask: scripts/snap_start.py arm): at 0.75 the painted sleeve stayed a smooth tube with no shoulder or elbow, and the human found that none of them \"drew right\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm angles out and down from his shoulder to his elbow, which is hidden behind the head of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/stills/snap_paste_chatgpt_snap_j2_d75/snap_paste_chatgpt_snap_j2_d75_s1227.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j2_arm_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j3_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/stills/snap_paste_chatgpt_snap_j3_d75/snap_paste_chatgpt_snap_j3_d75_s1227.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j3, second pass: over the picked snap_paste_chatgpt_snap_j3_d75 still (its hand kept), his arm and shoulder redrawn at a higher denoise (mask: scripts/snap_start.py arm): at 0.75 the painted sleeve stayed a smooth tube with no shoulder or elbow, and the human found that none of them \"drew right\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm angles out and down from his shoulder to his elbow, which is hidden behind the head of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/stills/snap_paste_chatgpt_snap_j3_d75/snap_paste_chatgpt_snap_j3_d75_s1227.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j3_arm_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j5_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j5_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j5: the plate's crop with its arm hanging at his side taken away (background carried down from above his shoulder), an upper arm painted swinging out from his shoulder and a forearm back up to the hand as snap_paste_chatgpt_snap_j2_d75_s1227 redrew it (scripts/snap_start.py paste), the arm redrawn at a high denoise with the hand kept (mask: scripts/snap_start.py arm): the human: \"it still needs to re-angle the upper arm too, which would expose the background behind him a little\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j5_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j5_arm_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j5_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j5_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j5: the plate's crop with its arm hanging at his side taken away (background carried down from above his shoulder), an upper arm painted swinging out from his shoulder and a forearm back up to the hand as snap_paste_chatgpt_snap_j2_d75_s1227 redrew it (scripts/snap_start.py paste), the arm redrawn at a high denoise with the hand kept (mask: scripts/snap_start.py arm): the human: \"it still needs to re-angle the upper arm too, which would expose the background behind him a little\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j5_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j5_arm_mask.png"
+    },
+    "snap_arm_chatgpt_snap_j5b_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j5_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j5: the plate's crop with its arm hanging at his side taken away (background carried down from above his shoulder), an upper arm painted swinging out from his shoulder and a forearm back up to the hand as snap_paste_chatgpt_snap_j2_d75_s1227 redrew it (scripts/snap_start.py paste), the arm redrawn at a high denoise with the hand kept (mask: scripts/snap_start.py arm): the human: \"it still needs to re-angle the upper arm too, which would expose the background behind him a little\" ; the gap between his arm and his side kept out of the mask, as FLUX painted coat over it in snap_arm_chatgpt_snap_j5_d90/d95 (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j5_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j5_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_j5b_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j5_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j5: the plate's crop with its arm hanging at his side taken away (background carried down from above his shoulder), an upper arm painted swinging out from his shoulder and a forearm back up to the hand as snap_paste_chatgpt_snap_j2_d75_s1227 redrew it (scripts/snap_start.py paste), the arm redrawn at a high denoise with the hand kept (mask: scripts/snap_start.py arm): the human: \"it still needs to re-angle the upper arm too, which would expose the background behind him a little\" ; the gap between his arm and his side kept out of the mask, as FLUX painted coat over it in snap_arm_chatgpt_snap_j5_d90/d95 (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is in the sleeve of his camel wool overcoat, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j5_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j5_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_j6_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j6_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j6: as snap_arm_chatgpt_snap_j5b's, with the arm painted about 90 px wide, not 55-68 (scripts/snap_start.py paste and arm): the human on snap_j5: \"Much better placement and hand wise, but the arm is too narrow\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j6_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j6_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_j6_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j6_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j6: as snap_arm_chatgpt_snap_j5b's, with the arm painted about 90 px wide, not 55-68 (scripts/snap_start.py paste and arm): the human on snap_j5: \"Much better placement and hand wise, but the arm is too narrow\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is hidden behind the head and scarf of the woman in front of him, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his forearm, between his arm and his side, a little of the dark snowy night and the pale pillar behind him shows through. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j6_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j6_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_j8_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j8_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j8: as snap_arm_chatgpt_snap_j6's, with the arm re-angled out to the side, its elbow behind the back of Gemini's head, and the area below it beside his torso cleared (scripts/snap_start.py paste and arm): the human on snap_j7: \"There's a little of his sleeve left over next to his torso\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his elbow is held out to the side at the height of his chest, hidden behind the back of the head of the woman in front of him, and from the elbow his forearm angles up across the front of his shoulder toward the viewer to the wrist of his raised hand. Below his forearm, between his arm and his side, the dark snowy night and the pale pillar behind him show through, down to the woman's scarf; no part of his sleeve hangs down beside his body. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j8_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j8_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_j8_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        512,
+        768
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_j8_paste.png"
+      ],
+      "_note": "Start frame for x_v08_snap_j8: as snap_arm_chatgpt_snap_j6's, with the arm re-angled out to the side, its elbow behind the back of Gemini's head, and the area below it beside his torso cleared (scripts/snap_start.py paste and arm): the human on snap_j7: \"There's a little of his sleeve left over next to his torso\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his elbow is held out to the side at the height of his chest, hidden behind the back of the head of the woman in front of him, and from the elbow his forearm angles up across the front of his shoulder toward the viewer to the wrist of his raised hand. Below his forearm, between his arm and his side, the dark snowy night and the pale pillar behind him show through, down to the woman's scarf; no part of his sleeve hangs down beside his body. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_j8_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_j8_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_q_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        960
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_q_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_q, verse 9's snapper, made as verse 8's (snap_arm_chatgpt_snap_j6_d90; scripts/snap_start.py crop, paste and arm): his crop framed so that his head is verse 8's size, verse 8's picked hand shifted onto him, the arm about 90 px wide with its elbow out beside him in the open (verse 8's was behind the woman in front), his hanging arm cleared to the porch and snow beside it. The human on snap_j8: \"just go back to the previous one and keep going for now\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is bent out beside his body against the dark snowy night, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his arm, between his elbow and his side, the dark snowy night and the snowy porch of the dark house across the street show through, and his coat falls straight down his side below the arm. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, a rounded elbow, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_q_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_q_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_q_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        960
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_q_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_q, verse 9's snapper, made as verse 8's (snap_arm_chatgpt_snap_j6_d90; scripts/snap_start.py crop, paste and arm): his crop framed so that his head is verse 8's size, verse 8's picked hand shifted onto him, the arm about 90 px wide with its elbow out beside him in the open (verse 8's was behind the woman in front), his hanging arm cleared to the porch and snow beside it. The human on snap_j8: \"just go back to the previous one and keep going for now\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his upper arm swings out from his shoulder, away from his body, down to his elbow, which is bent out beside his body against the dark snowy night, and from the elbow his forearm angles back up across the front of his coat and toward the viewer to the wrist of his raised hand, in front of his shoulder. Below his arm, between his elbow and his side, the dark snowy night and the snowy porch of the dark house across the street show through, and his coat falls straight down his side below the arm. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, a rounded elbow, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_q_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_q_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_q2_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        960
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_q2_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_q2: as snap_arm_chatgpt_snap_q's, whose eight drew the forearm cut off flat at the elbow with no upper arm back to his shoulder (verse 9's elbow is in the open): the paste with a rounded elbow and the upper arm darker behind the forearm, and the bend spelled out (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his arm is sharply bent at the elbow: his upper arm runs from his shoulder down and a little out from his body to his elbow, which points down and out beside his body against the dark snowy night, the sleeve folding round the bend in soft creases, and from the elbow his forearm, in front of the upper arm, rises back up across the front of his coat toward the viewer to the wrist of his raised hand, in front of his shoulder; the upper arm, behind it, shows along its outer side from the shoulder to the elbow, in shadow, one continuous sleeve. Below his arm, between his elbow and his side, the dark snowy night and the snowy porch of the dark house across the street show through, and his coat falls straight down his side below the arm. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, a rounded elbow, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_q2_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_q2_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_q2_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        960
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_q2_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_q2: as snap_arm_chatgpt_snap_q's, whose eight drew the forearm cut off flat at the elbow with no upper arm back to his shoulder (verse 9's elbow is in the open): the paste with a rounded elbow and the upper arm darker behind the forearm, and the bend spelled out (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm in a relaxed bend: his arm is sharply bent at the elbow: his upper arm runs from his shoulder down and a little out from his body to his elbow, which points down and out beside his body against the dark snowy night, the sleeve folding round the bend in soft creases, and from the elbow his forearm, in front of the upper arm, rises back up across the front of his coat toward the viewer to the wrist of his raised hand, in front of his shoulder; the upper arm, behind it, shows along its outer side from the shoulder to the elbow, in shadow, one continuous sleeve. Below his arm, between his elbow and his side, the dark snowy night and the snowy porch of the dark house across the street show through, and his coat falls straight down his side below the arm. The arm is a grown man's arm in the full, broad sleeve of his heavy camel wool overcoat, the sleeve as wide as his hand all the way down to the elbow, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, a rounded elbow, and the coat's shoulder lifting with the arm; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_q2_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_q2_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_r_d90": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        1344
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_r_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_r: his arm at the size of his own hanging arm on the plate (about 290 px shoulder to wrist, 47 px wide), the upper arm hanging from the shoulder's seam to the elbow beside his waist, the forearm forward to the hand at his chest; the human on snap_q3: \"No, the size is way off compared to his other arm and it's also reading disconnected\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm at full size, as long and as broad as a grown man's: from the shoulder seam of his coat, his upper arm hangs down his side and a little out from his body to his elbow, bent beside his waist, and from the elbow his forearm comes forward and up toward the viewer to his raised hand, held in front of his chest. The sleeve is one continuous sleeve of his heavy camel wool overcoat from the shoulder to the wrist, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, as broad as the coat's other sleeve, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, the coat's shoulder joining the sleeve at its seam; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Below his elbow, between his arm and the woman in the olive jacket, the dark snowy night and the snow behind them show through. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_r_paste.png",
+      "denoise": 0.9,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_r_arm_mask_gap.png"
+    },
+    "snap_arm_chatgpt_snap_r_d95": {
+      "stage": "snap",
+      "style": "film",
+      "size": [
+        768,
+        1344
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/snap_start/chatgpt_snap_r_paste.png"
+      ],
+      "_note": "Start frame for x_v09_snap_r: his arm at the size of his own hanging arm on the plate (about 290 px shoulder to wrist, 47 px wide), the upper arm hanging from the shoulder's seam to the elbow beside his waist, the forearm forward to the hand at his chest; the human on snap_q3: \"No, the size is way off compared to his other arm and it's also reading disconnected\" (production log 41).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the light, and his raised right hand exactly as it is, except for what follows. Redraw the right arm of the man in the teal-green knit beanie, wire-rimmed glasses and camel overcoat, on the left side of the picture, as a real arm at full size, as long and as broad as a grown man's: from the shoulder seam of his coat, his upper arm hangs down his side and a little out from his body to his elbow, bent beside his waist, and from the elbow his forearm comes forward and up toward the viewer to his raised hand, held in front of his chest. The sleeve is one continuous sleeve of his heavy camel wool overcoat from the shoulder to the wrist, the same cloth as the rest of the coat, with its fine weave and a few flakes of snow, as broad as the coat's other sleeve, soft creases at the inside of the elbow and where the sleeve bunches at the wrist, the coat's shoulder joining the sleeve at its seam; the sleeve's cuff ends at his wrist with a little of his black shirt cuff showing. Below his elbow, between his arm and the woman in the olive jacket, the dark snowy night and the snow behind them show through. Nothing else changes",
+      "init": "assets/gen/snap_start/chatgpt_snap_r_paste.png",
+      "denoise": 0.95,
+      "v": 1,
+      "mask": "assets/gen/snap_start/chatgpt_snap_r_arm_mask_gap.png"
+    },
+    "pp_verse_09_snap_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        864,
+        1168
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/prop_pass/verse_09_v3_s1225_pp_fp/snap_arm_clear.png",
+        "assets/gen/snap_plate/snap_hand_ref2_f86.png"
+      ],
+      "_note": "Prop pass on verse_09_v3_s1225_pp_fp, box [600, 100, 1060, 720] (config/prop_pass/verse_09_snap.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the pose of a hand about to snap its fingers, raised with the back of the hand toward the viewer, the fingers curled and the middle finger pressed against the thumb; only its pose is used, not its skin, size or light; its backdrop and studio light are not used. The young man at the back on the right, in the camel overcoat, the teal knit beanie and the thin wire-rimmed glasses, raises his right hand to snap his fingers: his upper arm hangs from his shoulder at his side, bent at the elbow at his waist, and the camel coat sleeve comes forward and up from the elbow to his wrist, so that his right hand is raised in front of his chest, just left of the face of the woman with the braid, held as in image 2, the middle finger pressed against the thumb, ready to snap. It is plainly his own hand at the end of his own camel sleeve, life-size beside his face, the same warm skin as his face, lit warmly by the lanterns. His right hand no longer hangs at his side: below his elbow, the snowy path and the dark porch of the house behind show between the older woman's green jacket and the grey coat of the woman with the braid. His face, glasses and beanie and the two women in front of him stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_09_v3_s1225_pp_fp/snap_arm_mask.png"
+    },
+    "pp_verse_08_snap_arm_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        912,
+        1088
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v5_s1228_pp_fp/snap_arm_crop.png",
+        "assets/gen/snap_plate/snap_hand_ref2_f86.png"
+      ],
+      "_note": "Prop pass on verse_08_v5_s1228_pp_fp, box [200, 40, 640, 560] (config/prop_pass/verse_08_snap.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the pose of a hand about to snap its fingers, raised with the back of the hand toward the viewer, the fingers curled and the middle finger pressed against the thumb; only its pose is used, not its skin, size or light; its backdrop and studio light are not used. The young man at the back, in the camel overcoat, the teal knit beanie and the thin wire-rimmed glasses, between the woman with the braid and the young man with the orange streak in his hair, raises his right hand to snap his fingers: his right forearm, in its camel coat sleeve, comes up from behind the shoulder of the woman with the braid, and his right hand is raised in front of his chest, over the lapel of his camel coat on that side, held as in image 2, the middle finger pressed against the thumb, ready to snap. It is plainly his own hand at the end of his own camel sleeve, life-size beside his face, the same warm skin as his face, lit warmly by the lanterns. His face, glasses and beanie and the two people in front of him stay just as they are. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v5_s1228_pp_fp/snap_arm_mask.png"
+    },
+    "pp_verse_08_snap_arm2_e100": {
+      "stage": "prop_pass",
+      "style": "film",
+      "size": [
+        1024,
+        976
+      ],
+      "takes": 4,
+      "refs": [
+        "assets/gen/prop_pass/verse_08_v5_s1228_pp_fp/snap_arm2_crop.png",
+        "assets/gen/snap_plate/snap_hand_ref2_f86.png"
+      ],
+      "_note": "Prop pass on verse_08_v5_s1228_pp_fp, box [220, 40, 600, 400] (config/prop_pass/verse_08_snap.json; scripts/prop_pass.py crops).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the people, their faces, hair, clothes and poses, the framing, the snow and the warm lantern light, except for what follows. Image 2 is a studio photograph, only a reference for the pose of a hand about to snap its fingers, raised with the back of the hand toward the viewer, the fingers curled and the middle finger pressed against the thumb; only its pose is used, not its skin, size or light; its backdrop and studio light are not used. The young man at the back, in the camel overcoat, the teal knit beanie and the thin wire-rimmed glasses, between the woman with the braid and the young man with the orange streak in his hair, raises his right hand to snap his fingers. His right elbow stays low at his side, hidden behind the shoulder of the woman with the braid; from there his forearm, in its camel coat sleeve, comes up across the front of his coat at a slant, and his right hand is held up in front of the middle of his chest, below his chin, against his dark shirt, as in image 2, the middle finger pressed against the thumb, ready to snap. The forearm is plainly an arm lying across his body, not part of the coat: a soft shadow under the sleeve outlines it against the coat behind it, and his black shirt cuff shows at the wrist. It is plainly his own hand at the end of his own camel sleeve, life-size, as large as his face, the same warm skin as his face, lit warmly by the lanterns. Only he raises a hand: the young man with the orange streak and the woman with the braid stay just as they are, and his face, glasses and beanie are unchanged. Nothing else changes",
+      "v": 1,
+      "compose_mask": "assets/gen/prop_pass/verse_08_v5_s1228_pp_fp/snap_arm2_mask.png"
     }
   }
 }

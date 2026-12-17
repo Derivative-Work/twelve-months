@@ -1,0 +1,9 @@
+=== 22:36:13 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json --seed 1226
+verse_08_snap_v08_open chatgpt_snap_s1226 (LTX-2.3): assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1226.mp4 (30.3 s)
+=== 22:36:47 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json --seed 1227
+verse_08_snap_v08_open chatgpt_snap_s1227 (LTX-2.3): assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1227.mp4 (29.1 s)
+Memory: lowest available 28.7 GB, peak swap 4.0 GB, peak VRAM 31.1 GB
+After stop: 36393 MB available
+Power, whole run: 81 s; GPU 6.658 Wh, mean 292.6 W, peak 579.66 W, peak 32090.0 MiB; UPS 10.286 Wh, mean 466.1 W, peak 738.0 W, ONLINE, 1 failed
+  stage 1: 31 s; GPU 3.091 Wh, mean 363.5 W, peak 576.66 W, peak 32090.0 MiB; UPS 4.161 Wh, mean 572.9 W, peak 738.0 W, ONLINE
+  stage 2: 30 s; GPU 3.161 Wh, mean 382.1 W, peak 579.66 W, peak 31794.0 MiB; UPS 4.481 Wh, mean 505.9 W, peak 738.0 W, ONLINE, 1 failed

@@ -11,6 +11,7 @@
     "m_onsets": {}
   },
   "out": "verse_09/v09_shout",
+  "track": true,
   "plate": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png",
   "people": 5,
   "plate_mattes": "assets/gen/face_pass/verse_09_v3_s1225_pp/mattes.npz",
@@ -52,7 +53,13 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "reach": [
+          [
+            392,
+            240
+          ]
+        ]
       }
     }
   ],

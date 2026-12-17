@@ -1,0 +1,236 @@
+{
+  "name": "m4_snapplate_v08b",
+  "run": {
+    "window": [
+      "2026-12-16T22:10:35-05:00",
+      "2026-12-16T22:34:15-05:00"
+    ],
+    "seconds": 1420.0,
+    "gpu": {
+      "energy_wh": 138.302,
+      "samples": 1420,
+      "peak_power_w": 583.44,
+      "mean_power_w": 350.4,
+      "peak_mem_mib": 32083.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 200.127,
+      "samples": 1402,
+      "failed_samples": 19,
+      "peak_power_w": 792.0,
+      "mean_power_w": 502.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T22:10:44-05:00",
+        "2026-12-16T22:10:48-05:00"
+      ],
+      "seconds": 4.0,
+      "gpu": {
+        "energy_wh": 0.105,
+        "samples": 4,
+        "peak_power_w": 356.53,
+        "mean_power_w": 147.2,
+        "peak_mem_mib": 3858.0,
+        "peak_util_pct": 84.0
+      },
+      "ups": {
+        "energy_wh": 0.168,
+        "samples": 4,
+        "failed_samples": 0,
+        "peak_power_w": 270.0,
+        "mean_power_w": 222.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_08_snap.json --threshold 0.1 --letterbox --people 5"
+    },
+    {
+      "window": [
+        "2026-12-16T22:10:51-05:00",
+        "2026-12-16T22:10:54-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.088,
+        "samples": 3,
+        "peak_power_w": 340.22,
+        "mean_power_w": 172.7,
+        "peak_mem_mib": 3954.0,
+        "peak_util_pct": 54.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 1,
+        "failed_samples": 0,
+        "peak_power_w": 180.0,
+        "mean_power_w": 180.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_snap.json --threshold 0.2"
+    },
+    {
+      "window": [
+        "2026-12-16T22:10:57-05:00",
+        "2026-12-16T22:10:57-05:00"
+      ],
+      "seconds": 0.0,
+      "gpu": {
+        "energy_wh": 0.0,
+        "samples": 0,
+        "peak_power_w": null,
+        "mean_power_w": null,
+        "peak_mem_mib": null,
+        "peak_util_pct": null
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 0,
+        "failed_samples": 0,
+        "peak_power_w": null,
+        "mean_power_w": null,
+        "statuses": []
+      },
+      "stage": ".venv/bin/python -I scripts/verse_clips.py x_v08_snapplate"
+    },
+    {
+      "window": [
+        "2026-12-16T22:11:00-05:00",
+        "2026-12-16T22:11:21-05:00"
+      ],
+      "seconds": 21.0,
+      "gpu": {
+        "energy_wh": 0.237,
+        "samples": 21,
+        "peak_power_w": 67.75,
+        "mean_power_w": 42.7,
+        "peak_mem_mib": 1042.0,
+        "peak_util_pct": 42.0
+      },
+      "ups": {
+        "energy_wh": 1.03,
+        "samples": 12,
+        "failed_samples": 1,
+        "peak_power_w": 297.0,
+        "mean_power_w": 254.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/snap_guide.py build --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap"
+    },
+    {
+      "window": [
+        "2026-12-16T22:11:24-05:00",
+        "2026-12-16T22:11:56-05:00"
+      ],
+      "seconds": 32.0,
+      "gpu": {
+        "energy_wh": 3.142,
+        "samples": 32,
+        "peak_power_w": 575.65,
+        "mean_power_w": 355.2,
+        "peak_mem_mib": 31744.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 4.236,
+        "samples": 12,
+        "failed_samples": 2,
+        "peak_power_w": 720.0,
+        "mean_power_w": 456.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json"
+    },
+    {
+      "window": [
+        "2026-12-16T22:11:59-05:00",
+        "2026-12-16T22:27:47-05:00"
+      ],
+      "seconds": 948.0,
+      "gpu": {
+        "energy_wh": 132.194,
+        "samples": 947,
+        "peak_power_w": 583.44,
+        "mean_power_w": 502.3,
+        "peak_mem_mib": 32083.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 176.206,
+        "samples": 885,
+        "failed_samples": 6,
+        "peak_power_w": 792.0,
+        "mean_power_w": 703.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --takes-only"
+    },
+    {
+      "window": [
+        "2026-12-16T22:27:50-05:00",
+        "2026-12-16T22:27:56-05:00"
+      ],
+      "seconds": 6.0,
+      "gpu": {
+        "energy_wh": 0.033,
+        "samples": 6,
+        "peak_power_w": 28.27,
+        "mean_power_w": 24.1,
+        "peak_mem_mib": 1380.0,
+        "peak_util_pct": 15.0
+      },
+      "ups": {
+        "energy_wh": 0.26,
+        "samples": 4,
+        "failed_samples": 0,
+        "peak_power_w": 234.0,
+        "mean_power_w": 204.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap"
+    },
+    {
+      "window": [
+        "2026-12-16T22:27:59-05:00",
+        "2026-12-16T22:34:07-05:00"
+      ],
+      "seconds": 368.0,
+      "gpu": {
+        "energy_wh": 1.82,
+        "samples": 368,
+        "peak_power_w": 21.87,
+        "mean_power_w": 17.8,
+        "peak_mem_mib": 1380.0,
+        "peak_util_pct": 86.0
+      },
+      "ups": {
+        "energy_wh": 14.895,
+        "samples": 461,
+        "failed_samples": 9,
+        "peak_power_w": 252.0,
+        "mean_power_w": 145.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --composite-only"
+    }
+  ]
+}

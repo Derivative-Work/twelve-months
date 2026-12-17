@@ -32,7 +32,9 @@ out of both. With "edit_from_clear", an edit's image 1 is its own (or its "ref_o
 filled: hands and props held in the wrong place, which an edit otherwise copies back where they were (production log 30).
 A region's "unmask" (shapes) is cut from its mask after the takes are made: where a clear came back as a blur
 and the plate's own pixels read better (production log 30). A config's "preface" and "style" replace the pass's own (a set
-with nobody in it: the "set" style, and a preface that names no people; production log 38). A region's "recolour", [[shape, box], ...]: inside the shape (feathered) its
+with nobody in it: the "set" style, and a preface that names no people; production log 38). A region's "ref_images" ({name: {"image": a file, "desc": what it is a reference for}}) follow its props as
+images, named in its edit as {name}: the human's own hand, ready to snap, for a caroler who snaps (production log 41).
+A region's "recolour", [[shape, box], ...]: inside the shape (feathered) its
 mean Lab hue moved to the box's, its chroma to the box's scaled by their lightness, its lightness kept: a hand
 drawn red, in its owner's skin (production log 31).
 
@@ -40,7 +42,8 @@ crops    cuts each region from the plate take into assets/gen/prop_pass/<take>/<
          items pp_<plate>_<region> (stage prop_pass, "takes" seeds) into config/stills.json: no init, refs [the crop,
          the props], the box's aspect at about 1 MP. Make them with `scripts/stills.py --stage prop_pass`.
 compose  lays each region's picked take back (config/picks.json; with none, seed 1225): scaled to its box, aligned to
-         the crop by phase correlation, ramped over "ramp" px at the box's inner edges. Writes
+         the crop by phase correlation (or, with the region's "fit", by a similarity transform: see fit_take), ramped
+         over "ramp" px at the box's inner edges. Writes
          assets/gen/stills/<plate>/<out>.png and review/m3/<out>.jpg (each region before and after).
 Usage: .venv/bin/python -I scripts/prop_pass.py crops | compose --config config/prop_pass/<plate>.json
 """
@@ -185,19 +188,23 @@ def crops():
             tex = bool(ps and ps.startswith("t"))
             edit_mode = bool(ps and ps.startswith("e"))
             props = [] if tex else r.get("props", [])
+            extra = {} if tex else r.get("ref_images", {})  # images of the region's own, after the props
+            names = props + list(extra)
             first = 1 if ps and ps.startswith("n") else 2  # image number of the first prop
-            refs = " ".join(f"Image {i + first} is a studio photograph, only a reference for {PROP_REF[p]}; its "
-                            f"backdrop and studio light are not used." for i, p in enumerate(props))
+            refs = " ".join(f"Image {i + first} is a studio photograph, only a reference for "
+                            f"{PROP_REF[p] if p in PROP_REF else extra[p]['desc']}; its "
+                            f"backdrop and studio light are not used." for i, p in enumerate(names))
             if tex:
                 subject = PREFACE_TEX.format(edit=r["tex"])
             else:
                 text = r.get("edit_n", r.get("edit")) if first == 1 else r.get("edit_e" if edit_mode else "edit", r.get("edit"))
-                edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(props)})
+                edit = text.format(**{p: f"image {i + first}" for i, p in enumerate(names)})
                 subject = (PREFACE_NOCROP if first == 1 else CFG.get("preface", PREFACE)).format(refs=refs, edit=edit)
             spec = {"stage": "prop_pass", "style": CFG.get("style", "film"), "size": gen_size(x1 - x0, y1 - y0),
                     "takes": CFG.get("takes", 2),
                     "refs": ([] if first == 1 or tex else
-                             [str((crop if r.get("edit_from_clear") else orig) if edit_mode else crop)]) + props,
+                             [str((crop if r.get("edit_from_clear") else orig) if edit_mode else crop)])
+                    + props + [extra[p]["image"] for p in extra],
                     "_note": f"Prop pass on {CFG['take']}, box {r['box']} ({CFG_PATH}; scripts/prop_pass.py crops).",
                     "subject": subject.rstrip(".")}
             if edit_mode:  # from noise; compose takes only the mask
@@ -217,7 +224,8 @@ def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05, boxes=(), 
     by a small ridge. The edits come back cooler and bluer than the plate (production log 26), and a mean shift alone
     turned a violet scarf orange. With boxes (box pixels; a region's "match_boxes"), the fit uses only the ring inside
     them: where the ring is mostly other things (a wall, a scarf, someone else's coat), the person's own coat beside
-    the mask. The fit, learnt on mid-tones, turns a lantern's light orange: with highlights [lo, hi] (a region's
+    the mask; a region's "match_ring" widens the ring (ring_px) to reach it (verse 8's snap arm: his shirt fills the
+    first 30 px beside it). The fit, learnt on mid-tones, turns a lantern's light orange: with highlights [lo, hi] (a region's
     "keep_highlights"), the take's own colours come back where its brightest channel passes lo, wholly by hi."""
     from scipy import ndimage
     m = np.asarray(Image.open(mask_path).convert("L"), np.float32) / 255
@@ -244,6 +252,61 @@ def colour_match(new, ref, mask_path, dy, dx, ring_px=30, ridge=0.05, boxes=(), 
     return fitted
 
 
+def fit_take(path, r):
+    """A take fitted to the plate by a similarity transform (scale, turn, shift) from SIFT matches between r["fit"]'s
+    "plate" rect (plate px) and its "take" rect (the take's own px), both on its owner's face and coat, away from what
+    the take changes: for a take FLUX reframed (verse 8's snap arm s1226 drew him 1.07x larger and 40 px higher, so
+    the plain fit to the box gave his arm the wrong size; production log 41). Returned in the box's pixels."""
+    import cv2
+    x0, y0, x1, y1 = r["box"]
+    plate = cv2.cvtColor(cv2.imread(str(PLATE)), cv2.COLOR_BGR2GRAY)
+    take_c = cv2.imread(str(path))
+    sift = cv2.SIFT_create(4000)
+    kps = []
+    for im, (a, b, c, d) in ((cv2.cvtColor(take_c, cv2.COLOR_BGR2GRAY), r["fit"]["take"]), (plate, r["fit"]["plate"])):
+        m = np.zeros(im.shape, np.uint8)
+        m[b:d, a:c] = 255
+        kps.append(sift.detectAndCompute(im, m))
+    (k1, d1), (k2, d2) = kps
+    good = [a for a, b in cv2.BFMatcher().knnMatch(d1, d2, k=2) if a.distance < 0.75 * b.distance]
+    A, inl = cv2.estimateAffinePartial2D(np.float32([k1[g.queryIdx].pt for g in good]),
+                                         np.float32([k2[g.trainIdx].pt for g in good]),
+                                         method=cv2.RANSAC, ransacReprojThreshold=3)
+    print(f"fit: {len(good)} matches, {int(inl.sum())} inliers; scale {np.hypot(A[0, 0], A[1, 0]):.4f} "
+          f"(the box's {(x1 - x0) / take_c.shape[1]:.4f}), turn {np.degrees(np.arctan2(A[1, 0], A[0, 0])):.2f} deg, "
+          f"shift {A[:, 2].round(1).tolist()}")
+    A[:, 2] -= [x0, y0]
+    rgb = cv2.cvtColor(take_c, cv2.COLOR_BGR2RGB)
+    return cv2.warpAffine(rgb, A, (x1 - x0, y1 - y0), flags=cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT)
+
+
+def lab_match(new, ref, rects, box):
+    """The take's Lab channels each mapped by a gain and an offset, fitted by least squares on pixel pairs (both blurred
+    3 px) inside rects (plate px) where the take and the plate show the same thing (a region's "match_lab"): verse 8's
+    snap arm, whose FLUX take came back warmer, brighter and more contrasty throughout (b +9 to +18 on his face and
+    coat; production log 41), fitted on his face and lit lapel. colour_match's affine RGB fit on the mask's ring, mostly
+    the night there, greyed it, or lifted its darks to orange."""
+    import cv2
+    x0, y0 = box[:2]
+
+    def to_lab(im):
+        return cv2.cvtColor(np.clip(im + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+
+    bt, br = to_lab(cv2.GaussianBlur(new, (0, 0), 3)), to_lab(cv2.GaussianBlur(ref, (0, 0), 3))
+    sel = np.zeros(new.shape[:2], bool)
+    for a, b, c, d in rects:
+        sel[b - y0:d - y0, a - x0:c - x0] = True
+    lab = to_lab(new)
+    fits = []
+    for ch in range(3):
+        g, o = np.linalg.lstsq(np.stack([bt[sel, ch], np.ones(int(sel.sum()), np.float32)], 1), br[sel, ch],
+                               rcond=None)[0]
+        lab[..., ch] = lab[..., ch] * g + o
+        fits.append(f"{g:.3f} x + {o:.1f}")
+    print(f"lab_match on {int(sel.sum())} px: L {fits[0]}, a {fits[1]}, b {fits[2]}")
+    return cv2.cvtColor(np.clip(lab + 0.5, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB).astype(np.float32)
+
+
 def layered(upto=None, cells=None):
     """The plate with each region's picked take laid back, in order; with upto, only the regions before that one."""
     from face_pass import phase_shift
@@ -263,15 +326,22 @@ def layered(upto=None, cells=None):
         it, stem = picked(name)
         if upto and not (GEN / it / f"{stem}.png").exists():  # a region not made yet, building another's image 1
             continue
-        new = np.asarray(Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((bw, bh), Image.LANCZOS))
-        new = new.astype(np.float32)
+        if r.get("fit"):  # a reframed take, fitted to the plate (fit_take)
+            new = fit_take(GEN / it / f"{stem}.png", r).astype(np.float32)
+        else:
+            new = np.asarray(Image.open(GEN / it / f"{stem}.png").convert("RGB").resize((bw, bh), Image.LANCZOS))
+            new = new.astype(np.float32)
         spec = json.load(open(STILLS_PATH))["items"][it]
-        if spec.get("mask"):  # inpainted: in place, and only the mask goes back (the rest is the plate's own)
+        if spec.get("mask") or r.get("fit"):  # inpainted, or fitted: in place (an inpaint's mask alone goes back)
             dy = dx = 0
         else:
             dy, dx = phase_shift(out[y0:y1, x0:x1].mean(2), new.mean(2), CFG.get("max_shift", 16))
-        if spec.get("compose_mask"):  # an edit from noise: its colours mapped to the plate's around the mask
-            new = colour_match(new, out[y0:y1, x0:x1], spec["compose_mask"], dy, dx,
+        if r.get("match_lab"):  # the take's Lab fitted to the plate's where both show the same thing (lab_match)
+            new = lab_match(new, out[y0:y1, x0:x1], r["match_lab"], r["box"])
+        if spec.get("compose_mask") and r.get("match", True):  # an edit from noise: its colours mapped to the plate's
+            # around the mask ("match": false keeps the take's own, where they already agree and no ring fits: verse 8's
+            # snap arm, its ring the night and his shirt)
+            new = colour_match(new, out[y0:y1, x0:x1], spec["compose_mask"], dy, dx, ring_px=r.get("match_ring", 30),
                                boxes=[[a - x0, b - y0, c - x0, d - y0] for a, b, c, d in r.get("match_boxes", [])],
                                highlights=r.get("keep_highlights"))
         placed = np.zeros_like(plate)

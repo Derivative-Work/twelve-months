@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-16T09:50:40-05:00	2026-12-16T09:50:54-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_i.json --takes-only

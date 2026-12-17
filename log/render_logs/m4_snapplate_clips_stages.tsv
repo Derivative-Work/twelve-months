@@ -1,0 +1,9 @@
+start	end	stage
+2026-12-16T20:29:29-05:00	2026-12-16T20:30:58-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v09_snapplate.json
+2026-12-16T20:31:01-05:00	2026-12-16T20:31:32-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json
+2026-12-16T20:31:35-05:00	2026-12-16T20:50:29-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v09_snapplate.json --takes-only
+2026-12-16T20:50:32-05:00	2026-12-16T21:08:15-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --takes-only
+2026-12-16T21:08:18-05:00	2026-12-16T21:08:32-05:00	.venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v09_snapplate.json --face chatgpt_snap
+2026-12-16T21:08:35-05:00	2026-12-16T21:08:41-05:00	.venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+2026-12-16T21:08:44-05:00	2026-12-16T21:14:57-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v09_snapplate.json --composite-only
+2026-12-16T21:15:00-05:00	2026-12-16T21:21:07-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --composite-only

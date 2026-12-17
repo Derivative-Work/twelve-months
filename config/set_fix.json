@@ -256,5 +256,25 @@
         ]
       ]
     }
+  },
+  "verse_09_v3_s1225_pp_fp_snap": {
+    "item": "verse_09",
+    "out": "verse_09_v3_s1225_pp_fp_snap_fix",
+    "note": "the tip of his old hanging hand, left at the twin's coat edge (SAM gave it to her matte, so the snap plate's mask, clear of her, kept it): a pink fleck in every frame of x_v09_snapplate's first composite. Filled from around, then from the 14 rows just above (his coat edge against hers, running straight down), mirrored about the shared edge (production log 41)",
+    "clear": [
+      [
+        "rect",
+        803,
+        574,
+        813,
+        589,
+        [
+          803,
+          560,
+          813,
+          574
+        ]
+      ]
+    ]
   }
 }

@@ -1,0 +1,86 @@
+=== v02_open 22:37:56
+patch [800, 375, 935, 560] frames 9-46: shift between the clean frames [-6.800000190734863, 11.0]
+patch [800, 375, 935, 560] frames 68-115: shift between the clean frames [7.5, 1.0]
+tracked copilot_hum: {"in front (base people)": [0], "shift x": [-5.4, -0.7], "shift y": [-0.4, 0.8], "frames aligned by ECC": 150, "behind px from other frames": 168928, "behind px from the face take, in view": 390284, "behind px inpainted, in view": 490445, "mean IoU base/face": 0.94, "min IoU": 0.913, "grown px (all frames)": 3218}
+tracked claude: {"in front (base people)": [0], "shift x": [-2.0, -0.2], "shift y": [0.4, 2.7], "frames aligned by ECC": 163, "behind px from other frames": 182365, "behind px from the face take, in view": 1272718, "behind px inpainted, in view": 174141, "mean IoU base/face": 0.97, "min IoU": 0.953, "grown px (all frames)": 39146}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-0.9, -0.2], "shift y": [-1.3, 0.8], "frames aligned by ECC": 77, "behind px from other frames": 484212, "behind px from the face take, in view": 557474, "behind px inpainted, in view": 382465, "mean IoU base/face": 0.94, "min IoU": 0.918, "grown px (all frames)": 27173}
+composite: assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4 (172 frames)
+=== v04_open 22:41:55
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 27942, "behind px from the face take, in view": 445261, "behind px inpainted, in view": 739840, "mean IoU base/face": 0.939, "min IoU": 0.883, "grown px (all frames)": 0}
+tracked claude: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 734867, "behind px from the face take, in view": 657990, "behind px inpainted, in view": 1227365, "mean IoU base/face": 0.947, "min IoU": 0.915, "grown px (all frames)": 629}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-0.1, -0.1], "shift y": [-1.8, -1.7], "frames aligned by ECC": 31, "behind px from other frames": 708842, "behind px from the face take, in view": 1181428, "behind px inpainted, in view": 51648, "mean IoU base/face": 0.951, "min IoU": 0.927, "grown px (all frames)": 14898}
+composite: assets/gen/lipsync/faces/verse_04/v04_open/comp_s1225.mp4 (172 frames)
+=== v05_open 22:47:06
+tracked copilot_hum: {"in front (base people)": [3], "shift x": [-1.0, 2.4], "shift y": [-3.7, 5.4], "frames aligned by ECC": 147, "behind px from other frames": 8053, "behind px from the face take, in view": 430262, "behind px inpainted, in view": 311013, "mean IoU base/face": 0.953, "min IoU": 0.906, "grown px (all frames)": 0}
+tracked claude: {"in front (base people)": [3], "shift x": [-1.9, 0.7], "shift y": [-2.6, 1.5], "frames aligned by ECC": 85, "behind px from other frames": 1061645, "behind px from the face take, in view": 1127618, "behind px inpainted, in view": 894586, "mean IoU base/face": 0.937, "min IoU": 0.873, "grown px (all frames)": 66398}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 837239, "behind px from the face take, in view": 599910, "behind px inpainted, in view": 392211, "mean IoU base/face": 0.88, "min IoU": 0.809, "grown px (all frames)": 186542}
+composite: assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4 (172 frames)
+=== v06_open 22:52:02
+tracked copilot_hum: {"in front (base people)": [], "shift x": [-8.2, 0.8], "shift y": [0.2, 3.2], "frames aligned by ECC": 171, "behind px from other frames": 309591, "behind px from the face take, in view": 1478422, "behind px inpainted, in view": 167435, "mean IoU base/face": 0.95, "min IoU": 0.917, "grown px (all frames)": 318270}
+tracked chatgpt_part: {"in front (base people)": [], "shift x": [-11.6, 17.2], "shift y": [-1.1, 3.7], "frames aligned by ECC": 173, "behind px from other frames": 270200, "behind px from the face take, in view": 1472585, "behind px inpainted, in view": 3738927, "mean IoU base/face": 0.726, "min IoU": 0.678, "grown px (all frames)": 13306}
+tracked gemini_part: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from other frames": 291850, "behind px from the face take, in view": 648086, "behind px inpainted, in view": 812401, "mean IoU base/face": 0.672, "min IoU": 0.585, "grown px (all frames)": 34824}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 7, "behind px from other frames": 1112191, "behind px from the face take, in view": 556750, "behind px inpainted, in view": 781305, "mean IoU base/face": 0.896, "min IoU": 0.823, "grown px (all frames)": 49951}
+tracked claude_part: {"in front (base people)": [], "shift x": [-23.8, 12.2], "shift y": [0.2, 8.1], "frames aligned by ECC": 114, "behind px from other frames": 890499, "behind px from the face take, in view": 1876993, "behind px inpainted, in view": 1847918, "mean IoU base/face": 0.786, "min IoU": 0.651, "grown px (all frames)": 114925}
+composite: assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4 (252 frames)
+=== v08_open 22:59:37
+stopped by the agent 23:00:12: the take's prop ownership to fix (verse 5)
+--- resumed 23:09:07 with matched_props and hold: v05_open v06_open v08_open v08_shout v09_open v09_shout v10_open v10_shout v11_open v12_open v12_shout x_v08_snap_b x_v08_snap_bs (v02_open, v04_open kept: ownership unchanged)
+=== v05_open 23:09:07
+tracked copilot_hum: {"in front (base people)": [3], "shift x": [-1.0, 2.4], "shift y": [-3.7, 5.4], "frames aligned by ECC": 147, "behind px from other frames": 8053, "behind px from the face take, in view": 430262, "behind px inpainted, in view": 311013, "mean IoU base/face": 0.953, "min IoU": 0.906, "grown px (all frames)": 0}
+tracked claude: {"in front (base people)": [3], "shift x": [-1.9, 0.7], "shift y": [-2.6, 1.5], "frames aligned by ECC": 85, "behind px from other frames": 1061645, "behind px from the face take, in view": 1127618, "behind px inpainted, in view": 894586, "mean IoU base/face": 0.937, "min IoU": 0.873, "grown px (all frames)": 66395}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 837239, "behind px from the face take, in view": 591651, "behind px inpainted, in view": 402709, "mean IoU base/face": 0.933, "min IoU": 0.864, "grown px (all frames)": 167186}
+composite: assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4 (172 frames)
+=== v06_open 23:14:00
+hold gemini_part (648, 520): base props [2, 5]
+tracked copilot_hum: {"in front (base people)": [], "shift x": [-8.2, 0.8], "shift y": [0.2, 3.2], "frames aligned by ECC": 171, "behind px from other frames": 309591, "behind px from the face take, in view": 1478422, "behind px inpainted, in view": 167435, "mean IoU base/face": 0.95, "min IoU": 0.917, "grown px (all frames)": 318270}
+tracked chatgpt_part: {"in front (base people)": [], "shift x": [-11.6, 17.2], "shift y": [-1.1, 3.7], "frames aligned by ECC": 173, "behind px from other frames": 238483, "behind px from the face take, in view": 1471492, "behind px inpainted, in view": 963123, "mean IoU base/face": 0.846, "min IoU": 0.753, "grown px (all frames)": 10833}
+tracked gemini_part: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from other frames": 358667, "behind px from the face take, in view": 801806, "behind px inpainted, in view": 979683, "mean IoU base/face": 0.903, "min IoU": 0.789, "grown px (all frames)": 26618}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 7, "behind px from other frames": 1112191, "behind px from the face take, in view": 557318, "behind px inpainted, in view": 780673, "mean IoU base/face": 0.896, "min IoU": 0.823, "grown px (all frames)": 45429}
+tracked claude_part: {"in front (base people)": [], "shift x": [-23.8, 12.2], "shift y": [0.2, 8.1], "frames aligned by ECC": 114, "behind px from other frames": 890499, "behind px from the face take, in view": 1809214, "behind px inpainted, in view": 3348029, "mean IoU base/face": 0.775, "min IoU": 0.599, "grown px (all frames)": 97969}
+composite: assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4 (252 frames)
+=== v08_open 23:21:49
+stopped by the agent 23:22:26 after v06_open: verse 5's and 10's layer order to fix (production log 41); the loop's kill left one v08_open run orphaned, stopped too
+--- resumed 23:22:39, verse 5 and 10 with the lead laid last: v05_open v08_open v08_shout v09_open v09_shout v10_open v10_shout v11_open v12_open v12_shout (the two LongCat snap experiments are judged from their takes, not composited)
+=== v05_open 23:22:39
+tracked copilot_hum: {"in front (base people)": [3], "shift x": [-1.0, 2.4], "shift y": [-3.7, 5.4], "frames aligned by ECC": 147, "behind px from other frames": 8053, "behind px from the face take, in view": 430262, "behind px inpainted, in view": 311013, "mean IoU base/face": 0.953, "min IoU": 0.906, "grown px (all frames)": 0}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 154856, "behind px from the face take, in view": 639022, "behind px inpainted, in view": 757290, "mean IoU base/face": 0.933, "min IoU": 0.864, "grown px (all frames)": 77103}
+tracked claude: {"in front (base people)": [3], "shift x": [-1.9, 0.7], "shift y": [-2.6, 1.5], "frames aligned by ECC": 85, "behind px from other frames": 1600278, "behind px from the face take, in view": 1226600, "behind px inpainted, in view": 490453, "mean IoU base/face": 0.937, "min IoU": 0.873, "grown px (all frames)": 94406}
+composite: assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4 (172 frames)
+=== v08_open 23:27:34
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from other frames": 228429, "behind px from the face take, in view": 1248420, "behind px inpainted, in view": 975467, "mean IoU base/face": 0.885, "min IoU": 0.848, "grown px (all frames)": 30}
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 385974, "behind px from the face take, in view": 779475, "behind px inpainted, in view": 374424, "mean IoU base/face": 0.961, "min IoU": 0.926, "grown px (all frames)": 6214}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-2.8, -1.4], "shift y": [0.2, 2.0], "frames aligned by ECC": 92, "behind px from other frames": 499752, "behind px from the face take, in view": 1080690, "behind px inpainted, in view": 66809, "mean IoU base/face": 0.961, "min IoU": 0.918, "grown px (all frames)": 82372}
+composite: assets/gen/lipsync/faces/verse_08/v08_open/comp_s1225.mp4 (172 frames)
+=== v08_shout 23:32:03
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 3804, "behind px from the face take, in view": 264717, "behind px inpainted, in view": 239525, "mean IoU base/face": 0.975, "min IoU": 0.957, "grown px (all frames)": 5954}
+composite: assets/gen/lipsync/faces/verse_08/v08_shout/comp_s1225.mp4 (92 frames)
+=== v09_open 23:32:55
+tracked copilot_hum: {"in front (base people)": [1], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 826, "behind px from the face take, in view": 774993, "behind px inpainted, in view": 833679, "mean IoU base/face": 0.942, "min IoU": 0.915, "grown px (all frames)": 0}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 28975, "behind px from the face take, in view": 1168374, "behind px inpainted, in view": 91857, "mean IoU base/face": 0.967, "min IoU": 0.949, "grown px (all frames)": 4427}
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 17, "behind px from other frames": 6823, "behind px from the face take, in view": 782278, "behind px inpainted, in view": 480843, "mean IoU base/face": 0.972, "min IoU": 0.955, "grown px (all frames)": 6899}
+composite: assets/gen/lipsync/faces/verse_09/v09_open/comp_s1225.mp4 (172 frames)
+=== v09_shout 23:36:53
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 85846, "behind px from the face take, in view": 270415, "behind px inpainted, in view": 251621, "mean IoU base/face": 0.942, "min IoU": 0.902, "grown px (all frames)": 160848}
+composite: assets/gen/lipsync/faces/verse_09/v09_shout/comp_s1225.mp4 (92 frames)
+=== v10_open 23:37:28
+tracked copilot_hum: {"in front (base people)": [2], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 0, "behind px from the face take, in view": 225598, "behind px inpainted, in view": 689315, "mean IoU base/face": 0.899, "min IoU": 0.827, "grown px (all frames)": 0}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 64591, "behind px from the face take, in view": 391257, "behind px inpainted, in view": 900039, "mean IoU base/face": 0.948, "min IoU": 0.899, "grown px (all frames)": 15057}
+tracked claude: {"in front (base people)": [2], "shift x": [-8.3, -0.1], "shift y": [-4.0, 3.3], "frames aligned by ECC": 156, "behind px from other frames": 451962, "behind px from the face take, in view": 372052, "behind px inpainted, in view": 917225, "mean IoU base/face": 0.937, "min IoU": 0.892, "grown px (all frames)": 116817}
+composite: assets/gen/lipsync/faces/verse_10/v10_open/comp_s1225.mp4 (172 frames)
+=== v10_shout 23:41:57
+tracked claude: {"in front (base people)": [1, 2], "shift x": [-20.0, -0.3], "shift y": [-4.3, -0.0], "frames aligned by ECC": 43, "behind px from other frames": 217006, "behind px from the face take, in view": 159799, "behind px inpainted, in view": 731702, "mean IoU base/face": 0.891, "min IoU": 0.778, "grown px (all frames)": 59075}
+composite: assets/gen/lipsync/faces/verse_10/v10_shout/comp_s1225.mp4 (92 frames)
+=== v11_open 23:42:57
+tracked copilot_hum: {"in front (base people)": [], "shift x": [-2.9, -1.8], "shift y": [1.2, 2.1], "frames aligned by ECC": 31, "behind px from other frames": 452, "behind px from the face take, in view": 944740, "behind px inpainted, in view": 807344, "mean IoU base/face": 0.973, "min IoU": 0.964, "grown px (all frames)": 1245}
+tracked claude: {"in front (base people)": [], "shift x": [-3.3, -0.9], "shift y": [-1.4, 0.5], "frames aligned by ECC": 123, "behind px from other frames": 275859, "behind px from the face take, in view": 1261462, "behind px inpainted, in view": 898968, "mean IoU base/face": 0.966, "min IoU": 0.955, "grown px (all frames)": 7108}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 50659, "behind px from the face take, in view": 1308728, "behind px inpainted, in view": 519408, "mean IoU base/face": 0.972, "min IoU": 0.946, "grown px (all frames)": 4849}
+composite: assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4 (252 frames)
+=== v12_open 23:49:30
+tracked copilot_hum: {"in front (base people)": [0], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 8, "behind px from other frames": 76212, "behind px from the face take, in view": 511271, "behind px inpainted, in view": 497873, "mean IoU base/face": 0.925, "min IoU": 0.868, "grown px (all frames)": 3694}
+tracked claude: {"in front (base people)": [], "shift x": [-1.0, -0.7], "shift y": [0.0, 0.7], "frames aligned by ECC": 61, "behind px from other frames": 123899, "behind px from the face take, in view": 780851, "behind px inpainted, in view": 420800, "mean IoU base/face": 0.975, "min IoU": 0.964, "grown px (all frames)": 4663}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-1.1, 2.8], "shift y": [-0.3, 0.3], "frames aligned by ECC": 145, "behind px from other frames": 102016, "behind px from the face take, in view": 1006180, "behind px inpainted, in view": 148568, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 14536}
+composite: assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4 (172 frames)
+=== v12_shout 23:53:20
+tracked claude: {"in front (base people)": [], "shift x": [-1.1, -0.7], "shift y": [1.1, 2.3], "frames aligned by ECC": 47, "behind px from other frames": 42651, "behind px from the face take, in view": 383891, "behind px inpainted, in view": 115042, "mean IoU base/face": 0.976, "min IoU": 0.951, "grown px (all frames)": 596}
+composite: assets/gen/lipsync/faces/verse_12/v12_shout/comp_s1225.mp4 (92 frames)
+=== done 23:54:00

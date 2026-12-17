@@ -1,0 +1,7 @@
+=== 09:20:18 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_h.json --takes-only
+mattes chatgpt_snap_h: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_h_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.6 s)
+props chatgpt_snap_h: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_h_s1225_props.npz (6, 177, 768, 512), found: ['paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (29.1 s)
+Memory: lowest available 27.8 GB, peak swap 2.3 GB, peak VRAM 5.1 GB
+After stop: 36292 MB available
+Power, whole run: 66 s; GPU 4.693 Wh, mean 252.3 W, peak 575.64 W, peak 5204.0 MiB; UPS 7.365 Wh, mean 455.0 W, peak 774.0 W, ONLINE
+  stage 1: 49 s; GPU 4.431 Wh, mean 326.9 W, peak 575.64 W, peak 5204.0 MiB; UPS 6.637 Wh, mean 512.2 W, peak 774.0 W, ONLINE

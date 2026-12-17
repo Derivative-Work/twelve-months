@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_paste3",
+  "run": {
+    "window": [
+      "2026-12-16T11:30:17-05:00",
+      "2026-12-16T11:34:29-05:00"
+    ],
+    "seconds": 252.1,
+    "gpu": {
+      "energy_wh": 31.191,
+      "samples": 253,
+      "peak_power_w": 550.59,
+      "mean_power_w": 443.8,
+      "peak_mem_mib": 30896.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 42.699,
+      "samples": 132,
+      "failed_samples": 0,
+      "peak_power_w": 765.0,
+      "mean_power_w": 626.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T11:30:25-05:00",
+        "2026-12-16T11:34:20-05:00"
+      ],
+      "seconds": 235.0,
+      "gpu": {
+        "energy_wh": 30.637,
+        "samples": 235,
+        "peak_power_w": 550.59,
+        "mean_power_w": 470.4,
+        "peak_mem_mib": 30896.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 41.491,
+        "samples": 128,
+        "failed_samples": 0,
+        "peak_power_w": 765.0,
+        "mean_power_w": 638.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py snap_paste_chatgpt_snap_j2_d75 snap_paste_chatgpt_snap_j3_d75"
+    }
+  ]
+}

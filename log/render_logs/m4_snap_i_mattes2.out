@@ -1,0 +1,6 @@
+=== 09:50:40 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_i.json --takes-only
+mattes chatgpt_snap_i: assets/gen/lipsync/faces/verse_08/v08_open/chatgpt_snap_i_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.5 s)
+Memory: lowest available 31.0 GB, peak swap 2.3 GB, peak VRAM 4.0 GB
+After stop: 35776 MB available
+Power, whole run: 32 s; GPU 1.479 Wh, mean 162.0 W, peak 575.91 W, peak 4146.0 MiB; UPS 2.75 Wh, mean 353.5 W, peak 792.0 W, ONLINE, 1 failed
+  stage 1: 14 s; GPU 1.211 Wh, mean 315.6 W, peak 575.91 W, peak 4146.0 MiB; UPS 1.801 Wh, mean 538.4 W, peak 792.0 W, ONLINE

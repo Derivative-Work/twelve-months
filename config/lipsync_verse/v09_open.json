@@ -1,5 +1,5 @@
 {
-  "_doc": "v09_open: In the ninth month of outage, my true love gave to me (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "_doc": "v09_open: verse 9's opening on the snap plate (verse_09_snap): his hand already raised in the plate, so his take starts from the plate's own crop (no start frame, no pasted arm) and the snap guide (the human's hand, snap_ref2) is placed on the plate's hand: centre (812.9, 322.3) plate px, size 59.9 (the square root of its area, traced by hand on the plate), in crop px at 2.4. The rest as x_v09_snap_r's face; the base on the new plate (the clip's seed 1226) (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
   "song": "audio/song/twelve-months-suno.wav",
   "clip": {
     "id": "v09_open",
@@ -14,13 +14,58 @@
       "me (m)": 165.4
     }
   },
-  "out": "verse_09/v09_open",
+  "out": "verse_09_snap/v09_open",
+  "track": true,
+  "patch": [
+    {
+      "box": [
+        735,
+        330,
+        815,
+        640
+      ],
+      "frames": [
+        [
+          123,
+          171
+        ]
+      ],
+      "person": [
+        884,
+        209
+      ]
+    },
+    {
+      "box": [
+        796,
+        540,
+        816,
+        645
+      ],
+      "frames": [
+        [
+          123,
+          171
+        ]
+      ],
+      "person": [
+        884,
+        209
+      ],
+      "through": [
+        [
+          925,
+          348
+        ]
+      ]
+    }
+  ],
   "puffs": [
     "copilot:bass:0.35"
   ],
-  "plate": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp.png",
+  "plate": "assets/gen/stills/verse_09/verse_09_v3_s1225_pp_fp_snap_fix.png",
   "people": 5,
-  "plate_mattes": "assets/gen/face_pass/verse_09_v3_s1225_pp/mattes.npz",
+  "plate_mattes": "assets/gen/face_pass/verse_09_v3_s1225_pp_fp_snap/mattes.npz",
   "base": {
     "drive": [
       "audio/stems/suno/1 Backing Vocals.wav"
@@ -61,6 +106,67 @@
         ],
         "grow": 40,
         "grow_top": 360
+      }
+    },
+    {
+      "name": "chatgpt_snap",
+      "caroler": "chatgpt",
+      "drive": [
+        "audio/stems/derived/snaps.wav"
+      ],
+      "crop": [
+        700,
+        70,
+        1020,
+        630
+      ],
+      "scale": 2.4,
+      "engine": "ltx",
+      "guide": {
+        "ref": "snap_ref2",
+        "hand": [
+          271,
+          605,
+          144
+        ],
+        "angle": -10,
+        "ramp": [
+          0,
+          4
+        ],
+        "from_snap": 1,
+        "strength": 1.0,
+        "ic": 1.0,
+        "hold": 25
+      },
+      "end": 0.8,
+      "prompt": "Medium close-up, still camera. A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat, stands in the back row of a group of carolers outdoors on a snowy street at night and snaps the fingers of his raised right hand on every beat: on each snap his middle finger slips off his thumb and strikes the heel of his palm as the thumb springs out and his wrist gives a small bounce, then thumb and middle finger press together again; his elbow stays low at his side and his forearm rises from it in his coat sleeve toward the viewer, his hand held up in front of his shoulder beside his chin. In front of him stand a woman in a blue scarf and a grey coat with a long black braid, and at the left edge an older woman in an olive-green jacket; they stay where they are. His face is lit warmly from below by their lanterns, and snow lies thick on his shoulders and hats.",
+      "point": [
+        884,
+        209
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360,
+        "include": [
+          [
+            "ellipse",
+            768,
+            446,
+            792,
+            474,
+            2
+          ]
+        ],
+        "over_ring": 2,
+        "close": 10
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "_doc": "v08_open: In the eighth month of outage, my true love gave to me (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
+  "_doc": "v08_open: verse 8's opening on the snap plate (verse_08_snap), as x_v09_snapplate: the guide on the plate's hand, centre (399.7, 211.3) plate px, size 52.9, in crop px at 2; the crop and the rest as x_v08_snap_j7's face (written by scripts/verse_clips.py from config/verse_clips.json; human interventions 13 and 14, decisions 11).",
   "song": "audio/song/twelve-months-suno.wav",
   "clip": {
     "id": "v08_open",
@@ -14,13 +14,14 @@
       "me (m)": 120.47
     }
   },
-  "out": "verse_08/v08_open",
+  "out": "verse_08_snap/v08_open",
+  "track": true,
   "puffs": [
     "copilot:bass:0.35"
   ],
-  "plate": "assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp.png",
+  "plate": "assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp_snap.png",
   "people": 5,
-  "plate_mattes": "assets/gen/face_pass/verse_08_v5_s1228_pp/mattes.npz",
+  "plate_mattes": "assets/gen/face_pass/verse_08_v5_s1228_pp_fp_snap/mattes.npz",
   "base": {
     "drive": [
       "audio/stems/suno/1 Backing Vocals.wav"
@@ -60,6 +61,58 @@
         ],
         "grow": 40,
         "grow_top": 360
+      }
+    },
+    {
+      "name": "chatgpt_snap",
+      "caroler": "chatgpt",
+      "drive": [
+        "audio/stems/derived/snaps.wav"
+      ],
+      "crop": [
+        305,
+        40,
+        561,
+        424
+      ],
+      "scale": 2,
+      "engine": "ltx",
+      "guide": {
+        "ref": "snap_ref2",
+        "hand": [
+          212,
+          376,
+          128
+        ],
+        "angle": -10,
+        "ramp": [
+          0,
+          4
+        ],
+        "from_snap": 1,
+        "strength": 1.0,
+        "ic": 1.0,
+        "hold": 25
+      },
+      "end": 0.8,
+      "seed": 1226,
+      "prompt": "Medium close-up, still camera. A trim man in his late thirties with thin silver wire-rimmed glasses, a teal-green knit beanie and a buttoned camel overcoat, stands in the back row of a group of carolers outdoors on a snowy street at night and snaps the fingers of his raised right hand on every beat: on each snap his middle finger slips off his thumb and strikes the heel of his palm as the thumb springs out and his wrist gives a small bounce, then thumb and middle finger press together again; his elbow stays low at his side and his forearm rises from it in his coat sleeve toward the viewer, his hand held up in front of his shoulder beside his chin. At the bottom of the frame the heads of the two carolers in front, a woman in a blue scarf and a young man with a clay-orange streak in his black hair, stay where they are. His face is lit warmly from below by their lanterns, and wind drives the snow sideways.",
+      "point": [
+        465,
+        182
+      ],
+      "matte": {
+        "dilate": 6,
+        "feather": 1.5,
+        "people": 3,
+        "props": [
+          "paper lantern",
+          "sleigh bells"
+        ],
+        "grow": 40,
+        "grow_top": 360,
+        "over_ring": 2,
+        "close": 10
       }
     },
     {

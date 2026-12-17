@@ -1,0 +1,56 @@
+{
+  "name": "m4_snap_hand2",
+  "run": {
+    "window": [
+      "2026-12-16T09:01:27-05:00",
+      "2026-12-16T09:02:10-05:00"
+    ],
+    "seconds": 43.0,
+    "gpu": {
+      "energy_wh": 3.151,
+      "samples": 44,
+      "peak_power_w": 576.62,
+      "mean_power_w": 258.3,
+      "peak_mem_mib": 5012.0,
+      "peak_util_pct": 99.0
+    },
+    "ups": {
+      "energy_wh": 5.535,
+      "samples": 37,
+      "failed_samples": 0,
+      "peak_power_w": 855.0,
+      "mean_power_w": 499.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T09:01:34-05:00",
+        "2026-12-16T09:02:01-05:00"
+      ],
+      "seconds": 27.0,
+      "gpu": {
+        "energy_wh": 2.901,
+        "samples": 27,
+        "peak_power_w": 576.62,
+        "mean_power_w": 389.2,
+        "peak_mem_mib": 5012.0,
+        "peak_util_pct": 99.0
+      },
+      "ups": {
+        "energy_wh": 4.619,
+        "samples": 24,
+        "failed_samples": 0,
+        "peak_power_w": 855.0,
+        "mean_power_w": 673.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/snap_guide.py hand"
+    }
+  ]
+}

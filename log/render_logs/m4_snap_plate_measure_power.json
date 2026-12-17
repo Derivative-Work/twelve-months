@@ -1,0 +1,134 @@
+{
+  "name": "m4_snap_plate_measure",
+  "run": {
+    "window": [
+      "2026-12-16T20:23:33-05:00",
+      "2026-12-16T20:24:09-05:00"
+    ],
+    "seconds": 36.0,
+    "gpu": {
+      "energy_wh": 1.107,
+      "samples": 37,
+      "peak_power_w": 423.6,
+      "mean_power_w": 108.6,
+      "peak_mem_mib": 3922.0,
+      "peak_util_pct": 91.0
+    },
+    "ups": {
+      "energy_wh": 2.256,
+      "samples": 18,
+      "failed_samples": 0,
+      "peak_power_w": 585.0,
+      "mean_power_w": 224.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T20:23:40-05:00",
+        "2026-12-16T20:23:44-05:00"
+      ],
+      "seconds": 4.0,
+      "gpu": {
+        "energy_wh": 0.136,
+        "samples": 4,
+        "peak_power_w": 423.6,
+        "mean_power_w": 184.0,
+        "peak_mem_mib": 2962.0,
+        "peak_util_pct": 89.0
+      },
+      "ups": {
+        "energy_wh": 0.086,
+        "samples": 2,
+        "failed_samples": 0,
+        "peak_power_w": 216.0,
+        "mean_power_w": 207.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_09_snap.json --threshold 0.1 --letterbox --people 5"
+    },
+    {
+      "window": [
+        "2026-12-16T20:23:47-05:00",
+        "2026-12-16T20:23:50-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.099,
+        "samples": 3,
+        "peak_power_w": 256.31,
+        "mean_power_w": 172.9,
+        "peak_mem_mib": 3922.0,
+        "peak_util_pct": 89.0
+      },
+      "ups": {
+        "energy_wh": 0.094,
+        "samples": 2,
+        "failed_samples": 0,
+        "peak_power_w": 468.0,
+        "mean_power_w": 342.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_09_snap.json --threshold 0.2"
+    },
+    {
+      "window": [
+        "2026-12-16T20:23:53-05:00",
+        "2026-12-16T20:23:55-05:00"
+      ],
+      "seconds": 2.0,
+      "gpu": {
+        "energy_wh": 0.057,
+        "samples": 2,
+        "peak_power_w": 336.32,
+        "mean_power_w": 203.6,
+        "peak_mem_mib": 3922.0,
+        "peak_util_pct": 91.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 1,
+        "failed_samples": 0,
+        "peak_power_w": 180.0,
+        "mean_power_w": 180.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_08_snap.json --threshold 0.1 --letterbox --people 5"
+    },
+    {
+      "window": [
+        "2026-12-16T20:23:58-05:00",
+        "2026-12-16T20:24:01-05:00"
+      ],
+      "seconds": 3.0,
+      "gpu": {
+        "energy_wh": 0.098,
+        "samples": 3,
+        "peak_power_w": 328.33,
+        "mean_power_w": 183.7,
+        "peak_mem_mib": 3922.0,
+        "peak_util_pct": 83.0
+      },
+      "ups": {
+        "energy_wh": 0.0,
+        "samples": 1,
+        "failed_samples": 0,
+        "peak_power_w": 189.0,
+        "mean_power_w": 189.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_snap.json --threshold 0.2"
+    }
+  ]
+}

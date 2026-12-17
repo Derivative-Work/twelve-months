@@ -1,0 +1,10 @@
+=== 19:14:34 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v09_snap_r.json --composite-only
+tracked copilot_hum: {"in front (base people)": [1], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 826, "behind px from the face take, in view": 774993, "behind px inpainted, in view": 833679, "mean IoU base/face": 0.942, "min IoU": 0.915, "grown px (all frames)": 137}
+tracked chatgpt_snap_r: {"in front (base people)": [1], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 27688, "behind px from the face take, in view": 457154, "behind px inpainted, in view": 336374, "mean IoU base/face": 0.774, "min IoU": 0.684, "grown px (all frames)": 13216, "closed px (all frames)": 508422}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 31244, "behind px from the face take, in view": 1333700, "behind px inpainted, in view": 18330, "mean IoU base/face": 0.967, "min IoU": 0.949, "grown px (all frames)": 5855}
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 17, "behind px from other frames": 6823, "behind px from the face take, in view": 782278, "behind px inpainted, in view": 480843, "mean IoU base/face": 0.972, "min IoU": 0.955, "grown px (all frames)": 20709}
+composite: assets/gen/lipsync/faces/verse_09/v09_open/comp_snap_r_s1225.mp4 (172 frames)
+Memory: lowest available 29.1 GB, peak swap 3.1 GB, peak VRAM 0.8 GB
+After stop: 35312 MB available
+Power, whole run: 381 s; GPU 1.965 Wh, mean 18.6 W, peak 65.65 W, peak 798.0 MiB; UPS 21.62 Wh, mean 203.9 W, peak 342.0 W, ONLINE
+  stage 1: 364 s; GPU 1.849 Wh, mean 18.4 W, peak 65.33 W, peak 798.0 MiB; UPS 20.509 Wh, mean 203.5 W, peak 288.0 W, ONLINE

@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-16T16:48:13-05:00	2026-12-16T16:54:30-05:00	.venv/bin/python -I scripts/stills.py snap_arm_chatgpt_snap_q2_d90 snap_arm_chatgpt_snap_q2_d95

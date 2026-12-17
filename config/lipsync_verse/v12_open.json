@@ -16,6 +16,7 @@
     }
   },
   "out": "verse_12/v12_open",
+  "track": true,
   "puffs": [
     "copilot:bass:0.35"
   ],

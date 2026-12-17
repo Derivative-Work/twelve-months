@@ -1,0 +1,55 @@
+=== 22:10:44 .venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_08_snap.json --threshold 0.1 --letterbox --people 5
+SAM 3.1 (threshold 0.1, letterboxed): 5 people (of 5), 5 faces (of 7) (3.0 s)
+face0: face [213, 233, 319, 365] (106x132), person 4 (cover 1.0), person box [86, 200, 409, 720], draft {'box': [123, 121, 409, 464], 'point': [266, 299], 'fade': [358, 398]}
+face1: face [428, 136, 502, 225] (74x89), person 2 (cover 1.0), person box [333, 96, 556, 437], draft {'box': [365, 60, 565, 292], 'point': [465, 180], 'fade': [221, 247]}
+face2: face [546, 224, 669, 349] (123x125), person 1 (cover 1.0), person box [400, 152, 775, 720], draft {'box': [441, 118, 774, 443], 'point': [607, 286], 'fade': [343, 380]}
+face3: face [736, 98, 818, 226] (82x128), person 3 (cover 1.0), person box [661, 77, 930, 718], draft {'box': [666, 0, 888, 322], 'point': [777, 162], 'fade': [220, 258]}
+face4: face [932, 221, 1053, 380] (121x159), person 0 (cover 1.0), person box [796, 196, 1185, 720], draft {'box': [829, 86, 1156, 499], 'point': [992, 300], 'fade': [372, 420]}
+review: review/m3/verse_08_v5_s1228_pp_fp_snap_measure.jpg
+=== 22:10:51 .venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_snap.json --threshold 0.2
+lips on assets/gen/stills/verse_08/verse_08_v5_s1228_pp_fp_snap.png
+SAM 3.1 lips (threshold 0.2, letterboxed): 8 found, 5 inside a face (2.0 s)
+face at [266, 299]: lips [249, 330, 284, 342], centre [0.208, 0.465] (the draft mouth off by 0, 21 px)
+face at [465, 180]: lips [449, 192, 478, 204], centre [0.362, 0.273] (the draft mouth off by -2, 5 px)
+face at [607, 286]: lips [581, 289, 616, 301], centre [0.467, 0.409] (the draft mouth off by -9, -7 px)
+face at [777, 162]: lips [756, 165, 799, 185], centre [0.606, 0.243] (the draft mouth off by -1, -2 px)
+face at [992, 300]: lips [976, 321, 1019, 336], centre [0.778, 0.455] (the draft mouth off by 4, 8 px)
+review: review/m3/verse_08_v5_s1228_pp_fp_snap_lips.jpg
+=== 22:10:57 .venv/bin/python -I scripts/verse_clips.py x_v08_snapplate
+config/lipsync_verse/x_v08_snapplate.json: 6.88 s (2 segments); copilot_hum crop [636, 48, 956, 720] x1.5 -> 480x1008; chatgpt_snap crop [305, 40, 561, 424] x2 -> 512x768; claude crop [365, 112, 813, 720] x1.5 -> 672x912; oss_psyll crop [767, 144, 1215, 720] x1.5 -> 672x864
+=== 22:11:00 .venv/bin/python -I scripts/snap_guide.py build --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+steadied on the chalkboard: inliers median 734, fewest 21
+snaps found: 22: 2.64 3.14 3.78 4.38 4.98 5.62 6.22 6.82 7.39 8.13 8.60 9.43 9.84 10.37 11.07 11.84 12.45 12.88 13.49 14.69 15.29 15.83
+hold: the hand's slow drift taken out, at most [16.2, 30.7] px (x, y)
+assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_guide.mp4: 177 frames 512x768
+assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_guide_mask.mp4: 177 frames 512x768
+=== 22:11:24 .venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json
+verse_08_snap_v08_open chatgpt_snap_s1225 (LTX-2.3): assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1225.mp4 (31.3 s)
+=== 22:11:59 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --takes-only
+verse_08_snap_v08_open base_s1225: assets/gen/lipsync/faces/verse_08_snap/v08_open/base_s1225.mp4 (506.7 s)
+verse_08_snap_v08_open claude_s1225: assets/gen/lipsync/faces/verse_08_snap/v08_open/claude_s1225.mp4 (249.7 s)
+mattes base: assets/gen/lipsync/faces/verse_08_snap/v08_open/base_s1225_mattes.npz (5, 172, 720, 1280), people found: 5 (21.5 s)
+mattes chatgpt_snap: assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1225_mattes.npz (3, 177, 768, 512), people found: 3 (11.0 s)
+mattes claude: assets/gen/lipsync/faces/verse_08_snap/v08_open/claude_s1225_mattes.npz (4, 172, 912, 672), people found: 4 (14.1 s)
+props base: assets/gen/lipsync/faces/verse_08_snap/v08_open/base_s1225_props.npz (12, 172, 720, 1280), found: ['paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (39.1 s)
+props chatgpt_snap: assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1225_props.npz (5, 177, 768, 512), found: ['paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (29.2 s)
+props claude: assets/gen/lipsync/faces/verse_08_snap/v08_open/claude_s1225_props.npz (5, 172, 912, 672), found: ['paper lantern', 'paper lantern', 'sleigh bells', 'sleigh bells', 'sleigh bells'] (33.4 s)
+=== 22:27:50 .venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1225.mp4: held to frame 0; scale taken out 0.984-1.000, shift x -14.2-13.8, y -6.8-5.5 px; inliers fewest 85, median 110
+=== 22:27:59 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --composite-only
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from other frames": 335285, "behind px from the face take, in view": 1387288, "behind px inpainted, in view": 1000932, "mean IoU base/face": 0.875, "min IoU": 0.844, "grown px (all frames)": 0}
+tracked chatgpt_snap: {"in front (base people)": [4], "shift x": [-11.6, -2.7], "shift y": [-0.7, 2.0], "frames aligned by ECC": 117, "behind px from other frames": 114563, "behind px from the face take, in view": 474257, "behind px inpainted, in view": 477404, "mean IoU base/face": 0.871, "min IoU": 0.8, "grown px (all frames)": 127, "closed px (all frames)": 616534}
+tracked claude: {"in front (base people)": [], "shift x": [-5.5, -2.2], "shift y": [-0.7, 2.4], "frames aligned by ECC": 129, "behind px from other frames": 361548, "behind px from the face take, in view": 537360, "behind px inpainted, in view": 691141, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 34668}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-2.7, -1.4], "shift y": [0.2, 2.0], "frames aligned by ECC": 95, "behind px from other frames": 458993, "behind px from the face take, in view": 1093718, "behind px inpainted, in view": 54531, "mean IoU base/face": 0.958, "min IoU": 0.917, "grown px (all frames)": 75067}
+composite: assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4 (172 frames)
+Memory: lowest available 18.0 GB, peak swap 4.0 GB, peak VRAM 31.1 GB
+After stop: 36231 MB available
+Power, whole run: 1420 s; GPU 138.302 Wh, mean 350.4 W, peak 583.44 W, peak 32083.0 MiB; UPS 200.127 Wh, mean 502.1 W, peak 792.0 W, ONLINE, 19 failed
+  stage 1: 4 s; GPU 0.105 Wh, mean 147.2 W, peak 356.53 W, peak 3858.0 MiB; UPS 0.168 Wh, mean 222.8 W, peak 270.0 W, ONLINE
+  stage 2: 3 s; GPU 0.088 Wh, mean 172.7 W, peak 340.22 W, peak 3954.0 MiB; UPS 0.0 Wh, mean 180.0 W, peak 180.0 W, ONLINE
+  stage 3: 0 s; GPU 0.0 Wh, mean None W, peak None W, peak None MiB; UPS 0.0 Wh, mean None W, peak None W, no readings
+  stage 4: 21 s; GPU 0.237 Wh, mean 42.7 W, peak 67.75 W, peak 1042.0 MiB; UPS 1.03 Wh, mean 254.2 W, peak 297.0 W, ONLINE, 1 failed
+  stage 5: 32 s; GPU 3.142 Wh, mean 355.2 W, peak 575.65 W, peak 31744.0 MiB; UPS 4.236 Wh, mean 456.8 W, peak 720.0 W, ONLINE, 2 failed
+  stage 6: 948 s; GPU 132.194 Wh, mean 502.3 W, peak 583.44 W, peak 32083.0 MiB; UPS 176.206 Wh, mean 703.6 W, peak 792.0 W, ONLINE, 6 failed
+  stage 7: 6 s; GPU 0.033 Wh, mean 24.1 W, peak 28.27 W, peak 1380.0 MiB; UPS 0.26 Wh, mean 204.8 W, peak 234.0 W, ONLINE
+  stage 8: 368 s; GPU 1.82 Wh, mean 17.8 W, peak 21.87 W, peak 1380.0 MiB; UPS 14.895 Wh, mean 145.1 W, peak 252.0 W, ONLINE, 9 failed

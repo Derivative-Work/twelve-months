@@ -1,0 +1,82 @@
+{
+  "name": "m4_snap_j8",
+  "run": {
+    "window": [
+      "2026-12-16T13:46:55-05:00",
+      "2026-12-16T13:48:34-05:00"
+    ],
+    "seconds": 99.1,
+    "gpu": {
+      "energy_wh": 8.176,
+      "samples": 100,
+      "peak_power_w": 577.34,
+      "mean_power_w": 294.3,
+      "peak_mem_mib": 32090.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 11.793,
+      "samples": 35,
+      "failed_samples": 5,
+      "peak_power_w": 774.0,
+      "mean_power_w": 479.6,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T13:47:03-05:00",
+        "2026-12-16T13:47:34-05:00"
+      ],
+      "seconds": 31.0,
+      "gpu": {
+        "energy_wh": 3.186,
+        "samples": 31,
+        "peak_power_w": 576.38,
+        "mean_power_w": 376.2,
+        "peak_mem_mib": 32090.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 4.423,
+        "samples": 13,
+        "failed_samples": 1,
+        "peak_power_w": 738.0,
+        "mean_power_w": 463.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snap_j8.json"
+    },
+    {
+      "window": [
+        "2026-12-16T13:47:37-05:00",
+        "2026-12-16T13:48:26-05:00"
+      ],
+      "seconds": 49.0,
+      "gpu": {
+        "energy_wh": 4.602,
+        "samples": 49,
+        "peak_power_w": 577.34,
+        "mean_power_w": 339.4,
+        "peak_mem_mib": 4928.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 6.424,
+        "samples": 19,
+        "failed_samples": 2,
+        "peak_power_w": 774.0,
+        "mean_power_w": 523.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snap_j8.json --takes-only"
+    }
+  ]
+}

@@ -1437,3 +1437,427 @@ Human interventions 32.
 - `.venv/bin/python -I scripts/snaps.py --stem` -> `audio/stems/derived/snaps.wav`: the drum and percussion stems,
   heard only round each of the 71 hits, as a drive for a caroler who snaps (drives "snaps" and "bsnaps" in
   `config/verse_clips.json`, production log 41).
+
+## 41. 2026-12-15 to 16 — The masks, tracked; verse 6's lead line shared out; ChatGPT snaps, his arm drawn into the plate (CPU; GPU: LongCat-Video-Avatar, LTX-2.3, FLUX.2, SAM 3.1)
+
+Human interventions 32, 33 and 34; decisions 18 and 19.
+
+**Where the flagged ghosts came from** (strips of frames at 1-2x: base take, the old composite, the new; probes of
+which matte and which alpha a pixel came from)
+
+- TM30 (`v08_open`): behind the lead's ear, a second ear rim and a dark line down his neck. SAM gives the rim of the
+  lead's ear to the pilot behind him (in the base's mattes and in both takes), so the pilot's take laid its own copy of
+  the rim a few px right of the lead's take's ear.
+- TM13 (`v04_open`): the pilot's take walks passers-by behind his head (a red coat at frames 76-88, a blue hat at
+  114-122) that SAM did not find; the band round his head brought their edges in, and the pale door post behind him
+  came and went with them.
+- TM20 (`v06_open`): from about frame 150 the base's maintainer turns to the camera while her take stays in profile;
+  the base's silver hair showed behind the take's head.
+- TM49 (`v09_shout`), TM54 (`v10_open`), TM68 (`v12_shout`): where the lead's take holds his head differently from
+  the base (higher on verse 9, further back on verse 10), the base's head showed round the take's: on verse 9 the white
+  scarf of the man behind cut a notch into the hair, on verse 10 a pale second profile stood in front of his face, on
+  verse 12 a piece of the pilot's white scarf flickered by the hair.
+- TM62 (`v11_open`): each lantern went to whoever it stood against, not to the hand that holds it. The twin's lantern
+  stands behind the maintainer's shoulder and was hers, so her take's copy of it was laid over the base's (smeared at
+  frame 144); the pilot's and ChatGPT's had notched and doubled edges where a take's copy met the base's.
+- TM08 (`v02_open`): two things. The translucent hand over ChatGPT's coat is in the base take itself (frames 10-44 and
+  70-112, a hand gesturing beside the maintainer's lantern hand), and ChatGPT has no face take, so every composite
+  kept it. Behind the twin, the pilot's take was laid over the edge of her hair, which his take draws elsewhere: a
+  doubled hair edge (frames 100-132).
+- Two first readings corrected: ECC on verse 8's lead found shifts of up to 12 px between the take's background and
+  the base's, but with the props out of its mask the two agree within about 4 levels with no shift (it had locked on
+  the lanterns, which the takes hold in different places); I said in human interventions 32 and to the human that the
+  backgrounds slide up to 12 px: they do not. And tracking each take's person onto the base's (the shift that best
+  lays the take's matte on the base's, searched per frame) would only have narrowed the strips nothing covers by
+  10-25%: the takes differ from the base in pose, not position.
+
+**The tracked composite** (`scripts/lipsync_faces.py`, a config's `"track"`; its docstring has the whole method)
+
+- Each take aligned to the base by ECC on the background they share, a shift kept only where it clearly helps (by 1
+  level and 15%, on at least a tenth of the frames).
+- Behind each base person, the base itself from the nearest frame where the spot was clear (by twice the matte's
+  widening: SAM leaves the fringe and the snow on the hair out of the base's matte, and they came back as hatching from
+  other frames on verse 9). Where it never was: the take's own view, unless the take shows something there the base
+  does not (round the hole), something that comes and goes against the take's own median (a passer-by), or a person
+  behind whom the take draws elsewhere than the base does (verse 6's lead's take draws the maintainer 20 px left of her
+  own take, a second silver head in the first try); else inpainted (OpenCV Telea) with the faces in front masked (the
+  first try bled verse 10's lead's skin into the fill in front of his face).
+- Then only the take's person and what it holds; the faces in front, and the base's own people standing in front
+  (whose head starts 60 px or more lower in the frame: the twin, in front of verse 2's pilot), own the band round them;
+  the band held at full strength round the take's person is never someone else's, nor a patch the base does not show.
+- A prop is now the person's whose matte touches its top third most (a lantern's handle, where the hand is): of the 13
+  clips this changes verse 11's maintainer (the twin's lantern no longer hers) and verse 2's (her own lantern now
+  hers); `own_ids`, both composites.
+- A clip's `"patch"` mends the base take first: verse 2's box round the stray hand, frames 9-46 and 68-115, comes from
+  the clean frames either side, moved along ChatGPT's shift between them and blended by time.
+- A matte's `"keep"` leaves the base as it is in a shape for some frames: verse 4's pilot, at his hat's left edge,
+  frames 112-124, where SAM folded a strip of the blue-hatted passer-by into his matte.
+- `--takes-only` (new) makes the takes and their mattes without the composite.
+- Tests: copies of the eight flagged clips' configs with `"track"` and the composite named `tcomp`, `--composite-only`,
+  one after another on the CPU (3.5-5 min and up to 5 GB each), each flagged spot checked in strips after each round.
+- Against the memory plan: while the first round of eight ran I saved a docstring-only edit to `lipsync_faces.py`,
+  which each run loads at its start. No change of behaviour; every later edit waited for the runs to end.
+
+**The GPU batch `m4_parts_snap`** (22:07-22:36, 29 min): `scripts/comfy_batch.sh m4_parts_snap '<lipsync_faces.py
+--config config/lipsync_verse/v06_open.json --takes-only>' '<... x_v08_snap_b.json --takes-only>' '<...
+x_v08_snap_bs.json
+--takes-only>'`; GPU 246 Wh (mean 504 W, peak 586 W, 32.1 GB VRAM), UPS 329 Wh; lowest available RAM 20.0 GB, swap
+2.7 GB at peak; 36.6 GB available after the stop (`log/render_logs/m4_parts_snap*`). Verse 6's three part takes
+(chatgpt_part 277 s, gemini_part 222 s, claude_part 293 s) and verse 8's two snapping takes (about 300 s each), each
+with
+its mattes and props.
+
+- Verse 6's ChatGPT and twin sing only in their parts (contact sheet of frames 20-220 with song times).
+- Verse 8's snaps: neither LongCat take snaps. With the prompt alone (`chatgpt_snap_b`) and with the snaps added to
+  the drive (`chatgpt_snap_bs`, which differs from the other by 2 levels on average), ChatGPT's free hand stays at his
+  chest in a loose pointing shape and drifts; no thumb-and-finger flick on any of the nine hits (frames 51-169, every
+  frame checked from 44 to 99), and from frame 126 it is out of the crop. Not composited: judged on the takes
+  (`review/m4/snap_test_v08.jpg`).
+
+**Found in the final recomposite, and fixed**
+
+- Verse 5 (`v05_open`, TM10-11): a pink stroke over the maintainer's coat beside the lead's lantern hand, frames
+  96-132, which the old composite did not have. Not a prop: the maintainer's fill behind her (stage 2) took the lead's
+  moving hand from other frames. The faces are laid back to front by how low each head is, so the shorter maintainer
+  was laid in front of the lead; he stands in front of her, his lantern hand across her coat. Checked on every opening
+  by which faces' mattes touch and by eye: verse 10 has the same order wrong (his ringed hand and lantern across her
+  coat); verse 4's two only touch at their coats' edges, side by side; verse 6's and 11's orders hold. A clip's
+  `"order"` in `config/verse_clips.json` (`verse_clips.py`) now lays the lead last on verses 5 and 10. A convex-hull
+  test of who covers whom was tried first and rejected: heads and shoulders fill each other's hulls, and it put the
+  pilot in front on verse 5.
+- My first reading of that stroke was wrong: I took it for the take's props (the maintainer's take's own reading of who
+  holds what gave her the lead's lantern), stopped the run (after v02, v04, v05 and v06) and made the face take's props
+  follow the base's (`matched_props`: a take prop is its person's where the base prop it lies over most is; else as
+  before). That rule stays, as it is right on its own: on verse 5 the maintainer's take no longer claims the lead's
+  lantern (prop 0), on verse 6 the lead's take no longer claims the maintainer's (props 0 and 6); every other clip's
+  sets are unchanged, so v02's and v04's new composites stand. The stroke stayed, which is how the order was found.
+- Verse 6 (`v06_open`, TM20): the twin's lantern hangs from her glove, but its top edge lies against ChatGPT's coat,
+  and the top-third rule gave it to him; with the parts, his take would have drawn it. A clip's `"hold"`
+  (`{face: [[x, y]]}`) gives the base props under a point to that face and no other: base props 2 and 5 are the twin's.
+  A rule by the hand over the handle's top centre was tried on all 13 bases first: it fixes verse 6 but moves props on
+  four clips already checked (v02, v10's two, v12), so the one clip says so instead.
+- Verse 6's lead: his part take (`claude_part`) leans some 60 px left of the base between his parts (frames 100-180),
+  more than the ECC shift follows (-24 to +12 px); the fill where the base's head was, which the base never shows
+  clear, smeared, with red flecks (frames 150-172), and the take drew a bare hand holding a lantern he does not hold
+  at its crop's edge, over the maintainer's gloves (frames 100-180). Every face prompt says the caroler holds a lantern;
+  verse 6's lead holds none. Two new takes with a prompt without it (`face_prompt_bare`, his hands at his sides), one
+  also standing still with his head steady (`x_v06_lead_b`, `x_v06_lead_bs`).
+- The run log: I stopped the recomposite twice, each time by its process ids, to change something it had not reached
+  (the props rule; the order). The second stop left one `v08_open` run orphaned, started as its loop died; I stopped it
+  too and restarted the loop from verse 5 (`log/render_logs/m4_verse_track.out` has the three starts). Configs were
+  regenerated only while no run was reading them.
+
+**Someone who snaps, again: LTX-2.3 image and audio to video** (`scripts/ltx_take.py`, new)
+
+- `scripts/ltx_take.py --config config/lipsync_verse/<id>.json`: for each face marked `"engine": "ltx"`, an LTX-2.3
+  take of its crop of the plate with the face's drive as its frozen audio (the graph after `../chapter-one`'s
+  `clips.py`, with the audio encoded and held by a zero noise mask; the distilled fp8 checkpoint, 8 steps, CFG 1,
+  euler_ancestral, linear_quadratic; the next 8k+1 frames after the clip; sides in multiples of 32, so
+  `verse_clips.py` picks the crop's scale from 2x, 1.5x, 1x for it). Its mattes and props come after, from
+  `lipsync_faces.py --takes-only`, which keeps a take that exists. Every prompt in `log/prompts/lipsync/`, a row each in
+  `log/prompts/lipsync.md`.
+- The GPU batch `m4_lead_snap` (23:54-00:09, 856 s; GPU 112.6 Wh, mean 473 W, peak 584 W, 31.9 GB VRAM; UPS 153 Wh;
+  lowest available RAM 21.8 GB, swap 2.3 GB; 36.6 GB available after): verse 6's two new lead takes (`claude_part_b`
+  296 s, `claude_part_bs` 297 s) and the first LTX take, `chatgpt_snap_l` (28 s: the usual face prompt on a crop
+  round his whole figure, driven by the backing and the snaps), each with mattes and props.
+  - `chatgpt_snap_l`: rejected. It dropped the two carolers in front of him by frame 36, floated a lantern up to his
+    face and never snapped (frames 0-176 every 12th, 116-170 every 2nd).
+- Then a crop given by hand (`"crop"`, `"scale"` in a face of `config/verse_clips.json`: his head, shoulders and the
+  space beside his face, `[305, 40, 561, 424]` at 2x), a prompt for LTX (`face_prompt_ltx`: a medium close-up, the
+  carolers in front named so the take keeps them) and the snap spelled out (`snap_close`, `sing_snap_close`). The
+  batch `m4_snap_ltx` (00:09-00:12, 167 s; GPU 13.4 Wh; UPS 21.9 Wh; lowest available RAM 26.2 GB; 36.5 GB after):
+  - `chatgpt_snap_l2` (sings and snaps, driven by the backing and the snaps; 23 s): his hand comes up open beside his
+    face and its fingers bend a little on the hits (frames 49-52, 63-67, 123-127, 137-141): too slight to read.
+  - `chatgpt_snap_l3` (snaps only, driven by the snaps alone; 21 s): on each of the nine hits his middle and ring
+    fingers fold down onto his palm and back, in time (frames 64-68, 78-83, 93-97, 107-111 for the hits at 66, 81,
+    95, 110; every frame from 60 to 115 checked); between hits the hand opens flat. Composited (`comp_snap_l3`): the
+    raised hand lies over the house front beside his head, over no one. **Verse 8's opening (TM30) takes it**, as
+    `chatgpt_snap_l3` in `v08_open`'s faces. He no longer sings the line: his drive is the snaps.
+- Verse 9's opening (TM46), the same way: `chatgpt_snap` on `[752, 80, 1008, 464]` at 2x, the twin named in front
+  (`"front"` in the face, now a field of `face_prompt_ltx`). The batch `m4_snap_v09` (00:39-00:41, 92 s; GPU 6.8 Wh;
+  UPS 8.9 Wh; lowest available RAM 27.2 GB; 36.6 GB after). Verse 9's snaps are eighths, 15 of them; his fingers
+  fold on six (frames 39, 54, 69, 114, 129, 159, about every other one, on the beat) and the hand stays open and still
+  from 70 to 108 and from 135 to 155; folding, it passes through a thumb-and-little-finger shape for a frame or two
+  (110-112, 157-161). The twin in front of him turns down and changes in the take, outside his matte. Kept, and
+  flagged for the human: it can read as a raised hand more than a snap.
+- A third prompt, the hand held in a pinch, thumb to middle finger (`snap_pinch`; `x_v08_snap_p`, `x_v09_snap_p`;
+  the batch `m4_snap_p`, 00:41-00:45, 223 s; GPU 17.3 Wh; UPS 26.8 Wh; lowest available RAM 21.4 GB; 36.4 GB after):
+  rejected. Verse 8's holds a thumb-and-finger ring in front of his face the whole clip; verse 9's opens the palm
+  again, folding only at 128-140 and 156-164.
+
+**Verse 6's lead, laid where the base's stands** (`"follow"`, a face matte's, in px)
+
+- The two new lead takes against the base, by the head's x and the person's overlap every 8th frame
+  (`claude_part` / `_b` / `_bs`): mean offset 35.5 / 25.5 / 23.2 px, up to 69 / 64 / 70 px; overlap 0.79 / 0.83 /
+  0.85. All three stand still where the base's lead leans towards the others (frames 8-100 and 230-250) and back: the
+  first take's lean was not the whole story. On verse 6 the lead's person moves where his takes do not, so here the
+  tracking is of the person, not only the background (the reading above still holds for the eight
+  flagged clips, whose takes differ in pose).
+- `"follow"`: per frame, the shift that best lays the take's person on the base's (overlap, at quarter scale, within
+  that many px across and half as many up and down; median of 9 frames, then a Gaussian of 4), applied to the take's
+  person only when it is laid: the fills behind stay aligned on the background. On `claude_part_bs`: -64 to +3 px
+  across, -12 to +4 up and down; overlap 0.85 -> 0.94 (lowest 0.83). Verse 6's lead takes `"follow": 64`.
+- What the shift brings in from outside the take's crop: the take's edge, repeated, laid as a flat dark band at the
+  frame's left edge (frames 150-250, up to 64 px wide); now the base's own person there, and elsewhere the composite
+  as it stands, so nothing of it is grown in.
+- The pick: `claude_part_bs` (no lantern, hands at his sides, head steady), which drifts least and leaves the lean to
+  "follow"; the smear behind his head and the bare hand over the maintainer's gloves are gone (frames 100-200 at 0.6-1x,
+  against the first take's composite). Both B takes composited with "follow" first (`comp_lead_b`, `comp_lead_bs`); the
+  lips and head the same at 0.65x.
+- A crimson collar under the lead's chin, frames 158-178: in the maintainer's take, not the lead's (red pixels per
+  frame in each take's crop; hers from 160, in none of her take's mattes), taken into her layer by her matte's 40 px
+  grow band. A `"keep"` box first (the base as it is) left the base's own coat collar there in fragments. Now a matte's
+  `"drop"` (the same shape and frames as `"keep"`) never uses what the take shows there, behind her or grown into her:
+  rect 340-402 x 326-414, frames 154-182.
+
+**Verse 9's shout (TM49): the arc above the lead's hair**
+
+- The first recomposite drew a grey arc above the lead's hair, frames 30-60. The fill behind him was inpainted from
+  round it, the take's own dark hair included (the inpaint's mask kept off only the faces in front); now the take's
+  own person is masked too, as it is laid over the fill next (all clips). That lightened the arc but left it (a test,
+  `tcomp6`): SAM leaves the fringe of the base's hair out of the base's matte, and the hole behind the lead never
+  reaches into the pilot behind him, a base person with no face take, so the fringe stayed as a ring on the pilot's
+  white scarf.
+- A matte's `"reach"` (`[[x, y], ...]`) names base people behind it, without a face take, whose edge its hole may
+  reach into, as into a face's behind it: `v09_shout`'s lead, the pilot at (392, 240). The arc is gone (frames 30-58,
+  2.2x).
+
+**The recomposite** (CPU, `log/render_logs/m4_verse_track2.out`)
+
+- All 13 clips again with every change above, one after another (00:45-02:17), each clip's old composite first moved
+  to `archive/lipsync/<out>/comp_track_try3/`. Stopped once (by its process ids) while the GPU ran and restarted with
+  `"drop"` and the follow edge fill; the restart notes are in the run log. Verse 6's keep-box composite went to
+  `archive/lipsync/verse_06/v06_open/comp_keep_try/`. Checked by strips: behind TM30's lead clean; TM49's arc gone;
+  verse 6 as above. Not yet re-checked in their final versions: TM08, TM13, TM54, TM62, TM68, verse 5 and 10.
+
+**Start stills for the snapper, and the snapper rejected**
+
+- `scripts/snap_start.py` (new) cuts his crop and an inpaint mask beside his face (`assets/gen/snap_start/`), for a
+  FLUX.2 start still with his hand raised, side-on, thumb to middle finger: `config/stills.json` items
+  `snap_start_v08_open`, `snap_start_v09_open` (512x768, denoise 1.0, 4 takes). `scripts/comfy_batch.sh m4_snap_start
+  '.venv/bin/python -I scripts/stills.py snap_start_v08_open snap_start_v09_open'` (333 s; GPU 41.6 Wh; UPS 57.8 Wh;
+  lowest available RAM 32.4 GB). s1227 best on both (a raised pinched hand); the others crossed fingers or glowed
+  orange. The first launch refused to start: my own command line held the text the batch script's guard looks for
+  (`m4_snap_start_refused.out`).
+- `ltx_take.py`: a face's `"start"` replaces the plate crop as the first frame. `m4_snap_k` (118 s; GPU 9.3 Wh; UPS 15.0
+  Wh): `x_v08_snap_k`, `x_v08_snap_kb`, `x_v09_snap_k`, `x_v09_snap_kb` from those stills. Verse 8's k holds a still
+  pinch; the others open into a palm.
+- The human, on the snapping takes so far (l2, l3, verse 9's, p, k, kb): "uh none of these are reading as snaps"
+  (human interventions 33). The snapper came out of `v08_open` and `v09_open` (back to the default faces) and the
+  recomposite above has none.
+
+**The human's own snaps as the hand's motion** (`scripts/snap_guide.py`, new; human interventions 33)
+
+- The human filmed their own snaps (a handheld selfie, 4K HEVC, 19.1 s): copied to `assets/human/snap_ref/`, git-ignored
+  with everything under `assets/human/` (`.gitignore`). Only the hand's edges and matte reach a take; the face never
+  reaches the video. Snaps found by optical flow every 0.57-0.6 s from 6.35 s, about 22.
+- The guide: Sugar Push's LTX-2.3 IC-LoRA graph (`~/Projects/sugar-push/scripts/m4_look.py`, read for method) with the
+  union-control IC-LoRA (`ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors`) and `LTXVAddGuide` on a video of
+  edges, with an attention mask where the guide holds. `ltx_take.py` takes a face's `"guide"`; `verse_clips.py` passes
+  it. Canny in OpenCV (the controlnet aux pack is not installed).
+- `snap_guide.py prep` (frames at 540x960, YuNet faces) -> `hand` (SAM 3.1 "hand", on the GPU) -> `build`: the clip
+  steadied on the chalkboard behind the human (ORB, the face and hand masked), the snaps found (flow), each retimed
+  onto a hit of the clip (`timing/snaps.json`), the hand's edges inside its matte moved onto his hand (a similarity
+  transform: the face's `"hand"` centre and size, `"angle"`), faded in over `"ramp"`; writes `<face>_guide.mp4`,
+  `_guide_mask.mp4`, `_guide.json`, `review/m4/snap_guide_<id>.jpg`.
+- First clip (`snap_ref`): the face greyed before SAM (a box, then an oval, then a second pass sparing the first's
+  hand: `m4_snap_hand`, `m4_snap_hand2`, 44 s each, GPU about 3.1 Wh each); the oval still clipped the fingers under the
+  chin (the human: "that's mask is still covering my hand a bit"). Take `x_v08_snap_g` (`m4_snap_g`, 45 s; GPU 3.3 Wh):
+  the back of the hand at the chest, turned 90 degrees to stand beside his face, read as a bunched fist; the human:
+  "the angles are far too different for them to match correctly".
+- The refilm (`snap_ref2`, 17.0 s, the hand raised toward the camera; the human: their face need not be hidden): whole
+  frames to SAM (`m4_snap_hand3`, 47 s; GPU 3.3 Wh); SAM split the hand into two objects for the first second, so the
+  matte is their union, largest piece per frame. 22 snaps: 2.64 3.14 3.78 4.38 4.98 5.62 6.22 6.82 7.39 8.13 8.60 9.43
+  9.84 10.37 11.07 11.84 12.45 12.88 13.49 14.69 15.29 15.83 s (even every 0.6 s from 3.14 to 7.39); verse 8 uses 1-9.
+  Steadying: at least 518 inliers, median 733; the camera moved about 2 px. Fixes on the way: the flow inside the
+  matte missed the blurred flick frames (5 snaps found; now whole rows, 21-22); empty mattes on flick frames gave a NaN
+  centre (now medians over frames whose matte is over 2000 px).
+- Take `x_v08_snap_h` (`m4_snap_h`, 46 s; `m4_snap_h_mattes`, 66 s; composite on the CPU): motion peaks within a frame
+  of all nine hits, but the start still's side-on pinch against the guide's front-on hand gave him a second thumb from
+  frame 63 (the human: "he has two thumbs in this take").
+
+**snap_i: the start frame from the guide's own hand**
+
+- `snap_start.py paste`: the guide's first hand (`<face>_guide_first.png`) laid over his, his old hand cleared (from the
+  plate crop, not Telea, which smeared his cheek), its colour matched in Lab (lightness mean and spread and colour
+  mean only: the full transfer overshot to yellow and pink), his face protected; then FLUX.2 redraws it as his own at
+  0.6 / 0.75 (`snap_paste_chatgpt_snap_i_d60`, `_d75`; `m4_snap_paste`, 229 s; GPU 28.0 Wh; UPS 39.1 Wh). Picked d75
+  s1225 (one hand's digits, the pose kept); 1226 and 1228 flat and orange, d60 s1227 dark, d75 s1226/s1227 a changed
+  pose.
+- `lipsync_faces.py start_seeds`: SAM's take mattes start from the start frame where it differs from the plate, so his
+  raised hand is his from frame 0 (the first composite showed the plate's lowered arm to frame 24; archived
+  `archive/lipsync/verse_08/v08_open/snap_i_plate_seed/`). `m4_snap_i` (102 s; GPU 8.1 Wh), `m4_snap_i_mattes2`.
+- snap_i: the thumb under the middle finger, the flick at 109, closed at 110, the thumb back by 114; no second thumb;
+  peaks on eight hits (the first 4 frames early). The human: "Yes, but the hand is positioned weirdly relative to the
+  jacket - it looks like his arm is absurdly short".
+
+**snap_j to snap_j5: a forearm**
+
+- `paste` gained a sleeve painted from his coat's colour (`"sleeve"`, `"upper"`: polys, shading, grain, a shadow),
+  `"clear_poly"` (his hanging arm cleared to the background row above, carried down), `"hand_from"` (the hand from an
+  earlier still), and everything kept off the people in front (`front_of`, the plate's mattes); a new step `arm`
+  writes a mask for FLUX.2 to redraw the painted arm at 0.85-0.95 with the hand held (`"arm"`). Every refactor was
+  checked by rebuilding the earlier pastes (0 px changed).
+- j (a forearm straight up his side; `m4_snap_paste2`, 275 s; GPU 33.3 Wh): the human, "From the stills, the angle still
+  seems a little harsh". j2, j3 (the elbow out behind the woman's hair, slants of about 54 and 60 degrees;
+  `m4_snap_paste3`, 252 s; GPU 31.2 Wh): "None of them drew right unfortunately but the geometry would otherwise make
+  sense". The arm redrawn (`m4_snap_arm`, 435 s; GPU 56.4 Wh: j2 d85/d95, j3 d90; good: j2 d85 s1226, j2 d95
+  s1226/s1228, j3 d90 s1226; a ghosted patch and a black band rejected): "Much better, but it still needs to re-angle
+  the upper arm too, which would expose the background behind him a little". Takes j2 and j4 (`m4_snap_j2`,
+  `m4_snap_j4`, 100 s each; GPU 7.8 and 8.0 Wh) not sent: LTX zoomed in on him, j4 from 1.033 to 1.214.
+- The zoom: snap_i's and the pick-3 take crept in by 31% and 21%, which the composite (shifts only) cannot take out.
+  `ltx_take.py` `"end"`: the last frame guided back to the first (`LTXVAddGuide` at frame -1); `snap_guide.py`
+  `"hold"`: the hand's slow drift (it sank about 25 px) taken out of the guide, the snapping kept; and
+  `scripts/steady_take.py` (new): each frame held to frame 0 on the background outside the guide's mask (AKAZE,
+  RANSAC similarity, median of 3), the mattes and props warped with it, the raw take kept as `_raw`.
+- j5 (the upper arm swung out, a strip of pillar and night at his side): the first eight arm redraws painted coat back
+  into the gap (`m4_snap_arm2`, 306 s); with the gap kept out of the mask (`"keep_clear"`, `"edge"`) all eight kept it
+  (`m4_snap_arm3`, 308 s; GPU 38.8 Wh): picked d90 s1228 (a buttoned black shirt cuff). Take `m4_snap_j5` (100 s; GPU
+  8.2 Wh): steadied to scale 1.000 and under 1 px; composite IoU 0.889 (snap_i 0.731); peaks within a frame of seven of
+  nine hits (the first 4 early, the last 3). The human: "Much better placement and hand wise, but the arm is too
+  narrow" (55-68 px against a sleeve about as wide as his hand, about 90 px).
+
+**snap_j6 to snap_j8: the wider arm, and verse 8's opening takes it for now**
+
+- j6 (`x_v08_snap_j6`): the sleeve widened to about 90 px, the upper arm leaving his shoulder (`m4_snap_arm4`, 302 s;
+  GPU 38.3 Wh; picked d90 s1226); take `m4_snap_j6` (100 s; GPU 8.2 Wh): steadied, scale 0.932-1.000, up to 26.1 px of y
+  taken out; composite IoU mean 0.886, min 0.856; peaks within a frame of six of nine hits (the first 4 early, the
+  last 3). The human: "Much better, just clean up the masks around him and Gemini".
+- j7 (`x_v08_snap_j7`, the same take): `lipsync_faces.py` matte `"over_ring"` (2 px: the band a face's matte grows
+  into round the people in front, which drew Gemini 4-6 px inside the take's drawing of her) and `"close"` (10 px: the
+  gap between his take and the faces in front closed from those faces' own mattes, dilated 4, his rim repainted by
+  Telea where it meets them). Tried and archived: the ring alone (`comp_snap_j7_ring_only/`), a close limited to the
+  base's people in front (a 1 px seam, `comp_snap_j7_close_seam/`). `m4_snap_j7_comp`, `_comp2`, `_comp3` (CPU). The
+  human: "There's a little of his sleeve left over next to his torso".
+- j8 (`x_v08_snap_j8`): the forearm re-angled out to an elbow behind Gemini's head (`m4_snap_arm5`, 305 s; take
+  `m4_snap_j8`, 99 s): IoU mean 0.852; the human: "Now it's reading as disconnected; just go back to the previous one
+  and keep going for now". Archived `comp_snap_j8_close2/`.
+- `v08_open` took j7 (snap_j6's take, over_ring 2, close 10, the default puffs; `m4_v08_snapper`, 384 s, CPU); the
+  composite without a snapper archived to `archive/lipsync/verse_08/v08_open/comp_no_snapper/`.
+
+**Verse 9's composited arm (snap_q to snap_r)**
+
+- q (`x_v09_snap_q`): his crop `[700,70,1020,470]` at 2.4 (his eyes 64 px apart, as verse 8's); verse 8's geometry
+  moved by [122, 53]; `snap_start.py` step `crop`, paste `"hand_from_at"` (j2's hand, moved) and `"fill_col"` (his
+  hanging arm cleared to the background just left of it, row by row). Guide: 22 snaps found, 15 used from snap 1 onto
+  hits 1.56-6.66 s, 0.3 s apart, so the human's 0.6 s snaps run about twice as fast; hold drift at most [9.1, 22.6] px.
+  The q stills (`m4_snap_q_stills`, 393 s; GPU 52.4 Wh) cut the forearm off flat at the elbow, with no upper arm (archived to `archive/stills/`).
+- q2 (an elbow rounded in, the upper arm back to the shoulder; `m4_snap_q2_stills`, 394 s; picked d90 s1228; take and
+  composite `m4_snap_q2`, 502 s; GPU 13.9 Wh): 13 of 15 hits within 1.5 frames. Composite rejected: experiments did not
+  inherit the clip's base seed, so it was laid over the 1225 base with the twin's orange paper bag (`verse_clips.py`
+  fixed: the earlier verse 9 experiments k, kb, p were on 1225 too), and the crop ended at y 470 so the base's hanging
+  hand showed below his raised arm (`archive/lipsync/verse_09/v09_open/snap_q2_base1225_crop470/`).
+- q3 (the crop to y 630, the paste from q2's still; `m4_snap_q3`, 560 s; GPU 18.5 Wh): 11 of 15 within 1.5 frames. The
+  human: "No, the size is way off compared to his other arm and it's also reading disconnected" (his hanging arm is
+  about 290 px shoulder to wrist and 47 px wide; q3's raised arm 70% as long, 80% as wide). Archived
+  `snap_q3_small_arm/`.
+- r (`x_v09_snap_r`): the upper arm from the shoulder seam (131 px, 46 wide), the elbow beside his waist, the forearm
+  forward to the hand at his chest. Stills `m4_snap_r_stills` (440 s; GPU 58.2 Wh): a dark rim round every hand
+  (verse 8's hand brought its night background; `hand_from_erode` 2 and the arm's `hand_ring` 4; archived
+  `archive/stills/snap_r_dark_rim/`), again (`m4_snap_r_stills2`, 440 s; GPU 58.9 Wh): picked d90 s1225. Take
+  `m4_snap_r` (569 s; GPU 19.0 Wh): 12 of 15 within 1.5 frames. The maintainer's matte grow took his new elbow and cut
+  it square; a face's grow now never takes a person a face behind has laid (alpha over 0.5)
+  (`comp_snap_r_grow_over_elbow/`; `m4_snap_r_comp`). The human: "much better, but check the masks especially to the
+  right of him and the background layer below him".
+- The masks (`m4_snap_r_comp2_fail` to `m4_snap_r_comp6`, CPU): matte `"keep"` on his right sleeve; a new matte
+  `"still"` (a still laid inside a shape in every frame; first named `"hold"`, which clashed with the clip's `"hold"`
+  and stopped the run with an IndexError), as a rect, then a poly following his forearm's underside (`shape_mask`
+  gained `["poly", ...]`), then lifted per frame as the forearm rises (`still_weights`, `"lift"`); `snap_start.py`
+  paste `--variant`, `"bg_only"` and `heal()` (below the porch, the plate's own background where it shows one, and a
+  normalized convolution of the plate's background with the grain from 105 rows down where a person was). Each step's
+  composite archived (`comp_snap_r_masks1/` to `comp_snap_r_masks4_lift/`; the heal tries in `archive/snap_start/`;
+  one rejected heal image was removed rather than archived, a slip). Flicker over the base's own, first to last: his
+  right strip 2790 -> 401 px, below the elbow 5176 -> 1312, under the forearm 1330 -> 491; the step across his crop's
+  bottom row 36.2 -> 16.1 levels. Sent `review/m4/snap_r_masks.jpg`, `snap_r_masks_v09.mp4`.
+- The human: "I don't think this approach of re compositing the arm is working at all, they've all looked unnatural to
+  some extent. It's probably worth just remaking the plates with the arm in the right place to begin with and try
+  again." (human interventions 33). Composited arms are a rejected approach (decisions 19): their code stays in the
+  scripts, their outputs went to `archive/`.
+
+**The snap plates: his arm drawn into the final plates** (human interventions 33, 34; decisions 19)
+
+- Two cuts need it: TM30 (`v08_open`, 9 hits from 118.1 s; the last two in "eight hours a-waiting", G8's words, so TM30
+  runs to its clip's end) and TM46 (`v09_open`, 15). The other 47 of the 71 hits fall on shots with no carolers. The
+  shouts (TM35, TM49) keep their plates.
+- The hand reference: frame 86 of the refilm (the guide's held pose before its first snap), cut from the 4K original by
+  its SAM matte (the union, its largest piece, grown 15 px at 4K, feathered 3), the rest grey:
+  `assets/gen/snap_plate/snap_hand_ref2_f86.png`, the hand only (checked by eye).
+- `scripts/prop_pass.py`: a region's `"ref_images"` (its own reference images after its props, named in its edit as
+  `{name}`, each with a `"desc"`). `scripts/face_pass.py measure`: the plate from the config when the config's take is
+  the one measured (`_fp_snap` broke the name rule).
+- `config/prop_pass/verse_09_snap.json`, `verse_08_snap.json`: one region `snap_arm`, FLUX.2 edit from noise (e100),
+  image 1 the crop, 4 takes. Verse 9 clears his hanging forearm and hand first (`edit_from_clear`).
+  `scripts/comfy_batch.sh
+  m4_snap_plates '.venv/bin/python -I scripts/stills.py pp_verse_09_snap_arm_e100 pp_verse_08_snap_arm_e100'` (736 s;
+  GPU 103.0 Wh; UPS 141.9 Wh; lowest available RAM 31.7 GB). Reviewed full size, hand by hand: verse 9 s1225 two fingers
+  up, palm out (reads as a blessing), s1226 and s1228 a finger pointing up, **s1227** the hand at his chest, palm out,
+  index hooked, middle finger on the thumb, his black shirt cuff, the elbow at his waist; verse 8 s1225 no raised hand,
+  s1226 pointing up, s1227 a hand on his cheek, **s1228** the back of the hand beside his face, fingers curled.
+  `m4_snap_plates2` ("takes" 8) ran nothing: `config/seeds.json` holds four stills seeds; back to 4.
+- Each pick's own compose mask (scratch `pick_mask.py`): where the take differs from the plate round his arm, less
+  everyone else's SAM mattes and an ellipse round his face. The first masks cut verse 9's raised hand at row 286 and,
+  on verse 8, held his coat front, where FLUX's redrawn Claude hand showed through as a ghost (archived
+  `archive/stills/verse_08/verse_08_v5_s1228_pp_fp_snap_ghost.png`; one intermediate overwritten, a slip: it remakes
+  from the logged mask). Masks, with the first kept as `"mask_first"`, in the configs.
+- `config/face_pass/verse_09_snap.json`, `verse_08_snap.json`: `m4_snap_plate_measure` (36 s; 5 people, 5 faces, 5 lips
+  on each; his matte holds the raised arm). `config/verse_clips.json` plates `verse_09_snap`, `verse_08_snap`;
+  experiments `x_v09_snapplate`, `x_v08_snapplate`: the default faces and `chatgpt_snap` (LTX, the plate crop as its
+  first frame, guided by the refilm at the plate's hand). Takes whose crops hold none of the changed pixels copied
+  (verse 9's Claude and pilot, verse 8's pilot and maintainer); `snap_guide.py build` makes its out dir.
+- `m4_snapplate_clips` (3115 s; GPU 311.9 Wh, mean 360 W, peak 585 W, 32.1 GB VRAM; UPS 452.2 Wh, 52 failed
+  readings; lowest available RAM 19.8 GB, swap 7.0 GB): LTX 88.1 / 30.4 s, bases 507.6 / 507.4 s, verse 9's maintainer.
+  Verse 9's first composite: a pink fleck at the twin's coat edge (the tip of his old hanging hand, in the plate,
+  inside her matte) and thin brown arcs along the maintainer's right edge (her fill took his sleeve from the base's
+  last frames, where the base lowers his raised arm, from frame 125). Fixes: `config/set_fix.json`
+  `verse_09_v3_s1225_pp_fp_snap` (the fleck cleared, 458 px); `lipsync_faces.py patch_base` holds frame a - 1 for a
+  run to the clip's last frame, and a patch's `"through"` names base people without a face take it may cover (the
+  twin's edge, where SAM gave her the lowered hand's edge); `x_v09_snapplate` patches frames 123-171 and lays his take
+  over a speck under his elbow (`"include"`). `m4_snapplate_v09b` (1197 s; GPU 103.7 Wh; UPS 154.7 Wh),
+  `m4_snapplate_v09c` (composite only). Archived `archive/lipsync/verse_09_snap/v09_open/try1_fleck_armdrop/`,
+  `try2_patch_end/`. Left: a 2-4 px step at the bottom of his coat, faint dark lines from the maintainer's own take.
+  Verse 9's LTX take turns the plate's palm-out hand to the refilm's back-of-hand curl over frames 39-45 and back by
+  the end.
+- The human on verse 8's: "The arm is merging into the torso in the verse 8 take..." (human interventions 34): the
+  sleeve rose out of his coat front in the coat's own camel, no edge or shadow. Archived: the plate
+  (`archive/stills/verse_08/verse_08_v5_s1228_pp_fp_snap_s1228_merged.png`), its face pass
+  (`archive/face_pass/verse_08_v5_s1228_pp_fp_snap_arm_merged/`), the clip's base, snap and Claude takes and composite
+  (`archive/lipsync/verse_08_snap/v08_open/try1_arm_merged/`).
+- A second arm, region `snap_arm2` (`snap_arm` marked `"skip"`): the box `[220,40,600,400]`, the elbow low at his side
+  behind Gemini's shoulder, the forearm across his coat at a slant, a shadow under the sleeve, the hand in front of his
+  chest. `m4_snap_plate_v08b` (4 takes, 89-103 s; lowest available RAM 32.5 GB): s1225 two hands, one pointing up;
+  s1227 a finger to his lips; s1228 an arm in from the right over Claude; **s1226** the forearm across his coat with its
+  own outline, cuff buttons and black shirt cuff, the hand at his chin, index raised, the middle finger on the thumb.
+  FLUX reframed s1226 (his face 40 px higher, 1.07x larger), so `prop_pass.py` gained `"fit"` (`fit_take`: SIFT
+  matches on his face and coat, a RANSAC similarity; 50 matches, 34 inliers, scale 0.3458 against the box's 0.3711,
+  turn 1.03 degrees) and `"match_lab"` (`lab_match`: each Lab channel by a gain and an offset fitted on his face and
+  lit lapel: L 0.703x + 21.6, a 0.815x + 22.0, b 0.557x + 56.2), `"match": false`, `"match_ring"`. Tried before
+  `match_lab`: colour_match's ring (mostly night: greyed the arm), boxes on his shirt (warmer still), a 90 px ring (the
+  take's darks lifted to orange), none (the sleeve's chroma 43 against his coat's 19-21). The mask: his matte and the
+  hand only (FLUX moved the porch pillars behind it), out to the plate's Gemini, nothing below row 393 (a seam at the
+  box's edge). Checked at 4x round the hand, his cheek, the shoulder and under the sleeve.
+  `review/m4/snap_plate_v08_arm2.jpg`.
+- Verse 8's clip again: guide hand `[212,376,128]` (the new hand's skin: centre (411.1, 228.2), size 63.8);
+  `m4_snapplate_v08b` (1420 s; GPU 138.3 Wh; UPS 200.1 Wh; lowest available RAM 18.0 GB): face pass, guide, LTX, base
+  (its hand stays raised), Claude's take, steadied, composite. The forearm crosses his coat in every frame. But the
+  snaps landed within a frame of four of nine hits (hit 95 6.4 frames early, three about 5 late) and the take swayed
+  (inliers median 110). `m4_snapplate_v08_seeds`: LTX at 1226 and 1227 (`config/seeds.json` lipsync_test): 1226 eight
+  of nine within a frame, facing front and steady; 1227 nine of nine but turned his head away, eyes shut, the framing
+  drifting (archived `snap_s1227_head_turn/`; the 1225 composite `try2_snap_s1225_timing/`). `lipsync_faces.py`
+  `fseed` (a face's own `"seed"` picks its take, mattes and props), `steady_take.py` and `verse_clips.py` with it;
+  `chatgpt_snap` seed 1226. `m4_snapplate_v08c` (454 s; GPU 6.5 Wh): steadied under 0.4 px (median 298 inliers);
+  flicker over the base's, 1225 -> 1226: by Gemini 320 -> 46 px, his face 2975 -> 289. Sent
+  `review/m4/snapplate_v08.mp4`, `snapplate_v08_frames.jpg`.
+
+**Verse 8's and 9's openings switched to the snap plates** (human interventions 34: "Yes, and keep going")
+
+- `config/verse_clips.json`: `v08_open` and `v09_open` take the plates `verse_08_snap`, `verse_09_snap` and the
+  experiments' faces, patches and notes, with the default breath puffs (the prim one snaps and does not sing);
+  `.venv/bin/python -I scripts/verse_clips.py v08_open v09_open`. Their configs match `x_v08_snapplate` and
+  `x_v09_snapplate` but for the note and the puffs, and write to the same folders, so the approved composites stand
+  (no re-render).
+- Archived: verse 8's composited-arm takes and comps (`archive/lipsync/verse_08/v08_open/composited_arm/`, 189 files)
+  and its j7 main composite (`comp_main_snap_j7/`); verse 9's (`archive/lipsync/verse_09/v09_open/composited_arm/`, 37),
+  its composite without a snapper (`comp_main_no_snapper/`) and the 1225 base with the orange bag
+  (`base_s1225_orange_bag/`); verse 6's rejected lead takes (`archive/lipsync/verse_06/v06_open/lead_takes_rejected/`)
+  and test comps (`comp_lead_b_bs/`); `tcomp6` to `archive/lipsync/verse_09/v09_shout/tcomp_tests/`. The old plates'
+  own takes stay in `verse_08/v08_open`, `verse_09/v09_open`.

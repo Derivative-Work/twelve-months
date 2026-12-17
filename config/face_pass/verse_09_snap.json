@@ -1,0 +1,118 @@
+{
+  "_doc": "The verse_09 snap plate (verse_09_v3_s1225_pp_fp_snap: config/prop_pass/verse_09_snap.json, ChatGPT's right hand raised to snap; production log 41) is measured only, its faces already passed: the people as on config/face_pass/verse_09_v3.json (points and boxes unchanged: only his arm moved), SAM 3.1's people, faces and lips (face_pass.py measure and lips) for the clips' mattes and mouths. Nothing is composed: out is the take.",
+  "plate": "verse_09",
+  "take": "verse_09_v3_s1225_pp_fp_snap",
+  "out": "verse_09_v3_s1225_pp_fp_snap",
+  "stage": "face_pass_verse",
+  "megapixels": 1.0,
+  "preface": "Image 1 is a studio photograph, only a reference for who this {noun} is: keep {his} face exactly, the same face shape, features, age and skin; its grey backdrop, its studio light and its framing are not used.",
+  "passes": {
+    "v3d60": 0.6,
+    "v3d75": 0.75
+  },
+  "subject": "A night photograph of the same {noun}, head and shoulders, standing outdoors on a snowy street at night, {his} lips closed, lit warmly from below by a paper lantern, snowflakes falling",
+  "matte": {
+    "dilate": -2,
+    "feather": 1.5,
+    "ramp": 12,
+    "max_shift": 24
+  },
+  "people": {
+    "claude": {
+      "box": [
+        237,
+        242,
+        472,
+        429
+      ],
+      "point": [
+        354,
+        339
+      ],
+      "fade": [
+        371,
+        393
+      ],
+      "passes": [
+        "v3d60"
+      ]
+    },
+    "copilot": {
+      "box": [
+        325,
+        65,
+        497,
+        270
+      ],
+      "point": [
+        411,
+        171
+      ],
+      "fade": [
+        207,
+        231
+      ],
+      "passes": [
+        "v3d75"
+      ]
+    },
+    "oss": {
+      "box": [
+        526,
+        160,
+        755,
+        441
+      ],
+      "point": [
+        640,
+        306
+      ],
+      "fade": [
+        355,
+        387
+      ],
+      "passes": [
+        "v3d60",
+        "v3d75"
+      ]
+    },
+    "chatgpt": {
+      "box": [
+        795,
+        106,
+        973,
+        304
+      ],
+      "point": [
+        884,
+        209
+      ],
+      "fade": [
+        243,
+        266
+      ],
+      "passes": [
+        "v3d60"
+      ]
+    },
+    "gemini": {
+      "box": [
+        820,
+        217,
+        1030,
+        467
+      ],
+      "point": [
+        925,
+        347
+      ],
+      "fade": [
+        390,
+        419
+      ],
+      "passes": [
+        "v3d75"
+      ]
+    }
+  }
+}

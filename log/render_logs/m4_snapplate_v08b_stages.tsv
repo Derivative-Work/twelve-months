@@ -1,0 +1,9 @@
+start	end	stage
+2026-12-16T22:10:44-05:00	2026-12-16T22:10:48-05:00	.venv/bin/python -I scripts/face_pass.py measure --config config/face_pass/verse_08_snap.json --threshold 0.1 --letterbox --people 5
+2026-12-16T22:10:51-05:00	2026-12-16T22:10:54-05:00	.venv/bin/python -I scripts/face_pass.py lips --config config/face_pass/verse_08_snap.json --threshold 0.2
+2026-12-16T22:10:57-05:00	2026-12-16T22:10:57-05:00	.venv/bin/python -I scripts/verse_clips.py x_v08_snapplate
+2026-12-16T22:11:00-05:00	2026-12-16T22:11:21-05:00	.venv/bin/python -I scripts/snap_guide.py build --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+2026-12-16T22:11:24-05:00	2026-12-16T22:11:56-05:00	.venv/bin/python -I scripts/ltx_take.py --config config/lipsync_verse/x_v08_snapplate.json
+2026-12-16T22:11:59-05:00	2026-12-16T22:27:47-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --takes-only
+2026-12-16T22:27:50-05:00	2026-12-16T22:27:56-05:00	.venv/bin/python -I scripts/steady_take.py --config config/lipsync_verse/x_v08_snapplate.json --face chatgpt_snap
+2026-12-16T22:27:59-05:00	2026-12-16T22:34:07-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/x_v08_snapplate.json --composite-only
