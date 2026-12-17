@@ -1,0 +1,121 @@
+{
+ "clip": "v11_open",
+ "shot": "TM62, TM64",
+ "frames": 252,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    812,
+    592,
+    821,
+    606
+   ],
+   "px": 79,
+   "score": 411.5,
+   "frames flagged": 230,
+   "peak frame": 136,
+   "first": 2,
+   "last": 251
+  },
+  {
+   "box": [
+    464,
+    403,
+    520,
+    451
+   ],
+   "px": 300,
+   "score": 364.6,
+   "frames flagged": 232,
+   "peak frame": 195,
+   "first": 0,
+   "last": 251
+  },
+  {
+   "box": [
+    539,
+    364,
+    571,
+    405
+   ],
+   "px": 119,
+   "score": 273.9,
+   "frames flagged": 239,
+   "peak frame": 145,
+   "first": 1,
+   "last": 251
+  },
+  {
+   "box": [
+    549,
+    334,
+    566,
+    360
+   ],
+   "px": 112,
+   "score": 82.7,
+   "frames flagged": 154,
+   "peak frame": 235,
+   "first": 24,
+   "last": 239
+  },
+  {
+   "box": [
+    264,
+    234,
+    273,
+    244
+   ],
+   "px": 58,
+   "score": 57.4,
+   "frames flagged": 50,
+   "peak frame": 38,
+   "first": 11,
+   "last": 223
+  },
+  {
+   "box": [
+    791,
+    492,
+    799,
+    513
+   ],
+   "px": 77,
+   "score": 39.4,
+   "frames flagged": 45,
+   "peak frame": 201,
+   "first": 60,
+   "last": 237
+  },
+  {
+   "box": [
+    527,
+    388,
+    533,
+    400
+   ],
+   "px": 34,
+   "score": 11.3,
+   "frames flagged": 53,
+   "peak frame": 140,
+   "first": 132,
+   "last": 251
+  },
+  {
+   "box": [
+    520,
+    377,
+    527,
+    387
+   ],
+   "px": 26,
+   "score": 5.5,
+   "frames flagged": 35,
+   "peak frame": 140,
+   "first": 132,
+   "last": 225
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "clip": "v05_open",
+ "shot": "TM15, TM16",
+ "frames": 172,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    1136,
+    716,
+    1178,
+    718
+   ],
+   "px": 43,
+   "score": 411.3,
+   "frames flagged": 130,
+   "peak frame": 71,
+   "first": 38,
+   "last": 171
+  },
+  {
+   "box": [
+    670,
+    533,
+    692,
+    607
+   ],
+   "px": 411,
+   "score": 259.3,
+   "frames flagged": 86,
+   "peak frame": 84,
+   "first": 1,
+   "last": 170
+  },
+  {
+   "box": [
+    489,
+    398,
+    498,
+    425
+   ],
+   "px": 144,
+   "score": 224.0,
+   "frames flagged": 131,
+   "peak frame": 32,
+   "first": 16,
+   "last": 153
+  },
+  {
+   "box": [
+    501,
+    682,
+    509,
+    718
+   ],
+   "px": 129,
+   "score": 205.6,
+   "frames flagged": 83,
+   "peak frame": 75,
+   "first": 19,
+   "last": 161
+  },
+  {
+   "box": [
+    676,
+    668,
+    693,
+    678
+   ],
+   "px": 115,
+   "score": 119.3,
+   "frames flagged": 12,
+   "peak frame": 156,
+   "first": 150,
+   "last": 161
+  },
+  {
+   "box": [
+    844,
+    179,
+    861,
+    228
+   ],
+   "px": 225,
+   "score": 90.3,
+   "frames flagged": 53,
+   "peak frame": 125,
+   "first": 0,
+   "last": 171
+  },
+  {
+   "box": [
+    606,
+    214,
+    613,
+    219
+   ],
+   "px": 30,
+   "score": 69.1,
+   "frames flagged": 94,
+   "peak frame": 58,
+   "first": 1,
+   "last": 171
+  },
+  {
+   "box": [
+    699,
+    611,
+    711,
+    625
+   ],
+   "px": 77,
+   "score": 59.8,
+   "frames flagged": 74,
+   "peak frame": 115,
+   "first": 0,
+   "last": 166
+  },
+  {
+   "box": [
+    1022,
+    154,
+    1031,
+    165
+   ],
+   "px": 56,
+   "score": 48.0,
+   "frames flagged": 25,
+   "peak frame": 6,
+   "first": 0,
+   "last": 32
+  },
+  {
+   "box": [
+    497,
+    606,
+    511,
+    620
+   ],
+   "px": 84,
+   "score": 47.6,
+   "frames flagged": 126,
+   "peak frame": 148,
+   "first": 4,
+   "last": 171
+  },
+  {
+   "box": [
+    998,
+    124,
+    1007,
+    135
+   ],
+   "px": 44,
+   "score": 41.0,
+   "frames flagged": 52,
+   "peak frame": 133,
+   "first": 2,
+   "last": 140
+  },
+  {
+   "box": [
+    657,
+    689,
+    664,
+    718
+   ],
+   "px": 64,
+   "score": 33.9,
+   "frames flagged": 18,
+   "peak frame": 162,
+   "first": 116,
+   "last": 167
+  },
+  {
+   "box": [
+    1256,
+    665,
+    1262,
+    685
+   ],
+   "px": 98,
+   "score": 33.3,
+   "frames flagged": 11,
+   "peak frame": 133,
+   "first": 122,
+   "last": 145
+  },
+  {
+   "box": [
+    649,
+    694,
+    651,
+    718
+   ],
+   "px": 38,
+   "score": 23.6,
+   "frames flagged": 8,
+   "peak frame": 124,
+   "first": 97,
+   "last": 125
+  },
+  {
+   "box": [
+    820,
+    330,
+    828,
+    342
+   ],
+   "px": 59,
+   "score": 23.0,
+   "frames flagged": 53,
+   "peak frame": 121,
+   "first": 0,
+   "last": 148
+  },
+  {
+   "box": [
+    733,
+    459,
+    738,
+    470
+   ],
+   "px": 33,
+   "score": 15.7,
+   "frames flagged": 15,
+   "peak frame": 105,
+   "first": 98,
+   "last": 112
+  },
+  {
+   "box": [
+    690,
+    604,
+    697,
+    610
+   ],
+   "px": 24,
+   "score": 15.0,
+   "frames flagged": 8,
+   "peak frame": 136,
+   "first": 134,
+   "last": 147
+  },
+  {
+   "box": [
+    699,
+    626,
+    702,
+    638
+   ],
+   "px": 33,
+   "score": 14.1,
+   "frames flagged": 32,
+   "peak frame": 115,
+   "first": 19,
+   "last": 160
+  },
+  {
+   "box": [
+    379,
+    228,
+    385,
+    232
+   ],
+   "px": 15,
+   "score": 12.6,
+   "frames flagged": 12,
+   "peak frame": 160,
+   "first": 150,
+   "last": 162
+  },
+  {
+   "box": [
+    696,
+    522,
+    702,
+    533
+   ],
+   "px": 29,
+   "score": 11.4,
+   "frames flagged": 31,
+   "peak frame": 34,
+   "first": 30,
+   "last": 171
+  },
+  {
+   "box": [
+    734,
+    618,
+    742,
+    627
+   ],
+   "px": 42,
+   "score": 10.3,
+   "frames flagged": 31,
+   "peak frame": 13,
+   "first": 4,
+   "last": 171
+  },
+  {
+   "box": [
+    968,
+    113,
+    976,
+    115
+   ],
+   "px": 15,
+   "score": 8.6,
+   "frames flagged": 13,
+   "peak frame": 150,
+   "first": 145,
+   "last": 157
+  },
+  {
+   "box": [
+    1032,
+    271,
+    1038,
+    279
+   ],
+   "px": 16,
+   "score": 5.2,
+   "frames flagged": 27,
+   "peak frame": 122,
+   "first": 53,
+   "last": 171
+  },
+  {
+   "box": [
+    717,
+    633,
+    726,
+    638
+   ],
+   "px": 16,
+   "score": 3.8,
+   "frames flagged": 18,
+   "peak frame": 60,
+   "first": 8,
+   "last": 137
+  }
+ ]
+}

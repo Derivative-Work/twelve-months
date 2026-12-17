@@ -1,0 +1,4 @@
+start	end	stage
+2026-12-17T02:27:33-05:00	2026-12-17T02:28:13-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v09_shout.json --composite-only
+2026-12-17T02:28:13-05:00	2026-12-17T02:32:44-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only
+2026-12-17T02:32:44-05:00	2026-12-17T02:37:40-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_open.json --composite-only

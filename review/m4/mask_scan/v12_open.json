@@ -1,0 +1,51 @@
+{
+ "clip": "v12_open",
+ "shot": "TM66",
+ "frames": 172,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    513,
+    389,
+    525,
+    421
+   ],
+   "px": 226,
+   "score": 1839.6,
+   "frames flagged": 96,
+   "peak frame": 81,
+   "first": 19,
+   "last": 114
+  },
+  {
+   "box": [
+    438,
+    414,
+    449,
+    482
+   ],
+   "px": 249,
+   "score": 176.4,
+   "frames flagged": 158,
+   "peak frame": 27,
+   "first": 0,
+   "last": 171
+  },
+  {
+   "box": [
+    465,
+    445,
+    477,
+    482
+   ],
+   "px": 118,
+   "score": 167.6,
+   "frames flagged": 70,
+   "peak frame": 52,
+   "first": 19,
+   "last": 106
+  }
+ ]
+}

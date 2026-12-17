@@ -1,0 +1,38 @@
+=== 03:27:55 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4
+copilot on bass: 11 puffs
+assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs.mp4 (172 frames, 11 puffs)
+=== 03:28:03 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v04_open.json --video assets/gen/lipsync/faces/verse_04/v04_open/comp_s1225.mp4
+copilot on bass: 14 puffs
+assets/gen/lipsync/faces/verse_04/v04_open/comp_s1225_puffs.mp4 (172 frames, 14 puffs)
+=== 03:28:13 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v05_open.json --video assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4
+copilot on bass: 3 puffs
+assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225_puffs.mp4 (172 frames, 3 puffs)
+=== 03:28:18 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v06_open.json --video assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4
+copilot on bass: 4 puffs
+assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225_puffs.mp4 (252 frames, 4 puffs)
+=== 03:28:25 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v08_open.json --video assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4
+copilot on bass: 5 puffs
+assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs.mp4 (172 frames, 5 puffs)
+=== 03:28:32 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v09_open.json --video assets/gen/lipsync/faces/verse_09_snap/v09_open/comp_s1225.mp4
+copilot on bass: 2 puffs
+assets/gen/lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs.mp4 (172 frames, 2 puffs)
+=== 03:28:37 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v10_open.json --video assets/gen/lipsync/faces/verse_10/v10_open/comp_s1225.mp4
+copilot on bass: 3 puffs
+assets/gen/lipsync/faces/verse_10/v10_open/comp_s1225_puffs.mp4 (172 frames, 3 puffs)
+=== 03:28:42 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v11_open.json --video assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4
+copilot on bass: 2 puffs
+assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225_puffs.mp4 (252 frames, 2 puffs)
+=== 03:28:49 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v12_open.json --video assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4
+copilot on bass: 3 puffs
+assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225_puffs.mp4 (172 frames, 3 puffs)
+Memory: lowest available 25.1 GB, peak swap 4.0 GB, peak VRAM 0.3 GB
+Power, whole run: 66 s; GPU 0.306 Wh, mean 16.7 W, peak 17.63 W, peak 270.0 MiB; UPS 3.116 Wh, mean 169.8 W, peak 288.0 W, ONLINE
+  stage 1: 8 s; GPU 0.032 Wh, mean 16.7 W, peak 16.98 W, peak 270.0 MiB; UPS 0.286 Wh, mean 145.1 W, peak 171.0 W, ONLINE
+  stage 2: 10 s; GPU 0.042 Wh, mean 16.8 W, peak 17.5 W, peak 270.0 MiB; UPS 0.386 Wh, mean 153.0 W, peak 216.0 W, ONLINE
+  stage 3: 5 s; GPU 0.018 Wh, mean 16.5 W, peak 16.91 W, peak 270.0 MiB; UPS 0.196 Wh, mean 180.0 W, peak 225.0 W, ONLINE
+  stage 4: 7 s; GPU 0.027 Wh, mean 16.3 W, peak 16.92 W, peak 270.0 MiB; UPS 0.281 Wh, mean 173.6 W, peak 288.0 W, ONLINE
+  stage 5: 7 s; GPU 0.028 Wh, mean 16.6 W, peak 17.58 W, peak 270.0 MiB; UPS 0.294 Wh, mean 189.0 W, peak 288.0 W, ONLINE
+  stage 6: 5 s; GPU 0.019 Wh, mean 16.8 W, peak 17.2 W, peak 270.0 MiB; UPS 0.196 Wh, mean 180.0 W, peak 288.0 W, ONLINE
+  stage 7: 5 s; GPU 0.019 Wh, mean 17.1 W, peak 17.61 W, peak 270.0 MiB; UPS 0.188 Wh, mean 176.4 W, peak 234.0 W, ONLINE
+  stage 8: 7 s; GPU 0.027 Wh, mean 16.4 W, peak 16.86 W, peak 270.0 MiB; UPS 0.281 Wh, mean 172.3 W, peak 279.0 W, ONLINE
+  stage 9: 5 s; GPU 0.019 Wh, mean 17.0 W, peak 17.56 W, peak 270.0 MiB; UPS 0.195 Wh, mean 184.5 W, peak 234.0 W, ONLINE

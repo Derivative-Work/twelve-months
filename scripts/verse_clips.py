@@ -15,8 +15,9 @@ words in the lead's WhisperX transcript that start with m, p or b. Takes go to a
 the defaults of both ("default_faces", "default_puffs": round 3's pick, option 3). A face with "parts" ([[start, end],
 ...] in song seconds) is driven by its drive only in those stretches, silent between them (lipsync_faces.cut): a line
 shared out among the singers (verse 6's opening; human interventions 32). The clip's or the config's "track" (true)
-makes the composite the tracked one (lipsync_faces.py). An entry's "include", "keep", "reach", "under", "drop", "still"
-and "follow" ({face name: ...}) go into that face's matte, as a face's own "follow", "over_ring" and "close" do.
+makes the composite the tracked one (lipsync_faces.py). An entry's "include", "keep", "reach", "under", "drop", "still",
+"follow", "over_ring" and "close" ({face name: ...}) go into that face's matte, as a face's own "follow", "over_ring"
+and "close" do, and "keep_props" ([face name, ...]) sets that matte option.
 Usage: .venv/bin/python -I scripts/verse_clips.py [id ...]   (default: every clip and experiment whose plate is ready)
 """
 import json
@@ -127,10 +128,13 @@ def config(entry, clip):
                                                              **({"keep": entry["keep"][f["name"]]} if f["name"] in entry.get("keep", {}) else {}),
                                                              **({"follow": f.get("follow", entry.get("follow", {}).get(f["name"]))}
                                                                 if "follow" in f or f["name"] in entry.get("follow", {}) else {}),
-                                                             **({"over_ring": f["over_ring"]} if "over_ring" in f else {}),
-                                                             **({"close": f["close"]} if "close" in f else {}),
+                                                             **({"over_ring": f.get("over_ring", entry.get("over_ring", {}).get(f["name"]))}
+                                                                if "over_ring" in f or f["name"] in entry.get("over_ring", {}) else {}),
+                                                             **({"close": f.get("close", entry.get("close", {}).get(f["name"]))}
+                                                                if "close" in f or f["name"] in entry.get("close", {}) else {}),
                                                              **({"reach": entry["reach"][f["name"]]} if f["name"] in entry.get("reach", {}) else {}),
                                                              **({"under": entry["under"][f["name"]]} if f["name"] in entry.get("under", {}) else {}),
+                                                             **({"keep_props": True} if f["name"] in entry.get("keep_props", []) else {}),
                                                              **({"drop": entry["drop"][f["name"]]} if f["name"] in entry.get("drop", {}) else {}),
                                                              **({"still": entry["still"][f["name"]]} if f["name"] in entry.get("still", {}) else {})}})
     onsets = {f"{w.strip('.,!?')} ({w.strip('.,!?')[0].lower()})": round(t, 2) for w, t in words()

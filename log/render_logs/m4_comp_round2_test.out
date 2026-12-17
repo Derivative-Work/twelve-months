@@ -1,0 +1,20 @@
+=== 02:27:33 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v09_shout.json --composite-only
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 64794, "behind px from the face take, in view": 277411, "behind px inpainted, in view": 500620, "mean IoU base/face": 0.942, "min IoU": 0.902, "grown px (all frames)": 169445}
+composite: assets/gen/lipsync/faces/verse_09/v09_shout/comp_s1225.mp4 (92 frames)
+=== 02:28:13 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only
+patch [800, 375, 935, 560] frames 9-46: shift between the clean frames [-6.800000190734863, 11.0]
+patch [800, 375, 935, 560] frames 68-115: shift between the clean frames [7.5, 1.0]
+tracked copilot_hum: {"in front (base people)": [0], "shift x": [-5.4, -0.7], "shift y": [-0.4, 0.8], "frames aligned by ECC": 150, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 151646, "behind px from the face take, in view": 391426, "behind px inpainted, in view": 491443, "mean IoU base/face": 0.94, "min IoU": 0.913, "grown px (all frames)": 3959, "closed px (all frames)": 660852}
+tracked claude: {"in front (base people)": [0], "shift x": [-2.0, -0.2], "shift y": [0.4, 2.7], "frames aligned by ECC": 163, "behind px from the faces behind, as their takes": 314673, "behind px from other frames": 58011, "behind px from the face take, in view": 1155670, "behind px inpainted, in view": 126483, "mean IoU base/face": 0.97, "min IoU": 0.953, "grown px (all frames)": 28619}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-0.9, -0.2], "shift y": [-1.3, 0.8], "frames aligned by ECC": 77, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 268311, "behind px from the face take, in view": 559711, "behind px inpainted, in view": 574034, "mean IoU base/face": 0.94, "min IoU": 0.918, "grown px (all frames)": 34038}
+composite: assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4 (172 frames)
+=== 02:32:44 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [2], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 0, "behind px from the face take, in view": 225598, "behind px inpainted, in view": 689315, "mean IoU base/face": 0.899, "min IoU": 0.827, "grown px (all frames)": 0}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 293143, "behind px from other frames": 13628, "behind px from the face take, in view": 256986, "behind px inpainted, in view": 754971, "mean IoU base/face": 0.948, "min IoU": 0.899, "grown px (all frames)": 11824}
+tracked claude: {"in front (base people)": [2], "shift x": [-8.3, -0.1], "shift y": [-4.0, 3.3], "frames aligned by ECC": 156, "behind px from the faces behind, as their takes": 208397, "behind px from other frames": 275634, "behind px from the face take, in view": 389977, "behind px inpainted, in view": 863440, "mean IoU base/face": 0.937, "min IoU": 0.892, "grown px (all frames)": 100909}
+composite: assets/gen/lipsync/faces/verse_10/v10_open/comp_s1225.mp4 (172 frames)
+Memory: lowest available 29.3 GB, peak swap 4.0 GB, peak VRAM 0.3 GB
+Power, whole run: 612 s; GPU 2.804 Wh, mean 16.5 W, peak 18.6 W, peak 270.0 MiB; UPS 24.513 Wh, mean 144.7 W, peak 297.0 W, ONLINE
+  stage 1: 40 s; GPU 0.177 Wh, mean 16.4 W, peak 17.62 W, peak 270.0 MiB; UPS 1.49 Wh, mean 137.2 W, peak 180.0 W, ONLINE
+  stage 2: 271 s; GPU 1.237 Wh, mean 16.5 W, peak 18.6 W, peak 270.0 MiB; UPS 10.721 Wh, mean 143.9 W, peak 261.0 W, ONLINE
+  stage 3: 296 s; GPU 1.349 Wh, mean 16.5 W, peak 18.0 W, peak 270.0 MiB; UPS 11.92 Wh, mean 145.9 W, peak 279.0 W, ONLINE

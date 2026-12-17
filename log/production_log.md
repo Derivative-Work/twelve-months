@@ -1937,3 +1937,149 @@ Human interventions 34 ("Yes, and keep going").
   composite before tracking laid them; the tracked composite lays the face take over the base cleared behind each
   person, so the numbers now say how far the two takes differ, not where the composite fails (stray up to 3427 px a
   frame on the pilot of verse 4, where the composite is clean). The mask sheet and the strips above are the check.
+
+## 43. 2026-12-17 — The masks checked throughout: a scan of every frame; the fills mended; all 13 clips composited again (CPU)
+
+Human interventions 35 ("Check the masks throughout").
+
+**The scan**
+
+- `scripts/mask_scan.py` (new): for each clip, every frame, the edges (Sobel) the composite has that neither the base
+  nor any face take as laid there (scaled into its crop, shifted by its saved alignment) has, by more than 60 levels;
+  pixels so flagged on at least 4 frames are joined into spots, scored (excess summed over the frames) and drawn: a
+  heat map (`review/m4/mask_scan/<id>_map.jpg`) and the top spots at their worst frame, five panels each (base,
+  composite, excess, the layers that laid each pixel, the face take as laid; `<id>_spots_<n>.jpg`), with the list in
+  `<id>.json`. `--from <dir>` scans an archived composite. About 5 s a clip.
+- It finds what the eye found: on verse 10's opening the old composite's ghost profile (score 559) and not the
+  mended one's; on verse 11's the lantern notch (3860) and not the mended one's.
+- The 13 composites before this step (archived `comp_scan_before/`, scanned again with `--from`:
+  `review/m4/mask_scan/<id>_comp_scan_before.*`) and after it, the total the sum of every spot's score:
+
+| Clip | Shot | Spots before → now | Total score before → now | Top spot before → now |
+|---|---|---|---|---|
+| v02_open | TM08 | 6 → 7 | 11973 → 1294 | 8499 [361, 322, 426, 718] → 474 [844, 600, 852, 697] |
+| v04_open | TM13 | 15 → 7 | 1958 → 277 | 858 [432, 323, 447, 367] → 130 [820, 664, 832, 718] |
+| v05_open | TM15, TM16 | 24 → 24 | 3579 → 1786 | 1521 [668, 533, 692, 607] → 411 [1136, 716, 1178, 718] |
+| v06_open | TM20, TM22 | 38 → 35 | 31100 → 9183 | 9602 [676, 448, 720, 593] → 4411 [30, 462, 85, 718] |
+| v08_open | TM30 | 12 → 11 | 2330 → 1666 | 1501 [674, 301, 769, 367] → 787 [691, 323, 747, 357] |
+| v08_shout | TM35 | 1 → 1 | 52 → 53 | 52 [412, 437, 424, 452] → 53 [412, 437, 424, 452] |
+| v09_open | TM46 | 13 → 6 | 1450 → 652 | 488 [369, 254, 384, 270] → 264 [791, 622, 798, 640] |
+| v09_shout | TM49 | 7 → 5 | 1815 → 1993 | 949 [360, 252, 399, 292] → 950 [360, 252, 399, 292] |
+| v10_open | TM54 | 9 → 9 | 6816 → 816 | 5718 [470, 531, 518, 666] → 388 [784, 331, 806, 398] |
+| v10_shout | TM58 | 13 → 12 | 3136 → 1575 | 2018 [711, 592, 823, 718] → 521 [675, 520, 746, 543] |
+| v11_open | TM62, TM64 | 8 → 8 | 1246 → 1176 | 412 [812, 592, 821, 606] → 410 [812, 592, 821, 606] |
+| v12_open | TM66 | 10 → 3 | 2971 → 2184 | 1842 [513, 389, 525, 421] → 1840 [513, 389, 525, 421] |
+| v12_shout | TM68 | 1 → 1 | 37 → 37 | 37 [259, 329, 262, 336] → 37 [259, 329, 262, 336] |
+
+  68465 in all before, 22691 after.
+
+**What it found, and why** (the fills behind the faces, `scripts/lipsync_faces.py`)
+
+- **The band between a face and the one in front** (verses 2, 4, 8, 9, 10, 11, 12): the front face's hole, where its
+  take does not reach, is filled behind it, and the fill took the face behind from other frames, where it stood
+  elsewhere (verse 4: the lead's hand, passing 65 frames later, as a pink sliver at the maintainer's sleeve, frames 0
+  to 147), took SAM's seam between two people for background, or was inpainted from what lay round it (verse 4: no
+  frame was clear between the lead's take and the pilot's, and Telea drew in the pilot's white collar, a light streak
+  down the lead's coat in 137 of 172 frames).
+- **A prop filled from frames where it hung elsewhere** (verse 6: the maintainer's lantern, borrowed into the lead's
+  fill, a white wedge down his coat; frames 200 to 230 a white blob and the lead's base hand, a silhouette, below it).
+- **Takes that draw a prop elsewhere than the base** (verse 6): the twin's take draws her lantern lower and further
+  left, cut at her crop's edge (x 684) while the base's runs 20 px past it, so two lanterns stood side by side, with
+  snow under the join (all 252 frames); the maintainer's take draws hers higher than the base, and the lead's fill
+  round it stepped.
+- **A take laid over a lantern held in front of its coat** (verse 2: the pilot, over a lantern no face holds, base
+  prop 3, a bright sliver left beside his sleeve and a dark bar across its foot; verse 10's opening: the maintainer,
+  over base props 2 and 5, whose take draws it 12 px narrower, the lantern cut off square in every frame), as on
+  verse 11 before.
+- **Gaps in the base between two people that both takes close** (verse 2: snow between the lead and the pilot, a pale
+  blue stripe down the lead's side; it lay in no hole, so the base showed).
+
+**The rules changed** (`scripts/lipsync_faces.py`; every clip composited again)
+
+- A fill borrows a frame only where that pixel was clear of everyone not behind the face and of every prop not its
+  own, by 2 px (a prop hangs in front whoever holds it).
+- Someone behind is borrowed only from within 6 frames (a quarter of a second, `NEAR_FRAMES`), the background alone
+  from any, and that only where no one else is within 4 px of the pixel in the frame being filled (verse 9's shout,
+  whose lead stands in front of another's coat, first took snow from a frame far off); people are counted with 4 px
+  round them (SAM's seam).
+- First of all, behind a face, the faces behind it as their own takes draw themselves and what they hold, nearest
+  first, where those takes are laid neither (their "under", "keep", "drop"): they are laid beside the hole as those
+  takes. Verse 4's collar streak and pink sliver went with this; the report has "behind px from the faces behind,
+  as their takes".
+- Matte `"keep_props"` (new; `verse_clips.py` passes a clip's `"keep_props": [face, ...]`): the props its person holds
+  stay as the base has them, as `"under"` would, and its take's drawing of them is never laid; its take's props over
+  none of the base's still are (verse 6's maintainer's sleigh bells, which SAM found in no base frame). Where another
+  face's take draws such a kept prop over its own person, that face's own base person stays rather than being
+  inpainted (verse 6: the twin raises her lantern, frames 205 to 220, ChatGPT's take draws it hanging low over his
+  coat, and his fill painted snow and a tan block under it); and a `"close"` band stays off the kept props of those
+  in front and off the take's drawing of them (ChatGPT's take, laid over the edge of the twin's lantern, drew it 9 px
+  wider, a white strip).
+- `scripts/verse_clips.py`: a clip's `"over_ring"` and `"close"` by face name, as its `"follow"`; `"keep_props"`.
+- `config/verse_clips.json`, each with its note: verse 6's opening, `"under"` `[[480, 640]]` on the lead (the
+  maintainer's lantern, base props 3 and 7, in front of his coat), `"keep_props"` on the twin and the maintainer,
+  `"close"` 10 on ChatGPT (the band round the twin's lantern in front of him); verse 2's, `"under"` `[[482, 478]]` and
+  `"close"` 8 on the pilot; verse 10's, `"under"` `[[500, 600]]` on the maintainer.
+
+**Tried and dropped** (each on verses 4 and 6, archived under `archive/lipsync/verse_0{4,6}/v0{4,6}_open/`)
+
+- `comp_scan_rules1/`: a hole reaching into the props of the faces behind it, with `"under"` on verse 6's lead. No change
+  on verse 4 (858, 787) or on the twin's third lantern (9602 to 9600); the maintainer's lantern worse (9242 to 12346:
+  the lead's fill now borrowed it from frames where it hung further left).
+- `comp_scan_rules2/` (with that script, `lipsync_faces_rules2.py`): the props of the faces in front that lie outside
+  their crops taken into the hole behind, and Telea kept off everyone and everything not behind. The twin's lantern
+  was cut off square at her crop's edge (23160); no change on verse 4.
+- `comp_scan_keep/`: `"close"` 8 on verse 4's pilot and lead. Its inpainting, where the pilot's take draws the lead,
+  drew the pilot's white collar into the band (858 to 1108). On verse 6, `"keep_props"` dropping every take prop: the
+  maintainer's bells broke (1702).
+- `comp_scan_near/`: the 6-frame rule. Verse 4's pink sliver gone, the streak not (859); on verse 6 the bells whole,
+  and snow and a tan block under the twin's lantern while she raises it.
+- `comp_scan_near2/`: the base's own person kept wherever its take showed someone else or a prop over it. On verse 4
+  this brought back the lead's base hand, which his take does not have, in the band at the maintainer's sleeve (779,
+  56 frames); kept only for props kept from the base.
+- `comp_scan_near3/` (verse 6): ChatGPT's `"close"` over the edge of the twin's kept lantern (13620).
+
+**Runs** (`scripts/power_run.sh`; each clip `.venv/bin/python -I scripts/lipsync_faces.py --config
+config/lipsync_verse/<id>.json --composite-only`, CPU, the old composite archived first)
+
+- Tests on verses 4 and 6, in this order: `m4_comp_rules_test` (849 s; GPU 3.88 Wh; UPS 34.2 Wh; lowest available
+  RAM 27.1 GB), `m4_comp_rules_test2` (851 s; 3.89 Wh; 34.2 Wh; 27.0 GB), `m4_comp_keep_close` (869 s; 3.98 Wh;
+  35.1 Wh; 25.4 GB), `m4_comp_near_test` (857 s; 3.88 Wh; 34.5 Wh; 26.9 GB), `m4_comp_near_test2` (880 s; 3.99 Wh;
+  35.5 Wh; 26.5 GB), `m4_comp_behind_test` (888 s; 4.06 Wh; 35.3 Wh; 26.5 GB).
+- `m4_comp_scan_all` (verse 6 and the 11 clips not yet done; 3076 s; GPU 14.15 Wh; UPS 123.4 Wh; 26.0 GB), its
+  composites archived as `comp_scan_round1/` once the last rule and the configs below came in.
+- `m4_comp_round2_test` (verse 9's shout, verse 2 and verse 10's opening, with the last rule, `"under"` and
+  `"close"`; 612 s; 2.80 Wh; 24.5 Wh; 29.3 GB): these three are final.
+- `m4_comp_scan_all2` (the other ten, final; 2833 s; GPU 13.01 Wh; UPS 114.0 Wh; 26.0 GB).
+- `m4_comp_v10s_keep`: `"keep_props"` on verse 10's shout's lead, for the side of his lantern, which his take draws
+  wider (72 s): no change, the lantern is not his; the config put back, the test composite archived
+  (`archive/lipsync/verse_10/v10_shout/comp_v10s_keep_props/`) and the one before it restored.
+
+**What is left** (checked at 1:1 and 2x)
+
+- Verse 6: the lead's coat at the frame's left edge, cut straight against the snow where "follow" brings in the base's
+  own coat from outside his crop (4411, as before); a short dark line or step where his hair meets the maintainer's
+  (1235; at 2x the grey fringes of before are gone); a step at the top corner where the twin's lantern meets
+  ChatGPT's (846); the twin's cheek against ChatGPT (639).
+- Verse 8's opening: a thin light line along the lead's shoulder where it meets the pilot (787, 60 frames, from 167).
+- Verse 9's shout: the grey arc above the lead's hair (950; log 42's faint smudge, left as it was), and his coat's
+  right edge straighter than the base's against the snow (906; the dark blotches in the snow there are gone).
+- Verse 10's shout: his ringed hand smudged brown over the knuckles, frames 27 to 91 (521), where his take's hand
+  sits lower than the base's and the fill paints the gap; the lantern's side face drawn wider than the base, a
+  second edge down its right (402). Both were there before.
+- Verse 12's opening: the twin's braid against the sky a few px off the base's (1840), drawn so by the pilot's take;
+  at 3x it reads as hair.
+- Verse 5: a 2 px blue line along the bottom edge of the frame (411) and a faint outline round the lead's knuckles
+  (259); verse 11: the corner stub of log 42 (410).
+
+**Breath puffs, frames, the reel, the sheets**
+
+- `m4_verse_puffs6` (the nine openings, as in log 42; 66 s; lowest available RAM 25.1 GB): 11, 14, 3, 4, 5, 2, 3, 2
+  and 3 puffs.
+- `.venv/bin/python -I scripts/verse_review.py frames reel`: `review/m4/verse_clips_frames_{a,b,c}.jpg`,
+  `review/m4/verse_clips_reel.mp4` (83.18 s, 13 clips, 59.0 MB) and the copy to send at CRF 24
+  (`verse_clips_reel_send.mp4`, 18.3 MB).
+- `.venv/bin/python -I scripts/mask_review.py` -> `review/m4/masks_before_after.jpg` (log 42's 12 spots: as clean as
+  they were, TM20's hair cleaner).
+- `.venv/bin/python -I scripts/mask_scan_fixes.py` (new) -> `review/m4/mask_scan_fixes.jpg`: the main fixes, before
+  and now.
+- `.venv/bin/python -I scripts/mask_scan.py <id>` on all 13 -> `review/m4/mask_scan/`.

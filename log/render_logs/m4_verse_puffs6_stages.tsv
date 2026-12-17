@@ -1,0 +1,10 @@
+start	end	stage
+2026-12-17T03:27:55-05:00	2026-12-17T03:28:03-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4
+2026-12-17T03:28:03-05:00	2026-12-17T03:28:13-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v04_open.json --video assets/gen/lipsync/faces/verse_04/v04_open/comp_s1225.mp4
+2026-12-17T03:28:13-05:00	2026-12-17T03:28:18-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v05_open.json --video assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4
+2026-12-17T03:28:18-05:00	2026-12-17T03:28:25-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v06_open.json --video assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4
+2026-12-17T03:28:25-05:00	2026-12-17T03:28:32-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v08_open.json --video assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4
+2026-12-17T03:28:32-05:00	2026-12-17T03:28:37-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v09_open.json --video assets/gen/lipsync/faces/verse_09_snap/v09_open/comp_s1225.mp4
+2026-12-17T03:28:37-05:00	2026-12-17T03:28:42-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v10_open.json --video assets/gen/lipsync/faces/verse_10/v10_open/comp_s1225.mp4
+2026-12-17T03:28:42-05:00	2026-12-17T03:28:49-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v11_open.json --video assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4
+2026-12-17T03:28:49-05:00	2026-12-17T03:28:54-05:00	.venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v12_open.json --video assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4

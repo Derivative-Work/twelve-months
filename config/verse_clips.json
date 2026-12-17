@@ -286,7 +286,20 @@
           ]
         }
       ],
-      "patch_note": "The base take itself has a translucent hand gesturing over ChatGPT's coat beside the maintainer's lantern hand, frames 10-44 and 70-112, and into the maintainer's matte beside it (human interventions 32: \"the maintainer on ChatGPT's standin shows ghosting\"); ChatGPT has no face take, so the coat there comes from the clean frames either side of each run (lipsync_faces.py \"patch\")."
+      "patch_note": "The base take itself has a translucent hand gesturing over ChatGPT's coat beside the maintainer's lantern hand, frames 10-44 and 70-112, and into the maintainer's matte beside it (human interventions 32: \"the maintainer on ChatGPT's standin shows ghosting\"); ChatGPT has no face take, so the coat there comes from the clean frames either side of each run (lipsync_faces.py \"patch\").",
+      "close": {
+        "copilot_hum": 8
+      },
+      "close_note": "The pilot's take is kept 6 px off the lead's base person and lantern in front of him; there the base shows snow between them where both takes draw them closer, a pale blue stripe down the lead's side and his lantern's edge (scripts/mask_scan.py); \"close\" lays the pilot's take there (production log 43).",
+      "under": {
+        "copilot_hum": [
+          [
+            482,
+            478
+          ]
+        ]
+      },
+      "under_note": "A lantern held in front of the pilot's coat (base prop 3, no face's own): his take, drawing his sleeve further left, was laid over most of it, and the rest showed as a bright sliver beside his sleeve with a dark bar across its foot (scripts/mask_scan.py; production log 43)."
     },
     {
       "id": "v04_open",
@@ -434,7 +447,25 @@
           }
         ]
       },
-      "drop_note": "The maintainer's take paints a crimson collar under the lead's chin, frames 158-178, and her matte's grow band took it into her layer; there nothing of her take is used, and what lies behind comes from other frames or is inpainted (human interventions 32: TM20; lipsync_faces.py matte \"drop\"; production log 41). A \"keep\" box first left the base's own coat collar there, in fragments."
+      "drop_note": "The maintainer's take paints a crimson collar under the lead's chin, frames 158-178, and her matte's grow band took it into her layer; there nothing of her take is used, and what lies behind comes from other frames or is inpainted (human interventions 32: TM20; lipsync_faces.py matte \"drop\"; production log 41). A \"keep\" box first left the base's own coat collar there, in fragments.",
+      "under": {
+        "claude_part_bs": [
+          [
+            480,
+            640
+          ]
+        ]
+      },
+      "under_note": "The maintainer's lantern hangs in front of the lead's coat, and his take, laid last and moved by \"follow\", covered its left side with his coat; its fill showed a bright wedge and a white blob below it in every frame (scripts/mask_scan.py; lipsync_faces.py matte \"under\"; production log 43).",
+      "keep_props": [
+        "gemini_part",
+        "oss_psyll"
+      ],
+      "keep_props_note": "The twin's take draws her lantern lower and further left than the base, cut at her crop's edge (x 684) while the base's runs 20 px past it: two lanterns side by side, with snow showing under the join; the maintainer's take draws hers higher than the base, and the fills round it showed as a white wedge and a step down the lead's coat. Both keep their lanterns as the base has them, and their takes' are not laid (scripts/mask_scan.py; lipsync_faces.py matte \"keep_props\"; production log 43).",
+      "close": {
+        "chatgpt_part": 10
+      },
+      "close_note": "ChatGPT's take is kept off the band round the twin's lantern in front of him, and his fill there showed as a pale outline round its right side and snow under it (scripts/mask_scan.py); \"close\" lays his take there (production log 43)."
     },
     {
       "id": "v08_open",
@@ -785,7 +816,16 @@
         "oss_psyll",
         "claude"
       ],
-      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last."
+      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last.",
+      "under": {
+        "oss_psyll": [
+          [
+            500,
+            600
+          ]
+        ]
+      },
+      "under_note": "The lantern held in front of the maintainer's coat (base props 2 and 5): her take draws it about 12 px narrower, and her coat was laid over the base lantern's right side, cutting it off square in every frame (scripts/mask_scan.py; production log 43)."
     },
     {
       "id": "v10_shout",

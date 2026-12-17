@@ -110,7 +110,8 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "close": 10
       }
     },
     {
@@ -152,7 +153,8 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "keep_props": true
       }
     },
     {
@@ -183,6 +185,7 @@
         ],
         "grow": 40,
         "grow_top": 360,
+        "keep_props": true,
         "drop": [
           {
             "shape": [
@@ -241,7 +244,13 @@
         ],
         "grow": 40,
         "grow_top": 360,
-        "follow": 64
+        "follow": 64,
+        "under": [
+          [
+            480,
+            640
+          ]
+        ]
       }
     }
   ],

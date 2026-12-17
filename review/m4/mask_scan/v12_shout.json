@@ -1,0 +1,23 @@
+{
+ "clip": "v12_shout",
+ "shot": "TM68",
+ "frames": 92,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    259,
+    329,
+    262,
+    336
+   ],
+   "px": 16,
+   "score": 36.8,
+   "frames flagged": 46,
+   "peak frame": 53,
+   "first": 1,
+   "last": 60
+  }
+ ]
+}

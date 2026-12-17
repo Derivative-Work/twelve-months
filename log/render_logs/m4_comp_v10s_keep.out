@@ -1,0 +1,6 @@
+=== 03:26:16 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_shout.json --composite-only
+tracked claude: {"in front (base people)": [1, 2], "shift x": [-20.0, -0.3], "shift y": [-4.3, -0.0], "frames aligned by ECC": 43, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 186255, "behind px from the face take, in view": 161043, "behind px inpainted, in view": 752563, "mean IoU base/face": 0.891, "min IoU": 0.778, "grown px (all frames)": 60096}
+composite: assets/gen/lipsync/faces/verse_10/v10_shout/comp_s1225.mp4 (92 frames)
+Memory: lowest available 31.7 GB, peak swap 4.0 GB, peak VRAM 0.3 GB
+Power, whole run: 72 s; GPU 0.333 Wh, mean 16.6 W, peak 18.63 W, peak 270.0 MiB; UPS 2.812 Wh, mean 145.3 W, peak 234.0 W, ONLINE
+  stage 1: 67 s; GPU 0.304 Wh, mean 16.6 W, peak 17.91 W, peak 270.0 MiB; UPS 2.669 Wh, mean 144.7 W, peak 189.0 W, ONLINE

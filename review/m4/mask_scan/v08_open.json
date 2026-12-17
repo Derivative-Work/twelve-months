@@ -1,0 +1,163 @@
+{
+ "clip": "v08_open",
+ "shot": "TM30",
+ "frames": 172,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    691,
+    323,
+    747,
+    357
+   ],
+   "px": 269,
+   "score": 787.0,
+   "frames flagged": 60,
+   "peak frame": 77,
+   "first": 30,
+   "last": 169
+  },
+  {
+   "box": [
+    435,
+    363,
+    452,
+    420
+   ],
+   "px": 290,
+   "score": 307.5,
+   "frames flagged": 117,
+   "peak frame": 136,
+   "first": 20,
+   "last": 152
+  },
+  {
+   "box": [
+    802,
+    584,
+    805,
+    695
+   ],
+   "px": 221,
+   "score": 231.2,
+   "frames flagged": 77,
+   "peak frame": 108,
+   "first": 29,
+   "last": 124
+  },
+  {
+   "box": [
+    542,
+    232,
+    551,
+    240
+   ],
+   "px": 45,
+   "score": 178.1,
+   "frames flagged": 128,
+   "peak frame": 168,
+   "first": 1,
+   "last": 171
+  },
+  {
+   "box": [
+    699,
+    301,
+    708,
+    315
+   ],
+   "px": 80,
+   "score": 61.2,
+   "frames flagged": 10,
+   "peak frame": 18,
+   "first": 15,
+   "last": 30
+  },
+  {
+   "box": [
+    402,
+    489,
+    409,
+    525
+   ],
+   "px": 64,
+   "score": 46.1,
+   "frames flagged": 68,
+   "peak frame": 64,
+   "first": 0,
+   "last": 169
+  },
+  {
+   "box": [
+    1149,
+    423,
+    1155,
+    429
+   ],
+   "px": 18,
+   "score": 15.6,
+   "frames flagged": 35,
+   "peak frame": 113,
+   "first": 88,
+   "last": 125
+  },
+  {
+   "box": [
+    665,
+    274,
+    670,
+    280
+   ],
+   "px": 20,
+   "score": 12.5,
+   "frames flagged": 25,
+   "peak frame": 169,
+   "first": 34,
+   "last": 171
+  },
+  {
+   "box": [
+    384,
+    691,
+    392,
+    698
+   ],
+   "px": 33,
+   "score": 10.1,
+   "frames flagged": 69,
+   "peak frame": 46,
+   "first": 2,
+   "last": 171
+  },
+  {
+   "box": [
+    450,
+    353,
+    454,
+    360
+   ],
+   "px": 16,
+   "score": 8.7,
+   "frames flagged": 27,
+   "peak frame": 139,
+   "first": 41,
+   "last": 157
+  },
+  {
+   "box": [
+    674,
+    301,
+    682,
+    310
+   ],
+   "px": 31,
+   "score": 7.7,
+   "frames flagged": 31,
+   "peak frame": 33,
+   "first": 30,
+   "last": 171
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "clip": "v09_shout",
+ "shot": "TM49",
+ "frames": 92,
+ "thresh": 60,
+ "min_frames": 4,
+ "spots": [
+  {
+   "box": [
+    360,
+    252,
+    399,
+    292
+   ],
+   "px": 473,
+   "score": 950.3,
+   "frames flagged": 92,
+   "peak frame": 47,
+   "first": 0,
+   "last": 91
+  },
+  {
+   "box": [
+    482,
+    515,
+    498,
+    612
+   ],
+   "px": 578,
+   "score": 906.4,
+   "frames flagged": 78,
+   "peak frame": 26,
+   "first": 0,
+   "last": 91
+  },
+  {
+   "box": [
+    461,
+    678,
+    471,
+    700
+   ],
+   "px": 118,
+   "score": 78.7,
+   "frames flagged": 16,
+   "peak frame": 55,
+   "first": 43,
+   "last": 82
+  },
+  {
+   "box": [
+    389,
+    339,
+    396,
+    349
+   ],
+   "px": 43,
+   "score": 52.4,
+   "frames flagged": 11,
+   "peak frame": 30,
+   "first": 26,
+   "last": 38
+  },
+  {
+   "box": [
+    239,
+    435,
+    243,
+    443
+   ],
+   "px": 16,
+   "score": 5.3,
+   "frames flagged": 29,
+   "peak frame": 61,
+   "first": 38,
+   "last": 91
+  }
+ ]
+}

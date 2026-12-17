@@ -422,3 +422,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** verse 8's plate redrawn (snap_arm2 s1226: the forearm across his coat with its own outline, cuff and
   shadow, the elbow low behind Gemini's shoulder), its clip made again; `v08_open` and `v09_open` now take the snap
   plates and the snapper (`config/verse_clips.json`); the composited-arm takes and the superseded composites archived.
+
+## 35. 2026-12-17 — Check the masks throughout
+
+- **What:** on the reel, the mask sheet (`review/m4/masks_before_after.jpg`) and the G1f sheet, sent with the 12 px
+  correction and the open approvals (production log 42): "Check the masks throughout".
+- **Why:** the before-and-after sheet showed only the twelve spots flagged by eye; the masks between them had not
+  been checked frame by frame, clip by clip.
+- **Effect:** `scripts/mask_scan.py` (new) checks every frame of the 13 clips for edges the composite has that
+  neither the base nor any take laid there has; the faults it found came from the fills behind the faces, whose
+  rules were mended, and every clip was composited again (production log 43).
