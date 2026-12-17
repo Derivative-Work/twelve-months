@@ -1,0 +1,82 @@
+{
+  "name": "m4_comp_follow_under",
+  "run": {
+    "window": [
+      "2026-12-16T22:58:27-05:00",
+      "2026-12-16T23:10:42-05:00"
+    ],
+    "seconds": 735.6,
+    "gpu": {
+      "energy_wh": 3.421,
+      "samples": 736,
+      "peak_power_w": 18.38,
+      "mean_power_w": 16.7,
+      "peak_mem_mib": 270.0,
+      "peak_util_pct": 91.0
+    },
+    "ups": {
+      "energy_wh": 29.473,
+      "samples": 734,
+      "failed_samples": 0,
+      "peak_power_w": 279.0,
+      "mean_power_w": 144.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T22:58:30-05:00",
+        "2026-12-16T23:03:19-05:00"
+      ],
+      "seconds": 289.0,
+      "gpu": {
+        "energy_wh": 1.344,
+        "samples": 289,
+        "peak_power_w": 18.12,
+        "mean_power_w": 16.8,
+        "peak_mem_mib": 270.0,
+        "peak_util_pct": 91.0
+      },
+      "ups": {
+        "energy_wh": 11.5,
+        "samples": 289,
+        "failed_samples": 0,
+        "peak_power_w": 189.0,
+        "mean_power_w": 143.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-16T23:03:19-05:00",
+        "2026-12-16T23:10:38-05:00"
+      ],
+      "seconds": 439.0,
+      "gpu": {
+        "energy_wh": 2.036,
+        "samples": 439,
+        "peak_power_w": 18.38,
+        "mean_power_w": 16.7,
+        "peak_mem_mib": 270.0,
+        "peak_util_pct": 85.0
+      },
+      "ups": {
+        "energy_wh": 17.644,
+        "samples": 439,
+        "failed_samples": 0,
+        "peak_power_w": 279.0,
+        "mean_power_w": 145.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v11_open.json --composite-only"
+    }
+  ]
+}

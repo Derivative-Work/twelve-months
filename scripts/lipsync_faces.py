@@ -66,7 +66,10 @@ plate is made of several LongCat takes composited.
         and "image", a still at the take's size, or "frame", the take's own}) lays that still inside the shape in
         every frame, as "include" does the take (verse 9's snapper's take swells his coat into the background cleared
         below his raised elbow and back); a "poly" still's "lift" moves vertices over the frames (still_weights). A face's "grow" never takes a person a face behind it has laid (verse 9's
-        maintainer grew over the snapper's raised elbow and cut it off square). A matte's "reach"
+        maintainer grew over the snapper's raised elbow and cut it off square). A matte's "under" ([[x, y], ...]: points on
+        the base's props, as "hold" gives them) names props that stand in front of its person: neither its take nor
+        its hole comes within "under_ring" px (default 4) of them (verse 11: the pilot's take drew his coat over the
+        edge of ChatGPT's lantern, the maintainer's her jacket over the pilot's). A matte's "reach"
         ([[x, y], ...]) names base people with no face take who stand behind it: its hole reaches into their edge as
         into a face's behind it (verse 9's shout: the fringe of the lead's hair, which SAM leaves out of the base's
         matte, stayed as a dark ring on the white scarf of the pilot behind him). A matte's
@@ -667,6 +670,14 @@ def tracked(cfg, out_dir, seed, base):
         seen = [j for j in range(len(mc)) if j != kc and who(j) in behind]  # its view of the people behind it
         f_al = np.empty((n, h, w, 3), np.uint8)
         b_own, b_guard, b_front = (np.zeros((n, h, w), bool) for _ in range(3))
+        # the props that stand in front of this person (points on the base's props, as "hold" gives them; verse 11:
+        # the pilot's take drew his coat over the edge of ChatGPT's lantern, the maintainer's her jacket over the
+        # pilot's), with "under_ring" px round them, SAM's props stopping 2 to 3 px inside their rim
+        under = set()
+        for x, y in m.get("under", []):
+            on = [i for i in range(pbase.shape[1]) if pbase[:, i, y, x].any()]
+            under |= set(np.nonzero(pbase[:, on[0], y, x])[0].tolist()) if on else set()
+        b_under = np.zeros((n, h, w), bool)
         close = m.get("close")
         if close:  # what the take may never be laid over, even to close the band: the base's people with no take of
             # their own standing in front (with their "over_ring") and the props that are neither its own nor the
@@ -698,6 +709,8 @@ def tracked(cfg, out_dir, seed, base):
                 ov = ndimage.binary_dilation(mb[over, i][(slice(None),) + sl].any(0), structure=disk(m.get("over_ring", r)))
                 b_front[i] |= ov
                 b_guard[i] |= ov
+            if under:
+                b_under[i] = ndimage.binary_dilation(pb(under, i)[sl], structure=disk(m.get("under_ring", 4)))
             if close:
                 b_block[i] = (mb[nf, i].any(0) if nf else np.zeros((H, W), bool))[sl] | pb(set(range(len(pbase))) - ob - fp, i)[sl]
                 if over:
@@ -743,7 +756,7 @@ def tracked(cfg, out_dir, seed, base):
             wk = shape_mask([kp["shape"]], face["crop"], H, W)
             a_, b_ = kp.get("frames", [0, n - 1])
             keep[a_:b_ + 1] = np.maximum(keep[a_:b_ + 1], wk)
-        hole &= ~(keep > 0.5)
+        hole &= ~(keep > 0.5) & ~b_under
         drop = np.zeros((n, h, w), bool)  # what the take shows there is never used: matte "drop" (shape, frames)
         for kp in m.get("drop", []):
             wk = shape_mask([kp["shape"]], face["crop"], H, W) > 0.5
@@ -770,7 +783,7 @@ def tracked(cfg, out_dir, seed, base):
             transient[i] = cv2.dilate(tr.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))) > 0
         transient |= drop
         del med
-        takes[face["name"]] = dict(still_w=still_w, b_block=b_block if close else None, c_front=c_front if close else None, keep=keep, drop=drop, transient=transient, c_seen=c_seen, n_seen=len(seen), f=f_al, shift=d, b_own=b_own, b_guard=b_guard, b_front=b_front, c_own=c_own,
+        takes[face["name"]] = dict(still_w=still_w, b_block=b_block if close else None, c_front=c_front if close else None, keep=keep, drop=drop, b_under=b_under, transient=transient, c_seen=c_seen, n_seen=len(seen), f=f_al, shift=d, b_own=b_own, b_guard=b_guard, b_front=b_front, c_own=c_own,
                                    c_others=c_others, c_bad=c_bad, hole=hole,
                                    # clear: twice as far off this person (SAM's mattes leave out the fringe and the snow on
                                    # the hair, which came back as hatching from other frames: verse 9's shout) and off the
@@ -889,9 +902,9 @@ def tracked(cfg, out_dir, seed, base):
             t["report"]["follow x"] = [round(float(e[:, 0].min()), 1), round(float(e[:, 0].max()), 1)]
             t["report"]["follow y"] = [round(float(e[:, 1].min()), 1), round(float(e[:, 1].max()), 1)]
         for i in range(n):
-            u = t["c_own"][i] & ~t["b_front"][i] & ~(t["keep"][i] > 0.5)
+            u = t["c_own"][i] & ~t["b_front"][i] & ~(t["keep"][i] > 0.5) & ~t["b_under"][i]
             ious.append((t["b_own"][i] & t["c_own"][i]).sum() / max(1, (t["b_own"][i] | t["c_own"][i]).sum()))
-            off = t["b_guard"][i] | t["b_front"][i] | ndimage.binary_dilation(t["c_others"][i], structure=disk(3))
+            off = t["b_guard"][i] | t["b_front"][i] | t["b_under"][i] | ndimage.binary_dilation(t["c_others"][i], structure=disk(3))
             if m.get("grow"):
                 diff = ndimage.gaussian_filter(np.abs(base[i, y0:y1, x0:x1].astype(np.float32) - t["f"][i]).mean(axis=2), 1.0)
                 # never over a person a face behind has laid: verse 9's maintainer, whose take shows the plate's
@@ -907,7 +920,7 @@ def tracked(cfg, out_dir, seed, base):
             if m.get("close"):  # the band between this person and those in front, which neither take nor base fills
                 gap = (ndimage.binary_dilation(u, structure=disk(m["close"])) & ~u
                        & (t["b_front"][i] | ndimage.binary_dilation(t["c_front"][i], structure=disk(4)))
-                       & ~t["b_block"][i] & ~(t["keep"][i] > 0.5) & ~t["drop"][i])
+                       & ~t["b_block"][i] & ~(t["keep"][i] > 0.5) & ~t["drop"][i] & ~t["b_under"][i])
                 oth = ndimage.binary_dilation(t["c_others"][i], structure=disk(4))  # SAM stops 2-3 px inside their rim
                 # ... and its own person's rim there, the dark line it draws round them (verse 8's snapper: round Gemini)
                 fill = (gap | (u & ndimage.binary_dilation(gap, structure=disk(4)))) & oth

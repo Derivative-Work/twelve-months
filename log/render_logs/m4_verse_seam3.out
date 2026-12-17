@@ -1,0 +1,122 @@
+=== v02_open
+copilot_hum: stray mean 3403 px, max 5882 at frame 90; frames over 300 px: 170 of 172
+copilot_hum: ghost mean 18.8 levels, max 33.1 at frame 117; worst frames [117, 118, 115] (33.1, 32.0, 32.0); band 4619 px a frame
+review: review/m4/verse_02_v02_open_v3_s1225_seam_copilot_hum.jpg
+claude: stray mean 684 px, max 2925 at frame 92; frames over 300 px: 87 of 172
+claude: ghost mean 34.4 levels, max 60.8 at frame 114; worst frames [114, 72, 109] (60.8, 60.0, 60.0); band 3445 px a frame
+review: review/m4/verse_02_v02_open_v3_s1225_seam_claude.jpg
+oss_psyll: stray mean 1093 px, max 2483 at frame 105; frames over 300 px: 137 of 172
+oss_psyll: ghost mean 28.6 levels, max 46.9 at frame 84; worst frames [84, 85, 86] (46.9, 44.1, 42.9); band 4181 px a frame
+review: review/m4/verse_02_v02_open_v3_s1225_seam_oss_psyll.jpg
+=== v04_open
+copilot_hum: stray mean 3427 px, max 11706 at frame 125; frames over 300 px: 164 of 172
+copilot_hum: ghost mean 14.3 levels, max 28.0 at frame 127; worst frames [127, 121, 126] (28.0, 27.8, 27.7); band 4570 px a frame
+review: review/m4/verse_04_v04_open_s1225_seam_copilot_hum.jpg
+claude: stray mean 393 px, max 1843 at frame 153; frames over 300 px: 64 of 172
+claude: ghost mean 23.9 levels, max 43.1 at frame 151; worst frames [151, 150, 152] (43.1, 42.0, 41.1); band 4441 px a frame
+review: review/m4/verse_04_v04_open_s1225_seam_claude.jpg
+oss_psyll: stray mean 5 px, max 80 at frame 89; frames over 300 px: 0 of 172
+oss_psyll: ghost mean 12.6 levels, max 21.8 at frame 134; worst frames [134, 137, 135] (21.8, 21.6, 21.4); band 3449 px a frame
+review: review/m4/verse_04_v04_open_s1225_seam_oss_psyll.jpg
+=== v05_open
+copilot_hum: stray mean 2884 px, max 6383 at frame 34; frames over 300 px: 155 of 172
+copilot_hum: ghost mean 12.2 levels, max 21.8 at frame 11; worst frames [11, 10, 12] (21.8, 21.5, 20.4); band 2625 px a frame
+review: review/m4/verse_05_v05_open_s1225_seam_copilot_hum.jpg
+oss_psyll: stray mean 2558 px, max 8681 at frame 141; frames over 300 px: 154 of 172
+oss_psyll: ghost mean 22.8 levels, max 40.1 at frame 140; worst frames [140, 139, 138] (40.1, 36.9, 36.2); band 4142 px a frame
+review: review/m4/verse_05_v05_open_s1225_seam_oss_psyll.jpg
+claude: stray mean 1182 px, max 6114 at frame 76; frames over 300 px: 124 of 172
+claude: ghost mean 29.5 levels, max 56.7 at frame 71; worst frames [71, 75, 145] (56.7, 53.2, 52.0); band 5545 px a frame
+review: review/m4/verse_05_v05_open_s1225_seam_claude.jpg
+=== v06_open
+copilot_hum: stray mean 708 px, max 1932 at frame 121; frames over 300 px: 192 of 252
+copilot_hum: ghost mean 32.5 levels, max 58.5 at frame 126; worst frames [126, 132, 117] (58.5, 53.8, 52.6); band 2750 px a frame
+review: review/m4/verse_06_v06_open_s1225_seam_copilot_hum.jpg
+chatgpt_part: stray mean 2005 px, max 4748 at frame 106; frames over 300 px: 236 of 252
+chatgpt_part: ghost mean 15.8 levels, max 33.4 at frame 91; worst frames [91, 93, 92] (33.4, 32.9, 32.7); band 3535 px a frame
+review: review/m4/verse_06_v06_open_s1225_seam_chatgpt_part.jpg
+gemini_part: stray mean 2179 px, max 11474 at frame 212; frames over 300 px: 205 of 252
+gemini_part: ghost mean 18.2 levels, max 33.3 at frame 225; worst frames [225, 224, 226] (33.3, 30.1, 30.0); band 4253 px a frame
+review: review/m4/verse_06_v06_open_s1225_seam_gemini_part.jpg
+oss_psyll: stray mean 379 px, max 1273 at frame 228; frames over 300 px: 161 of 252
+oss_psyll: ghost mean 27.2 levels, max 55.8 at frame 210; worst frames [210, 214, 211] (55.8, 55.0, 51.2); band 3858 px a frame
+review: review/m4/verse_06_v06_open_s1225_seam_oss_psyll.jpg
+claude_part_bs: stray mean 7102 px, max 18753 at frame 251; frames over 300 px: 240 of 252
+claude_part_bs: ghost mean 59.5 levels, max 89.9 at frame 120; worst frames [120, 114, 115] (89.9, 88.2, 86.1); band 4053 px a frame
+review: review/m4/verse_06_v06_open_s1225_seam_claude_part_bs.jpg
+=== v08_open
+copilot_hum: stray mean 1704 px, max 3743 at frame 70; frames over 300 px: 167 of 172
+copilot_hum: ghost mean 14.9 levels, max 36.1 at frame 80; worst frames [80, 77, 75] (36.1, 29.4, 28.1); band 4066 px a frame
+review: review/m4/verse_08_snap_v08_open_s1225_seam_copilot_hum.jpg
+Traceback (most recent call last):
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_seam.py", line 122, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_seam.py", line 62, in main
+    ft = frames(out_dir / f"{face['name']}_s{a.seed}.mp4")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/lipsync_seam.py", line 27, in frames
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', 'assets/gen/lipsync/faces/verse_08_snap/v08_open/chatgpt_snap_s1225.mp4']' returned non-zero exit status 1.
+=== v08_shout
+claude: stray mean 23 px, max 155 at frame 19; frames over 300 px: 0 of 92
+claude: ghost mean 32.5 levels, max 43.2 at frame 87; worst frames [87, 84, 60] (43.2, 43.0, 42.8); band 4100 px a frame
+review: review/m4/verse_08_v08_shout_s1225_seam_claude.jpg
+=== v09_open
+copilot_hum: stray mean 78 px, max 400 at frame 56; frames over 300 px: 6 of 172
+copilot_hum: ghost mean 9.4 levels, max 17.8 at frame 89; worst frames [89, 87, 88] (17.8, 17.6, 17.5); band 4037 px a frame
+review: review/m4/verse_09_snap_v09_open_s1225_seam_copilot_hum.jpg
+chatgpt_snap: stray mean 906 px, max 4102 at frame 140; frames over 300 px: 61 of 172
+chatgpt_snap: ghost mean 25.2 levels, max 33.7 at frame 152; worst frames [152, 153, 151] (33.7, 33.6, 33.2); band 4960 px a frame
+review: review/m4/verse_09_snap_v09_open_s1225_seam_chatgpt_snap.jpg
+oss_psyll: stray mean 55 px, max 542 at frame 134; frames over 300 px: 5 of 172
+oss_psyll: ghost mean 13.7 levels, max 28.0 at frame 143; worst frames [143, 144, 145] (28.0, 27.0, 26.9); band 2690 px a frame
+review: review/m4/verse_09_snap_v09_open_s1225_seam_oss_psyll.jpg
+claude: stray mean 6 px, max 109 at frame 136; frames over 300 px: 0 of 172
+claude: ghost mean 16.2 levels, max 22.4 at frame 35; worst frames [35, 80, 85] (22.4, 22.2, 22.1); band 2973 px a frame
+review: review/m4/verse_09_snap_v09_open_s1225_seam_claude.jpg
+=== v09_shout
+claude: stray mean 647 px, max 1793 at frame 78; frames over 300 px: 55 of 92
+claude: ghost mean 33.6 levels, max 48.5 at frame 39; worst frames [39, 38, 46] (48.5, 48.2, 46.0); band 3501 px a frame
+review: review/m4/verse_09_v09_shout_s1225_seam_claude.jpg
+=== v10_open
+copilot_hum: stray mean 1623 px, max 4335 at frame 100; frames over 300 px: 116 of 172
+copilot_hum: ghost mean 25.5 levels, max 37.5 at frame 102; worst frames [102, 101, 92] (37.5, 37.4, 37.0); band 2207 px a frame
+review: review/m4/verse_10_v10_open_s1225_seam_copilot_hum.jpg
+oss_psyll: stray mean 843 px, max 2156 at frame 108; frames over 300 px: 95 of 172
+oss_psyll: ghost mean 26.6 levels, max 45.3 at frame 103; worst frames [103, 101, 102] (45.3, 44.6, 44.5); band 5755 px a frame
+review: review/m4/verse_10_v10_open_s1225_seam_oss_psyll.jpg
+claude: stray mean 2304 px, max 4757 at frame 116; frames over 300 px: 165 of 172
+claude: ghost mean 22.8 levels, max 31.4 at frame 8; worst frames [8, 7, 53] (31.4, 30.8, 29.9); band 8640 px a frame
+review: review/m4/verse_10_v10_open_s1225_seam_claude.jpg
+=== v10_shout
+claude: stray mean 4608 px, max 10923 at frame 91; frames over 300 px: 89 of 92
+claude: ghost mean 27.1 levels, max 39.6 at frame 51; worst frames [51, 52, 62] (39.6, 39.4, 38.7); band 4520 px a frame
+review: review/m4/verse_10_v10_shout_s1225_seam_claude.jpg
+=== v11_open
+copilot_hum: stray mean 388 px, max 2061 at frame 127; frames over 300 px: 134 of 252
+copilot_hum: ghost mean 9.4 levels, max 14.1 at frame 33; worst frames [33, 34, 35] (14.1, 14.0, 13.9); band 4250 px a frame
+review: review/m4/verse_11_v11_open_s1225_seam_copilot_hum.jpg
+claude: stray mean 873 px, max 2171 at frame 85; frames over 300 px: 164 of 252
+claude: ghost mean 18.1 levels, max 29.8 at frame 40; worst frames [40, 42, 48] (29.8, 29.1, 29.0); band 3711 px a frame
+review: review/m4/verse_11_v11_open_s1225_seam_claude.jpg
+oss_psyll: stray mean 478 px, max 1261 at frame 31; frames over 300 px: 156 of 252
+oss_psyll: ghost mean 25.6 levels, max 42.6 at frame 27; worst frames [27, 114, 112] (42.6, 35.5, 35.4); band 3690 px a frame
+review: review/m4/verse_11_v11_open_s1225_seam_oss_psyll.jpg
+=== v12_open
+copilot_hum: stray mean 168 px, max 851 at frame 100; frames over 300 px: 41 of 172
+copilot_hum: ghost mean 20.5 levels, max 37.3 at frame 99; worst frames [99, 93, 101] (37.3, 36.9, 36.8); band 3475 px a frame
+review: review/m4/verse_12_v12_open_s1225_seam_copilot_hum.jpg
+claude: stray mean 6 px, max 200 at frame 9; frames over 300 px: 0 of 172
+claude: ghost mean 21.8 levels, max 27.8 at frame 46; worst frames [46, 47, 55] (27.8, 27.3, 27.0); band 2989 px a frame
+review: review/m4/verse_12_v12_open_s1225_seam_claude.jpg
+oss_psyll: stray mean 372 px, max 1110 at frame 76; frames over 300 px: 90 of 172
+oss_psyll: ghost mean 35.9 levels, max 72.0 at frame 66; worst frames [66, 67, 68] (72.0, 71.5, 70.5); band 2999 px a frame
+review: review/m4/verse_12_v12_open_s1225_seam_oss_psyll.jpg
+=== v12_shout
+claude: stray mean 116 px, max 537 at frame 75; frames over 300 px: 18 of 92
+claude: ghost mean 23.0 levels, max 41.4 at frame 86; worst frames [86, 85, 91] (41.4, 40.5, 39.9); band 3009 px a frame
+review: review/m4/verse_12_v12_shout_s1225_seam_claude.jpg

@@ -1,0 +1,56 @@
+{
+  "name": "m4_verse_puffs5",
+  "run": {
+    "window": [
+      "2026-12-16T23:35:49-05:00",
+      "2026-12-16T23:36:03-05:00"
+    ],
+    "seconds": 14.0,
+    "gpu": {
+      "energy_wh": 0.064,
+      "samples": 15,
+      "peak_power_w": 17.38,
+      "mean_power_w": 16.5,
+      "peak_mem_mib": 270.0,
+      "peak_util_pct": 15.0
+    },
+    "ups": {
+      "energy_wh": 0.459,
+      "samples": 12,
+      "failed_samples": 0,
+      "peak_power_w": 288.0,
+      "mean_power_w": 155.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-16T23:35:52-05:00",
+        "2026-12-16T23:36:00-05:00"
+      ],
+      "seconds": 8.0,
+      "gpu": {
+        "energy_wh": 0.032,
+        "samples": 8,
+        "peak_power_w": 16.81,
+        "mean_power_w": 16.3,
+        "peak_mem_mib": 270.0,
+        "peak_util_pct": 12.0
+      },
+      "ups": {
+        "energy_wh": 0.257,
+        "samples": 7,
+        "failed_samples": 0,
+        "peak_power_w": 198.0,
+        "mean_power_w": 144.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v11_open.json --video assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+=== 23:27:44 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v11_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [], "shift x": [-2.9, -1.8], "shift y": [1.2, 2.1], "frames aligned by ECC": 31, "behind px from other frames": 150, "behind px from the face take, in view": 929885, "behind px inpainted, in view": 668837, "mean IoU base/face": 0.973, "min IoU": 0.964, "grown px (all frames)": 36997}
+tracked claude: {"in front (base people)": [], "shift x": [-3.3, -0.9], "shift y": [-1.4, 0.5], "frames aligned by ECC": 123, "behind px from other frames": 275859, "behind px from the face take, in view": 1261462, "behind px inpainted, in view": 898968, "mean IoU base/face": 0.966, "min IoU": 0.955, "grown px (all frames)": 51250}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from other frames": 45906, "behind px from the face take, in view": 1280914, "behind px inpainted, in view": 470111, "mean IoU base/face": 0.972, "min IoU": 0.946, "grown px (all frames)": 10581}
+composite: assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4 (252 frames)
+Memory: lowest available 26.6 GB, peak swap 4.0 GB, peak VRAM 0.3 GB
+Power, whole run: 440 s; GPU 2.028 Wh, mean 16.6 W, peak 17.87 W, peak 270.0 MiB; UPS 17.708 Wh, mean 145.7 W, peak 252.0 W, ONLINE
+  stage 1: 433 s; GPU 1.991 Wh, mean 16.6 W, peak 17.87 W, peak 270.0 MiB; UPS 17.455 Wh, mean 145.5 W, peak 207.0 W, ONLINE

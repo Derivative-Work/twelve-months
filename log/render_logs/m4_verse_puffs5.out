@@ -1,0 +1,6 @@
+=== 23:35:52 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v11_open.json --video assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225.mp4
+copilot on bass: 2 puffs
+assets/gen/lipsync/faces/verse_11/v11_open/comp_s1225_puffs.mp4 (252 frames, 2 puffs)
+Memory: lowest available 28.7 GB, peak swap 4.0 GB, peak VRAM 0.3 GB
+Power, whole run: 14 s; GPU 0.064 Wh, mean 16.5 W, peak 17.38 W, peak 270.0 MiB; UPS 0.459 Wh, mean 155.2 W, peak 288.0 W, ONLINE
+  stage 1: 8 s; GPU 0.032 Wh, mean 16.3 W, peak 16.81 W, peak 270.0 MiB; UPS 0.257 Wh, mean 144.0 W, peak 198.0 W, ONLINE

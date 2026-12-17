@@ -737,9 +737,41 @@
             720,
             2
           ]
+        ],
+        "claude": [
+          [
+            "poly",
+            [
+              [
+                788,
+                150
+              ],
+              [
+                815,
+                150
+              ],
+              [
+                815,
+                330
+              ],
+              [
+                745,
+                330
+              ],
+              [
+                745,
+                262
+              ],
+              [
+                790,
+                205
+              ]
+            ],
+            4
+          ]
         ]
       },
-      "include_note": "SAM gave the maintainer's ringed hand to the lead behind it, so the hand came from the lead's take and the maintainer's sleeve from hers, with a dark notch at the wrist; the first box (every hand's place in the base and both takes, x 654-751, y 518-614), feathered so the lead's lapel beside it cross-fades, takes the hand from her take. The second lifts the fade at her crop's right edge (x 789) beside her lantern, which the other takes swing out to x 792, and \"paint\" fills the strip past that edge from its sides (production log 39).",
+      "include_note": "SAM gave the maintainer's ringed hand to the lead behind it, so the hand came from the lead's take and the maintainer's sleeve from hers, with a dark notch at the wrist; the first box (every hand's place in the base and both takes, x 654-751, y 518-614), feathered so the lead's lapel beside it cross-fades, takes the hand from her take. The second lifts the fade at her crop's right edge (x 789) beside her lantern, which the other takes swing out to x 792, and \"paint\" fills the strip past that edge from its sides (production log 39). The third, on the lead: his take draws his head tilted back as he sings, its jaw and chin up to 15 px right of the base's, and the strip between showed the pilot's take's own drawing of the lead's profile as a dark ghost and the lead's take's sky as blue streaks (human interventions 32: TM54); there his own take is laid, with its drawing of the pilot's coat against his face, the shape's upper left edge kept about 8 px inside the coat off the pilot's white collar (a box there blended the take's collar, drawn a few px off, with the pilot's). \"follow\" was tried first and moved his head further right (his body is what matches the base's; production log 42).",
       "paint": [
         [
           789,
@@ -780,7 +812,37 @@
       "start": 220.5,
       "end": 230.58,
       "sings": "lead",
-      "line": "In the eleventh month of outage, my true love gave to me: eleven still migrating, ten percent a-fail-"
+      "line": "In the eleventh month of outage, my true love gave to me: eleven still migrating, ten percent a-fail-",
+      "under": {
+        "copilot_hum": [
+          [
+            1115,
+            445
+          ]
+        ],
+        "oss_psyll": [
+          [
+            880,
+            524
+          ]
+        ]
+      },
+      "under_note": "The pilot's take draws his coat further right than the base, over the left edge of ChatGPT's lantern (frames 80-128, a dark wedge with a stepped edge), and the maintainer's, laid last, her jacket 3 to 5 px over the rim of the pilot's lantern (a dark notch); in the base both lanterns hang in front of them. The points are on those lanterns (lipsync_faces.py matte \"under\"; production log 42).",
+      "keep": {
+        "copilot_hum": [
+          {
+            "shape": [
+              "rect",
+              801,
+              495,
+              814,
+              600,
+              1
+            ]
+          }
+        ]
+      },
+      "keep_note": "The pilot's take draws his lantern about 4 px right of the base's, and the sliver between, his own hole, was filled from his take's view there, dark, as a stepped bite in the lantern's left rim (frame 80 and on: human interventions 32, TM62); inside the box, the rim's place over the clip (x 804-809), the base is kept (lipsync_faces.py matte \"keep\"; production log 42)."
     },
     {
       "id": "v12_open",

@@ -1861,3 +1861,79 @@ its mattes and props.
   (`base_s1225_orange_bag/`); verse 6's rejected lead takes (`archive/lipsync/verse_06/v06_open/lead_takes_rejected/`)
   and test comps (`comp_lead_b_bs/`); `tcomp6` to `archive/lipsync/verse_09/v09_shout/tcomp_tests/`. The old plates'
   own takes stay in `verse_08/v08_open`, `verse_09/v09_open`.
+
+## 42. 2026-12-16 — The flagged spots re-checked: TM54's lead, TM62's lanterns; the puffs, the frames and the reel (CPU)
+
+Human interventions 34 ("Yes, and keep going").
+
+**The flagged mask spots, on the final composites**
+
+- `scripts/mask_review.py`: a clip that has moved to another plate since takes its "before" from the out dir it had
+  (`BEFORE_OUT`: TM30's `v08_open`, now on verse 8's snap plate, from `verse_08/v08_open`); its base and "now" are the
+  new plate's. `.venv/bin/python -I scripts/mask_review.py` -> `review/m4/masks_before_after.jpg` (12 spots; made again
+  after the fixes below).
+- Clean: TM08 (the hand over ChatGPT's coat; behind the twin), TM13 (the pilot's shoulder and hat), TM20, TM30 (on the
+  snap plate) and TM68. TM49: the grey arc stays gone; a faint grey smudge on the pilot's white scarf just above the
+  lead's hair (frames 46 to 70, the fill where the base's hair sat higher than the take's), left as it is. TM58
+  (`v10_shout`, whose lead shifts up to 20 px) checked at frames 10-85: clean. Not clean: TM54 and two of TM62's
+  three lanterns.
+- **TM54** (`v10_open`): the lead's take draws his head tilted back as he sings, his jaw and chin up to 15 px right
+  of the base's, and in the strip between (frames about 40 to 150) the pilot's take, laid first, showed its own
+  drawing of the lead's profile as a dark ghost (its person reaches its own lead's face, at full weight), and the
+  lead's hole his take's own sky as blue streaks.
+  - `"follow"` 32 first (`scripts/verse_clips.py`: a clip's `"follow"` by face name, as its `"include"`): his matte's
+    overlap with the base's from 0.937 to 0.964, but it moved his head further right, up to 12 px, as his body is what
+    matches the base's. Archived `archive/lipsync/verse_10/v10_open/comp_track_follow/` (the first composite in
+    `comp_track_take_offset/`).
+  - Then his own take laid over the strip (matte `"include"`), with its drawing of the pilot's coat against his face:
+    a box `[745, 150, 815, 330]` (feather 6) blended the pilot's white collar, which his take draws a few px off, into a
+    soft smear (archived `comp_track_include_box/`); the shape now keeps its upper left edge about 8 px inside the coat,
+    off the collar (`["poly", [[788,150],[815,150],[815,330],[745,330],[745,262],[790,205]], 4]`; the collar's edge
+    measured from (790, 195) to (727, 270) on the base). At 2x, frames 20, 60, 96, 130 and 165: the coat meets his face
+    with no ghost or sky; a 1 px grey line at x 727, outside the shape, comes from the pilot's take and was there
+    before.
+- **TM62** (`v11_open`): `scripts/lipsync_faces.py` matte `"under"` (new; `verse_clips.py` passes a clip's `"under"`
+  by face name): points on the base's props, as `"hold"` gives them, that stand in front of the face's person: neither
+  its take nor its hole comes within `"under_ring"` px (default 4) of them, SAM's props stopping 2 to 3 px inside
+  their rim.
+  - ChatGPT's lantern: the pilot's take draws his coat further right than the base and lay over the lantern's lower
+    left corner (frames 80 to 128, a dark wedge with a stepped edge); ChatGPT counts as behind the pilot by where
+    their heads start, so nothing kept the pilot's person off it. `"under"` `[[1115, 445]]` on the pilot (base props 1
+    and 8, all 252 frames): whole again.
+  - The pilot's lantern: the maintainer's take, laid last, reached 3 to 5 px over its rim (a dark notch).
+    `"under"` `[[880, 524]]` on her (base props 0 and 7) took that away (archived
+    `archive/lipsync/verse_11/v11_open/comp_track_lanterns_covered/`), but a smaller stepped bite stayed, from frame
+    80 on: the pilot's take draws his lantern about 4 px right of the base's, and the sliver between, his own hole
+    with no clear frame, came from his take's view there, dark (archived `comp_track_under/`). Matte `"keep"` on the
+    pilot, the box `[801, 495, 814, 600]` (the rim's place over the clip, x 804 to 809): the base's rim stays.
+    Archived `comp_track_under/`. At 1:1, frames 50 to 240, the lantern reads whole; left: a 2 px light edge where
+    the base's rim is a darker line, and a small grey step at its bottom left corner, just below the box. Also left,
+    for the human: a thin light outline along the maintainer's shoulder and arm against the pilot's dark coat, in
+    every version since the tracked composite (`comp_track_try3/`).
+  - The twin's lantern, behind the maintainer's face and scarf, reads right at 2x (a hard V where her scarf crosses
+    it, as in the base).
+- Runs (`scripts/power_run.sh`, composite only):
+  `m4_comp_follow_under` (`v10_open` with "follow", `v11_open` with "under"; 736 s; GPU 3.42 Wh; UPS 29.5 Wh; lowest
+  available RAM 30.2 GB), `m4_comp_v10_include` (the box; 292 s; GPU 1.33 Wh; UPS 11.8 Wh; 29.8 GB),
+  `m4_comp_v10_include2` (the shape; 293 s; GPU 1.34 Wh; UPS 11.6 Wh; 26.7 GB), `m4_comp_v11_keep` (the keep; 440 s; GPU
+  2.03 Wh; UPS 17.7 Wh; 26.6 GB).
+
+**Breath puffs, frames and the reel**
+
+- The nine openings' breath-puff copies (`.venv/bin/python -I scripts/breath_puffs.py --config
+  config/lipsync_verse/<id>.json --video <out>/comp_s1225.mp4`, each config's "puffs", the pilot on the bass):
+  `m4_verse_puffs4` (76 s; 11, 14, 3, 4, 5, 2, 3, 2, 3 puffs; lowest available RAM 27.1 GB) and verse 11's again
+  after its keep (`m4_verse_puffs5`; 14 s). The run first wrote over `log/render_logs/m4_verse_puffs3.out` from
+  production
+  log 39 (the names are not checked): restored from git, this run's logs renamed to `m4_verse_puffs4` (and the name
+  inside its power JSON).
+- `.venv/bin/python -I scripts/verse_review.py frames reel`: `review/m4/verse_clips_frames_{a,b,c}.jpg` and
+  `review/m4/verse_clips_reel.mp4`, after every fix above (83.18 s, 13 clips, 59.1 MB); a copy to send at CRF 24
+  (`ffmpeg -i
+  review/m4/verse_clips_reel.mp4 -c:v libx264 -crf 24 -preset slow -pix_fmt yuv420p -c:a copy
+  review/m4/verse_clips_reel_send.mp4`, 18.4 MB, git-ignored like the reel).
+- `scripts/lipsync_seam.py` on all 13 clips (`log/render_logs/m4_verse_seam3.out`; the review sheets
+  `review/m4/*_seam_*.jpg` made again): its "ghost" and "stray" compare the base take with the face take, as the
+  composite before tracking laid them; the tracked composite lays the face take over the base cleared behind each
+  person, so the numbers now say how far the two takes differ, not where the composite fails (stray up to 3427 px a
+  frame on the pilot of verse 4, where the composite is clean). The mask sheet and the strips above are the check.
