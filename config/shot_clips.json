@@ -751,17 +751,15 @@
     "g7_most": {
       "group": "vary_c",
       "image": "g7_deeper",
-      "last": "g7_deepest",
       "frames": 121,
-      "for": "G7 again, TM57 (October): the time-lapse goes on (decisions 22)",
+      "for": "G7 again, TM57 (October): the time-lapse goes on (decisions 22); no last-frame guide: the masked inpaints meant for it (g7_deepest, g7_buried, g8_buried, round C) came back unchanged, and g7_more's guide brought a wipe, not a build-up (production log 48)",
       "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow drifts up the walls and over the bottom of the windows, and the icicles grow long; the windows stay dark."
     },
     "g7_last": {
       "group": "vary_c",
-      "image": "g7_deepest",
-      "last": "g7_buried",
+      "image": "g7_deeper",
       "frames": 121,
-      "for": "G7 again, TM67 (December): the time-lapse goes on (decisions 22)",
+      "for": "G7 again, TM67 (December): the time-lapse goes on (decisions 22); no last-frame guide: the masked inpaints meant for it (g7_deepest, g7_buried, g8_buried, round C) came back unchanged, and g7_more's guide brought a wipe, not a build-up (production log 48); from g7_deeper, as g7_most, the cut taking its later frames",
       "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow drifts up over most of the windows until only their tops show; the windows stay dark."
     },
     "g7_sill_tl": {
@@ -783,9 +781,8 @@
     "g8_most": {
       "group": "vary_c",
       "image": "g8_deeper",
-      "last": "g8_buried",
       "frames": 121,
-      "for": "G8 again, TM67 (December): the time-lapse goes on (decisions 22)",
+      "for": "G8 again, TM67 (December): the time-lapse goes on (decisions 22); no last-frame guide: the masked inpaints meant for it (g7_deepest, g7_buried, g8_buried, round C) came back unchanged, and g7_more's guide brought a wipe, not a build-up (production log 48)",
       "prompt": "Time-lapse at night: five carolers stand still on a porch with their backs to the camera, waiting before closed doors, as hours pass in seconds and the deep snow on them piles up to their waists, their lanterns glowing through it; they barely move, only shifting a little; the camera does not move."
     },
     "g8_watch_door_l": {
@@ -900,12 +897,19 @@
       "for": "G1, TM53 (September): one more lantern hung (decisions 22)",
       "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a charcoal wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; the lanterns round it stay dark; snow falls."
     },
+    "hang_lead_dark_2": {
+      "group": "vary_c",
+      "image": "hang_lead_dark",
+      "frames": 73,
+      "for": "G1, TM53 (September): one more lantern hung (decisions 22); second try: all three took the lit lantern away instead of hanging it (s1225 off to the right, s1226 gone by frame 36, s1227 down out of the picture); the prompt's 'hung with glowing paper lanterns' against the still's dark ones",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with dark, unlit grey paper lanterns, the camera still: a hand in a charcoal wool overcoat sleeve lifts one glowing paper lantern by its wire handle, hooks its wire handle over the snowy branch right in front of it, at the same height, and lets go, so the glowing lantern hangs below the branch among the dark ones, then draws back down out of the picture, empty; the lantern swings gently and settles; snow falls."
+    },
     "hang_pilot_dark": {
       "group": "vary_c",
       "image": "hang_pilot_dark",
       "frames": 73,
-      "for": "G1, TM61 (October): one more lantern hung (decisions 22)",
-      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a long black wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; the lanterns round it stay dark; snow falls."
+      "for": "G1, TM61 (October): one more lantern hung (decisions 22); its prompt rewritten before its first run, as hang_lead_dark_2's (hang_lead_dark's three takes took the lantern away)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with dark, unlit grey paper lanterns, the camera still: a hand in a long black wool overcoat sleeve lifts one glowing paper lantern by its wire handle, hooks its wire handle over the snowy branch right in front of it, at the same height, and lets go, so the glowing lantern hangs below the branch among the dark ones, then draws back down out of the picture, empty; the lantern swings gently and settles; snow falls."
     },
     "door_burst_env": {
       "group": "vary_b",

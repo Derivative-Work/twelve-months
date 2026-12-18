@@ -2559,3 +2559,73 @@ the stretch the cut uses.
 **Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 54 PNGs, 78 MP4s
 (manifest). Still to come: round C's 32 stills and group `vary_b`'s 16 clips (run `m4_vary_c`, running), then group
 `vary_c`'s 15.
+
+## 48. 2026-12-17 — The B-roll's variations, round C: 32 FLUX.2 stills, 7 picked; group `vary_b`'s 16 clips, 15 picked; a clone patch (GPU: FLUX.2, LTX-2.3; CPU)
+
+Human interventions 38; decisions 22; production log 47.
+
+**New**
+
+- `scripts/clone_patch.py <in> <out> <cx,cy> <w,h,angle> <dx,dy>`: covers an ellipse with the picture's own texture
+  from dx,dy away (OpenCV's seamless clone, Poisson-blended): a few square centimetres of made-up writing under snow.
+- `config/shot_clips.json`: `g7_most`, `g7_last` and `g8_most` lose their last-frame guides, and `g7_last` starts from
+  `g7_deeper` like `g7_most` (the cut takes its later frames): the masked inpaints meant to be their last frames came
+  back unchanged (below), and `g7_more`'s guide brought a wipe, not a build-up (production log 47). `hang_lead_dark_2`
+  in `vary_c` (below), and `hang_pilot_dark`'s prompt rewritten the same way before its first run: the tree "hung with
+  dark, unlit grey paper lanterns" (the old prompt said glowing ones, against its still), the handle hooked "over the
+  snowy branch right in front of it, at the same height" (`hang_twin_2`'s), the hand drawing back "empty".
+
+**Run `m4_vary_c`** (`scripts/comfy_batch.sh m4_vary_c '.venv/bin/python -I scripts/stills.py --stage m4_vary_c'
+'.venv/bin/python -I scripts/shot_clips.py --group vary_b' > log/render_logs/m4_vary_c.out`; 22:54:37 to 23:50:56):
+32 stills (61-97 s a take), then 48 clips (16 clips, 3 takes each, 10-28 s a take). 3397 s; GPU 480.2 Wh (mean
+509 W, peak 583 W, peak 32.1 GB); UPS 654.3 Wh (mean 640 W, peak 837 W; 2,796 samples in 3,397 s, 77 failed).
+Stills 2463 s (GPU 356.6 Wh, UPS 487.4 Wh); clips 913 s (GPU 123.1 Wh, UPS 165.7 Wh, an undercount: 730 samples,
+48 failed, its mean of 416 W below the GPU's own 486 W). Lowest available RAM 30.2 GB, peak swap 8.3 GB, peak VRAM
+31.3 GB; 36.0 GB available after.
+
+**Picks, stills** (as in production log 47; `config/picks.json`):
+
+| Item | Pick | Why; the others |
+| --- | --- | --- |
+| g9_snow | v2 s1226, one patch cloned over | The right-hand page under snow but for one patch of ruled lines with a squiggle, covered with the snow 100 px above it: `scripts/clone_patch.py assets/gen/stills/g9_snow/g9_snow_v2_s1226.png assets/gen/stills/g9_snow/g9_snow_v2_s1226_clean.png 1172,522 200,84,8 0,-100` (1.0% of the picture); 0.7 px from round A's pick, so the code's signatures still fit. s1225 (0.1 px) and s1227 (0 px) kept the writing. |
+| g4_in_frost | s1225 | Thick frost over both panes, crystals feathering up from below, the four lanterns' glows blurred where they were, nobody to be seen; 5.8 px. s1226 alike, smoother, 9 px; s1227 unchanged, the four arms through clear glass. |
+| hang_pilot_dark | s1227 | The lanterns behind now dark grey paper, a snapped twig hanging at the left, the pilot's hand and its lantern glowing as in `hang_pilot`; 4.2 px. s1225, s1226 the lanterns dark but no broken branch. |
+| door_open_dec | s1228, December's props laid back | The doors wide on the lamp-lit hall, the shirt on a brass hook inside, blue damp patches at 1:1, nobody; but no banner, boxes or envelopes. Five pastes from `door_closed_dec` v2 s1226 with `scripts/paste_key.py`, each aligned (3.3-3.5 px): the banner's cloth keyed by lightness (`385,55,1130,358 -200 160 9 2`), its pole and snow as a box (`385,58,1130,136 -200 -1 1 2`), the porch floor's snow (`405,692,1110,795 -200 -1 1 3`), the boxes (`0,430,312,795 -200 -1 1 3`), the envelopes keyed by warmth (`760,630,1125,775 12 150 3 2`: L 150 and a closing of 3 keep out the shut doors' dark foot, which 120 and 7 took in); `door_open_dec_s1228_props.png`, the steps `_p1` to `_p4` beside it. The banner's hem now hides the doors' tops, and the lamplight on the floor is under the pasted snow. s1227 the banner's pole without its cloth, no envelopes; s1226 the doors still shut, the shirt hung on their face; s1225 no props. |
+| door_in_open | v2 s1226 | The framing kept (0.3 px), the shirt close at the right, the doors swung in, the snowy night through the doorway: four dark figures far off on the path holding boxy lanterns low, faces in shadow at 1:1. Four, not five, and their hats and coats are not the cast's (two beanies, two aviator caps, one cream scarf): small and dark, marked in rough cut 2. s1225 79 px off, the shirt pushed aside; s1227 the shirt turned white, five or six people; s1228 mirrored. |
+| w_rev_dark | s1227 | Every window of the old house black, the tree, its lanterns, the porch lamp and the doors' light as in `w_rev` v2; 0.1 px: the reverse angle's windows for the code. s1225 the lanterns turned to glowing pears; s1226 round lanterns, 6.8 px. |
+| w_rev_banner | s1227 | The blank banner hung on ropes from the eaves over the house's right half, as in `g10_banner`'s pick; deeper snow beyond the fence; 0.1 px from `w_rev` v2, so its windows' masks fit. It hides all but three windows. s1225 reframed 15.9 px, the lanterns pears; s1226 a smaller sheet over the porch, 8.7 px. |
+
+**Not kept** (kept in `assets/gen/stills/`): `g7_deepest` v2, `g8_buried` v2 and `g7_buried`, the masked inpaints
+(denoise 0.92, image 1 the pick they start from): all nine takes came back as their image 1 (0.1-0.2 px; mean
+difference 2.7-5.4, the drifts reshuffled, no higher). FLUX.2 keeps what image 1 shows even inside a mask (as with the
+props, production log 23). A raised drift drawn on the CPU (each column's drift stretched up to a new top) smeared the
+snow into vertical streaks and dragged the porch steps: not used. The later G7 and G8 returns are LTX time-lapses from
+the deeper picks with no last frame (above).
+
+**Picks, clips** (as in production log 47; `config/picks.json`, "clips"; the in-points are rough cut 2's):
+
+| Clip | Pick | Why; the others |
+| --- | --- | --- |
+| g2_in_flood | s1225, from 0.5 s | The window and its lanterns, then blank cards slap onto the panes from frame 14 and blow past the lens, warm and blurred; the floor littered by 42. s1226 a dark stool with a red thing on it walks through the room (12-48); s1227 the cards blowing past carry scrawls like writing (30-40). |
+| g2_slow | s1227, from 1.3 s | The most cards in the air, blank at 1:1, turning slowly down past the packed window onto the heap (30-96); 0.1 px. s1225 and s1226 fewer, mostly at the window. |
+| g4_in_l | s1225 | The only take with no intruder, but held still (0.06 a frame: the lanterns and the shapes behind the frost don't move): a slow push-in in code. s1226 a tripod's arm swings through at 28-50; s1227 a tripod walks in at 30 and stays. |
+| g6_close_snow_l | s1225 | The frosted, snow-capped gauge, its needle held through all 121 frames, snow falling gently behind. s1226 and s1227 hold the needle too but throw big blurred flakes across the lens (30-55). |
+| g6_close_clean_l | s1225 | The gauge wiped clean under its cap, the needle where it was throughout. The others as above. |
+| g7_sill_tl | s1227, from 1.36 s | The cut's 1.6 s (frames 34-74): snow builds on the sash's middle rail and icicles grow; the sill's drift barely grows. Every take turns warm at the end as its last guide comes in, like lamplight or dawn (s1225 from 48, s1226 from 87 after a jump at 37, s1227 from 79): the cut ends before. |
+| g8_watch_door_l | s1225 | The camel sleeve's hand holds the stopwatch up to the closed doors, its screen blank at 1:1 for the code's 7:47; held almost still, no tremble. The three alike. |
+| hang_pilot | s1227, from 0.9 s | The older hand in the black sleeve holds the lantern's handle on the branch, lets go at 44 and draws back out of the picture; the lantern hangs and sways; 3.2 px. s1226 the lantern hangs crooked and swings hard; s1225 the camera moves 67 px. |
+| hang_maint | s1226, from 0.6 s | The olive waxed sleeve and cream cuff hook the lantern, let go at 28 and drop out of the picture; the lantern swings wide and settles by 72; 9.6 px. s1227 lets go cleanly but the maintainer's head and shoulder rise into the bottom right from 56; s1225 lifts the lantern off again at 36. |
+| hang_lead_dark | none | All three take the lit lantern away instead of hanging it: s1225 off to the right (30-55), s1226 gone by 36 (24.7 px), s1227 down out of the picture. `hang_lead_dark_2` in `vary_c` (above). |
+| door_burst_env | s1225 | The doors fly open at 11-14 with a puff of snow off the threshold, the hall lamp-lit, the shirt still on its hook, blue patches at 1:1; the envelopes stay; 4.9 px. s1226 a flame-like glare fills the doorway at 24; s1227 the shirt swings out through the opening door as if lifted (14-22). |
+| door_slam_env | s1225 | The doors slam shut at 8-12; a slab of snow drops off the porch roof's edge and bursts in front of them (12-30); the envelopes stay. s1226 a bigger snow cloud hides the doors; s1227 the doors close slowly. |
+| door_burst_half | s1227 | The doors part at 10-12 onto the dim hall, one wall lamp, the shirt on its hook, still to the end; 6.0 px. s1225 a pale blur with a head-like shape flies out of the doorway at 12, a brown one at 16; s1226 a shimmering blob at 20, the shirt blown about at 28. |
+| door_slam_half | s1227 | The doors swing shut at 12-23, a thread of light between them, then shut; 1.5 px. s1226 jumps from open to shut at 21; s1225 a sheet of snow drops across the doorway while the doors stay open. |
+| door_bang_env | s1225 | The doors bang open at 10 and a heavy curtain of snow falls off the eaves in front of them (10-26), then the lit hall and the shirt on its hook. s1226 a red-haired figure in white walks out of the doorway (30-48); s1227 the shirt flies forward off its hook and back (20-30). |
+| w_rev_l | s1225, frames 87-120, looped | The camera held (0.2 px); a grey van drives across the street in front of the house from frame 20 to 86, so the cut plays 87-120 forward and back. s1226 and s1227 pull focus to the fence mid-clip, s1227 also reframing. |
+
+LTX drew a stool, tripods, a van, a figure walking out of the doorway or a head-like blur into a still camera's
+picture in 6 of the 48 takes; the one picked (`w_rev_l` s1225) is used only after its van has gone. The shirt is never worn in any
+take; in two it moves off its hook as if lifted (not picked).
+
+**Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 32 PNGs plus the
+clone and paste outputs, 48 MP4s (manifest). Group `vary_c`'s 16 clips are run `m4_vary_d` (next entry).

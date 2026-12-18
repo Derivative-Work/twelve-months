@@ -177,7 +177,7 @@
     "g4_snow": "g4_snow_s1226",
     "g4_deep": "g4_deep_s1225",
     "g6_close": "g6_close_s1225",
-    "g9_snow": "g9_snow_s1227",
+    "g9_snow": "g9_snow_v2_s1226_clean",
     "g10_sag": "g10_sag_s1226",
     "g11_back": "g11_back_s1227",
     "hang_lead": "hang_lead_s1225",
@@ -198,7 +198,13 @@
     "g7_sill_deep": "g7_sill_deep_s1227",
     "hang_lead_dark": "hang_lead_dark_s1227",
     "door_open_env": "door_open_env_s1228",
-    "door_open_half": "door_open_half_s1227_env"
+    "door_open_half": "door_open_half_s1227_env",
+    "g4_in_frost": "g4_in_frost_s1225",
+    "hang_pilot_dark": "hang_pilot_dark_s1227",
+    "door_open_dec": "door_open_dec_s1228_props",
+    "door_in_open": "door_in_open_v2_s1226",
+    "w_rev_dark": "w_rev_dark_s1227",
+    "w_rev_banner": "w_rev_banner_s1227"
   },
   "clips": {
     "street": "street_l_s1225",
@@ -274,6 +280,21 @@
     "hang_twin": "hang_twin_s1225",
     "door_handle_frost_l": "door_handle_frost_l_s1225",
     "door_handle_ice_l": "door_handle_ice_l_s1225",
-    "door_handle_snow_l": "door_handle_snow_l_s1225"
+    "door_handle_snow_l": "door_handle_snow_l_s1225",
+    "g2_in_flood": "g2_in_flood_s1225",
+    "g2_slow": "g2_slow_s1227",
+    "g4_in_l": "g4_in_l_s1225",
+    "g6_close_snow_l": "g6_close_snow_l_s1225",
+    "g6_close_clean_l": "g6_close_clean_l_s1225",
+    "g7_sill_tl": "g7_sill_tl_s1227",
+    "g8_watch_door_l": "g8_watch_door_l_s1225",
+    "hang_pilot": "hang_pilot_s1227",
+    "hang_maint": "hang_maint_s1226",
+    "door_burst_env": "door_burst_env_s1225",
+    "door_slam_env": "door_slam_env_s1225",
+    "door_burst_half": "door_burst_half_s1227",
+    "door_slam_half": "door_slam_half_s1227",
+    "door_bang_env": "door_bang_env_s1225",
+    "w_rev_l": "w_rev_l_s1225"
   }
 }
