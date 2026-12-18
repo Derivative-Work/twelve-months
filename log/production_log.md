@@ -2866,3 +2866,37 @@ GPU 3.6 Wh; UPS 32.2 Wh; lowest available RAM 27.0 GB); `m5_comp_fix2`, both (77
 
 **Run:** the commands above; the picks in `config/picks.json`; the prompts in `log/prompts/stills/`,
 `log/prompts/clips/` and `log/prompts/lipsync/`, by the scripts.
+
+## 53. 2026-12-18 — M5: rough cut 3, on the human's audio cut (CPU)
+
+Human interventions 39; production logs 51 and 52; decisions 23.
+
+- **The cut list** (`config/rough_cut_v3.json`, by the new `scripts/build_rough_cut_v3.py` from rough cut 2's,
+  `timing/edit_map.json`, `config/rough_cut_v3_inputs.json` and `config/picks.json`): 161 events, 5:26.41 with the end
+  cards and the legend. The post-filtered cut plays from frame 0, the title over the street pan; every event on the
+  cut's clock, keeping its take time, by which the lip-synced verses read their frames; TM03 and TM04 as 1.6 s
+  cutaways at the end of verses 1's and 3's C1s; the edits on the cut's throws and silences; TM71's tilt under TM75;
+  the AUDIO marks closed (decisions 23).
+- **The new takes** (production log 52) replace ten sources: `arrive`, `c1_v01`, `c1_v03`, `c1_v07`, `g1a`,
+  `shirt_lit` (from 0.32 s), `hang_twin`, `hang_pilot_dark`, `g1e` (at x0.94, the code's push-in off) and `g1f`; G3
+  (TM12) starts at 0.85 s. Each covers its slot without a loop or a hold: TM61's G1e, the longest, needs 4.79 of its
+  4.84 s. Rough cut 2's review marks on a replaced take go with it (TM19's "sets the lantern on top of a higher
+  branch"), and verse 6's split mark names the pilot.
+- `scripts/rough_cut.py v3`: the cut's clock (`"clock": "cut"`, `"song_at"` 0), an event's `"title"` drawn over its
+  footage (rough: its design is M5's), each verse clip read by its event's `"take"` time, the timecode the cut's alone.
+  The first render (03:33) encoded the picture, then stopped writing the marks file: a string beside a parenthesis,
+  read as a call; fixed, and rendered again with verse 6's last composite.
+
+**Run:** `.venv/bin/python -I scripts/build_rough_cut_v3.py`, then `scripts/power_run.sh rough_cut_v3 '/usr/bin/time
+-v .venv/bin/python -I scripts/rough_cut.py v3' > log/render_logs/rough_cut_v3.out` (CPU, 1:48, 709% CPU, peak RSS
+724 MB; 108 s, GPU 0.47 Wh, UPS 6.9 Wh; the power log's "whole run" spans both renders). `review/m5/rough_cut_v3.mp4`
+5:26.40, 120.4 MB; `rough_cut_v3_send.mp4` 31.3 MB (29.9 MiB); intermediates in `renders/rough/v3/` (329 MB). 161
+events, 220 overlay spans, 68 marks (`review/m5/rough_cut_v3_marks.md`): AUDIO 0 (rough cut 2: 25), CODE 20 (20),
+CHECK 45 (24), GAP 3 (4).
+
+**Checked:** the sound against the post-filtered master by cross-correlation at 0, 60, 200 and 275 s: lag 0.0 ms
+(0.998-0.999). By frames: the title over the street from frame 0; TM05's five at the house's scale; the moving C1s
+(TM06, TM11, TM26) and G1a (TM07); the shed's and the hall's cutaways; TM12 from the envelope's first move; the shirt
+on its hook (TM18); TM19's and TM61's lanterns hooked over their branches; verse 6 with the pilot; the cards at the
+hard cuts (TM29, TM40, TM74); TM41; G1e's push-in under TM61; TM65's freeze, December's card, G1f's drift, the tilt,
+the coda and the hold on the dark house. TM05's tree shows no lantern after G1a lit one: for the human.

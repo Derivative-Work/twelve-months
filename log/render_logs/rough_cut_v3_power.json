@@ -1,0 +1,56 @@
+{
+  "name": "rough_cut_v3",
+  "run": {
+    "window": [
+      "2026-12-18T03:34:25-05:00",
+      "2026-12-18T03:46:43-05:00"
+    ],
+    "seconds": 738.1,
+    "gpu": {
+      "energy_wh": 3.424,
+      "samples": 232,
+      "peak_power_w": 64.73,
+      "mean_power_w": 19.5,
+      "peak_mem_mib": 777.0,
+      "peak_util_pct": 91.0
+    },
+    "ups": {
+      "energy_wh": 31.594,
+      "samples": 225,
+      "failed_samples": 0,
+      "peak_power_w": 324.0,
+      "mean_power_w": 235.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T03:44:51-05:00",
+        "2026-12-18T03:46:39-05:00"
+      ],
+      "seconds": 108.0,
+      "gpu": {
+        "energy_wh": 0.47,
+        "samples": 108,
+        "peak_power_w": 17.01,
+        "mean_power_w": 15.8,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 91.0
+      },
+      "ups": {
+        "energy_wh": 6.864,
+        "samples": 108,
+        "failed_samples": 0,
+        "peak_power_w": 324.0,
+        "mean_power_w": 230.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v3"
+    }
+  ]
+}

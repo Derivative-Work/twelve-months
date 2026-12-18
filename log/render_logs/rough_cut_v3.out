@@ -1,0 +1,29 @@
+=== 03:44:51 /usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v3
+1/161 events2/161 events3/161 events4/161 events5/161 events6/161 events7/161 events8/161 events9/161 events10/161 events11/161 events12/161 events13/161 events14/161 events15/161 events16/161 events17/161 events18/161 events19/161 events20/161 events21/161 events22/161 events23/161 events24/161 events25/161 events26/161 events27/161 events28/161 events29/161 events30/161 events31/161 events32/161 events33/161 events34/161 events35/161 events36/161 events37/161 events38/161 events39/161 events40/161 events41/161 events42/161 events43/161 events44/161 events45/161 events46/161 events47/161 events48/161 events49/161 events50/161 events51/161 events52/161 events53/161 events54/161 events55/161 events56/161 events57/161 events58/161 events59/161 events60/161 events61/161 events62/161 events63/161 events64/161 events65/161 events66/161 events67/161 events68/161 events69/161 events70/161 events71/161 events72/161 events73/161 events74/161 events75/161 events76/161 events77/161 events78/161 events79/161 events80/161 events81/161 events82/161 events83/161 events84/161 events85/161 events86/161 events87/161 events88/161 events89/161 events90/161 events91/161 events92/161 events93/161 events94/161 events95/161 events96/161 events97/161 events98/161 events99/161 events100/161 events101/161 events102/161 events103/161 events104/161 events105/161 events106/161 events107/161 events108/161 events109/161 events110/161 events111/161 events112/161 events113/161 events114/161 events115/161 events116/161 events117/161 events118/161 events119/161 events120/161 events121/161 events122/161 events123/161 events124/161 events125/161 events126/161 events127/161 events128/161 events129/161 events130/161 events131/161 events132/161 events133/161 events134/161 events135/161 events136/161 events137/161 events138/161 events139/161 events140/161 events141/161 events142/161 events143/161 events144/161 events145/161 events146/161 events147/161 events148/161 events149/161 events150/161 events151/161 events152/161 events153/161 events154/161 events155/161 events156/161 events157/161 events158/161 events159/161 events160/161 events161/161 events
+161 events, 220 overlay spans, 68 marks, 326.40 s -> /home/antiai-aiclub/Projects/twelve-months/review/m5/rough_cut_v3.mp4
+	Command being timed: ".venv/bin/python -I scripts/rough_cut.py v3"
+	User time (seconds): 701.35
+	System time (seconds): 64.08
+	Percent of CPU this job got: 709%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 723664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 20637065
+	Voluntary context switches: 3764661
+	Involuntary context switches: 233366
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 941984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Memory: lowest available 33.1 GB, peak swap 4.6 GB, peak VRAM 0.3 GB
+Power, whole run: 738 s; GPU 3.424 Wh, mean 19.5 W, peak 64.73 W, peak 777.0 MiB; UPS 31.594 Wh, mean 235.9 W, peak 324.0 W, ONLINE
+  stage 1: 108 s; GPU 0.47 Wh, mean 15.8 W, peak 17.01 W, peak 271.0 MiB; UPS 6.864 Wh, mean 230.7 W, peak 324.0 W, ONLINE

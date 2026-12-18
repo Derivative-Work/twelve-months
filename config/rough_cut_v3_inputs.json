@@ -1,0 +1,66 @@
+{
+ "_doc": "Inputs to scripts/build_rough_cut_v3.py (human interventions 39; production logs 52, 53). alts: a source's new take for the human's notes, used once config/picks.json has it ('in' its in-point, s; 'speed'; 'no_push' drops the code's push-in). sources: fields set on a source. cutaway_s: the moved intro shots' length in their C1. crack_in: g1d_crack's in-point, so the branch breaks on the storm's hard cut. freeze_take: TM65's frozen frame, in take seconds (v11_open's last frame is at 230.58). tilt_in: the tilt's in-point under TM75.",
+ "alts": {
+  "arrive": {
+   "pick": "tm05_arrive_2",
+   "in": 0,
+   "why": "TM05 again: the five walk up the flat path at the house's scale, the camera following, and stop short of the steps ('the singers are all too tall relative to the house, and step on an imaginary step')"
+  },
+  "c1_v01": {
+   "pick": "c1_v01_m",
+   "in": 0,
+   "why": "C1 moving: the camera drifts, the five sway and edge toward the door ('far too static')"
+  },
+  "c1_v03": {
+   "pick": "c1_v03_m",
+   "in": 0,
+   "why": "C1 moving: the camera pulls back as the five walk up to the door ('far too static')"
+  },
+  "c1_v07": {
+   "pick": "c1_v07_m",
+   "in": 0,
+   "why": "C1 moving: the camera pushes in past the pilot's shoulder to the twin and ChatGPT ('far too static')"
+  },
+  "g1a": {
+   "pick": "g1a_m",
+   "in": 0,
+   "why": "G1a moving: the camera pushes in slowly on the lantern ('far too static')"
+  },
+  "shirt_lit": {
+   "pick": "shirt_lit_m",
+   "in": 0.32,
+   "why": "S1 moving: the gust swings the shirt out on its hanger and back, snow blowing in ('far too static')"
+  },
+  "hang_twin": {
+   "pick": "hang_twin_hook",
+   "in": 0,
+   "why": "The twin's lantern already hooked over the branch: her hand draws away, the lantern swings on its handle and settles ('TM19: where is that lantern going')"
+  },
+  "hang_pilot_dark": {
+   "pick": "hang_pilot_dark_hook",
+   "in": 0,
+   "why": "The pilot's lantern hooked over the branch's knot among the dark ones: his hand nudges it, it swings and hangs ('TM61: lantern hanging in thin air')"
+  },
+  "g1e": {
+   "pick": "g1e_m",
+   "in": 0,
+   "speed": 0.94,
+   "no_push": true,
+   "why": "G1e moving, unasked: the camera pushes in toward the broken branch, in place of the code's push-in (the same locked-off tree as TM07, held 3.3 and 5.1 s; 'far too static')"
+  },
+  "g1f": {
+   "pick": "g1f_m",
+   "in": 0,
+   "why": "G1f moving, unasked: the camera drifts along the fallen trunk (locked off and held 4.7 s; 'far too static')"
+  }
+ },
+ "sources": {
+  "g3": {
+   "in": 0.85
+  }
+ },
+ "cutaway_s": 1.6,
+ "crack_in": 1.25,
+ "freeze_take": 230.54,
+ "tilt_in": 1.7
+}

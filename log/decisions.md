@@ -351,3 +351,28 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   the envelopes laid back into the open-door still from the shut one (`scripts/paste_key.py`), every edit having
   dropped them. D10's carolers from inside are four dark strangers, not the cast (marked). G10's flicker from across
   the street is one window in twelve in October, and in December one of the three the banner leaves.
+
+## 23. 2026-12-18 — Rough cut 3 on the human's audio cut: where the intro's shots go, and the notes (agent, for the human)
+
+Human interventions 39 (the audio cut and the notes on rough cut 2); production logs 51-53.
+
+- **The audio from the first frame.** The cut's post-filtered master plays from frame 0, with no black, slate or legend
+  before it; the title sits over the street pan (TM02), and rough cut 2's legend moves to the end, after the end
+  cards. The human: "The audio needs to start immediately with the video -- anything else is also a viewer retention
+  risk."
+- **The intro stays 10.2 s.** TM01's black and slate are gone. TM02 (the street, the title) and TM05 (the arrival)
+  fill it. TM03 (the shed) and TM04 (the hall) were to come between them: each is now a 1.6 s cutaway at the end of
+  an over-the-shoulder C1, the shed in verse 1 (TM06) and the hall in verse 3 (TM11), each marked.
+- **The hard cuts and the storm** come from the cut: TM28/TM29, TM39-TM41, TM64/TM65, TM73/TM74 and TM80 sit on its
+  throws and silences. The storm's last shot is G1d's branch cracking (`g1d_crack`) on the storm's hard cut; TM40's
+  black holds the silence until the click; TM65 freezes verse 11's last frame for the throw on "a-fail-".
+- **TM71's tilt goes under TM75.** "(planted twenty twenty-one)" now has its own 1.9 s, the lead alone after the
+  hard cut; the tilt to the nursery tag plays under it instead of TM75's black.
+- **TM83 retired** (no overdubs), and TM79 keeps Suno's voice; the AUDIO marks of rough cuts 1 and 2 are closed.
+- **The pilot sings the line in verse 6** (TM20): "my true love gave to me:" and "FIVE HUNDREDS!", as the human
+  suggested; the twin sings with the choir in the base take.
+- **Moving cameras** where the notes found the shots static, each with its own camera sentence; the default stays
+  "locked off" for the rest. Unasked: G1e (TM43, TM53, TM61) and G1f (TM73), held as long as G1a and as still, get the
+  same fix, marked.
+- **TM05's tree lantern:** the arrival still hung it lit and floating under a branch; it is cleared in code, and G1a
+  lights the tree's first lantern before the arrival, as in rough cut 2.

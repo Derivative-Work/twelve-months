@@ -12,7 +12,10 @@ Rough cut 2 on (production log 47): the cut list in config/rough_cut_<v>.json (v
 and code layers on the picture, frame by frame (scripts/cut_fx.py: the old house's windows going dark or flickering,
 the guestbook's signatures, slow push-ins, falling snow heavier as the year goes on; decisions 22). The picture's
 frames go to the encoder as raw RGB.
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2]
+Rough cut 3 on (production log 53): the human's audio cut from the first frame ("song_at" 0, "clock" "cut"); the
+events on the cut's clock, each lip-synced verse clip read by its event's take time ("take"), so the mouths stay on
+the take's voices; an event's "title" drawn over its footage.
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3]
 """
 import glob
 import hashlib
@@ -32,7 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -101,7 +104,7 @@ def resolve(ev):
         return "black", None, 0, {}, "slate (code)"
     if s.startswith("verse:"):
         vid = s[6:]
-        inp = ev["t"] - VERSE[vid]["start"]
+        inp = ev.get("take", ev["t"]) - VERSE[vid]["start"]
         return ("freeze" if ev.get("freeze") else "clip"), verse_file(vid), inp, {}, \
             f"{vid} (lip-synced, take {VERSE[vid]['start']:.2f}-{VERSE[vid]['end']:.2f} s) · in {inp:.2f} s"
     src = CFG["sources"][s]
@@ -310,6 +313,15 @@ def draw_card(d, card):
     centered(d, y0 + 54, card[1], f2, (60, 45, 40))
 
 
+def draw_title(d, lines):
+    """The title over footage (rough: its design is M5's): two lines, centred, on a soft dark band."""
+    f1, f2 = font("DejaVuSerif-Bold.ttf", 64), font("DejaVuSerif.ttf", 44)
+    w = max(d.textlength(lines[0], font=f1), d.textlength(lines[1], font=f2)) + 80
+    box(d, ((W - w) / 2, 250, (W + w) / 2, 420), (0, 0, 0, 110))
+    centered(d, 270, lines[0], f1, (245, 238, 220))
+    centered(d, 352, lines[1], f2, (245, 238, 220))
+
+
 def draw_tm65(d, ex, phase):
     f = font("DejaVuSerif.ttf", 32)
     cap = ex["caption"]
@@ -355,6 +367,8 @@ def layer(ev, label, card, notes, tm65_phase):
     d = ImageDraw.Draw(im)
     if ev["src"] == "slate":
         draw_slate(d, ev["slate"])
+    if "title" in ev:
+        draw_title(d, ev["title"])
     if card:
         draw_card(d, card)
     if "tm65" in ev:
@@ -395,7 +409,8 @@ def main():
             k, text = m.split(": ", 1)
             a = starts[i]
             notes.append({"kind": k, "text": text, "tm": ev["tm"], "a": a,
-                          "b": max(starts[i + 1], a + round(CFG["note_min_s"] * FPS)), "t": ev["t"]})
+                          "b": max(starts[i + 1], a + round(CFG["note_min_s"] * FPS)),
+                          "t": ev.get("take", ev["t"] if CFG.get("clock") != "cut" else None)})
     cut_points = set(starts)
     for n in notes:
         cut_points |= {n["a"], min(n["b"], f_end)}
@@ -441,7 +456,8 @@ def main():
          "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
     graph = (f"[0:v][1:v]overlay=0:0:eof_action=pass:format=auto,"
              f"drawtext=fontfile={FONT}DejaVuSansMono.ttf:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.6:"
-             f"boxborderw=6:x=w-tw-14:y=14:text='cut %{{pts\\:hms}}   take %{{pts\\:hms\\:{-off:.3f}}}'[v]")
+             f"boxborderw=6:x=w-tw-14:y=14:text='" +
+             ("cut %{pts\\:hms}" if CFG.get("clock") == "cut" else f"cut %{{pts\\:hms}}   take %{{pts\\:hms\\:{-off:.3f}}}") + "'[v]")
     (WORK / "final.fc").write_text(graph)
     main_out = OUT / f"rough_cut_{V}.mp4"
     common = ["-filter_complex_script", WORK / "final.fc", "-map", "[v]", "-map", "2:a", "-pix_fmt", "yuv420p",
@@ -454,9 +470,12 @@ def main():
 
     # the marks, listed
     md = [f"# Rough cut {V[1:]}: the marks", "",
-          f"`review/m5/rough_cut_{V}.mp4` ({tc(total)}), from `{CFG_NAME}` by `scripts/rough_cut.py`: every "
-          f"shot made so far on the Suno take as it is (production log {LOG[V]}). Cut time is the video's; take time is "
-          f"the Suno take's (the take starts at {tc(off)}).", ""]
+          f"`review/m5/rough_cut_{V}.mp4` ({tc(total)}), from `{CFG_NAME}` by `scripts/rough_cut.py`: every " +
+          (f"shot made so far on the human's audio cut, post-filtered (production log {LOG[V]}). Cut time is the video's and "
+           "the audio's; take time is the Suno take's, where a shot plays the take (timing/edit_map.json)."
+           if CFG.get("clock") == "cut" else
+           f"shot made so far on the Suno take as it is (production log {LOG[V]}). Cut time is the video's; take time is "
+           f"the Suno take's (the take starts at {tc(off)})."), ""]
     for k, (name, _) in KIND.items():
         n = sum(1 for x in notes if x["kind"] == k)
         md.append(f"- **{name}** ({n}): " + {"A": "the brief needs room or a change in the take here: the audio edit",
@@ -465,7 +484,7 @@ def main():
                                              "G": "nothing made yet: a placeholder"}[k])
     md += ["", "| Cut | Take | Shot | Kind | Mark |", "| --- | --- | --- | --- | --- |"]
     for x in notes:
-        take = f"{x['t']:.1f} s" if 0 <= x["t"] <= 283.6 else "—"
+        take = f"{x['t']:.1f} s" if x["t"] is not None and 0 <= x["t"] <= 283.6 else "—"
         md.append(f"| {tc((x['a'] - f0) / FPS)} | {take} | {x['tm']} | {KIND[x['kind']][0]} | {x['text']} |")
     (OUT / f"rough_cut_{V}_marks.md").write_text("\n".join(md) + "\n")
     print(f"{len(evs)} events, {len(cuts) - 1} overlay spans, {len(notes)} marks, {total:.2f} s -> {main_out}")
