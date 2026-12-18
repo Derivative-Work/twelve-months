@@ -1,0 +1,22 @@
+=== 18:01:44 .venv/bin/python -I scripts/stills.py --stage m4_vary
+door_closed_env seed 1225: assets/gen/stills/door_closed_env/door_closed_env_s1225.png (99.2 s)
+door_closed_env seed 1226: assets/gen/stills/door_closed_env/door_closed_env_s1226.png (92.1 s)
+door_closed_env seed 1227: assets/gen/stills/door_closed_env/door_closed_env_s1227.png (93.1 s)
+door_closed_half seed 1225: assets/gen/stills/door_closed_half/door_closed_half_s1225.png (96.4 s)
+door_closed_half seed 1226: assets/gen/stills/door_closed_half/door_closed_half_s1226.png (92.1 s)
+door_closed_half seed 1227: assets/gen/stills/door_closed_half/door_closed_half_s1227.png (93.1 s)
+door_closed_dec seed 1225: assets/gen/stills/door_closed_dec/door_closed_dec_s1225.png (121.2 s)
+door_closed_dec seed 1226: assets/gen/stills/door_closed_dec/door_closed_dec_s1226.png (118.2 s)
+door_closed_dec seed 1227: assets/gen/stills/door_closed_dec/door_closed_dec_s1227.png (118.2 s)
+door_in_closed seed 1225: assets/gen/stills/door_in_closed/door_in_closed_s1225.png (123.2 s)
+door_in_closed seed 1226: assets/gen/stills/door_in_closed/door_in_closed_s1226.png (118.2 s)
+door_in_closed seed 1227: assets/gen/stills/door_in_closed/door_in_closed_s1227.png (119.2 s)
+g3_pilot seed 1225: assets/gen/stills/g3_pilot/g3_pilot_s1225.png (60.4 s)
+g3_pilot seed 1226: assets/gen/stills/g3_pilot/g3_pilot_s1226.png (59.1 s)
+g3_pilot seed 1227: assets/gen/stills/g3_pilot/g3_pilot_s1227.png (57.1 s)
+Terminated                 bash -c "$stage"
+Stopped at this stage (exit 143)
+Memory: lowest available 31.2 GB, peak swap 4.1 GB, peak VRAM 31.2 GB
+After stop: 36091 MB available
+Power, whole run: 1506 s; GPU 172.655 Wh, mean 412.5 W, peak 581.15 W, peak 32097.0 MiB; UPS 258.39 Wh, mean 594.2 W, peak 783.0 W, ONLINE, 2 failed
+  stage 1: 1492 s; GPU 172.158 Wh, mean 415.5 W, peak 581.15 W, peak 32097.0 MiB; UPS 257.061 Wh, mean 597.1 W, peak 783.0 W, ONLINE, 2 failed

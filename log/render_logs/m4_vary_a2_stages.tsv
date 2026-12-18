@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-17T18:27:01-05:00	2026-12-17T21:14:46-05:00	.venv/bin/python -I scripts/stills.py --stage m4_vary

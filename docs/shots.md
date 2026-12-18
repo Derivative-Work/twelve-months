@@ -52,3 +52,26 @@ its clip is named with `_l` (`w_lit_l`) where a first round without the guide ca
 
 Not generated: the title, the cards and the end cards (code), the closing real footage (TM82, TM83: the human's), and
 the black of TM29, TM40, TM74 and TM75.
+
+## The B-roll's variations (rough cut 2)
+
+So the countdowns' returning lines don't repeat one clip (human interventions 38; decisions 22; production logs 46 and
+47): each gift keeps its composition and action and builds through the year. Stills in `config/stills.json` stages
+`m4_vary`, `m4_vary_b`, `m4_vary_c`; clips in `config/shot_clips.json` groups `vary_a`, `vary_b`, `vary_c`; the cut in
+`config/rough_cut_v2.json`.
+
+| Shot | Returns | Variations, in order |
+| --- | --- | --- |
+| G1 | TM10, TM12, TM14, TM19, TM25, TM53, TM61 | One more lantern hung before the tree, a different caroler each verse: `hang_lead`, `hang_pilot`, `hang_prim`, `hang_twin`, `hang_maint`, then among the dark ones `hang_lead_dark`, `hang_pilot_dark`; the tree's returns pushed in (code) |
+| G2 | TM12, TM14, TM19, TM25, TM61, TM72 | `g2_flood_q`, `g2_flood_half` (the flood on a fuller pane), `g2_in_flood` (from inside), `g2_flood_most`, `g2_spill` (onto the porch roof), `g2_slow` (slow motion) |
+| G3 | TM14, TM19, TM25, TM53, TM61, TM72 | `g3_pilot`, `g3_prim`, `g3_twin`, `g3_maint`, `g3_drift` (the lead), `g3_heap` (nobody); the dropped ones pile up |
+| G4 | TM19, TM25, TM61, TM72 | `g4_in_l` (from inside), `g4_snow_l`, `g4_in_frost_l`, `g4_deep_l` |
+| G6 | TM28, TM57, TM67 | The gauge close: `g6_close_l`, `g6_close_snow_l`, `g6_close_clean_l` |
+| G7 | TM33, TM48, TM57, TM67 | The time-lapse goes on: `g7_more`, `g7_sill_tl` (one sill), `g7_most`, `g7_last` |
+| G8 | TM57, TM67 | `g8_more`, `g8_most`; the stopwatch `g8_watch_door_l`, `g8_watch_frost_l` (7:47 in code) |
+| G9 | TM47, TM57, TM67 | Signatures in code on `g9`; `g9_low_l`; `g9_snow_l` |
+| G10 | TM55, TM67 | W from the new house's lot (`w_rev_l`, `w_rev_banner_l`), a different tenth of the windows flickering (code); `g10_sag_l` |
+| G11 | TM67 | `g11_back`: back for another, still eleven |
+| The doors | TM24, TM37-TM39, TM51, TM60, TM70 | The porch keeps the year: `door_bang_env`, `door_burst_env`, `door_slam_env` (the post-mortems at the door), `door_burst_half`, `door_slam_half` (September's half light), `door_in_burst`, `door_in_slam` (from inside the hall), `door_burst_dec`, `door_slam_dec`, `door_slow_dec` (the banner's edge, the boxes) |
+| The rests | TM23 to TM69 | `door_handle_frost_l`, `door_handle_ice_l`, `door_handle_snow_l` |
+| W, the storm | TM37, TM38 | One more window going out at each cut (code, from `set_old_house` and `set_old_house_dark`) |

@@ -580,6 +580,423 @@
       "for": "C1, verse 3 (TM11); the breath clouds in code; again: s1225 drove a white van through behind them, s1226 and s1227 lost the focus",
       "prompt": "At night, five carolers stand still with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns at their sides; they breathe and shift their weight a little, their lanterns sway slightly on their handles, and snow falls steadily through the cold blue night light past them. They do not turn round; the street and yard behind them stay empty: no vehicle, no van, no other person comes.",
       "loop": 1.0
+    },
+    "g3_pilot": {
+      "group": "vary_a",
+      "image": "g3_pilot",
+      "frames": 121,
+      "for": "G3 again, TM14 (April) (decisions 22); g3_slot_2's prompt, the hand named",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into an older man's open hand in a long black wool overcoat sleeve waiting below the slot, which closes on it; only his hand and coat sleeve are seen; warm light glows through the slot."
+    },
+    "g3_prim": {
+      "group": "vary_a",
+      "image": "g3_prim",
+      "frames": 121,
+      "for": "G3 again, TM19 (May) (decisions 22); g3_slot_2's prompt, the hand named",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into a man's open hand in a camel overcoat sleeve waiting below the slot, which closes on it; only his hand and coat sleeve are seen; warm light glows through the slot. The envelopes already dropped lie still in the snow on the porch boards below."
+    },
+    "g3_twin": {
+      "group": "vary_a",
+      "image": "g3_twin",
+      "frames": 121,
+      "for": "G3 again, TM25 (June) (decisions 22); g3_slot_2's prompt, the hand named",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into a woman's open hand in a dove-grey wool coat sleeve waiting below the slot, which closes on it; only her hand and coat sleeve are seen; warm light glows through the slot. The envelopes already dropped lie still in the snow on the porch boards below."
+    },
+    "g3_maint": {
+      "group": "vary_a",
+      "image": "g3_maint",
+      "frames": 121,
+      "for": "G3 again, TM53 (September) (decisions 22); g3_slot_2's prompt, the hand named",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into an older woman's open hand in a worn olive-green jacket sleeve waiting below the slot, which closes on it; only her hand and coat sleeve are seen; warm light glows through the slot. The heap of envelopes already dropped lies still in the snow below."
+    },
+    "g3_drift": {
+      "group": "vary_a",
+      "image": "g3_drift",
+      "frames": 121,
+      "for": "G3 again, TM61 (October) (decisions 22); g3_slot_2's prompt, the hand named",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into the young man's open hand in a charcoal overcoat sleeve waiting below the slot, which closes on it; only his hand and coat sleeve are seen; warm light glows through the slot. The deep drift of envelopes already dropped lies still in the snow against the door below."
+    },
+    "g3_heap": {
+      "group": "vary_a",
+      "image": "g3_heap",
+      "frames": 121,
+      "for": "G3 again, TM72 (December): nobody catches them now (decisions 22)",
+      "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops onto the big heap of envelopes piled in the snow against the door below; no hand, nobody is seen; warm light glows through the slot."
+    },
+    "g2_flood_q": {
+      "group": "vary_a",
+      "image": "g2_q",
+      "last": "g2_cards",
+      "frames": 73,
+      "for": "G2 again, TM12 (March): the flood on a fuller pane (decisions 22); g2_flood's prompt",
+      "prompt": "At night, an upstairs window of an old grey-blue house, warm light inside, a few blank white index cards already pressed flat against the inside of the glass: all at once a flood of blank white index cards bursts against the inside of the glass, slapping flat against the panes and piling up until they fill the window; snow falls outside."
+    },
+    "g2_flood_half": {
+      "group": "vary_a",
+      "image": "assets/gen/stills/g2_q/g2_q_s1227.png",
+      "last": "g2_cards",
+      "frames": 73,
+      "for": "G2 again, TM14 (April): the flood on a fuller pane (decisions 22); g2_flood's prompt; its first frame g2_q s1227 (the lower half covered): g2_half covered nearly every pane",
+      "prompt": "At night, an upstairs window of an old grey-blue house, warm light inside, blank white index cards already covering half of the panes pressed flat against the inside of the glass: all at once a flood of blank white index cards bursts against the inside of the glass, slapping flat against the panes and piling up until they fill the window; snow falls outside."
+    },
+    "g2_flood_most": {
+      "group": "vary_a",
+      "image": "g2_most",
+      "last": "g2_cards",
+      "frames": 73,
+      "for": "G2 again, TM25 (June): the flood on a fuller pane (decisions 22); g2_flood's prompt",
+      "prompt": "At night, an upstairs window of an old grey-blue house, warm light inside, blank white index cards already covering most of the panes pressed flat against the inside of the glass: all at once a flood of blank white index cards bursts against the inside of the glass, slapping flat against the panes and piling up until they fill the window; snow falls outside."
+    },
+    "g2_spill": {
+      "group": "vary_a",
+      "image": "g2_roof",
+      "frames": 73,
+      "for": "G2 again, TM61 (October): the cards spill out onto the porch roof (decisions 22); no guide, as they pile up",
+      "prompt": "At night, an upstairs window packed with blank white index cards, its lower sash pushed up a few inches: blank cards keep spilling out through the gap, sliding over the snowy sill and tumbling down onto the porch roof below, where dozens already lie in the snow; the camera does not move; snow falls."
+    },
+    "g2_in_flood": {
+      "group": "vary_b",
+      "image": "g2_in",
+      "last": "g2_in_cards",
+      "frames": 73,
+      "for": "G2 again, TM19 (May): from inside the room (decisions 22)",
+      "prompt": "At night inside a plain lamp-lit upstairs room, the camera still, facing a tall sash window with a tree's glowing lanterns outside: all at once a flood of blank white index cards rushes past the camera from behind and slaps flat against the inside of the glass, piling up until it covers most of the panes; nobody is in the room."
+    },
+    "g2_slow": {
+      "group": "vary_b",
+      "image": "g2_drift",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G2 again, TM72 (December), the broad slowdown: slow motion (decisions 22)",
+      "prompt": "Slow motion at night: outside an upstairs window packed with blank white index cards, its sash pushed up, blank white cards drift slowly down through the air like big snowflakes, turning as they fall onto the deep heap of cards on the snowy porch roof; the camera does not move; snow falls slowly."
+    },
+    "g4_snow_l": {
+      "group": "vary_a",
+      "image": "g4_snow",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G4 again, TM25 (June) (decisions 22); g4_peer_l's prompt, guided back to its first frame",
+      "prompt": "At night on a snowy porch, four carolers seen from behind stand close together at a dark window, holding their glowing paper lanterns up to the black glass and peering in, their backs to the camera the whole time, not turning round; they lean a little closer to the glass and back; the lantern light wavers on the pane; snow falls. Only their backs, hats and hair are seen; thick snow lies on their shoulders and frost edges the glass."
+    },
+    "g4_deep_l": {
+      "group": "vary_a",
+      "image": "g4_deep",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G4 again, TM72 (December) (decisions 22); g4_peer_l's prompt, guided back to its first frame",
+      "prompt": "At night on a snowy porch, four carolers seen from behind stand close together at a dark window, holding their glowing paper lanterns up to the black glass and peering in, their backs to the camera the whole time, not turning round; they lean a little closer to the glass and back; the lantern light wavers on the pane; snow falls. Only their backs, hats and hair are seen; deep snow is heaped on their shoulders and hats, and thick frost covers the glass round a clear middle."
+    },
+    "g4_in_l": {
+      "group": "vary_b",
+      "image": "g4_in",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G4 again, TM19 (May): from inside the dark room (decisions 22)",
+      "prompt": "At night inside a dark room, the camera still, facing a tall frosted sash window: outside, four glowing paper lanterns are held up to the glass, wavering a little, the dark blurred shapes of the four people behind them leaning closer to peer in, and back; snow falls outside; no face is seen."
+    },
+    "g4_in_frost_l": {
+      "group": "vary_c",
+      "image": "g4_in_frost",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G4 again, TM61 (October): from inside, the glass frosted over (decisions 22)",
+      "prompt": "At night inside a dark room, the camera still, facing a tall frosted sash window: outside, four glowing paper lanterns are held up to the glass, wavering a little, their glow blurred through the thick frost, moving a little; snow falls outside; no face is seen."
+    },
+    "g6_close_l": {
+      "group": "vary_a",
+      "image": "g6_close",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G6 again, TM28 (July): the gauge close (decisions 22)",
+      "prompt": "At night, a close view of a round brass gauge on a white porch column, its plain white face and its black needle pointing straight up; a thin frost at the edge of its glass; the needle does not move at all; snow falls past it; behind, far out of focus, warm lit windows."
+    },
+    "g6_close_snow_l": {
+      "group": "vary_b",
+      "image": "g6_close_snow",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G6 again, TM57 (October): frost and snow on it (decisions 22)",
+      "prompt": "At night, a close view of a round brass gauge on a white porch column, its plain white face and its black needle pointing straight up; frost over most of its glass and a cap of snow on its rim; the needle does not move at all; snow falls past it; behind, far out of focus, warm lit windows."
+    },
+    "g6_close_clean_l": {
+      "group": "vary_b",
+      "image": "g6_close_clean",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G6 again, TM67 (December): wiped clean, the same reading (decisions 22)",
+      "prompt": "At night, a close view of a round brass gauge on a white porch column, its plain white face and its black needle pointing straight up; its glass wiped clear, snow heaped on its rim and the column round it; the needle does not move at all; snow falls past it; behind, far out of focus, warm lit windows."
+    },
+    "g7_more": {
+      "group": "vary_a",
+      "image": "g7_dark",
+      "last": "g7_deeper",
+      "frames": 121,
+      "for": "G7 again, TM33 (August): the time-lapse goes on (decisions 22)",
+      "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow piles up fast on the sills and the roof, and icicles grow from the eaves; the windows stay dark."
+    },
+    "g7_most": {
+      "group": "vary_b",
+      "image": "g7_deeper",
+      "last": "g7_deepest",
+      "frames": 121,
+      "for": "G7 again, TM57 (October): the time-lapse goes on (decisions 22)",
+      "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow drifts up the walls and over the bottom of the windows, and the icicles grow long; the windows stay dark."
+    },
+    "g7_last": {
+      "group": "vary_c",
+      "image": "g7_deepest",
+      "last": "g7_buried",
+      "frames": 121,
+      "for": "G7 again, TM67 (December): the time-lapse goes on (decisions 22)",
+      "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow drifts up over most of the windows until only their tops show; the windows stay dark."
+    },
+    "g7_sill_tl": {
+      "group": "vary_b",
+      "image": "g7_sill",
+      "last": "g7_sill_deep",
+      "frames": 121,
+      "for": "G7 again, TM48 (September): one sill close (decisions 22)",
+      "prompt": "Time-lapse at night, a close view of one dark sash window, the camera still, as hours pass in seconds: snow piles up fast on its sill and over the bottom of the pane, and icicles grow from the top of its frame; the window stays dark."
+    },
+    "g8_more": {
+      "group": "vary_a",
+      "image": "g8_wait_snow",
+      "last": "g8_deeper",
+      "frames": 121,
+      "for": "G8 again, TM57 (October): the time-lapse goes on (decisions 22)",
+      "prompt": "Time-lapse at night: five carolers stand still on a porch with their backs to the camera, waiting before closed doors, as hours pass in seconds and the snow already on them piles up higher on their hats, hair and shoulders and drifts up their legs; they barely move, only shifting a little; the camera does not move."
+    },
+    "g8_most": {
+      "group": "vary_b",
+      "image": "g8_deeper",
+      "last": "g8_buried",
+      "frames": 121,
+      "for": "G8 again, TM67 (December): the time-lapse goes on (decisions 22)",
+      "prompt": "Time-lapse at night: five carolers stand still on a porch with their backs to the camera, waiting before closed doors, as hours pass in seconds and the deep snow on them piles up to their waists, their lanterns glowing through it; they barely move, only shifting a little; the camera does not move."
+    },
+    "g8_watch_door_l": {
+      "group": "vary_b",
+      "image": "g8_watch_door",
+      "frames": 73,
+      "loop": 1.0,
+      "for": "G8's stopwatch again, TM57 (October) (decisions 22)",
+      "prompt": "At night on a snowy porch, a hand in a camel coat sleeve holds a plain silver stopwatch up at arm's length toward the closed, lit front doors, steady, with only a slight tremble, its blank screen toward the camera; snow falls."
+    },
+    "g8_watch_frost_l": {
+      "group": "vary_a",
+      "image": "g8_watch_frost",
+      "frames": 73,
+      "loop": 1.0,
+      "for": "G8's stopwatch again, TM67 (December) (decisions 22)",
+      "prompt": "At night on a snowy porch, a hand in a snow-flecked camel coat sleeve holds a frosted silver stopwatch up toward the camera, steady, with only a slight tremble; its blank screen faces the camera; behind it, out of focus, warm windows and falling snow."
+    },
+    "g9_low_l": {
+      "group": "dropped",
+      "image": "g9_low",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G9 again, TM57 (October): low, from the gate (decisions 22) — dropped: no g9_low take kept (the wrong house, or a misshapen book)",
+      "prompt": "At night, a low view from the snow by a white picket gate up at a wooden lectern stand with an open guestbook against the dark sky: the pen on its beaded chain sways a little in the wind; snow falls through the porch light."
+    },
+    "g9_snow_l": {
+      "group": "vary_a",
+      "image": "g9_snow",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G9 again, TM67 (December): snow on the pages (decisions 22)",
+      "prompt": "At night by a snowy picket gate, an open guestbook on a wooden stand, its pages under fresh snow: snow keeps falling softly on it; nothing else moves."
+    },
+    "g9_dust_l": {
+      "group": "vary_a",
+      "image": "assets/gen/stills/g9_snow/g9_snow_s1226.png",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G9 again, TM57 (October): snow dusting the pages (decisions 22); g9_snow's take s1226, a light dusting, in place of g9_low (none kept)",
+      "prompt": "At night by a snowy picket gate, an open guestbook on a wooden stand, a light dusting of snow on its blank ruled pages: snow keeps falling softly on it; nothing else moves."
+    },
+    "g10_sag_l": {
+      "group": "vary_a",
+      "image": "g10_sag",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G10 again, TM67 (December): the banner sagging under snow (decisions 22)",
+      "prompt": "At night, snow falls steadily over an old grey-blue house with a long blank white banner sagging under snow across the front of its porch; the banner stirs a little in the wind; the camera does not move."
+    },
+    "g11_back": {
+      "group": "vary_a",
+      "image": "g11_back",
+      "frames": 121,
+      "for": "G11 again, TM67 (December): back for another; still eleven (decisions 22)",
+      "prompt": "At night, a mover in a dark work jacket and a grey knit cap walks up a snowy front path toward a porch where a pile of plain cardboard boxes stands, his back to the camera the whole time, his arms empty; the boxes stay where they are; snow falls."
+    },
+    "hang_lead": {
+      "group": "vary_a",
+      "image": "hang_lead",
+      "frames": 73,
+      "for": "G1, TM10 (February): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a charcoal wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_pilot": {
+      "group": "vary_b",
+      "image": "hang_pilot",
+      "frames": 73,
+      "for": "G1, TM12 (March): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a long black wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_prim": {
+      "group": "vary_a",
+      "image": "hang_prim",
+      "frames": 73,
+      "for": "G1, TM14 (April): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a camel overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_twin": {
+      "group": "vary_a",
+      "image": "hang_twin",
+      "frames": 73,
+      "for": "G1, TM19 (May): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a dove-grey wool coat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_maint": {
+      "group": "vary_b",
+      "image": "hang_maint",
+      "frames": 73,
+      "for": "G1, TM25 (June): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a worn olive-green jacket sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_lead_dark": {
+      "group": "vary_b",
+      "image": "hang_lead_dark",
+      "frames": 73,
+      "for": "G1, TM53 (September): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a charcoal wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; the lanterns round it stay dark; snow falls."
+    },
+    "hang_pilot_dark": {
+      "group": "vary_c",
+      "image": "hang_pilot_dark",
+      "frames": 73,
+      "for": "G1, TM61 (October): one more lantern hung (decisions 22)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a long black wool overcoat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; the lanterns round it stay dark; snow falls."
+    },
+    "door_burst_env": {
+      "group": "vary_b",
+      "image": "door_closed_env",
+      "last": "door_open_env",
+      "frames": 49,
+      "for": "The door, June to August (D6, D8): open (decisions 22); door_burst's prompt",
+      "prompt": "At night on a snowy porch: the pair of white front doors bursts open inward all at once, flung wide, and warm golden light floods out onto the porch and the snow; inside, an empty shirt hangs on a hook; nobody is in the doorway; the envelopes on the porch boards stay where they are."
+    },
+    "door_slam_env": {
+      "group": "vary_b",
+      "image": "door_open_env",
+      "last": "door_closed_env",
+      "frames": 49,
+      "for": "The door, June to August (D6, D8): shut (decisions 22); door_slam's prompt",
+      "prompt": "At night on a snowy porch: the wide-open pair of white front doors slams shut all at once, cutting off the warm golden light from inside; snow puffs off the porch roof's edge; the envelopes on the porch boards stay where they are."
+    },
+    "door_burst_half": {
+      "group": "vary_b",
+      "image": "door_closed_half",
+      "last": "door_open_half",
+      "frames": 49,
+      "for": "The door, September (D9): open (decisions 22); door_burst's prompt",
+      "prompt": "At night on a snowy porch: the pair of white front doors bursts open inward all at once, flung wide, and a dimmer, wavering light floods out onto the porch and the snow; inside, an empty shirt hangs on a hook; nobody is in the doorway; the envelopes on the porch boards stay where they are."
+    },
+    "door_slam_half": {
+      "group": "vary_b",
+      "image": "door_open_half",
+      "last": "door_closed_half",
+      "frames": 49,
+      "for": "The door, September (D9): shut (decisions 22); door_slam's prompt",
+      "prompt": "At night on a snowy porch: the wide-open pair of white front doors slams shut all at once, cutting off the dimmer, wavering light from inside; snow puffs off the porch roof's edge; the envelopes on the porch boards stay where they are."
+    },
+    "door_burst_dec": {
+      "group": "vary_c",
+      "image": "door_closed_dec",
+      "last": "door_open_dec",
+      "frames": 49,
+      "for": "The door, December (D12): open (decisions 22); door_burst's prompt",
+      "prompt": "At night on a snowy porch: the pair of white front doors bursts open inward all at once, flung wide, and warm golden light floods out onto the porch and the snow; inside, an empty shirt hangs on a hook; nobody is in the doorway; the boxes, the banner's edge and the envelopes stay where they are."
+    },
+    "door_slam_dec": {
+      "group": "vary_c",
+      "image": "door_open_dec",
+      "last": "door_closed_dec",
+      "frames": 49,
+      "for": "The door, December (D12): shut (decisions 22); door_slam's prompt",
+      "prompt": "At night on a snowy porch: the wide-open pair of white front doors slams shut all at once, cutting off the warm golden light from inside; snow puffs off the porch roof's edge; the boxes, the banner's edge and the envelopes stay where they are."
+    },
+    "door_bang_env": {
+      "group": "vary_b",
+      "image": "door_closed_env",
+      "last": "door_open_env",
+      "frames": 49,
+      "for": "D6, June: the door bangs (decisions 22); door_bang's prompt",
+      "prompt": "At night on a snowy porch: the pair of white front doors bangs open violently inward, slamming against the walls, and the jolt shakes a heavy shower of snow off the eaves above, falling in front of the doorway; warm golden light floods out; nobody is in the doorway; the envelopes on the porch boards stay where they are."
+    },
+    "door_slow_dec": {
+      "group": "vary_c",
+      "image": "door_closed_dec",
+      "last": "door_open_dec",
+      "frames": 121,
+      "for": "D12, December: the slow third (decisions 22); door_slow's prompt",
+      "prompt": "At night on a snowy porch: the pair of white front doors creaks open slowly inward, and the warm light from inside flickers and stutters as they open; inside, an empty shirt hangs on a hook; nobody is in the doorway; the boxes, the banner's edge and the envelopes stay where they are."
+    },
+    "door_in_burst": {
+      "group": "vary_b",
+      "image": "door_in_closed",
+      "last": "door_in_open",
+      "frames": 49,
+      "for": "D10, October: from inside the hall, the doors burst open onto the carolers (decisions 22)",
+      "prompt": "At night inside an empty lamp-lit front hall, the camera still, an empty shirt hanging on a hook in the foreground: the pair of front doors bursts open inward all at once, swinging wide toward the camera, and the snowy night shows through the doorway, carolers with lanterns standing out in the snow; snow blows in over the threshold; nobody is in the hall and nobody wears the shirt."
+    },
+    "door_in_slam": {
+      "group": "vary_b",
+      "image": "door_in_open",
+      "last": "door_in_closed",
+      "frames": 49,
+      "for": "D10, October: from inside, the doors slam shut (decisions 22)",
+      "prompt": "At night inside an empty lamp-lit front hall, the camera still, an empty shirt hanging on a hook in the foreground: the wide-open pair of front doors slams shut all at once, cutting off the snowy night and the carolers outside; nobody is in the hall and nobody wears the shirt."
+    },
+    "door_handle_frost_l": {
+      "group": "vary_a",
+      "image": "door_handle_frost",
+      "frames": 49,
+      "loop": 1.0,
+      "for": "The rests again, June, August (decisions 22); still, as door_handle_2",
+      "prompt": "A close view at night of a worn brass doorknob on a white panelled front door, frost on the knob and its plate, the door shut and still; warm light glows through the keyhole; snow falls past; nothing else moves."
+    },
+    "door_handle_ice_l": {
+      "group": "vary_a",
+      "image": "door_handle_ice",
+      "frames": 49,
+      "loop": 1.0,
+      "for": "The rests again, September, October (decisions 22); still, as door_handle_2",
+      "prompt": "A close view at night of a worn brass doorknob on a white panelled front door, ice crusted on the knob and an icicle hanging from it, the door shut and still; warm light glows through the keyhole; snow falls past; nothing else moves."
+    },
+    "door_handle_snow_l": {
+      "group": "vary_a",
+      "image": "door_handle_snow",
+      "frames": 49,
+      "loop": 1.0,
+      "for": "The rests again, December (decisions 22); still, as door_handle_2",
+      "prompt": "A close view at night of a worn brass doorknob on a white panelled front door, snow heaped on the knob and icicles hanging from it, the door shut and still; warm light glows through the keyhole; snow falls past; nothing else moves."
+    },
+    "w_rev_l": {
+      "group": "vary_b",
+      "image": "w_rev",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "W again, TM55 (October): the reverse angle (decisions 22); the windows' flicker in code",
+      "prompt": "At night, from across a snowy street behind a chain-link fence: snow falls steadily over a large old grey-blue clapboard house, its tall windows glowing warm, its old pear tree hung with paper lanterns; the camera does not move; nothing else moves."
+    },
+    "w_rev_banner_l": {
+      "group": "vary_c",
+      "image": "w_rev_banner",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "W again, TM67 (December): the reverse angle, the banner up (decisions 22)",
+      "prompt": "At night, from across a snowy street behind a chain-link fence: snow falls steadily over a large old grey-blue clapboard house, its tall windows glowing warm, its old pear tree hung with paper lanterns, a long blank white banner sagging across its porch; the camera does not move; nothing else moves."
     }
   }
 }

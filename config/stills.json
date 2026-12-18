@@ -7045,6 +7045,783 @@
       ],
       "_note": "G11 again: 'always eleven boxes' (brief). The pick (g11_mover s1225) has ten on the porch and the mover carrying two. An edit: one more box on the pile, the mover carrying one.",
       "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, column, window, street, new house and pile of plain cardboard boxes, the same mover walking away down the path, the same snow, night sky and light, except for what follows. Now the mover carries a single plain cardboard box in both arms, held in front of him, and one more plain brown cardboard box, taped shut, nothing written on it, snow on its top, stands on the porch boards at the front left of the pile, so the pile on the porch has eleven boxes"
+    },
+    "door_closed_env": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_closed"
+      ],
+      "_note": "The door, June to August (D6, D8): the dropped post-mortems at the foot of the right-hand door, below its letter slot (G3), the snow drifted higher (decisions 22); an edit of the door_closed pick. Its open state is an edit of this pick (door_open_env).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same pair of white panelled front doors with their brass knobs and letter slot, the transom window, the clapboard wall, the two tall windows either side, the white columns, the porch ceiling and its lamp, the same snow, night sky and light, except for what follows. Now a few plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, lie scattered in the snow on the porch boards at the foot of the right-hand door, below its letter slot, and the snow has drifted a little higher against the doors"
+    },
+    "door_closed_half": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_closed"
+      ],
+      "_note": "The door, September (D9): the window on the left dark (half the windows lit), a heap of post-mortems (decisions 22); an edit of the door_closed pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same pair of white panelled front doors with their brass knobs and letter slot, the transom window, the clapboard wall, the two tall windows either side, the white columns, the porch ceiling and its lamp, the same snow, night sky and light, except for what follows. Now the tall window on the left of the doors is dark, black glass behind its curtains, its light out, while the window on the right still glows warm; a heap of plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, lies in the snow at the foot of the right-hand door below its letter slot; the snow drifted higher against the doors"
+    },
+    "door_closed_dec": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_closed",
+        "g10_banner"
+      ],
+      "_note": "The door, December (D12): the banner's bottom edge at the top (from October), the eleven boxes beside the door (from November), a drift of post-mortems and deep snow (decisions 22); an edit of the door_closed pick. v2 (round B): v1's s1226 kept the framing but hung the banner low across the doors, its pole at their middle, where it would hide the shirt; s1225 and s1227 reframed. Only the banner's hem and pole now, above the transom.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same pair of white panelled front doors with their brass knobs and letter slot, the transom window, the clapboard wall, the two tall windows either side, the white columns, the porch ceiling and its lamp, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the banner: a long banner of plain white cloth, blank, hung from the porch roof's front edge, its bottom edge weighted by a pole; its framing is not used. Now just the bottom hem of the blank white banner from image 2 and its pole, heavy with snow, run straight across the very top of the picture, above the transom window, in front of the tops of the columns, the transom window and the whole of both doors still fully visible below it, nothing in front of the doors; a stack of plain brown cardboard moving boxes, taped shut, nothing written on them, snow on their tops, stands on the porch at the far left, beside the left column, clear of the doors; a deep drift of plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, half buried in snow at the foot of the right-hand door; deep snow on the porch boards, drifted against the doors",
+      "v": 2
+    },
+    "door_in_closed": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_closed",
+        "shirt"
+      ],
+      "_note": "The door, October (D10): from inside the hall, past the shirt on its hook (decisions 22). The shirt never worn, its stains blue damp patches with pit stains, never brown or red. Nobody inside. Its open state is an edit of the pick (door_in_open).",
+      "subject": "Image 1 is a photograph, only a reference for the pair of front doors: keep their design exactly, tall white-painted panelled doors with brass knobs, a transom window above them, a brass letter slot in the right-hand door; its framing is not used. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. At night, inside the empty lamp-lit front hall of an old house, looking toward the closed pair of front doors from image 1 from inside: warm lamplight, old floorboards, plain painted walls; in the foreground at the right, close to the camera and a little out of focus, the empty shirt from image 2 hangs on its brass hook on the hall wall, nobody wearing it; the night's dark blue in the transom window above the doors; nobody in the hall"
+    },
+    "g3_pilot": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM14 (April): the pilot's hand catches the post-mortems (the B-roll's variations, decisions 22); an edit of the g3_slot pick, its first frame. v2: v1 went without its image 1 (the refs left out by mistake), so it drew a new door.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Now the open hand held ready below the slot, palm up, is an older Black man's hand with dark brown skin, in the cuff of a long black wool overcoat sleeve, in the same place and the same pose",
+      "v": 2
+    },
+    "g3_prim": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM19 (May): the prim one's hand catches the post-mortems (the B-roll's variations, decisions 22); an edit of the g3_slot pick, its first frame.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Now the open hand held ready below the slot, palm up, is a Latino man's hand with light brown skin, in the cuff of a camel wool overcoat sleeve, a dark shirt cuff showing, in the same place and the same pose; and three plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, lie dropped in the snow on the porch boards below the door"
+    },
+    "g3_twin": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM25 (June): the twin's hand catches the post-mortems (the B-roll's variations, decisions 22); an edit of the g3_slot pick, its first frame.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Now the open hand held ready below the slot, palm up, is an East Asian woman's hand with light skin, in the cuff of a dove-grey wool coat sleeve, in the same place and the same pose; and about six plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, lie dropped and scattered in the snow on the porch boards below the door"
+    },
+    "g3_maint": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM53 (September): the maintainer's hand catches the post-mortems (the B-roll's variations, decisions 22); an edit of the g3_slot pick, its first frame.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Now the open hand held ready below the slot, palm up, is an older South Asian woman's lean, weathered hand with brown skin, in the cuff of a worn olive-green waxed cotton field jacket sleeve, a cream knit sweater cuff showing, in the same place and the same pose; and a heap of about a dozen plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, lies in the snow on the porch boards below the door"
+    },
+    "g3_drift": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM61 (October): the lead catches them again, over a drift of the dropped ones (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Keep the young man's open hand in the charcoal sleeve exactly where it is. Now a deep drift of plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, dozens of them, is piled in the snow against the foot of the door below the slot, half buried in snow"
+    },
+    "g3_heap": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g3_slot"
+      ],
+      "_note": "G3 again, TM72 (December): nobody catches them now; they drop onto the heap (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same white panelled door, its brass letter slot with the flap pushed open, the same cream envelope sliding out of it, the same porch boards, the same snow, night sky and light, except for what follows. Now there is no hand and no sleeve: nobody is in the picture. Below the slot a big heap of plain cream envelopes, blank, with nothing written or printed on them, no address, no stamp, many dozens of them, is piled against the foot of the door, half buried in snow, reaching up toward the slot"
+    },
+    "g2_q": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_window"
+      ],
+      "_note": "G2 again, TM12 (March): the cards from the floods before still against the glass, so this flood starts on a fuller pane (decisions 22); an edit of the g2_window pick, the first frame; the last is g2_cards.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same upstairs window, its white trim and sash bars, the curtains pulled back, the lamp-lit room behind, the grey-blue clapboard, the snowy sill and the porch roof below, the same snow, night sky and light, except for what follows. Now a few plain white index cards, blank, with nothing written or printed on any of them are pressed flat against the inside of the lower panes, covering about a quarter of the glass, the warm light glowing round them"
+    },
+    "g2_half": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_window"
+      ],
+      "_note": "G2 again, TM14 (April): the cards from the floods before still against the glass, so this flood starts on a fuller pane (decisions 22); an edit of the g2_window pick, the first frame; the last is g2_cards.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same upstairs window, its white trim and sash bars, the curtains pulled back, the lamp-lit room behind, the grey-blue clapboard, the snowy sill and the porch roof below, the same snow, night sky and light, except for what follows. Now about half of the panes are covered by plain white index cards, blank, with nothing written or printed on any of them pressed flat against the inside of the glass, the warm light glowing round them"
+    },
+    "g2_most": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_window"
+      ],
+      "_note": "G2 again, TM25 (June): the cards from the floods before still against the glass, so this flood starts on a fuller pane (decisions 22); an edit of the g2_window pick, the first frame; the last is g2_cards.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same upstairs window, its white trim and sash bars, the curtains pulled back, the lamp-lit room behind, the grey-blue clapboard, the snowy sill and the porch roof below, the same snow, night sky and light, except for what follows. Now all but the top panes are covered by plain white index cards, blank, with nothing written or printed on any of them pressed flat against the inside of the glass, the warm light glowing round them"
+    },
+    "g2_in": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_window",
+        "tree_g1c"
+      ],
+      "_note": "G2 again, TM19 (May): the reverse angle, from inside the room, the tree's lanterns beyond the glass (decisions 22); its flooded end is an edit of the pick (g2_in_cards).",
+      "subject": "Image 1 is a photograph, only a reference for the window: keep its design exactly, the tall white-trimmed sash window with its sash bars and plain curtains; its framing is not used. Image 2 is a photograph, only a reference for the old bare pear tree and its glowing paper lanterns; its framing is not used. At night, inside a plain upstairs room of an old house, warm lamplight, old painted floorboards, nobody in the room: the tall sash window from image 1 seen from a few steps inside, its plain curtains pulled back; through the glass, outside in the snowy dark, the bare branches of the pear tree from image 2 with its glowing paper lanterns, soft and out of focus; snow falling outside"
+    },
+    "g2_roof": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_cards"
+      ],
+      "_note": "G2 again, TM61 (October): the window packed, its sash pushed up a crack, the cards spilling onto the porch roof (decisions 22); an edit of the g2_cards pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same upstairs window packed with cards behind the glass, its white trim and sash bars, the grey-blue clapboard, the porch roof below, the same snow, night sky and light, except for what follows. Now the lower sash has been pushed up a few inches from inside, plain white index cards, blank, with nothing written or printed on any of them spill out through the gap, a few caught on the snowy sill, and dozens more lie scattered across the snow on the porch roof in the foreground"
+    },
+    "g7_deeper": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_dark"
+      ],
+      "_note": "G7 again, TM33 (August): the time-lapse goes on from g7_dark; the end of g7_more (decisions 22); an edit of the g7_dark pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, the corner of the main house, the same snow, night sky and light, except for what follows. Now the snow is deeper: piled high on every sill up to the bottom of the lower panes, thick on the wing's roof, short icicles hanging from the eaves, and snow banked against the wall below the windows"
+    },
+    "g7_sill": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_dark"
+      ],
+      "_note": "G7 again, TM48 (September): one dark window close, snow on its sill; the start of g7_sill_tl (decisions 22).",
+      "subject": "Image 1 is a photograph, only a reference for the side wing: keep its design exactly, its faded grey-blue clapboard, white trim, dark sash windows and snowy sills; its framing is not used. At night, a close-up of one tall dark sash window of the side wing from image 1: black glass behind white sash bars, no light inside, plain curtains, the grey-blue clapboard round it, its white sill across the middle of the picture with a thick ridge of snow on it; snow falling"
+    },
+    "g8_deeper": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g8_wait_snow"
+      ],
+      "_note": "G8 again, TM57 (October): hours later still; the end of g8_more (decisions 22); an edit of the g8_wait_snow pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are in the same poses with their backs to the camera, the same porch, doors and lanterns, the same snow, night sky and light, except for what follows. Now it is many hours later: the snow on them is twice as deep, tall heaps of snow on their heads, hats and shoulders, snow up to their knees on the porch, their lanterns half buried but still glowing; they have not moved"
+    },
+    "g8_watch_door": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g8_stopwatch",
+        "door_closed"
+      ],
+      "_note": "G8's stopwatch again, TM57 (October): held up against the lit doors (decisions 22). His shoulder and arm only; the screen blank, the 7:47 in code. v2 (round B): v1's s1227 was the shot but showed his bare head at the edge, without the prim one's teal beanie; s1225 copied the door with nobody, s1226 the g8_stopwatch pick.",
+      "subject": "Image 1 is a photograph, only a reference for the hand, the camel coat sleeve and the stopwatch: keep their design exactly; its framing is not used. Image 2 is a photograph, only a reference for the pair of front doors: keep their design exactly; its framing is not used. At night on a snowy porch, seen from just behind and below a man's right shoulder in a camel wool overcoat, only the camel shoulder and his outstretched arm in the picture, his head out of the picture above the top edge, no head, no face: his hand holds the plain silver stopwatch from image 1 up at arm's length in front of the closed pair of white front doors from image 2, its small grey screen toward the camera, blank and empty, no digits; the doors' lit transom window glowing warm behind it, a little out of focus; snow falling",
+      "v": 2
+    },
+    "g8_watch_frost": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g8_stopwatch"
+      ],
+      "_note": "G8's stopwatch again, TM67 (December): frosted, snow on the hand (decisions 22); an edit of the g8_stopwatch pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same hand in the camel coat sleeve holding up the same plain silver stopwatch, the same out-of-focus windows behind, the same snow, night sky and light, except for what follows. Now white frost has formed round the edge of the stopwatch's casing and buttons, and snowflakes have settled on the stopwatch, the hand and the camel sleeve; the small grey screen itself stays blank and clear, nothing on it"
+    },
+    "g4_snow": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g4_peer"
+      ],
+      "_note": "G4 again, TM25 (June): more snow on them, frost at the pane's edges (decisions 22); an edit of the g4_peer pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same four people in the same places and poses with their backs to the camera, the same paper lanterns raised to the same dark window, the same porch, windows and column, the same snow, night sky and light, except for what follows. Now more snow has settled on the four, a thick layer on their shoulders, hats and hair, and white frost has crept in from the edges of the dark window's glass"
+    },
+    "g4_deep": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g4_peer"
+      ],
+      "_note": "G4 again, TM72 (December): deep snow on them, the pane frosted round a clear middle (decisions 22); an edit of the g4_peer pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same four people in the same places and poses with their backs to the camera, the same paper lanterns raised to the same dark window, the same porch, windows and column, the same snow, night sky and light, except for what follows. Now deep heaps of snow sit on the four's shoulders, on the leather aviator cap, the teal beanie and their hair, snow on the tops of their lanterns, and thick white frost covers the dark glass all round, only its middle still clear"
+    },
+    "g4_in": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "prop_lantern"
+      ],
+      "_note": "G4 again, TM19 (May): from inside the dark room, the four as shapes behind the frosted glass, their lanterns raised to it (decisions 22). No face: the glass hides them. v2 (round B): every v1 take showed faces clear through thin frost, young people unlike the cast; v2 frames the lower sash only, the four's sleeves and hands at the glass, their heads out of the picture.",
+      "subject": "Image 1 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. At night, inside a dark, unlit room of an old house, looking at the lower sash of a tall window with white sash bars from a little way back in the room: a thin white frost mists the glass, and outside, pressed close to it, four glowing paper lanterns like the one in image 1 are held up against the panes at different heights by four gloved hands; only the hands and the coat sleeves are seen through the misted glass, from left to right a charcoal wool sleeve, a long black wool sleeve, a camel wool sleeve and a dove-grey wool sleeve; the people themselves are above the top of the window, out of the picture, no head and no face anywhere; snowy night beyond, blurred; the room dark, a little lantern light falling on the sill and the floorboards inside",
+      "v": 2
+    },
+    "g6_close": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g6_gauge"
+      ],
+      "_note": "G6 again, TM28 (July): the gauge close, its needle where it was (decisions 22); its frosted and snowed states are edits of the pick.",
+      "subject": "Image 1 is a photograph, only a reference for the gauge: keep its design exactly, the round brass dial gauge with its plain white face marked only with tick marks round its edge, no numbers, no words, its one black needle pointing straight up, mounted on a white porch column; its framing is not used. At night, a close-up of the gauge from image 1 on its white porch column, in the middle of the picture: its brass rim, its glass, its plain white face with tick marks only and no numbers, the black needle pointing straight up; a thin film of frost creeping in from the edge of the glass; behind it, far out of focus, the warm lit windows of an old grey-blue house; snow falling"
+    },
+    "g9_low": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g9_guestbook",
+        "set_old_house"
+      ],
+      "_note": "G9 again, TM57 (October): low, from the gate, the book against the sky (decisions 22).",
+      "subject": "Image 1 is a photograph, only a reference for the white picket gate and the wooden lectern stand with its open guestbook and pen on a beaded chain; its framing is not used. Image 2 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, a low angle from the snow beside the white picket gate from image 1: the wooden lectern stand and the open guestbook on it seen from below against the dark sky, falling snow lit by the porch light, the pen on its beaded chain hanging down over the book's edge; beyond, the snowy front path leading up to the old house from image 2, its windows lit warm"
+    },
+    "g9_snow": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g9_guestbook"
+      ],
+      "_note": "G9 again, TM67 (December): snow on the pages (decisions 22); an edit of the g9_guestbook pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same picket gate, lectern stand, open guestbook and pen, the same snow, night sky and light, except for what follows. Now a layer of fresh snow covers the open pages, the ruled lines showing through only in places, snow heaped on the pen and along the stand"
+    },
+    "g10_sag": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g10_banner"
+      ],
+      "_note": "G10 again, TM67 (December): the banner already up, sagging with snow, rather than unrolling again (decisions 22); an edit of the g10_banner pick. Blank: its words in code.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house, porch, columns, windows, the same pear tree, the same banner hanging from the porch roof, the same snow, night sky and light, except for what follows. Now the banner has hung for weeks: it sags in the middle, heavy, snow piled along its top edge and its pole, its plain white cloth damp, greyed and creased, still blank with nothing written or printed on it; deeper snow on the porch roof and in the yard"
+    },
+    "g11_back": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g11_eleven",
+        "set_old_house"
+      ],
+      "_note": "G11 again, TM67 (December): the mover walks back up the path empty-handed; still eleven boxes (decisions 22). From behind: no face.",
+      "subject": "Image 1 is a photograph, only a reference for the mover and the boxes: keep the mover's plain dark work jacket, dark trousers and plain grey knit cap, and the plain brown cardboard boxes; its framing is not used. Image 2 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, from the snowy front path of the old house from image 2, looking up toward its porch: on the porch boards beside the steps, a pile of eleven plain brown cardboard moving boxes, taped shut, nothing written on them, snow on their tops; the mover from image 1, seen from behind, walks back up the path toward the porch with his arms empty, to fetch another box; snow falling"
+    },
+    "hang_lead": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "prop_lantern",
+        "tree_g1b"
+      ],
+      "_note": "G1, TM10 (February): the lead hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'; decisions 22). The hand and sleeve only.",
+      "subject": "Image 1 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 2 is a photograph, only a reference for the old bare pear tree, its dark branches with snow along them, and its glowing paper lanterns; its framing is not used. At night, a close-up in the branches of the pear tree from image 2: a snowy bare branch across the picture, a few glowing paper lanterns like the one in image 1 hanging from the branches nearby, and a young man's hand with pale skin, in the cuff of a charcoal wool overcoat sleeve, reaching up from below the frame, holding one more glowing paper lantern by its arched wire handle and hooking it over the branch; behind, out of focus, the grey-blue clapboard of an old house and its warm lit windows; snow falling"
+    },
+    "hang_pilot": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "hang_lead"
+      ],
+      "_note": "G1, TM12 (March): the pilot hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'; decisions 22). The hand and sleeve only. v2 (round B), an edit of the hang_lead pick: v1's s1225 and s1227 showed the pilot's face in profile and no aviator cap; s1226 an arm floating into a wide shot.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same glowing lanterns nearby, the same lantern held by its wire handle in the same place, the same house behind, the same snow, night sky and light, except for what follows. Now the hand holding the lantern is an older man's hand with dark brown skin, in the cuff of a long black wool overcoat sleeve; still only the hand and the sleeve in the picture, nobody's head or face",
+      "v": 2
+    },
+    "hang_prim": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "prop_lantern",
+        "tree_g1b"
+      ],
+      "_note": "G1, TM14 (April): the prim one hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'; decisions 22). The hand and sleeve only.",
+      "subject": "Image 1 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 2 is a photograph, only a reference for the old bare pear tree, its dark branches with snow along them, and its glowing paper lanterns; its framing is not used. At night, a close-up in the branches of the pear tree from image 2: a snowy bare branch across the picture, a few glowing paper lanterns like the one in image 1 hanging from the branches nearby, and a Latino man's hand with light brown skin, in the cuff of a camel wool overcoat sleeve, a dark shirt cuff showing, reaching up from below the frame, holding one more glowing paper lantern by its arched wire handle and hooking it over the branch; behind, out of focus, the grey-blue clapboard of an old house and its warm lit windows; snow falling"
+    },
+    "hang_twin": {
+      "stage": "m4_vary",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "prop_lantern",
+        "tree_g1c"
+      ],
+      "_note": "G1, TM19 (May): the twin hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'; decisions 22). The hand and sleeve only.",
+      "subject": "Image 1 is a studio photograph, only a reference for the paper lantern: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Image 2 is a photograph, only a reference for the old bare pear tree, its dark branches with snow along them, and its glowing paper lanterns; its framing is not used. At night, a close-up in the branches of the pear tree from image 2: a snowy bare branch across the picture, many glowing paper lanterns like the one in image 1 hanging from the branches nearby, and an East Asian woman's hand with light skin, in the cuff of a dove-grey wool coat sleeve, reaching up from below the frame, holding one more glowing paper lantern by its arched wire handle and hooking it over the branch; behind, out of focus, the grey-blue clapboard of an old house and its warm lit windows; snow falling"
+    },
+    "hang_maint": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "hang_lead"
+      ],
+      "_note": "G1, TM25 (June): the maintainer hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'; decisions 22). The hand and sleeve only. v2 (round B), an edit of the hang_lead pick: v1's s1225 and s1227 showed the maintainer's face; s1226 an arm floating into a wide shot.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same glowing lanterns nearby, the same lantern held by its wire handle in the same place, the same house behind, the same snow, night sky and light, except for what follows. Now the hand holding the lantern is an older woman's hand with brown skin, in the cuff of a worn olive-green waxed cotton field jacket sleeve, a cream knit sweater cuff showing at the wrist; still only the hand and the sleeve in the picture, nobody's head or face",
+      "v": 2
+    },
+    "door_handle_frost": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_handle"
+      ],
+      "_note": "The rests again, TM23, TM36 (June, August): the knob as the winter builds on it (decisions 22); an edit of the door_handle pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same worn brass doorknob and keyhole plate, the white-painted panelled door, the warm light through the keyhole, the same snow, night sky and light, except for what follows. Now a fine white frost has crept over the brass knob and its keyhole plate, the keyhole still glowing warm"
+    },
+    "door_handle_ice": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_handle"
+      ],
+      "_note": "The rests again, TM50, TM59 (September, October): the knob as the winter builds on it (decisions 22); an edit of the door_handle pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same worn brass doorknob and keyhole plate, the white-painted panelled door, the warm light through the keyhole, the same snow, night sky and light, except for what follows. Now thick frost and a crust of ice cover the brass knob and its plate, a short icicle hangs from the bottom of the knob, the keyhole still glowing warm"
+    },
+    "door_handle_snow": {
+      "stage": "m4_vary",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "door_handle"
+      ],
+      "_note": "The rests again, TM69 (December): the knob as the winter builds on it (decisions 22); an edit of the door_handle pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same worn brass doorknob and keyhole plate, the white-painted panelled door, the warm light through the keyhole, the same snow, night sky and light, except for what follows. Now snow is heaped on top of the knob and its plate, icicles hang from them, the door's mouldings are packed with snow, the keyhole still glowing warm"
+    },
+    "w_rev": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "w_rev",
+        "prop_lantern"
+      ],
+      "_note": "W again, TM55 (October): the reverse angle, from the new house's lot across the street (decisions 22); its dark edit (w_rev_dark) gives the window states in code. v2 (round B), an edit of v1's s1226: every v1 take drew the tree's lanterns as round paper balls, half of them black, where the tree's lanterns are boxy.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same fence and lumber in the foreground, the same street, the same old house with its lit windows, porch and pear tree, every branch where it is, the same snow, night sky and light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: keep its design exactly, a tall box of white paper panels on a thin dark wire frame with an arched wire handle; its backdrop and studio light are not used. Now every round lantern in the pear tree is replaced by a small box-shaped paper lantern like the one in image 2, hanging from the branches by its wire handle in the same places, about half of them glowing warm and half unlit, pale grey paper, not black; nothing else changes",
+      "v": 2
+    },
+    "g2_in_cards": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_in"
+      ],
+      "_note": "G2 from inside, its end: the cards against the glass; an edit of the g2_in pick, the last frame of g2_in_flood (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same room, window, curtains and floorboards, the same tree and lanterns outside, the same snow, night sky and light, except for what follows. Now a flood of plain white index cards, blank, with nothing written or printed on any of them, is pressed flat against the inside of the window panes, covering most of the glass, the lanterns' glow showing through the gaps between them, and more cards lie scattered across the floorboards; nobody in the room"
+    },
+    "g2_drift": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g2_roof"
+      ],
+      "_note": "G2 in December, the slowdown: cards drifting down past the window; an edit of the g2_roof pick, the first frame of g2_slow (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same upstairs window packed with cards, its sash, trim and clapboard, the porch roof, the same snow, night sky and light, except for what follows. Now the lower sash is pushed up wider, dozens of plain white index cards, blank, are in the air in front of the window, drifting down like big snowflakes, and the porch roof below is heaped deep with cards in the snow"
+    },
+    "g4_in_frost": {
+      "stage": "m4_vary_c",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g4_in"
+      ],
+      "_note": "G4 from inside in October: the glass frosted over; an edit of the g4_in pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same dark room, the same tall sash window and its white sash bars, the same four glowing lanterns outside at the same places, the same snow, night sky and light, except for what follows. Now thick white frost covers the whole of the glass, so the people outside cannot be seen at all, only the four lanterns' warm glows blurred through the frost"
+    },
+    "g6_close_snow": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g6_close"
+      ],
+      "_note": "G6's gauge in October: frosted and snowed on; an edit of the g6_close pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same brass gauge on its white porch column, its plain white face with tick marks only and no numbers, its black needle pointing up and a little to the right, the same snow, night sky and light, except for what follows. Now white frost covers most of the gauge's glass, the black needle still pointing up and a little to the right where it was and just visible through it, and a cap of snow sits on top of the brass rim and along the column"
+    },
+    "g6_close_clean": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g6_close"
+      ],
+      "_note": "G6's gauge in December: wiped clean, the same reading; an edit of the g6_close pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same brass gauge on its white porch column, its plain white face with tick marks only and no numbers, its black needle pointing up and a little to the right, the same snow, night sky and light, except for what follows. Now deep snow is heaped on top of the brass rim and banked on the column round the gauge, and its glass has been wiped clear in one curved swipe, as if by a mitten, a few streaks of frost left at the edge, the black needle still pointing up and a little to the right, exactly where it was"
+    },
+    "g7_sill_deep": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_sill"
+      ],
+      "_note": "G7's sill in September, its end; an edit of the g7_sill pick, the last frame of g7_sill_tl (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same dark sash window, its white sash bars and trim, the grey-blue clapboard, the same snow, night sky and light, except for what follows. Now it is hours later: the snow is piled high on the sill, up over the bottom of the lower pane, and icicles hang from the top of the window frame; the window still dark"
+    },
+    "g7_deepest": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_deeper"
+      ],
+      "_note": "G7 in October, its end; an edit of the g7_deeper pick, the last frame of g7_most (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, the corner of the main house, the same snow, night sky and light, except for what follows. Now the snow has drifted up the wall over the bottom half of the lower panes of every window, deep on the sills and the roof, and long icicles hang from the eaves; the windows still dark"
+    },
+    "g8_buried": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g8_deeper"
+      ],
+      "_note": "G8 in December, its end; an edit of the g8_deeper pick, the last frame of g8_most (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are in the same poses with their backs to the camera, the same porch, doors and lanterns, the same snow, night sky and light, except for what follows. Now it is many hours later still: the snow is up to their waists, tall heaps of snow on their heads and shoulders, their lanterns' glow showing through the snow; they have not moved"
+    },
+    "hang_lead_dark": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "hang_lead"
+      ],
+      "_note": "G1 in September: one more lantern hung among the dark ones (G1e); an edit of the hang_lead pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same hand and sleeve holding the same glowing lantern, the same snow, night sky and light, except for what follows. Now the other lanterns hanging nearby are dark and unlit, dull grey paper, and the snapped end of a broken branch hangs down at one side of the picture; the lantern in the hand still glows"
+    },
+    "hang_pilot_dark": {
+      "stage": "m4_vary_c",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "hang_pilot"
+      ],
+      "_note": "G1 in October: one more lantern hung among the dark ones (G1e); an edit of the hang_pilot pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same hand and sleeve holding the same glowing lantern, the same snow, night sky and light, except for what follows. Now the other lanterns hanging nearby are dark and unlit, dull grey paper, and the snapped end of a broken branch hangs down at one side of the picture; the lantern in the hand still glows"
+    },
+    "door_open_env": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "door_closed_env",
+        "shirt"
+      ],
+      "_note": "The door open, June to August: an edit of the door_closed_env pick, as door_open was of door_closed (decisions 22). The shirt never worn, its stains blue damp patches with pit stains, never brown or red.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, clapboard wall, white trim, transom window, eaves and doorframe, the same windows and columns, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Now the pair of front doors has swung wide open inward, and warm golden lamplight pours out of the doorway onto the snowy porch; inside, just past the doorway, on a plain brass hook on the wall of the hall, hangs the empty shirt from image 2, nobody wearing it; the hall behind it empty and lamp-lit, nobody inside; the envelopes on the porch boards stay exactly where they are"
+    },
+    "door_open_half": {
+      "stage": "m4_vary_b",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "door_closed_half",
+        "shirt"
+      ],
+      "_note": "The door open, September: an edit of the door_closed_half pick, as door_open was of door_closed (decisions 22). The shirt never worn, its stains blue damp patches with pit stains, never brown or red.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, clapboard wall, white trim, transom window, eaves and doorframe, the same windows and columns, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Now the pair of front doors has swung wide open inward, and a dimmer, cooler lamplight, only half as bright pours out of the doorway onto the snowy porch; inside, just past the doorway, on a plain brass hook on the wall of the hall, hangs the empty shirt from image 2, nobody wearing it; the hall behind it empty and lamp-lit, nobody inside; the dark left window and the envelopes stay exactly as they are"
+    },
+    "door_open_dec": {
+      "stage": "m4_vary_c",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "door_closed_dec",
+        "shirt"
+      ],
+      "_note": "The door open, December: an edit of the door_closed_dec pick, as door_open was of door_closed (decisions 22). The shirt never worn, its stains blue damp patches with pit stains, never brown or red.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, clapboard wall, white trim, transom window, eaves and doorframe, the same windows and columns, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Now the pair of front doors has swung wide open inward, and warm golden lamplight pours out of the doorway onto the snowy porch; inside, just past the doorway, on a plain brass hook on the wall of the hall, hangs the empty shirt from image 2, nobody wearing it; the hall behind it empty and lamp-lit, nobody inside; the banner's edge, the boxes and the envelopes stay exactly where they are"
+    },
+    "door_in_open": {
+      "stage": "m4_vary_b",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "door_in_closed"
+      ],
+      "_note": "D10 from inside, open: the doors burst open onto the carolers, small in the snow outside (no face to read); an edit of the door_in_closed pick (decisions 22). The shirt never worn.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same lamp-lit hall, floorboards and walls, the same empty shirt on its brass hook in the foreground, nobody wearing it, the same snow, night sky and light, except for what follows. Now the pair of front doors has burst wide open inward toward the camera, and through the doorway the snowy night outside: the porch, snow blowing in over the threshold, and small in the distance on the snowy path beyond the porch steps, five carolers holding glowing paper lanterns, one in a brown leather aviator cap, one in a teal knit beanie, one with a long blue-to-violet scarf, too far away for their faces to be seen; nobody in the hall"
+    },
+    "w_rev_dark": {
+      "stage": "m4_vary_c",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "w_rev"
+      ],
+      "_note": "W from the new house's lot, dark: the window masks in code (decisions 22); an edit of the w_rev pick.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same fence and lumber in the foreground, the same street, the same old house, porch and pear tree with its lanterns, the same snow, night sky and light, except for what follows. Now every window of the old house is dark, black glass, its rooms unlit, while the pear tree and its lanterns stay exactly as they are"
+    },
+    "w_rev_banner": {
+      "stage": "m4_vary_c",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "w_rev",
+        "g10_banner"
+      ],
+      "_note": "W from the new house's lot in December: the banner up, deeper snow, the tree's lanterns all lit again (G1f); an edit of the w_rev pick (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same fence and lumber in the foreground, the same street, the same old house with its lit windows, porch and pear tree, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the banner: a long banner of plain white cloth, blank, hung from the porch roof's front edge; its framing is not used. Now the long blank white banner from image 2, nothing written or printed on it, hangs across the front of the old house's porch, sagging under snow; the snow is deeper everywhere; and every lantern in the pear tree glows"
+    },
+    "g7_buried": {
+      "stage": "m4_vary_c",
+      "style": "set",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 3,
+      "refs": [
+        "g7_deepest"
+      ],
+      "_note": "G7 in December, its end; an edit of the g7_deepest pick, the last frame of g7_last (decisions 22).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, the corner of the main house, the same snow, night sky and light, except for what follows. Now the snow has drifted up over most of every window of the wing, only their tops showing above the drifts, the roof deep in snow, long icicles hanging from the eaves"
     }
   }
 }

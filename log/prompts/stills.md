@@ -1096,3 +1096,117 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | g11_eleven (refs: g11_mover) | 1226 | 1536×864 | `assets/gen/stills/g11_eleven/g11_eleven_s1226.png` | 68.1 | 2026-12-17T07:31:46-05:00 |
 | g11_eleven (refs: g11_mover) | 1227 | 1536×864 | `assets/gen/stills/g11_eleven/g11_eleven_s1227.png` | 68.1 | 2026-12-17T07:32:54-05:00 |
 | g11_eleven (refs: g11_mover) | 1228 | 1536×864 | `assets/gen/stills/g11_eleven/g11_eleven_s1228.png` | 68.1 | 2026-12-17T07:34:02-05:00 |
+| door_closed_env (refs: door_closed) | 1225 | 1536×864 | `assets/gen/stills/door_closed_env/door_closed_env_s1225.png` | 99.2 | 2026-12-17T18:03:24-05:00 |
+| door_closed_env (refs: door_closed) | 1226 | 1536×864 | `assets/gen/stills/door_closed_env/door_closed_env_s1226.png` | 92.1 | 2026-12-17T18:04:56-05:00 |
+| door_closed_env (refs: door_closed) | 1227 | 1536×864 | `assets/gen/stills/door_closed_env/door_closed_env_s1227.png` | 93.1 | 2026-12-17T18:06:29-05:00 |
+| door_closed_half (refs: door_closed) | 1225 | 1536×864 | `assets/gen/stills/door_closed_half/door_closed_half_s1225.png` | 96.4 | 2026-12-17T18:08:05-05:00 |
+| door_closed_half (refs: door_closed) | 1226 | 1536×864 | `assets/gen/stills/door_closed_half/door_closed_half_s1226.png` | 92.1 | 2026-12-17T18:09:37-05:00 |
+| door_closed_half (refs: door_closed) | 1227 | 1536×864 | `assets/gen/stills/door_closed_half/door_closed_half_s1227.png` | 93.1 | 2026-12-17T18:11:11-05:00 |
+| door_closed_dec (refs: door_closed, g10_banner) | 1225 | 1536×864 | `assets/gen/stills/door_closed_dec/door_closed_dec_s1225.png` | 121.2 | 2026-12-17T18:13:12-05:00 |
+| door_closed_dec (refs: door_closed, g10_banner) | 1226 | 1536×864 | `assets/gen/stills/door_closed_dec/door_closed_dec_s1226.png` | 118.2 | 2026-12-17T18:15:10-05:00 |
+| door_closed_dec (refs: door_closed, g10_banner) | 1227 | 1536×864 | `assets/gen/stills/door_closed_dec/door_closed_dec_s1227.png` | 118.2 | 2026-12-17T18:17:08-05:00 |
+| door_in_closed (refs: door_closed, shirt) | 1225 | 1536×864 | `assets/gen/stills/door_in_closed/door_in_closed_s1225.png` | 123.2 | 2026-12-17T18:19:11-05:00 |
+| door_in_closed (refs: door_closed, shirt) | 1226 | 1536×864 | `assets/gen/stills/door_in_closed/door_in_closed_s1226.png` | 118.2 | 2026-12-17T18:21:10-05:00 |
+| door_in_closed (refs: door_closed, shirt) | 1227 | 1536×864 | `assets/gen/stills/door_in_closed/door_in_closed_s1227.png` | 119.2 | 2026-12-17T18:23:09-05:00 |
+| g3_pilot | 1225 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_s1225.png` | 60.4 | 2026-12-17T18:24:09-05:00 |
+| g3_pilot | 1226 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_s1226.png` | 59.1 | 2026-12-17T18:25:08-05:00 |
+| g3_pilot | 1227 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_s1227.png` | 57.1 | 2026-12-17T18:26:05-05:00 |
+| g3_pilot_v2 (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_v2_s1225.png` | 98.5 | 2026-12-17T18:28:40-05:00 |
+| g3_pilot_v2 (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_v2_s1226.png` | 92.3 | 2026-12-17T18:30:12-05:00 |
+| g3_pilot_v2 (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_pilot/g3_pilot_v2_s1227.png` | 93.1 | 2026-12-17T18:31:45-05:00 |
+| g3_prim (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_prim/g3_prim_s1225.png` | 96.1 | 2026-12-17T18:33:21-05:00 |
+| g3_prim (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_prim/g3_prim_s1226.png` | 92.2 | 2026-12-17T18:34:54-05:00 |
+| g3_prim (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_prim/g3_prim_s1227.png` | 92.1 | 2026-12-17T18:36:26-05:00 |
+| g3_twin (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_twin/g3_twin_s1225.png` | 96.2 | 2026-12-17T18:38:02-05:00 |
+| g3_twin (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_twin/g3_twin_s1226.png` | 93.1 | 2026-12-17T18:39:35-05:00 |
+| g3_twin (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_twin/g3_twin_s1227.png` | 93.3 | 2026-12-17T18:41:09-05:00 |
+| g3_maint (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_maint/g3_maint_s1225.png` | 97.1 | 2026-12-17T18:42:46-05:00 |
+| g3_maint (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_maint/g3_maint_s1226.png` | 93.1 | 2026-12-17T18:44:19-05:00 |
+| g3_maint (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_maint/g3_maint_s1227.png` | 92.4 | 2026-12-17T18:45:51-05:00 |
+| g3_drift (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_drift/g3_drift_s1225.png` | 97.1 | 2026-12-17T18:47:28-05:00 |
+| g3_drift (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_drift/g3_drift_s1226.png` | 93.1 | 2026-12-17T18:49:02-05:00 |
+| g3_drift (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_drift/g3_drift_s1227.png` | 91.1 | 2026-12-17T18:50:33-05:00 |
+| g3_heap (refs: g3_slot) | 1225 | 1536×864 | `assets/gen/stills/g3_heap/g3_heap_s1225.png` | 96.4 | 2026-12-17T18:52:09-05:00 |
+| g3_heap (refs: g3_slot) | 1226 | 1536×864 | `assets/gen/stills/g3_heap/g3_heap_s1226.png` | 93.1 | 2026-12-17T18:53:42-05:00 |
+| g3_heap (refs: g3_slot) | 1227 | 1536×864 | `assets/gen/stills/g3_heap/g3_heap_s1227.png` | 92.2 | 2026-12-17T18:55:14-05:00 |
+| g2_q (refs: g2_window) | 1225 | 1536×864 | `assets/gen/stills/g2_q/g2_q_s1225.png` | 97.1 | 2026-12-17T18:56:52-05:00 |
+| g2_q (refs: g2_window) | 1226 | 1536×864 | `assets/gen/stills/g2_q/g2_q_s1226.png` | 92.3 | 2026-12-17T18:58:24-05:00 |
+| g2_q (refs: g2_window) | 1227 | 1536×864 | `assets/gen/stills/g2_q/g2_q_s1227.png` | 93.1 | 2026-12-17T18:59:57-05:00 |
+| g2_half (refs: g2_window) | 1225 | 1536×864 | `assets/gen/stills/g2_half/g2_half_s1225.png` | 96.1 | 2026-12-17T19:01:33-05:00 |
+| g2_half (refs: g2_window) | 1226 | 1536×864 | `assets/gen/stills/g2_half/g2_half_s1226.png` | 92.1 | 2026-12-17T19:03:05-05:00 |
+| g2_half (refs: g2_window) | 1227 | 1536×864 | `assets/gen/stills/g2_half/g2_half_s1227.png` | 93.1 | 2026-12-17T19:04:38-05:00 |
+| g2_most (refs: g2_window) | 1225 | 1536×864 | `assets/gen/stills/g2_most/g2_most_s1225.png` | 96.1 | 2026-12-17T19:06:15-05:00 |
+| g2_most (refs: g2_window) | 1226 | 1536×864 | `assets/gen/stills/g2_most/g2_most_s1226.png` | 93.1 | 2026-12-17T19:07:48-05:00 |
+| g2_most (refs: g2_window) | 1227 | 1536×864 | `assets/gen/stills/g2_most/g2_most_s1227.png` | 92.1 | 2026-12-17T19:09:20-05:00 |
+| g2_in (refs: g2_window, tree_g1c) | 1225 | 1536×864 | `assets/gen/stills/g2_in/g2_in_s1225.png` | 122.2 | 2026-12-17T19:11:22-05:00 |
+| g2_in (refs: g2_window, tree_g1c) | 1226 | 1536×864 | `assets/gen/stills/g2_in/g2_in_s1226.png` | 119.2 | 2026-12-17T19:13:21-05:00 |
+| g2_in (refs: g2_window, tree_g1c) | 1227 | 1536×864 | `assets/gen/stills/g2_in/g2_in_s1227.png` | 118.3 | 2026-12-17T19:15:20-05:00 |
+| g2_roof (refs: g2_cards) | 1225 | 1536×864 | `assets/gen/stills/g2_roof/g2_roof_s1225.png` | 96.2 | 2026-12-17T19:16:56-05:00 |
+| g2_roof (refs: g2_cards) | 1226 | 1536×864 | `assets/gen/stills/g2_roof/g2_roof_s1226.png` | 92.1 | 2026-12-17T19:18:28-05:00 |
+| g2_roof (refs: g2_cards) | 1227 | 1536×864 | `assets/gen/stills/g2_roof/g2_roof_s1227.png` | 91.4 | 2026-12-17T19:19:59-05:00 |
+| g7_deeper (refs: g7_dark) | 1225 | 1536×864 | `assets/gen/stills/g7_deeper/g7_deeper_s1225.png` | 96.3 | 2026-12-17T19:21:36-05:00 |
+| g7_deeper (refs: g7_dark) | 1226 | 1536×864 | `assets/gen/stills/g7_deeper/g7_deeper_s1226.png` | 92.4 | 2026-12-17T19:23:08-05:00 |
+| g7_deeper (refs: g7_dark) | 1227 | 1536×864 | `assets/gen/stills/g7_deeper/g7_deeper_s1227.png` | 92.1 | 2026-12-17T19:24:40-05:00 |
+| g7_sill (refs: g7_dark) | 1225 | 1536×864 | `assets/gen/stills/g7_sill/g7_sill_s1225.png` | 96.3 | 2026-12-17T19:26:17-05:00 |
+| g7_sill (refs: g7_dark) | 1226 | 1536×864 | `assets/gen/stills/g7_sill/g7_sill_s1226.png` | 92.3 | 2026-12-17T19:27:49-05:00 |
+| g7_sill (refs: g7_dark) | 1227 | 1536×864 | `assets/gen/stills/g7_sill/g7_sill_s1227.png` | 93.1 | 2026-12-17T19:29:22-05:00 |
+| g8_deeper (refs: g8_wait_snow) | 1225 | 1536×864 | `assets/gen/stills/g8_deeper/g8_deeper_s1225.png` | 97.1 | 2026-12-17T19:30:59-05:00 |
+| g8_deeper (refs: g8_wait_snow) | 1226 | 1536×864 | `assets/gen/stills/g8_deeper/g8_deeper_s1226.png` | 93.1 | 2026-12-17T19:32:32-05:00 |
+| g8_deeper (refs: g8_wait_snow) | 1227 | 1536×864 | `assets/gen/stills/g8_deeper/g8_deeper_s1227.png` | 92.1 | 2026-12-17T19:34:04-05:00 |
+| g8_watch_door (refs: g8_stopwatch, door_closed) | 1225 | 1536×864 | `assets/gen/stills/g8_watch_door/g8_watch_door_s1225.png` | 123.2 | 2026-12-17T19:36:08-05:00 |
+| g8_watch_door (refs: g8_stopwatch, door_closed) | 1226 | 1536×864 | `assets/gen/stills/g8_watch_door/g8_watch_door_s1226.png` | 117.4 | 2026-12-17T19:38:05-05:00 |
+| g8_watch_door (refs: g8_stopwatch, door_closed) | 1227 | 1536×864 | `assets/gen/stills/g8_watch_door/g8_watch_door_s1227.png` | 118.2 | 2026-12-17T19:40:03-05:00 |
+| g8_watch_frost (refs: g8_stopwatch) | 1225 | 1536×864 | `assets/gen/stills/g8_watch_frost/g8_watch_frost_s1225.png` | 96.1 | 2026-12-17T19:41:39-05:00 |
+| g8_watch_frost (refs: g8_stopwatch) | 1226 | 1536×864 | `assets/gen/stills/g8_watch_frost/g8_watch_frost_s1226.png` | 92.1 | 2026-12-17T19:43:12-05:00 |
+| g8_watch_frost (refs: g8_stopwatch) | 1227 | 1536×864 | `assets/gen/stills/g8_watch_frost/g8_watch_frost_s1227.png` | 91.4 | 2026-12-17T19:44:43-05:00 |
+| g4_snow (refs: g4_peer) | 1225 | 1536×864 | `assets/gen/stills/g4_snow/g4_snow_s1225.png` | 96.2 | 2026-12-17T19:46:19-05:00 |
+| g4_snow (refs: g4_peer) | 1226 | 1536×864 | `assets/gen/stills/g4_snow/g4_snow_s1226.png` | 92.4 | 2026-12-17T19:47:52-05:00 |
+| g4_snow (refs: g4_peer) | 1227 | 1536×864 | `assets/gen/stills/g4_snow/g4_snow_s1227.png` | 92.1 | 2026-12-17T19:49:24-05:00 |
+| g4_deep (refs: g4_peer) | 1225 | 1536×864 | `assets/gen/stills/g4_deep/g4_deep_s1225.png` | 96.3 | 2026-12-17T19:51:00-05:00 |
+| g4_deep (refs: g4_peer) | 1226 | 1536×864 | `assets/gen/stills/g4_deep/g4_deep_s1226.png` | 92.1 | 2026-12-17T19:52:32-05:00 |
+| g4_deep (refs: g4_peer) | 1227 | 1536×864 | `assets/gen/stills/g4_deep/g4_deep_s1227.png` | 92.1 | 2026-12-17T19:54:04-05:00 |
+| g4_in (refs: prop_lantern) | 1225 | 1536×864 | `assets/gen/stills/g4_in/g4_in_s1225.png` | 96.2 | 2026-12-17T19:55:41-05:00 |
+| g4_in (refs: prop_lantern) | 1226 | 1536×864 | `assets/gen/stills/g4_in/g4_in_s1226.png` | 92.3 | 2026-12-17T19:57:13-05:00 |
+| g4_in (refs: prop_lantern) | 1227 | 1536×864 | `assets/gen/stills/g4_in/g4_in_s1227.png` | 93.1 | 2026-12-17T19:58:46-05:00 |
+| g6_close (refs: g6_gauge) | 1225 | 1536×864 | `assets/gen/stills/g6_close/g6_close_s1225.png` | 97.1 | 2026-12-17T20:00:23-05:00 |
+| g6_close (refs: g6_gauge) | 1226 | 1536×864 | `assets/gen/stills/g6_close/g6_close_s1226.png` | 93.2 | 2026-12-17T20:01:56-05:00 |
+| g6_close (refs: g6_gauge) | 1227 | 1536×864 | `assets/gen/stills/g6_close/g6_close_s1227.png` | 93.1 | 2026-12-17T20:03:29-05:00 |
+| g9_low (refs: g9_guestbook, set_old_house) | 1225 | 1536×864 | `assets/gen/stills/g9_low/g9_low_s1225.png` | 122.2 | 2026-12-17T20:05:32-05:00 |
+| g9_low (refs: g9_guestbook, set_old_house) | 1226 | 1536×864 | `assets/gen/stills/g9_low/g9_low_s1226.png` | 118.4 | 2026-12-17T20:07:30-05:00 |
+| g9_low (refs: g9_guestbook, set_old_house) | 1227 | 1536×864 | `assets/gen/stills/g9_low/g9_low_s1227.png` | 119.2 | 2026-12-17T20:09:29-05:00 |
+| g9_snow (refs: g9_guestbook) | 1225 | 1536×864 | `assets/gen/stills/g9_snow/g9_snow_s1225.png` | 96.1 | 2026-12-17T20:11:05-05:00 |
+| g9_snow (refs: g9_guestbook) | 1226 | 1536×864 | `assets/gen/stills/g9_snow/g9_snow_s1226.png` | 92.1 | 2026-12-17T20:12:38-05:00 |
+| g9_snow (refs: g9_guestbook) | 1227 | 1536×864 | `assets/gen/stills/g9_snow/g9_snow_s1227.png` | 92.1 | 2026-12-17T20:14:10-05:00 |
+| g10_sag (refs: g10_banner) | 1225 | 1536×864 | `assets/gen/stills/g10_sag/g10_sag_s1225.png` | 95.3 | 2026-12-17T20:15:45-05:00 |
+| g10_sag (refs: g10_banner) | 1226 | 1536×864 | `assets/gen/stills/g10_sag/g10_sag_s1226.png` | 92.2 | 2026-12-17T20:17:17-05:00 |
+| g10_sag (refs: g10_banner) | 1227 | 1536×864 | `assets/gen/stills/g10_sag/g10_sag_s1227.png` | 92.2 | 2026-12-17T20:18:49-05:00 |
+| g11_back (refs: g11_eleven, set_old_house) | 1225 | 1536×864 | `assets/gen/stills/g11_back/g11_back_s1225.png` | 122.2 | 2026-12-17T20:20:52-05:00 |
+| g11_back (refs: g11_eleven, set_old_house) | 1226 | 1536×864 | `assets/gen/stills/g11_back/g11_back_s1226.png` | 118.2 | 2026-12-17T20:22:50-05:00 |
+| g11_back (refs: g11_eleven, set_old_house) | 1227 | 1536×864 | `assets/gen/stills/g11_back/g11_back_s1227.png` | 118.2 | 2026-12-17T20:24:48-05:00 |
+| hang_lead (refs: prop_lantern, tree_g1b) | 1225 | 1536×864 | `assets/gen/stills/hang_lead/hang_lead_s1225.png` | 122.2 | 2026-12-17T20:26:50-05:00 |
+| hang_lead (refs: prop_lantern, tree_g1b) | 1226 | 1536×864 | `assets/gen/stills/hang_lead/hang_lead_s1226.png` | 118.2 | 2026-12-17T20:28:48-05:00 |
+| hang_lead (refs: prop_lantern, tree_g1b) | 1227 | 1536×864 | `assets/gen/stills/hang_lead/hang_lead_s1227.png` | 119.2 | 2026-12-17T20:30:47-05:00 |
+| hang_pilot (refs: prop_lantern, tree_g1b) | 1225 | 1536×864 | `assets/gen/stills/hang_pilot/hang_pilot_s1225.png` | 123.2 | 2026-12-17T20:32:51-05:00 |
+| hang_pilot (refs: prop_lantern, tree_g1b) | 1226 | 1536×864 | `assets/gen/stills/hang_pilot/hang_pilot_s1226.png` | 118.2 | 2026-12-17T20:34:49-05:00 |
+| hang_pilot (refs: prop_lantern, tree_g1b) | 1227 | 1536×864 | `assets/gen/stills/hang_pilot/hang_pilot_s1227.png` | 118.2 | 2026-12-17T20:36:47-05:00 |
+| hang_prim (refs: prop_lantern, tree_g1b) | 1225 | 1536×864 | `assets/gen/stills/hang_prim/hang_prim_s1225.png` | 122.2 | 2026-12-17T20:38:49-05:00 |
+| hang_prim (refs: prop_lantern, tree_g1b) | 1226 | 1536×864 | `assets/gen/stills/hang_prim/hang_prim_s1226.png` | 119.2 | 2026-12-17T20:40:48-05:00 |
+| hang_prim (refs: prop_lantern, tree_g1b) | 1227 | 1536×864 | `assets/gen/stills/hang_prim/hang_prim_s1227.png` | 118.2 | 2026-12-17T20:42:47-05:00 |
+| hang_twin (refs: prop_lantern, tree_g1c) | 1225 | 1536×864 | `assets/gen/stills/hang_twin/hang_twin_s1225.png` | 121.4 | 2026-12-17T20:44:48-05:00 |
+| hang_twin (refs: prop_lantern, tree_g1c) | 1226 | 1536×864 | `assets/gen/stills/hang_twin/hang_twin_s1226.png` | 118.2 | 2026-12-17T20:46:46-05:00 |
+| hang_twin (refs: prop_lantern, tree_g1c) | 1227 | 1536×864 | `assets/gen/stills/hang_twin/hang_twin_s1227.png` | 119.2 | 2026-12-17T20:48:45-05:00 |
+| hang_maint (refs: prop_lantern, tree_g1c) | 1225 | 1536×864 | `assets/gen/stills/hang_maint/hang_maint_s1225.png` | 122.2 | 2026-12-17T20:50:48-05:00 |
+| hang_maint (refs: prop_lantern, tree_g1c) | 1226 | 1536×864 | `assets/gen/stills/hang_maint/hang_maint_s1226.png` | 118.3 | 2026-12-17T20:52:46-05:00 |
+| hang_maint (refs: prop_lantern, tree_g1c) | 1227 | 1536×864 | `assets/gen/stills/hang_maint/hang_maint_s1227.png` | 118.2 | 2026-12-17T20:54:44-05:00 |
+| door_handle_frost (refs: door_handle) | 1225 | 1536×864 | `assets/gen/stills/door_handle_frost/door_handle_frost_s1225.png` | 96.2 | 2026-12-17T20:56:20-05:00 |
+| door_handle_frost (refs: door_handle) | 1226 | 1536×864 | `assets/gen/stills/door_handle_frost/door_handle_frost_s1226.png` | 91.3 | 2026-12-17T20:57:52-05:00 |
+| door_handle_frost (refs: door_handle) | 1227 | 1536×864 | `assets/gen/stills/door_handle_frost/door_handle_frost_s1227.png` | 92.1 | 2026-12-17T20:59:24-05:00 |
+| door_handle_ice (refs: door_handle) | 1225 | 1536×864 | `assets/gen/stills/door_handle_ice/door_handle_ice_s1225.png` | 96.2 | 2026-12-17T21:01:00-05:00 |
+| door_handle_ice (refs: door_handle) | 1226 | 1536×864 | `assets/gen/stills/door_handle_ice/door_handle_ice_s1226.png` | 92.4 | 2026-12-17T21:02:32-05:00 |
+| door_handle_ice (refs: door_handle) | 1227 | 1536×864 | `assets/gen/stills/door_handle_ice/door_handle_ice_s1227.png` | 93.1 | 2026-12-17T21:04:05-05:00 |
+| door_handle_snow (refs: door_handle) | 1225 | 1536×864 | `assets/gen/stills/door_handle_snow/door_handle_snow_s1225.png` | 96.1 | 2026-12-17T21:05:42-05:00 |
+| door_handle_snow (refs: door_handle) | 1226 | 1536×864 | `assets/gen/stills/door_handle_snow/door_handle_snow_s1226.png` | 92.4 | 2026-12-17T21:07:14-05:00 |
+| door_handle_snow (refs: door_handle) | 1227 | 1536×864 | `assets/gen/stills/door_handle_snow/door_handle_snow_s1227.png` | 92.1 | 2026-12-17T21:08:46-05:00 |
+| w_rev (refs: set_old_house, set_new_house_10) | 1225 | 1536×864 | `assets/gen/stills/w_rev/w_rev_s1225.png` | 122.2 | 2026-12-17T21:10:48-05:00 |
+| w_rev (refs: set_old_house, set_new_house_10) | 1226 | 1536×864 | `assets/gen/stills/w_rev/w_rev_s1226.png` | 119.4 | 2026-12-17T21:12:48-05:00 |
+| w_rev (refs: set_old_house, set_new_house_10) | 1227 | 1536×864 | `assets/gen/stills/w_rev/w_rev_s1227.png` | 118.4 | 2026-12-17T21:14:46-05:00 |

@@ -309,3 +309,35 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
 - **Placeholders in code:** the verse cards, the title, the black cards, the end cards, verse 11's ghost text and
   stacked updates are drawn plainly, as text, to time the cut; their design is M5's. The closing footage, the credit
   line and the disclosure card are slates.
+
+## 22. 2026-12-17 — The B-roll's variations (agent, at the human's request, for the human)
+
+- "Go ahead and make them all" (human interventions 38). The brief makes the recurring shots "once and reused every
+  time their line comes back", and "each countdown re-cuts the same shots in order"; this keeps the order and each
+  gift's composition and action, so a gift still reads in the late countdowns' two seconds, and changes what is in
+  the shot as the year goes on. At most one other angle a gift.
+- **The gifts:** G2's flood starts on a fuller pane each return (a quarter, half, most), May's from inside the room,
+  October's cards spilling onto the porch roof, December's drifting in slow motion. G3: a different caroler catches
+  the post-mortems each time (sleeves and hands only), the dropped ones piling on the step; in December nobody catches
+  them. G4 from inside the dark room in May and October (shapes behind frosted glass, no faces), the snow on the four
+  as their verse's. G6's gauge close in July, October and December, frosting, snowed on, wiped clean, the needle where
+  it was. G7's and G8's time-lapses go on from where they ended (each return's first frame is the last one's end
+  still), one sill close in September; the stopwatch held up to the doors, then frosted (still 7:47). G9 low from the
+  gate in October, snowed on in December. G10's banner already up and sagging with snow in December. G11: the mover
+  back for another, still eleven.
+- **The tree:** the brief has the carolers hang their lanterns in the tree each verse, and no shot showed it: an insert
+  of a hand hanging one more lantern, a different caroler each verse, February to June, and in September and October
+  among the dark ones; then the tree, its returns pushed in slowly.
+- **The porch keeps the year:** the dropped post-mortems at the foot of the doors from June (G3's pile, below the letter
+  slot), half the light in September (half the windows lit, brief W), the banner's edge, the eleven boxes and deep snow
+  in December. D6 bangs twice (rough cut 1 filled it with D5's gust). D10 from inside the hall, past the shirt on its
+  hook, the carolers small in the doorway. The rests' door handle frosts, ices and snows over. D8's storm keeps its
+  repetition: it is the point.
+- **Not as suggested:** the orange cord across the porch from June. E has the cord go in at a side window
+  (`set_neighbor`), so the porch would not show it; the post-mortems carry the porch's year instead.
+- **In code (rough here, M5's to finish):** the old house's windows going out at each of the storm's cuts to W, G10's
+  one window in ten flickering (a different window each time), the guestbook's signed line in ten, slow push-ins on
+  the tree's returns, and a snow layer in front of the outdoor B-roll, from May, heavier to December
+  (`scripts/cut_fx.py`).
+- **W from the new house's lot** in October and December (G10's lines), the old house across the street.
+- The agent picks the takes for the human at M4, as before; the old picks stay, used where the cut still has them.

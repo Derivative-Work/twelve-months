@@ -450,3 +450,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   generated shot now has a pick.
 - **Effect:** rough cut 1, on the take as it is, with the marks for the audio edit, the code to come at M5, the
   human's calls and the gaps (decisions 21; production log 45; `review/m5/rough_cut_v1.mp4`).
+
+## 38. 2026-12-17 — The B-roll varied
+
+- **What:** after rough cut 1 (production log 45): "Suggest other variations on the B roll for the non-singing shots
+  so there's less visual repetition as the song repeats lines". The agent suggested, gift by gift, states that build
+  through the year, a porch that keeps the year, a different caroler catching the post-mortems and hanging a lantern
+  each verse, a few reverse angles, and layers in code (about 40 new shots, 3 to 4 hours of GPU, it estimated); the
+  human answered "Go ahead and make them all".
+- **Why:** rough cut 1 played each gift from one clip, mostly from the same in-point: G2 and G3 came back seven times,
+  G4, G6 and G7 five, and D9, D10 and D12 were cut from the same two door clips as the verse 8 storm (29 cuts).
+- **Effect:** decisions 22; the variations' stills and clips (production log 46) and rough cut 2 (production log 47).

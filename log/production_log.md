@@ -2358,3 +2358,97 @@ whisper, the hard cuts in verses 7, 8, 11 and 12, the storm's build, the three s
 "Shh!", D10's and D12's spacing and "Developers?", "(agents)" and the held chord, the slowdown, the coda's phrases and
 the last line); the CHECK marks are the calls (decisions 15 and 18 on camera, the reader's face, the banner, the door
 handle, G1d, D6's length, TM05's order).
+
+## 46. 2026-12-17 — The B-roll's variations, round A: 114 FLUX.2 stills, 30 picked; seven to try again (GPU: FLUX.2)
+
+Human interventions 38 ("Suggest other variations on the B roll ...", then "Go ahead and make them all"); decisions
+22; the plan, shot by shot, in `docs/shots.md` ("The B-roll's variations (rough cut 2)").
+
+**New**
+
+- `config/stills.json`: stage `m4_vary` (37 items, 3 takes each): the porch's year on the closed doors
+  (`door_closed_env`, `_half`, `_dec`, and `door_in_closed` from the hall), a different caroler's hand at the slot
+  and the envelopes' heap (`g3_pilot`, `g3_prim`, `g3_twin`, `g3_maint`, `g3_drift`, `g3_heap`), the cards' window
+  filling (`g2_q`, `g2_half`, `g2_most`, `g2_in` from inside, `g2_roof` spilling), the dark wing and the waiting five
+  under deeper snow (`g7_deeper`, `g7_sill`, `g8_deeper`), the stopwatch at the door and frosted (`g8_watch_door`,
+  `g8_watch_frost`), the four at the window snowed on and from inside (`g4_snow`, `g4_deep`, `g4_in`), the gauge
+  (`g6_close`), the guestbook (`g9_low`, `g9_snow`), the banner sagging (`g10_sag`), the mover going back
+  (`g11_back`), a lantern hung by each caroler (`hang_lead`, `hang_pilot`, `hang_prim`, `hang_twin`, `hang_maint`),
+  the door handle as the winter builds (`door_handle_frost`, `_ice`, `_snow`), and W from the new house's lot
+  (`w_rev`). Most are edits of an M4 pick (image 1); prompts verbatim in `log/prompts/stills/`, a row a take in
+  `log/prompts/stills.md`. Stages `m4_vary_b` (17 items, 54 takes) and `m4_vary_c` (6 items, 19 takes) queued: edits
+  of this round's picks and the second tries.
+- `config/shot_clips.json`: 54 clips for the variations in groups `vary_a`, `vary_b`, `vary_c` (one `dropped`), each
+  from its still, guided to the next state where the gift builds (`g2_flood_*`, `g7_more`/`_most`/`_last`,
+  `g8_more`/`_most`) or looped.
+- `scripts/cut_fx.py`: the code layers rough cut 2 will use (windows going dark or flickering from a lit and a dark
+  still, the guestbook's signatures, a slow push, the snow layer); production log 47 has them.
+
+**Run `m4_vary_a`, stopped** (`scripts/comfy_batch.sh m4_vary_a '.venv/bin/python -I scripts/stills.py --stage
+m4_vary' > log/render_logs/m4_vary_a.out`; 18:01 to 18:26): the six G3 items had been written without their
+reference (`"refs": ["g3_slot"]`), so `g3_pilot` came out text-only (57-60 s a take) and drew a new door each time.
+Stopped after it by killing its `stills.py` (PID 623854); the cleanup freed the models and stopped the server.
+1506 s; GPU 172.7 Wh (mean 413 W, peak 581 W); UPS 258.4 Wh (mean 594 W, peak 783 W); lowest available RAM 31.2 GB,
+peak swap 4.1 GB, peak VRAM 31.2 GB; 36.1 GB available after. 15 takes: the four door items and `g3_pilot` v1
+(rejected, kept). The G3 items given `g3_slot` as image 1; `g3_pilot` v2.
+
+**Run `m4_vary_a2`** (the same command, `> log/render_logs/m4_vary_a2.out`; 18:27 to 21:14; resumed past the door
+items): 99 takes, 92-123 s a take (one or two references). 10082 s; GPU 1184.2 Wh (mean 423 W, peak 581 W, peak
+32.1 GB); UPS 1768.8 Wh (mean 635 W, peak 819 W; 12 of 10,030 UPS samples failed); lowest available RAM 31.7 GB, peak
+swap 4.1 GB, peak VRAM 31.3 GB; 36.0 GB available after.
+
+**Picks** (each take seen whole, hands, sleeves and props at 1:1; where a pick is the next state of another, the
+camera's drift by ORB features and a RANSAC similarity, kept under 6 px; `config/picks.json`):
+
+| Item | Pick | Why; the others |
+| --- | --- | --- |
+| door_closed_env | s1226 | Framing kept; envelopes at the right door's foot. s1225, s1227 pushed in. |
+| door_closed_half | s1226 | Framing kept; the left window dark, its curtains gone; a heap. s1225, s1227 pushed in. |
+| door_in_closed | s1226 | The doors ahead, the transom night-blue; the shirt close at the right, out of focus, blue damp patches at 1:1. s1225 drew the shirt reference's hall and brown stains; s1227's stain reads brown. |
+| g3_pilot | v2 s1225 | A dark-skinned older hand in a black sleeve. s1226 kept the lead's sleeve; s1227 the hand lighter. |
+| g3_prim | s1225 | Camel sleeve, dark shirt cuff; three blank envelopes. s1226 kept the lead's sleeve. |
+| g3_twin | s1225 | Dove-grey sleeve; envelopes scattered. s1226 kept the lead's sleeve; s1227 the slot's envelope wide. |
+| g3_maint | s1225 | The olive jacket, a cream knit cuff, an older brown hand; a heap. s1226 no heap; s1227 the slot's envelope wide. |
+| g3_drift | s1225 | The lead's hand over a drift of envelopes. s1226 unchanged; s1227 the drift in front of the hand. |
+| g3_heap | s1225 | No hand; the heap up toward the slot. s1226 a stack floating; s1227 the slot's envelope wide. |
+| g2_q | s1225 | A few blank cards on the lower panes. s1226 unchanged; s1227 the lower half covered. |
+| g2_most | s1225 | Six cards over all but the top row. s1226 two sheets; s1227 four big sheets like blinds. |
+| g2_in | s1227 | The empty lamp-lit room, the whole window, the lanterns soft outside. s1225 the window's top cut off; s1226 snow inside the room. |
+| g2_roof | s1225 | The sash pushed up, the cards spilling over the sill onto the porch roof, blank at 1:1. s1226 none out; s1227 a few, speckled. |
+| g7_deeper | s1225 | Snow on every sill, a bank along the wall, icicles; 2.8 px from `g7_dark`. s1226 barely changed; s1227 the sills hardly deeper. |
+| g7_sill | s1225 | One dark window close, a ridge of snow on its sill. s1226 a barn-like opening; s1227 a purple cast. |
+| g8_deeper | s1225 | More snow on the five, heaped round their legs; 4.4 px. s1226 a little more, 5.8 px; s1227 unchanged. |
+| g8_watch_frost | s1226 | Frost round the casing, the screen blank. s1225, s1227 cartoon snowflakes over the hand. |
+| g4_snow | s1226 | Snow heavy on all four's shoulders, frost round the open pane; hands and lanterns as `g4_peer`'s at 1:1; 2.2 px. s1225 frost on every pane; s1227 unchanged. |
+| g4_deep | s1225 | Deep heaps on shoulders, caps and lanterns, frost all round, the middle clear; 5.5 px. s1226 the pane frosted over; s1227 unchanged. |
+| g6_close | s1225 | Frost creeping in from the rim, the needle where it was; not close: every take kept the reference's framing, so the code's push gives the closeness. |
+| g9_snow | s1227 | The pages buried, the pen half-covered; 4 px. Also s1226 (a light dusting, 0.1 px) for TM57: clip `g9_dust_l`. s1225 12.7 px off. |
+| g10_sag | s1226 | The banner greyed and creased, snow along its top, sagging; blank; 2.9 px. s1225 snow lumps on the pole; s1227 a satin sheen. |
+| g11_back | s1227 | The mover from behind walking up the steps empty-handed, boxes either side of the doors (about twenty). s1225 the old house's doors drawn across the street; s1226 boxes everywhere. |
+| hang_lead | s1225 | A pale hand in the charcoal sleeve lifting a lantern to the branch; whole at 1:1. s1226 a wide shot, an arm floating in; s1227 white shirt cuffs at both wrists. |
+| hang_prim | s1227 | A hand in the camel sleeve over a dark cuff; no face. s1225 his face; s1226 the floating arm. |
+| hang_twin | s1225 | A slim hand in the dove-grey sleeve, close. s1226, s1227 wide, an arm floating in. |
+| door_handle_frost | s1225 | Hoar frost on the knob and plate, the keyhole glowing; 2.7 px. s1226 unchanged; s1227 heavier, 6.7 px. |
+| door_handle_ice | s1227 | Heavier frost and a long icicle; 5.8 px. s1225 much like the frost pick; s1226 a step back. |
+| door_handle_snow | s1225 | Snow heaped over the knob, icicles under it; 2.1 px. s1226 unchanged; s1227 a smaller cap. |
+| w_rev | s1226 (base) | The old house just as `set_old_house` over the lot's fence; but the tree's lanterns are round balls, half black: v2 edits them boxy. s1225 tilted; s1227 lanterns floating across the front. |
+
+**Not kept, tried again or replaced** (kept in `assets/gen/stills/`, logged):
+
+- `door_closed_dec`: s1226 hung the banner low across the doors (it would hide the shirt when they open); s1225 and
+  s1227 pushed in. v2 in round B: the banner's hem and pole only, above the transom; `door_open_dec` and D12's clips
+  move to round C.
+- `g2_half`: every take covered nearly every pane. `g2_flood_half` starts from `g2_q` s1227 (the lower half covered).
+- `g8_watch_door`: s1227 was the shot, over his shoulder to the doors, but showed his bare head, without the teal
+  beanie; s1225 copied the door with nobody, s1226 the stopwatch's pick. v2 in round B, his head out of the picture.
+- `g4_in`: every take showed faces plainly through thin frost, young people unlike the cast. v2 in round B: the
+  lower sash, the four's sleeves and gloved hands holding the lanterns to the glass. `g4_in_frost` to round C.
+- `g9_low`: s1225 drew a different, narrow house beyond the gate; s1227 a misshapen book; s1226 unchanged. Dropped:
+  TM57 takes `g9_dust_l`.
+- `hang_pilot`, `hang_maint`: s1225 and s1227 showed the caroler's face in profile (the pilot bareheaded); s1226 the
+  floating arm. Seed 1226 drew the wide shot on all five: the tree reference's framing won. v2 of each in round B,
+  an edit of the `hang_lead` pick changing only the hand and sleeve; `hang_pilot_dark` to round C.
+- Round B's gauge edits now say the needle points up and a little to the right, as in the pick, not straight up.
+
+**Run:** the commands above; picks with `/tmp/.../takes.py <item>` (a labelled sheet of the takes) and an ORB
+drift check, by hand. 114 PNGs, 1536x864 (manifest).
