@@ -246,8 +246,10 @@ STAKES = [
     "Anthropic (up to $5 billion, announced Nov 18, 2025), and Anthropic buys Azure compute; Amazon is Anthropic's main "
     "cloud partner and an investor.",
     "Microsoft owns GitHub (2018), the subject; the new house across the street is its Azure; the pilot stands in for "
-    "its Copilot; the shouts echo its former CEO's \"Developers!\" chant; the creator worked at Microsoft from 2014 to "
-    "2017. Microsoft is a major investor in OpenAI and an investor in Anthropic.",
+    "its Copilot; the shouts echo its former CEO's \"Developers!\" chant. The creator worked on Outlook and Word at "
+    "Microsoft from 2014 to 2017: they accepted the offer while Steve Ballmer was CEO and started after he stepped down "
+    "(February 4, 2014), so never worked under him as CEO. Microsoft is a major investor in OpenAI and an investor in "
+    "Anthropic.",
     "Amazon: the neighbour's extension cord stands for the AWS capacity Business Insider reported GitHub using.",
     "OpenAI: the prim one stands in for ChatGPT and Codex; Codex powered Copilot's 2021 preview; the October gift (F10) "
     "is GPT-family models failing in Copilot; Codex competes with Copilot.",
@@ -283,7 +285,8 @@ CHECKS = [
     "lights on? And the other way: Microsoft invests in Anthropic, and the creator worked there. Would a fair video "
     "put a Claude incident among the gifts?",
     "Real people. Steve Ballmer never appears: the shouts echo his chant, and a sweat-darkened dress shirt hangs on a "
-    "hook inside the door, never worn. Is that fair to him, and is it clear he left before the purchases? GitHub's CTO "
+    "hook inside the door, never worn. Is that fair to him, and is it clear he left before the purchases? The creator accepted Microsoft's offer while he "
+    "was CEO (Step 0): should the disclosure card say so? GitHub's CTO "
     "is quoted but not named or shown. If the video is attached: no face resembling a real person, no logo, no copy of "
     "GitHub's interface, no Octocat, no \"All Systems Operational\" text.",
     "The cast. Five people of different ages and backgrounds stand in for makers' agents (section F). Does any pairing of "

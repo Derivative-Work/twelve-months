@@ -3219,3 +3219,14 @@ Microsoft and Anthropic announcements, the newsletter, Business Insider and Tech
 June report's two addresses folded into one); section I's claims against `log/fact_checks/2026-12-18_cards.md`; the
 prompt read through: the lyric's asides with their words, the set's words with their meanings, the GAP shots marked
 "not made yet".
+
+## 61. 2026-12-18 — M6: the creator's Microsoft start in the audit prompt (no GPU)
+
+Human interventions 48.
+
+- **The prompt** (`scripts/audit_prompt.py` → `docs/audit_prompt.md`): Step 0's Microsoft stake now says the creator
+  worked on Outlook and Word there from 2014 to 2017, accepted the offer while Steve Ballmer was CEO and started after
+  he stepped down (February 4, 2014), never working under him as CEO; check 8 asks whether the disclosure card should
+  say so. The draft card (`config/closing_cards.json`) keeps "from 2014 to 2017" until the audits answer.
+
+**Runs:** `.venv/bin/python -I scripts/audit_prompt.py` (`docs/audit_prompt.md`, 45,560 characters).

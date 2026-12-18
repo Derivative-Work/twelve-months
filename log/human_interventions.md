@@ -573,3 +573,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** production log 60: the closing cards checked against their sources and drafted
   (`config/closing_cards.json`), the audit prompt generated (`docs/audit_prompt.md`) for the human to run in the other
   labs' apps; decisions 30.
+
+## 48. 2026-12-18 — The creator's Microsoft start, against Ballmer's tenure
+
+- **What:** asked whether they started at Microsoft before Steve Ballmer stepped down as CEO (February 4, 2014): "No,
+  but I had already accepted the offer for my position by then"
+- **Why:** the video echoes Ballmer's chant and hangs his shirt by the door; the disclosure names the creator's years
+  at Microsoft (2014 to 2017).
+- **Effect:** production log 61: the audit prompt's Step 0 says so, and its check 8 asks the auditors whether the
+  disclosure card should. The card's draft is unchanged.
