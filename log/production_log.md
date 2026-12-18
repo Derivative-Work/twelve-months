@@ -2630,7 +2630,7 @@ take; in two it moves off its hook as if lifted (not picked).
 **Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 32 PNGs plus the
 clone and paste outputs, 48 MP4s (manifest). Group `vary_c`'s 16 clips are run `m4_vary_d` (next entry).
 
-## 49. 2026-12-18 — The B-roll's variations, group `vary_c`: the last 16 clips, 14 picked (GPU: LTX-2.3)
+## 49. 2026-12-18 — The B-roll's variations, group `vary_c`: the last 16 clips, 15 picked (GPU: LTX-2.3)
 
 Human interventions 38; decisions 22; production log 48.
 
@@ -2672,4 +2672,6 @@ human to drop the build-up there.
 LTX drew a tripod, a figure, a face, a small animal or a flash into a still camera's picture in 7 of the 48 takes,
 and the hand took the lantern away in 6 of the 9 hanging takes.
 
-**Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 48 MP4s (manifest).
+**Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 48 MP4s (manifest). `scripts/clip_check.py`'s
+sheets for groups `vary_b` and `vary_c` (production logs 48, 49) in `review/m4/clips/`, committed with entry 49's
+correction (its heading first had 14 picked).
