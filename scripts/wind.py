@@ -9,6 +9,10 @@ Each passage is noise shaped frame by frame in the frequency domain (STFT 4096, 
 Left and right are partly decorrelated noise (a wide image), and each gust pans from left to right, downwind, as the
 snow drifts and the cards blow away. The envelope: a breeze that wanders (smoothed noise), the gusts of the config
 (a raised-cosine rise, an exponential fall) with a quicker flutter on top, and raised-cosine fades to exact zero.
+Each passage starts under the outgoing music and runs on under the returning song (human interventions 46), and it
+ducks under the post-filtered master throughout (config "duck"): it backs off under the singing and the spoken lines
+and opens in their pauses and in the silences, so it is revealed at a hard cut and recedes as the song comes back.
+The wind is not post-filtered: it is mixed after the filter (human interventions 46; decisions 28).
 
 Outputs (48 kHz, 24-bit WAV): audio/fx/wind/wind_<name>.wav, each passage from its start; and
 audio/fx/wind/wind_bed.wav, all of them on the cut's clock from 0:00 (silent elsewhere), to drop into the edit at
@@ -72,9 +76,7 @@ def passage(p, cut):
     gs = sum(s * bump(t, tk, r, f) for tk, s, r, f in gusts)
     g = np.clip(base + gs, 0, 1.25)
     g = g * (1 + 0.12 * smooth_noise(rng, n_frames, dt, 0.06))  # flutter
-    fade = np.clip(np.minimum(t / p["fade_in"], (dur - t) / p["fade_out"]), 0, 1)
-    fade = 0.5 - 0.5 * np.cos(np.pi * fade)
-    g = np.clip(g, 0, 1.3) * fade
+    g = np.clip(g, 0, 1.3)  # the fades are the sound's alone (below): applied here too, they compounded (production log 59)
     # the spectrum, frame by frame
     f = np.fft.rfftfreq(NFFT, 1 / SR)[:, None]
     G = g[None, :]
@@ -119,14 +121,50 @@ def passage(p, cut):
     return x, [p["start"] + tk for tk, *_ in gusts]
 
 
+def duck(master, start, n):
+    """The wind's gain under the master from start for n samples, as a compressor's sidechain: the master's level over
+    20 ms, read look-ahead early; above the threshold the wind gives way by (1 - 1/ratio) dB a dB, to at most max_db;
+    the give smoothed in dB with the attack and release. (A follower on the power itself let go too slowly: from the
+    storm's -14 dBFS its release took some 2.5 s to clear the threshold and held the first gust 8 dB down.)"""
+    d = CFG["duck"]
+    blk = SR // 1000
+    i0 = int(round(start * SR))
+    look = int(round(d["lookahead_s"] * 1000))
+    nb = n // blk + 2 + look
+    seg = np.zeros(nb * blk, np.float32)
+    part = master[i0:i0 + nb * blk]
+    seg[:len(part)] = part
+    pw = (seg.reshape(nb, blk) ** 2).mean(1)
+    lev = 10 * np.log10(np.convolve(pw, np.ones(20) / 20, "same") + 1e-12)
+    want = np.clip((lev - d["threshold_dbfs"]) * (1 - 1 / d["ratio"]), 0, d["max_db"])[look:]
+    aa, ar = 1 - math.exp(-1e-3 / d["attack_s"]), 1 - math.exp(-1e-3 / d["release_s"])
+    gr = np.empty(len(want))
+    e = want[0]
+    for i, v in enumerate(want):
+        e += (v - e) * (aa if v > e else ar)
+        gr[i] = e
+    gain = 10 ** (-gr / 20)
+    return np.interp(np.arange(n), np.arange(len(gain)) * blk + blk / 2, gain), gr
+
+
 def main():
     cut = json.load(open(ROOT / CFG["cut"]))
+    master, msr = sf.read(ROOT / cut["song"], dtype="float32")
+    assert msr == SR and cut.get("song_at", 0) == 0
+    master = master.mean(1)
     out = ROOT / CFG["out"]
     out.mkdir(parents=True, exist_ok=True)
     end = max(p["end"] for p in CFG["passages"])
     bed = np.zeros((int(math.ceil(end * SR)) + SR, 2), np.float32)
     for p in CFG["passages"]:
         x, peaks = passage(p, cut)
+        g, gr = duck(master, p["start"], len(x))
+        x = x * g[:, None]
+        k0 = int(round((min(p["end"], len(master) / SR) - p["start"]) * 1000))
+        print(f"{'':10s} ducking: {gr.max():.1f} dB at most, a mean of {gr.mean():.1f} dB; under the music before the "
+              f"gap {gr[:int(p['fade_in'] * 1000)].mean():.1f} dB, after the song returns "
+              + (f"{gr[int((p['end'] - p['fade_out'] - p['start']) * 1000):k0].mean():.1f} dB"
+                 if k0 > int((p['end'] - p['fade_out'] - p['start']) * 1000) else "(the master has ended)"))
         sf.write(out / f"wind_{p['name']}.wav", x.astype(np.float32), SR, subtype="PCM_24")
         i0 = int(round(p["start"] * SR))
         bed[i0:i0 + len(x)] += x

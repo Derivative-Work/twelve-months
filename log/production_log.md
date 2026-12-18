@@ -3146,3 +3146,44 @@ master alone at 0, 60, 200 and 275 s (lag 0.0 ms, r 0.997-0.999); the master and
 0.0 ms, r 0.994-0.998; against the master alone 0.04 and 0.88); before the click (147.80-147.97 s) -127 dBFS, the
 click itself intact (peak -9.1 dBFS); silence after 291.45 s. By frames (146.0, 270.6, 286.0 and 290.9 s): the marks,
 the cards blowing away over the black.
+
+## 59. 2026-12-18 — M5: the wind overlaps the song, ducking under it; rough cut 9 (CPU)
+
+Human interventions 46; decisions 29; production log 58.
+
+- **The overlap** (`config/wind.json`): each passage starts under the outgoing music and runs on under the song as it
+  comes back. TM40's from 143.6 s (under the storm's last second; the branch cracks at 143.92 s) to 151.4 s (through
+  the click, "Lessons." and "Retry limits. Retry budgets."), against 144.75-147.9 s; TM74's from 266.6 s (under
+  "pear-") to 274.2 s (through the whisper and the music's return at 272.6 s, gone as the coda starts), against
+  267.85-271.6 s; the end cards' from 280.4 s (under the held "uptime"), against 282.6 s; their end is the cut to TM82,
+  as before. The fades are longer where the song returns (2.6 and 2.8 s).
+- **The ducking** (`scripts/wind.py` duck, config "duck"): the wind gives way under the post-filtered master as a
+  compressor would, from its level over 20 ms read 30 ms early, by half of each dB above -45 dBFS, at most 10 dB, the
+  give smoothed in dB (attack 30 ms, release 350 ms). Under the music it is about 10 dB down, under the spoken lines
+  8 dB, and it opens in their pauses and in the silences. A first try followed the master's power with the release
+  and let go too slowly (some 2.5 s from the storm's -14 dBFS), holding the first gust 8 dB down: replaced before any
+  render.
+- **A bug of mine:** the fades were applied twice (to the spectrum's gust envelope and to the sound), so each ran as
+  the fade's 2.3rd power and the tail died early (TM40's by 150.3 s of 151.4 s); now the sound's alone.
+- **Rough cut 8's wind** is archived (`archive/audio/fx/wind_rough_cut_8/`), the bed made again in its place (same
+  path, same files).
+- **Rough cut 9** (`config/rough_cut_v9.json`, by `scripts/build_rough_cut_v9.py` from rough cut 8's): the three wind
+  marks rewritten (TM40's wind lulls for the click now), the legend names the cut; `config/wind.json` reads its cards
+  from it. A preview of the three passages in context: `review/m5/rough_cut_v9_wind_preview.mp4` (32.4 s:
+  142.4-152.0, 265.6-275.0 and 279.0-292.4 s of the cut).
+
+**Runs:** `.venv/bin/python -I scripts/build_rough_cut_v9.py`; `.venv/bin/python -I scripts/wind.py` three times (the
+slow follower; the compounded fades; the last kept); the levels against the master's and rough cut 8's wind
+(scratch); `scripts/power_run.sh rough_cut_v9 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v9' >
+log/render_logs/rough_cut_v9.out` (CPU, 2:53.80, 493% CPU, peak RSS 763 MB; 179 s, GPU 1.03 Wh, UPS 10.13 Wh; lowest
+available RAM 32.9 GB). `review/m5/rough_cut_v9.mp4` 5:26.40, 114.2 MB; `review/m5/rough_cut_v9_send.mp4` 30.3 MB
+(28.87 MiB); 161 events, 1010 overlay spans, 64 marks (`review/m5/rough_cut_v9_marks.md`): AUDIO 0, CODE 9, CHECK 52,
+GAP 3. The preview: ffmpeg trim and concat (CRF 22).
+
+**Checked:** each passage's loudest 100 ms -26 dBFS (TM40, the end cards) and -25 dBFS (TM74), sample peaks -11.3 to
+-14.4 dBFS. At the joins (100 ms RMS, wind against master): TM40's hard cut -52 against -37 dBFS, the click's lull -51
+against -35, the pause after "Lessons." -46 against -32, gone under "Retry limits" by about 150.5 s; TM74's hard cut
+-59 against -49, the whisper -50 against -19, the pause before the music -50 against -54, gone under it by 273.8 s;
+the end cards' wind -56 under the end of "uptime" (-34). The render's sound: the master alone at 0, 60, 200 and 276
+s (lag 0.0 ms, r 0.997-0.999); the master and the wind over each passage (lag 0.0 ms, r 0.994-0.998); the click's
+peak -8.9 dBFS over the wind's -49.5; silence after 291.45 s.

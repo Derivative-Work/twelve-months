@@ -491,3 +491,18 @@ Human interventions 45; production log 58.
 - **For the edit:** `audio/fx/wind/wind_bed.wav` drops into the human's Logic session at the cut's start; the three
   passages are also files of their own, their start times in `config/wind.json`. The rough cut mixes the bed under
   the post-filtered master; the wind does not go through the post-filter (it is not the generator's sound).
+
+## 29. 2026-12-18 — The wind overlaps the song and ducks under it; the click over its lull (agent, at the human's request)
+
+Human interventions 46; production log 59; decisions 28.
+
+- **After the post-filter, as before:** the human agrees the wind is best mixed after the post-filter, which would
+  likely mangle its wide stereo. It stays a bed on the cut's clock, mixed under the post-filtered master.
+- **Overlap, mostly where the song comes back:** about a second under the outgoing music (where the music masks the
+  fade-in, so the hard cut reveals a wind that is already there) and 2.6-2.8 s under the returning song.
+- **Ducking, not a fixed level:** a fixed bed would either vanish under the song or sit on top of the spoken lines;
+  ducked like a compressor's sidechain (2:1 above -45 dBFS, at most 10 dB), the wind backs off under the voices and
+  shows in their pauses, as weather would. The depth and threshold are the config's, for the human to change.
+- **The click** now lands over the wind's lull (about 40 dB under the click's peak), not in silence, as decisions 28
+  had it: the human asked for the wind to run on where the song comes back, and the click is the take's own (the
+  song's return in TM40). Still marked CHECK against the brief's "the video's only sound effect".

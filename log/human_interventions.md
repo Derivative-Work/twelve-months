@@ -551,3 +551,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   inserted gaps (TM40, 3.9 s at 144.75 s; TM74, 3.2 s at 267.82 s) and under the end cards (TM81), a gust for each
   card that blows away; mixed under the master in rough cut 8 (decisions 28: the brief keeps the flashlight click as
   the only sound effect and the end cards in silence).
+
+## 46. 2026-12-18 — The wind after the post-filter; more overlap with the song
+
+- **What:** after rough cut 8 (production log 58): "This is probably best added after the fact, the way you did it, so
+  that the postfilter doesn't mess it up (this has plenty of stereo and is likely to). Make it so that it overlaps with
+  the track a little more in both directions (but particularly when the song comes back in) so it doesn't sound pasted
+  in"
+- **Why:** each passage started at the gap's hard cut and stopped before the song came back, so it sat in the gaps
+  like a patch.
+- **Effect:** production log 59: the wind stays out of the post-filter, mixed after it (decisions 28); each passage
+  starts under the outgoing music and runs on under the returning song for 2.6-2.8 s, ducking under the master so it
+  backs off under the singing and the spoken lines and opens in their pauses (decisions 29).
