@@ -427,3 +427,23 @@ Human interventions 42; production log 55; `config/fact_cards.json`; `log/fact_c
 - **Open for the human:** the November report (Dec 9) expects the last database, for Git storage, to move in January,
   and the end card "November availability report: due in December" is out of date; the ending's branch (brief, Ending
   branches) is the human's to choose. The brief's Fact cards table is not changed; the differences are here.
+
+## 26. 2026-12-18 — The interlude's card, and the end cards for a release before January (agent, for the human)
+
+Human interventions 43; production log 56; `log/fact_checks/2026-12-18_cards.md` (the later section).
+
+- **The interlude's card (FL)** quotes GitHub on both lessons: the Aug 17 post's "consistent retry limits, retry
+  budgets, and variable timeouts", and "availability, then capacity, then features", which every monthly report from
+  May to November carries (worded "continues to guide us" or "remains the same"). One card over the whole interlude
+  (9.2 s): the reader's four lines come too close together for one card each. GitHub's words, not Microsoft's: nothing
+  from Microsoft itself was found, and the one Microsoft executive's interview (Jay Parikh's, The New Stack) could not
+  be read.
+- **The end cards** for the human's plan to release on the weekend before Christmas: the brief's branch C ("no word
+  by release"), since GitHub has said neither that the target is met nor that it slipped. The brief's second card,
+  "November availability report: due in December", is wrong now (the report came out on Dec 9); it becomes the
+  report's latest word on the move: "Last database, for Git storage: expected to move in January (GitHub, Dec 9)".
+  The first is dated to where GitHub gave the target ("Datacenter exit target: end of 2026 (GitHub, Aug 12)"); the
+  third stays ("Check back: January 2027"). Laid side by side, they claim no slip: the target is GitHub's for "dotcom
+  production traffic", the January move is one database's, and the reader draws the line.
+- **Before release:** read GitHub's blog and status page again on the day; a statement after Dec 18 (met, slipped, a
+  December report) changes the cards (brief, Ending branches).

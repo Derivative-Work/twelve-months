@@ -517,3 +517,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   per line, in verse order) were not yet on screen.
 - **Effect:** production log 55: the brief's fact cards on screen where each line is first sung; then M5's code
   layers go on.
+
+## 43. 2026-12-18 — The interlude's lessons in GitHub's words; the target checked for a weekend release
+
+- **What:** after rough cut 5 (production log 55): "Doesn't GitHub or Microsoft have a statement to the effect of the
+  interlude's lessons that could be referenced here? Check the facts as they are regarding the target and the November
+  report. The current plan is to release this at some point this weekend (the weekend before Christmas)".
+- **Why:** the interlude ("Lessons. Retry limits. Retry budgets. Timeouts. Availability, then capacity, then
+  features.") had no card; the end cards were drafted before the November report came out.
+- **Effect:** production log 56: the interlude's card quotes GitHub (the Aug 17 post; every monthly report since May);
+  GitHub's statements on the target read again, newest first; the end cards set for a release before January (the
+  brief's branch C), the second one corrected to the November report (decisions 26).

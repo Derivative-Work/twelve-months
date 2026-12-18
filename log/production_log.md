@@ -3014,3 +3014,38 @@ AUDIO 0, CODE 10, CHECK 49 (rough cut 4: 61), GAP 3.
 every card at the foot of the frame and off the faces, the marks above it, November's card in place of the month card,
 TM65 as before. The cards' windows: nine at or over their reading time; F01 (5.7 s for 6.7), F02 (6.2 for 7.0), F07
 (6.8 for 7.7), F11a (5.1 for 6.3) and F11 (4.2 for 5.0) read at 171-188 words a minute without the first second.
+
+## 56. 2026-12-18 — M5: the interlude's card in GitHub's words; the target read again; the end cards for a weekend release; rough cut 6 (CPU)
+
+Human interventions 43; decisions 26; production log 55.
+
+- **The sources read** (`log/fact_checks/2026-12-18_cards.md`, the later section): five web-fetch agents on the
+  June to November reports, the Aug 17 post and GitHub's two Git-storage posts (Oct 21, Nov 5), each asked for the
+  principle's sentence, the retry and timeout lines, and every statement on the move and its timeline; one more on
+  The New Stack's Oct 29 interview with Jay Parikh, which answered 403 (not read; its "early 2027", from a search
+  summary, not used); web searches for anything after Dec 9 (none on the target). "Availability, then capacity, then
+  features" is in all seven monthly reports from May to November; the Aug 17 post has "consistent retry limits, retry
+  budgets, and variable timeouts". The end-of-2026 target is in the July report only (Aug 12, "a line of sight"); the
+  September report missed a goal (every service in Central US by Sep 30); the November report (Dec 9) has 46 of 51
+  production MySQL primaries in Azure, four more this month and the last, for Git storage, in January, and no word on
+  the target.
+- **FL, the interlude's card** (`config/fact_cards.json`): "GitHub's own words", the two quotes, over the whole
+  interlude from 'Lessons.' (9.2 s for a reading time of 9.3 s).
+- **The end cards** (TM81, `scripts/build_rough_cut_v6.py`): branch C for a release before January (decisions 26):
+  "Datacenter exit target: end of 2026 (GitHub, Aug 12)"; "Last database, for Git storage: expected to move in
+  January (GitHub, Dec 9)", in place of "November availability report: due in December"; "Check back: January 2027".
+  The slate's card style draws more than one line (`scripts/rough_cut.py`), the second card in two.
+- **Rough cut 6** (`config/rough_cut_v6.json`, by `scripts/build_rough_cut_v6.py` from rough cut 5's): the same 161
+  events; a CHECK mark on FL; the end cards' CODE mark names the branch; the legend names the cut (it said "Rough cut
+  3" in rough cuts 4 and 5).
+
+**Runs:** `.venv/bin/python -I scripts/build_rough_cut_v6.py`; `scripts/power_run.sh rough_cut_v6 '/usr/bin/time -v
+.venv/bin/python -I scripts/rough_cut.py v6' > log/render_logs/rough_cut_v6.out` (CPU, 2:04.68, 622% CPU, peak RSS 725
+MB; 131 s, GPU 0.81 Wh, UPS 8.05 Wh; lowest available RAM 33.0 GB). `review/m5/rough_cut_v6.mp4` 5:26.40, 114.9 MB;
+`review/m5/rough_cut_v6_send.mp4` 30.1 MB (28.71 MiB, CRF 29); 161 events, 233 overlay spans, 63 marks
+(`review/m5/rough_cut_v6_marks.md`): AUDIO 0, CODE 10, CHECK 50, GAP 3.
+
+**Checked:** the sound against the post-filtered master by cross-correlation at 0, 60, 200 and 275 s: lag 0.0 ms
+(0.999-1.000). By frames (149, 151, 154, 156.5, 285, 287.5, 290 and 312 s): FL over all four of the reader's lines,
+the marks above it; the three end cards centred, the widest line 971 px; the legend's name. The other cards as in rough
+cut 5 (their windows unchanged).

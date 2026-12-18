@@ -17,7 +17,7 @@ events on the cut's clock, each lip-synced verse clip read by its event's take t
 the take's voices; an event's "title" drawn over its footage.
 Rough cut 5 on (production log 55): the fact cards (config/fact_cards.json, named by the cut's "fact_cards"), one per
 incident where it first comes up, each held its reading time (human interventions 42; decisions 25).
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5]
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6]
 """
 import glob
 import hashlib
@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -350,8 +350,9 @@ def draw_slate(d, sl):
     elif style == "title":
         centered(d, 270, lines[0], font("DejaVuSerif-Bold.ttf", 64), (245, 238, 220))
         centered(d, 360, lines[1], font("DejaVuSerif.ttf", 44), (245, 238, 220))
-    elif style == "card":
-        centered(d, 330, lines[0], font("DejaVuSerif.ttf", 36), (245, 238, 220))
+    elif style == "card":  # one line at 330, as before; more lines centred round it (rough cut 6's end cards)
+        for k, ln in enumerate(lines):
+            centered(d, 330 + (k - (len(lines) - 1) / 2) * 54, ln, font("DejaVuSerif.ttf", 36), (245, 238, 220))
     elif style == "gap":
         d.rectangle((150, 200, W - 150, 460), outline=KIND["G"][1] + (255,), width=3)
         y = 270
