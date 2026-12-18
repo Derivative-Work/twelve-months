@@ -7,43 +7,15 @@
  "spots": [
   {
    "box": [
-    360,
-    252,
-    399,
-    292
-   ],
-   "px": 473,
-   "score": 950.3,
-   "frames flagged": 92,
-   "peak frame": 47,
-   "first": 0,
-   "last": 91
-  },
-  {
-   "box": [
-    482,
-    515,
-    498,
-    612
-   ],
-   "px": 578,
-   "score": 906.4,
-   "frames flagged": 78,
-   "peak frame": 26,
-   "first": 0,
-   "last": 91
-  },
-  {
-   "box": [
-    461,
-    678,
+    462,
+    679,
     471,
     700
    ],
-   "px": 118,
-   "score": 78.7,
+   "px": 113,
+   "score": 75.9,
    "frames flagged": 16,
-   "peak frame": 55,
+   "peak frame": 54,
    "first": 43,
    "last": 82
   },
@@ -54,7 +26,7 @@
     396,
     349
    ],
-   "px": 43,
+   "px": 42,
    "score": 52.4,
    "frames flagged": 11,
    "peak frame": 30,
@@ -63,17 +35,59 @@
   },
   {
    "box": [
+    487,
+    648,
+    495,
+    654
+   ],
+   "px": 39,
+   "score": 29.1,
+   "frames flagged": 24,
+   "peak frame": 36,
+   "first": 32,
+   "last": 91
+  },
+  {
+   "box": [
+    369,
+    242,
+    373,
+    250
+   ],
+   "px": 20,
+   "score": 17.1,
+   "frames flagged": 17,
+   "peak frame": 50,
+   "first": 43,
+   "last": 59
+  },
+  {
+   "box": [
+    400,
+    312,
+    402,
+    321
+   ],
+   "px": 15,
+   "score": 7.1,
+   "frames flagged": 12,
+   "peak frame": 36,
+   "first": 27,
+   "last": 38
+  },
+  {
+   "box": [
     239,
-    435,
+    433,
     243,
     443
    ],
-   "px": 16,
-   "score": 5.3,
-   "frames flagged": 29,
-   "peak frame": 61,
+   "px": 15,
+   "score": 3.2,
+   "frames flagged": 26,
+   "peak frame": 58,
    "first": 38,
-   "last": 91
+   "last": 90
   }
  ]
 }

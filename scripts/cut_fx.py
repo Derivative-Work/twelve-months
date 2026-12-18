@@ -7,15 +7,19 @@
   scribbles, not words, drawn on the page through its corners and inked only where the page is bright (not on the pen).
 - push: a slow push-in, a crop growing tighter over the shot, for a shot that comes back unchanged.
 - snow: falling flakes in front of the shot, heavier as the year goes on (the brief's verse 12: "in heavy snow").
+- lettering: words drawn flat in code (config/lettering.json), corner-pinned each frame onto a surface tracked through
+  its clip (scripts/track_surfaces.py, timing/surfaces/): the signs, the plaque, the stopwatch's 7:47, the banner.
 
 Every random draw is seeded from config/seeds.json "main" and the event's index.
 """
+import calendar
 import json
 import math
 from pathlib import Path
 
 import cv2
 import numpy as np
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 W, H = 1280, 720
@@ -246,3 +250,144 @@ class Snow:
         f = frame.astype(np.float32)
         tint = np.float32([226, 234, 248])
         return np.clip(f + (tint - f) * layer, 0, 255).astype(np.uint8)
+
+
+FONTS = Path("/usr/share/fonts/truetype/dejavu")
+SEGS = {"0": "abcdef", "1": "bc", "2": "abged", "3": "abgcd", "4": "fgbc", "5": "afgcd", "6": "afgedc", "7": "abc",
+        "8": "abcdefg", "9": "abcdfg"}
+
+
+def seven_segment(d, text, x0, y0, h, ink=255):
+    """A stopwatch's digits: seven-segment shapes (slanted a little), a colon as two dots; h the digit's height."""
+    w, t, gap, slant = h * 0.55, h * 0.165, h * 0.025, h * 0.08
+    x = x0
+    for ch in text:
+        if ch == ":":
+            for cy in (y0 + h * 0.3, y0 + h * 0.7):
+                r = t * 0.55
+                cx = x + t + slant * (1 - (cy - y0) / h)
+                d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=ink)
+            x += t * 2.6
+            continue
+        on = SEGS[ch]
+
+        def P(px, py):  # the slant: the top leans right
+            return (px + slant * (1 - (py - y0) / h), py)
+        hs = {"a": (x + gap, y0, x + w - gap, y0 + t), "g": (x + gap, y0 + h / 2 - t / 2, x + w - gap, y0 + h / 2 + t / 2),
+              "d": (x + gap, y0 + h - t, x + w - gap, y0 + h)}
+        vs = {"f": (x, y0 + gap, x + t, y0 + h / 2 - gap), "b": (x + w - t, y0 + gap, x + w, y0 + h / 2 - gap),
+              "e": (x, y0 + h / 2 + gap, x + t, y0 + h - gap), "c": (x + w - t, y0 + h / 2 + gap, x + w, y0 + h - gap)}
+        for k, (a, b, c, e) in {**hs, **vs}.items():
+            if k not in on:
+                continue
+            if k in hs:  # pointed ends
+                m = (b + e) / 2
+                pts = [(a, m), (a + t / 2, b), (c - t / 2, b), (c, m), (c - t / 2, e), (a + t / 2, e)]
+            else:
+                m = (a + c) / 2
+                pts = [(m, b), (c, b + t / 2), (c, e - t / 2), (m, e), (a, e - t / 2), (a, b + t / 2)]
+            d.polygon([P(*q) for q in pts], fill=ink)
+        x += w + h * 0.16
+
+
+class Lettering:
+    """Words on a surface: drawn flat on a plate in code at 4x (config/lettering.json "items": text lines, seven-segment
+    digits, a hand-drawn circle), then, each frame, area-filtered to the size the surface shows at and warped onto its
+    corners (bicubic), the method of Ever Present's screen composite (its human notes: aliasing, then blur). The ink
+    is multiplied in, so it takes the surface's own light and shading; it goes only where the surface is bright
+    ("bright": [lo, hi] grey levels, a ramp), so what passes in front (a post, a finger, the banner still unrolling)
+    stays on top."""
+
+    def __init__(self, spec, ss=4):
+        self.ink = np.float32(spec.get("ink", [30, 30, 34])) / 255
+        self.opacity = spec.get("opacity", 0.92)
+        self.bright = spec.get("bright", [90, 150])
+        self.blur = spec.get("blur", 0.0)
+        self.warm = spec.get("warm")  # the ink only where red less blue is below this (the cloth is moonlit blue)
+        self.paper = spec.get("paper")  # {"close": px, "blur": px}: the surface wiped clean first (the model's marks)
+        pw, ph = spec["plate"]
+        im = Image.new("L", (pw * ss, ph * ss), 0)
+        d = ImageDraw.Draw(im)
+        for it in spec["items"]:
+            if "text" in it:
+                f = ImageFont.truetype(str(FONTS / it.get("font", "DejaVuSans-Bold.ttf")), int(it["size"] * ss))
+                x, y = it.get("x", pw / 2) * ss, it["y"] * ss
+                d.text((x, y), it["text"], font=f, fill=255, anchor=it.get("anchor", "mm"))
+            elif "segments" in it:
+                h = it["size"] * ss
+                n = it["segments"]
+                wid = sum(h * 0.165 * 2.6 if c == ":" else h * 0.71 for c in n) - h * 0.16
+                seven_segment(d, n, it.get("x", pw / 2) * ss - wid / 2, it["y"] * ss - h / 2, h)
+            elif "month" in it:  # a wall calendar's month: weeks from Sunday, a rule round each day, its date in the
+                # top left of its box, "circle" round one day (a marker's loop); "grid" [x0, y0, x1, y1], "heads" above
+                year, month = it["month"]
+                gx0, gy0, gx1, gy1 = (v * ss for v in it["grid"])
+                weeks = calendar.Calendar(firstweekday=6).monthdayscalendar(year, month)
+                cw, rh = (gx1 - gx0) / 7, (gy1 - gy0) / len(weeks)
+                lw = max(1, int(it.get("rule", 2) * ss))
+                for j in range(len(weeks) + 1):
+                    d.line((gx0, gy0 + j * rh, gx1, gy0 + j * rh), fill=255, width=lw)
+                for i in range(8):
+                    d.line((gx0 + i * cw, gy0, gx0 + i * cw, gy1), fill=255, width=lw)
+                hf = ImageFont.truetype(str(FONTS / "DejaVuSans-Bold.ttf"), int(it.get("head_size", 30) * ss))
+                for i, h in enumerate(it.get("heads", "SMTWTFS")):
+                    d.text((gx0 + (i + 0.5) * cw, it["head_y"] * ss), h, font=hf, fill=255, anchor="mm")
+                nf = ImageFont.truetype(str(FONTS / it.get("font", "DejaVuSans.ttf")), int(it.get("size", 34) * ss))
+                for r, week in enumerate(weeks):
+                    for c, day in enumerate(week):
+                        if not day:
+                            continue
+                        x, y = gx0 + c * cw + cw * 0.08, gy0 + r * rh + rh * 0.08
+                        d.text((x, y), str(day), font=nf, fill=255, anchor="lt")
+                        if day == it.get("circle"):  # round the date itself, as a hand would
+                            l, t, rr, b = nf.getbbox(str(day), anchor="lt")
+                            em = it.get("size", 34) * ss
+                            cx, cy = x + (l + rr) / 2, y + (t + b) / 2
+                            rx, ry = (rr - l) / 2 + em * 0.62, (b - t) / 2 + em * 0.5
+                            wd = int(it.get("circle_width", 6) * ss)
+                            d.arc((cx - rx, cy - ry, cx + rx, cy + ry), -110, 245, fill=255, width=wd)
+                            d.arc((cx - rx * 1.05, cy - ry * 0.94, cx + rx * 0.97, cy + ry * 1.05), 215, 300, fill=255, width=wd)
+            elif "lines" in it:  # rules: [[x0, y0, x1, y1], ...] in plate px
+                for x0, y0, x1, y1 in it["lines"]:
+                    d.line((x0 * ss, y0 * ss, x1 * ss, y1 * ss), fill=255, width=max(1, int(it.get("width", 2) * ss)))
+            elif "circle" in it:  # a marker's loop, drawn twice, not quite closed
+                cx, cy, rx, ry = (v * ss for v in it["circle"])
+                wd = int(it.get("width", 3) * ss)
+                d.arc((cx - rx, cy - ry, cx + rx, cy + ry), -100, 250, fill=255, width=wd)
+                d.arc((cx - rx * 1.06, cy - ry * 0.95, cx + rx * 0.98, cy + ry * 1.04), 200, 300, fill=255, width=wd)
+        self.plate = np.asarray(im, np.float32) / 255
+        self.pw, self.ph = pw * ss, ph * ss
+
+    def apply(self, frame, quad, gain=1.0):
+        q = np.float32(quad)
+        ew = max(np.linalg.norm(q[1] - q[0]), np.linalg.norm(q[2] - q[3]))
+        eh = max(np.linalg.norm(q[3] - q[0]), np.linalg.norm(q[2] - q[1]))
+        k = max(ew / self.pw, eh / self.ph)
+        pl = self.plate
+        if k < 1:
+            pl = cv2.resize(pl, (max(2, round(self.pw * k)), max(2, round(self.ph * k))), interpolation=cv2.INTER_AREA)
+        if self.blur:
+            pl = cv2.GaussianBlur(pl, (0, 0), self.blur)
+        h, w = pl.shape
+        M = cv2.getPerspectiveTransform(np.float32([[0, 0], [w, 0], [w, h], [0, h]]), q)
+        a = np.clip(cv2.warpPerspective(pl, M, (W, H), flags=cv2.INTER_CUBIC), 0, 1)
+        f = frame.astype(np.float32)
+        if self.paper:  # inside the corners, the surface as it would be with nothing on it: a grey closing takes out
+            # marks thinner than "close" px, a blur smooths what is left, the light across it kept (clear, then add)
+            x0, y0 = np.maximum(np.floor(q.min(0)).astype(int) - 12, 0)
+            x1, y1 = np.minimum(np.ceil(q.max(0)).astype(int) + 12, [W, H])
+            crop = frame[y0:y1, x0:x1]
+            k = int(self.paper.get("close", 9)) | 1
+            clean = cv2.morphologyEx(crop, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)))
+            clean = cv2.GaussianBlur(clean.astype(np.float32), (0, 0), self.paper.get("blur", 4))
+            m = np.zeros((y1 - y0, x1 - x0), np.float32)
+            cv2.fillConvexPoly(m, np.int32(np.round((q - [x0, y0]) * 16)), 1.0, cv2.LINE_AA, 4)
+            m = cv2.GaussianBlur(m, (0, 0), self.paper.get("feather", 1.5))[..., None]
+            f[y0:y1, x0:x1] = f[y0:y1, x0:x1] * (1 - m) + clean * m
+        lum = f.mean(2)
+        lo, hi = self.bright
+        a = a * np.clip((lum - lo) / max(hi - lo, 1), 0, 1) * self.opacity * gain
+        if self.warm is not None:  # a lit window behind a banner still coming down is bright, but warm (RGB frames)
+            a = a * np.clip((self.warm - (f[..., 0] - f[..., 2])) / 15, 0, 1)
+        mul = 1 - a[..., None] * (1 - self.ink)
+        return np.clip(f * mul, 0, 255).astype(np.uint8)

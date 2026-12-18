@@ -22,7 +22,7 @@
         800,
         375,
         935,
-        560
+        532
       ],
       "frames": [
         [
@@ -85,6 +85,18 @@
         ],
         "grow": 40,
         "grow_top": 360,
+        "keep": [
+          {
+            "shape": [
+              "rect",
+              478,
+              580,
+              512,
+              630,
+              2
+            ]
+          }
+        ],
         "close": 8,
         "under": [
           [
@@ -121,7 +133,20 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "keep": [
+          {
+            "shape": [
+              "rect",
+              349,
+              522,
+              384,
+              556,
+              3
+            ]
+          }
+        ],
+        "keep_props": true
       }
     },
     {
@@ -151,7 +176,26 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "keep": [
+          {
+            "shape": [
+              "rect",
+              876,
+              524,
+              994,
+              558,
+              4
+            ]
+          }
+        ],
+        "under": [
+          [
+            900,
+            650
+          ]
+        ],
+        "under_ring": 14
       }
     }
   ],

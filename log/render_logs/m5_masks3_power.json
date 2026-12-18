@@ -1,0 +1,212 @@
+{
+  "name": "m5_masks3",
+  "run": {
+    "window": [
+      "2026-12-18T08:49:07-05:00",
+      "2026-12-18T09:05:54-05:00"
+    ],
+    "seconds": 1006.7,
+    "gpu": {
+      "energy_wh": 4.297,
+      "samples": 1007,
+      "peak_power_w": 17.11,
+      "mean_power_w": 15.4,
+      "peak_mem_mib": 271.0,
+      "peak_util_pct": 87.0
+    },
+    "ups": {
+      "energy_wh": 40.741,
+      "samples": 1006,
+      "failed_samples": 0,
+      "peak_power_w": 279.0,
+      "mean_power_w": 145.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T08:49:10-05:00",
+        "2026-12-18T08:53:26-05:00"
+      ],
+      "seconds": 256.0,
+      "gpu": {
+        "energy_wh": 1.089,
+        "samples": 256,
+        "peak_power_w": 16.67,
+        "mean_power_w": 15.4,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 65.0
+      },
+      "ups": {
+        "energy_wh": 10.347,
+        "samples": 256,
+        "failed_samples": 0,
+        "peak_power_w": 225.0,
+        "mean_power_w": 146.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v12_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T08:53:26-05:00",
+        "2026-12-18T08:53:32-05:00"
+      ],
+      "seconds": 6.0,
+      "gpu": {
+        "energy_wh": 0.021,
+        "samples": 6,
+        "peak_power_w": 15.33,
+        "mean_power_w": 15.2,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 0.0
+      },
+      "ups": {
+        "energy_wh": 0.262,
+        "samples": 6,
+        "failed_samples": 0,
+        "peak_power_w": 270.0,
+        "mean_power_w": 190.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v12_open.json --video assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4"
+    },
+    {
+      "window": [
+        "2026-12-18T08:53:32-05:00",
+        "2026-12-18T08:59:56-05:00"
+      ],
+      "seconds": 384.0,
+      "gpu": {
+        "energy_wh": 1.641,
+        "samples": 383,
+        "peak_power_w": 17.11,
+        "mean_power_w": 15.5,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 56.0
+      },
+      "ups": {
+        "energy_wh": 15.511,
+        "samples": 384,
+        "failed_samples": 0,
+        "peak_power_w": 279.0,
+        "mean_power_w": 145.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T08:59:56-05:00",
+        "2026-12-18T09:00:02-05:00"
+      ],
+      "seconds": 6.0,
+      "gpu": {
+        "energy_wh": 0.021,
+        "samples": 6,
+        "peak_power_w": 15.19,
+        "mean_power_w": 14.8,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 0.0
+      },
+      "ups": {
+        "energy_wh": 0.209,
+        "samples": 6,
+        "failed_samples": 0,
+        "peak_power_w": 234.0,
+        "mean_power_w": 169.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v08_open.json --video assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4"
+    },
+    {
+      "window": [
+        "2026-12-18T09:00:02-05:00",
+        "2026-12-18T09:01:09-05:00"
+      ],
+      "seconds": 67.0,
+      "gpu": {
+        "energy_wh": 0.28,
+        "samples": 67,
+        "peak_power_w": 16.29,
+        "mean_power_w": 15.3,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 54.0
+      },
+      "ups": {
+        "energy_wh": 2.486,
+        "samples": 66,
+        "failed_samples": 0,
+        "peak_power_w": 279.0,
+        "mean_power_w": 140.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_shout.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T09:01:09-05:00",
+        "2026-12-18T09:05:43-05:00"
+      ],
+      "seconds": 274.0,
+      "gpu": {
+        "energy_wh": 1.161,
+        "samples": 274,
+        "peak_power_w": 16.78,
+        "mean_power_w": 15.3,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 87.0
+      },
+      "ups": {
+        "energy_wh": 11.003,
+        "samples": 275,
+        "failed_samples": 0,
+        "peak_power_w": 252.0,
+        "mean_power_w": 144.8,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T09:05:43-05:00",
+        "2026-12-18T09:05:51-05:00"
+      ],
+      "seconds": 8.0,
+      "gpu": {
+        "energy_wh": 0.03,
+        "samples": 8,
+        "peak_power_w": 15.6,
+        "mean_power_w": 15.2,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 0.0
+      },
+      "ups": {
+        "energy_wh": 0.287,
+        "samples": 8,
+        "failed_samples": 0,
+        "peak_power_w": 216.0,
+        "mean_power_w": 153.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4"
+    }
+  ]
+}

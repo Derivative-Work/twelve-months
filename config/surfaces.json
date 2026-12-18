@@ -1,0 +1,17 @@
+{
+  "_doc": "The surfaces the cut's words go on, for scripts/track_surfaces.py (production log 54): each its clip (a key of config/picks.json clips), the reference frame 'ref', the surface's corners on it (TL, TR, BR, BL; the cut's 1280x720 pixels, the clip's rows 8-727), the clip frames to cover 'range' (the event's in-point to its end, a few frames either side), 'grow' (the object round it registered with it), 'exclude' (polygons left out of the registration), 'fixed' (no tracking: the camera holds). The words and their look are in config/lettering.json.",
+  "surfaces": {
+    "shed_sign": {"clip": "shed", "ref": 10, "quad": [[975, 246], [1155, 221], [1158, 465], [976, 474]], "range": [6, 54], "grow": 1.25, "note": "TM03: the parcel shed's sign, hanging from its post; the camera drifts"},
+    "hall_plaque": {"clip": "hall", "ref": 10, "quad": [[356, 370], [426, 370], [425, 418], [356, 417]], "range": [6, 54], "grow": 1.6, "note": "TM04: the community hall's plaque, left of the doors; small (70 by 48 px)"},
+    "watch_g8": {"clip": "g8_stopwatch", "ref": 0, "quad": [[584, 245], [690, 241], [691, 291], [585, 297]], "range": [0, 30], "grow": 1.5, "note": "TM32: the stopwatch's screen, held up in a gloveless hand"},
+    "watch_door": {"clip": "g8_watch_door_l", "ref": 0, "quad": [[472, 270], [549, 264], [553, 297], [476, 306]], "range": [0, 14], "grow": 1.5, "note": "TM57: the stopwatch by the old house's door"},
+    "watch_frost": {"clip": "g8_watch_frost_l", "ref": 0, "quad": [[585, 245], [690, 241], [691, 290], [585, 297]], "range": [0, 30], "grow": 1.5, "note": "TM67: the frosted stopwatch"},
+    "street_house_sign": {"clip": "street", "raw": true, "ref": 0, "quad": [[560, 500], [656, 496], [656, 578], [562, 582]], "range": [0, 110], "grow": 1.3, "note": "TM02: the old house's sign in the street plate (1920x672, its own pixels; the cut pans across it in code)"},
+    "street_shed_sign": {"clip": "street", "raw": true, "ref": 0, "quad": [[300, 409], [364, 407], [364, 500], [300, 498]], "range": [0, 110], "grow": 1.3, "note": "TM02: the shed's sign in the street plate"},
+    "banner_unroll": {"clip": "g10_unroll", "ref": 40, "quad": [[486, 195], [982, 192], [986, 497], [478, 501]], "range": [0, 60], "fixed": true, "note": "TM56: the banner unrolls over the porch (frames 13-22) and hangs; the camera is locked off"},
+    "banner_rev": {"clip": "w_rev_banner_l", "ref": 13, "quad": [[488, 192], [988, 190], [1010, 485], [485, 480]], "range": [0, 40], "grow": 1.1, "note": "TM67: the banner from the reverse angle, past the fence"},
+    "banner_sag": {"clip": "g10_sag_l", "ref": 90, "quad": [[498, 206], [982, 202], [986, 456], [502, 468]], "range": [70, 115], "grow": 1.1, "note": "TM67: the banner sagging under snow"},
+    "tilt_tag": {"clip": "tm71_tilt", "ref": 112, "quad": [[562, 398], [618, 394], [634, 474], [578, 482]], "range": [100, 120], "grow": 1.3, "note": "TM75: the nursery tag on the fallen tree's roots, in view from frame 104 to the tilt's end; it sways on its string"},
+    "calendar_page": {"clip": "g12_calendar", "ref": 10, "quad": [[622, 302], [895, 302], [895, 530], [622, 530]], "range": [0, 72], "grow": 1.12, "note": "TM67: the wall calendar's month, from below its photo to below its grid; the page lit by the lamp on its right"}
+  }
+}

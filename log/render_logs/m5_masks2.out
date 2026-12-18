@@ -1,0 +1,43 @@
+=== 08:15:57 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v12_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [0], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 8, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 55499, "behind px from the face take, in view": 467878, "behind px inpainted, in view": 507247, "mean IoU base/face": 0.925, "min IoU": 0.868, "grown px (all frames)": 59915}
+tracked claude: {"in front (base people)": [], "shift x": [-1.0, -0.7], "shift y": [0.0, 0.7], "frames aligned by ECC": 61, "behind px from the faces behind, as their takes": 576377, "behind px from other frames": 6395, "behind px from the face take, in view": 692821, "behind px inpainted, in view": 142040, "mean IoU base/face": 0.975, "min IoU": 0.964, "grown px (all frames)": 36362}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-1.1, 2.8], "shift y": [-0.3, 0.3], "frames aligned by ECC": 145, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 76626, "behind px from the face take, in view": 1011356, "behind px inpainted, in view": 161282, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 22987}
+composite: assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4 (172 frames)
+=== 08:20:20 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v12_open.json --video assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225.mp4
+copilot on bass: 3 puffs
+assets/gen/lipsync/faces/verse_12/v12_open/comp_s1225_puffs.mp4 (172 frames, 3 puffs)
+=== 08:20:28 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v09_shout.json --composite-only
+tracked claude: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 55850, "behind px from the face take, in view": 256842, "behind px inpainted, in view": 450423, "mean IoU base/face": 0.942, "min IoU": 0.902, "grown px (all frames)": 207325}
+composite: assets/gen/lipsync/faces/verse_09/v09_shout/comp_s1225.mp4 (92 frames)
+=== 08:21:08 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 254189, "behind px from the face take, in view": 1387939, "behind px inpainted, in view": 1014139, "mean IoU base/face": 0.875, "min IoU": 0.844, "grown px (all frames)": 0, "closed px (all frames)": 1394188}
+tracked chatgpt_snap: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 114310, "behind px from the face take, in view": 429187, "behind px inpainted, in view": 348746, "mean IoU base/face": 0.928, "min IoU": 0.877, "grown px (all frames)": 21, "closed px (all frames)": 521029}
+tracked claude: {"in front (base people)": [], "shift x": [-5.5, -2.2], "shift y": [-0.7, 2.4], "frames aligned by ECC": 129, "behind px from the faces behind, as their takes": 317817, "behind px from other frames": 38235, "behind px from the face take, in view": 527161, "behind px inpainted, in view": 565635, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 33146}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-2.7, -1.4], "shift y": [0.2, 2.0], "frames aligned by ECC": 95, "behind px from the faces behind, as their takes": 326501, "behind px from other frames": 325530, "behind px from the face take, in view": 929585, "behind px inpainted, in view": 53577, "mean IoU base/face": 0.958, "min IoU": 0.917, "grown px (all frames)": 65639}
+composite: assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4 (172 frames)
+=== 08:27:38 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v08_open.json --video assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4
+copilot on bass: 5 puffs
+assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs.mp4 (172 frames, 5 puffs)
+=== 08:27:44 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v10_shout.json --composite-only
+tracked claude: {"in front (base people)": [1, 2], "shift x": [-20.0, -0.3], "shift y": [-4.3, -0.0], "frames aligned by ECC": 43, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 173028, "behind px from the face take, in view": 150016, "behind px inpainted, in view": 643957, "mean IoU base/face": 0.891, "min IoU": 0.778, "grown px (all frames)": 224583}
+composite: assets/gen/lipsync/faces/verse_10/v10_shout/comp_s1225.mp4 (92 frames)
+=== 08:28:51 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only
+patch [800, 375, 935, 560] frames 9-46: shift between the clean frames [-6.800000190734863, 11.0]
+patch [800, 375, 935, 560] frames 68-115: shift between the clean frames [7.5, 1.0]
+tracked copilot_hum: {"in front (base people)": [0], "shift x": [-5.4, -0.7], "shift y": [-0.4, 0.8], "frames aligned by ECC": 150, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 150607, "behind px from the face take, in view": 391426, "behind px inpainted, in view": 490770, "mean IoU base/face": 0.94, "min IoU": 0.913, "grown px (all frames)": 3779, "closed px (all frames)": 596732}
+tracked claude: {"in front (base people)": [0], "shift x": [-2.0, -0.2], "shift y": [0.4, 2.7], "frames aligned by ECC": 163, "behind px from the faces behind, as their takes": 162534, "behind px from other frames": 58007, "behind px from the face take, in view": 986720, "behind px inpainted, in view": 160317, "mean IoU base/face": 0.8, "min IoU": 0.782, "grown px (all frames)": 7582}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-0.9, -0.2], "shift y": [-1.3, 0.8], "frames aligned by ECC": 77, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 266590, "behind px from the face take, in view": 456613, "behind px inpainted, in view": 440102, "mean IoU base/face": 0.94, "min IoU": 0.918, "grown px (all frames)": 32866}
+composite: assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4 (172 frames)
+=== 08:33:18 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4
+copilot on bass: 11 puffs
+assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs.mp4 (172 frames, 11 puffs)
+Memory: lowest available 28.1 GB, peak swap 4.5 GB, peak VRAM 0.3 GB
+Power, whole run: 1056 s; GPU 4.526 Wh, mean 15.4 W, peak 17.03 W, peak 271.0 MiB; UPS 42.697 Wh, mean 145.7 W, peak 288.0 W, ONLINE
+  stage 1: 263 s; GPU 1.138 Wh, mean 15.6 W, peak 17.03 W, peak 271.0 MiB; UPS 10.638 Wh, mean 146.2 W, peak 198.0 W, ONLINE
+  stage 2: 8 s; GPU 0.03 Wh, mean 15.6 W, peak 16.34 W, peak 271.0 MiB; UPS 0.304 Wh, mean 169.9 W, peak 243.0 W, ONLINE
+  stage 3: 40 s; GPU 0.169 Wh, mean 15.6 W, peak 16.93 W, peak 271.0 MiB; UPS 1.568 Wh, mean 146.9 W, peak 243.0 W, ONLINE
+  stage 4: 390 s; GPU 1.661 Wh, mean 15.4 W, peak 16.62 W, peak 271.0 MiB; UPS 15.634 Wh, mean 144.8 W, peak 261.0 W, ONLINE
+  stage 5: 6 s; GPU 0.022 Wh, mean 15.8 W, peak 16.31 W, peak 271.0 MiB; UPS 0.236 Wh, mean 178.5 W, peak 288.0 W, ONLINE
+  stage 6: 67 s; GPU 0.289 Wh, mean 15.8 W, peak 16.87 W, peak 271.0 MiB; UPS 2.724 Wh, mean 148.2 W, peak 279.0 W, ONLINE
+  stage 7: 267 s; GPU 1.124 Wh, mean 15.3 W, peak 16.55 W, peak 271.0 MiB; UPS 10.649 Wh, mean 143.9 W, peak 261.0 W, ONLINE
+  stage 8: 8 s; GPU 0.029 Wh, mean 14.8 W, peak 15.74 W, peak 271.0 MiB; UPS 0.318 Wh, mean 166.5 W, peak 270.0 W, ONLINE

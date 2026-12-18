@@ -376,3 +376,26 @@ Human interventions 39 (the audio cut and the notes on rough cut 2); production 
   same fix, marked.
 - **TM05's tree lantern:** the arrival still hung it lit and floating under a branch; it is cleared in code, and G1a
   lights the tree's first lantern before the arrival, as in rough cut 2.
+
+## 24. 2026-12-18 — The words on the surfaces: drawn in code on tracked corners, in the cut's Python (agent, for the human)
+
+Human interventions 40 and 41; production log 54.
+
+- **Where each kind of word is made.** The brief has the code layers in Remotion ("one look layer over everything").
+  The words that belong to a surface in the shot (the SOLD signs, the plaque, the stopwatch's 7:47, the banner, and
+  next the calendar's date and the nursery tag) are drawn in the rough cut's own Python (`scripts/cut_fx.py`
+  `Lettering`), pinned frame by frame to corners tracked through the clip (`scripts/track_surfaces.py`), because the
+  picture is assembled there and each surface's frames are known there. The words over the picture (the month cards,
+  captions, ghost text, the stacked updates, the end cards, the credits) stay for Remotion with the look layer, at
+  M5's design pass (as `../chapter-one` sets it up). Effective Immediately pinned its screens in Remotion; the
+  tracking method is the same (human interventions 41).
+- **The tracker** is the series': ECC homography to one reference frame over the object round the surface, as Ever
+  Present's `screen_comp.py` does; not Effective Immediately's edge-detection start and check, since these surfaces
+  are small and soft-edged and their corners are set by hand on a grid at the reference frame.
+- **The look.** The ink is multiplied in, so it takes the surface's light, folds and shade, and goes only where the
+  surface is bright, so what passes in front stays in front. The signs and the banner in charcoal, the plaque in an
+  engraving brown; no red (npm's colour) and no green (GitHub's), so the SOLD signs are not estate agents' red. The
+  stopwatch's digits are drawn as seven segments, not set in a font. The type is DejaVu Sans and Serif Bold (free
+  licence, on the machine) for now: the typefaces are M5's design pass.
+- **The banner's words fade in as it settles** (TM56, from frame 24): while it unrolls the cloth hangs lower than its
+  settled corners and the words would ride off it; they are not shown unrolling.

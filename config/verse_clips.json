@@ -268,7 +268,7 @@
             800,
             375,
             935,
-            560
+            532
           ],
           "frames": [
             [
@@ -286,7 +286,7 @@
           ]
         }
       ],
-      "patch_note": "The base take itself has a translucent hand gesturing over ChatGPT's coat beside the maintainer's lantern hand, frames 10-44 and 70-112, and into the maintainer's matte beside it (human interventions 32: \"the maintainer on ChatGPT's standin shows ghosting\"); ChatGPT has no face take, so the coat there comes from the clean frames either side of each run (lipsync_faces.py \"patch\").",
+      "patch_note": "The base take itself has a translucent hand gesturing over ChatGPT's coat beside the maintainer's lantern hand, frames 10-44 and 70-112, and into the maintainer's matte beside it (human interventions 32: \"the maintainer on ChatGPT's standin shows ghosting\"); ChatGPT has no face take, so the coat there comes from the clean frames either side of each run (lipsync_faces.py \"patch\"). The box stopped at y 560, over the top of ChatGPT's lantern, which swings on its own: its top face, mended from frames either side and moved with him, sat higher than in the frame itself, cut off at the box's right edge (x 935), a doubled rim (scripts/mask_scan.py, 462, frames 9-46 and 68-115). The hand reaches no lower than y 530 (frames 30, 40): the box ends at 532 (production log 54).",
       "close": {
         "copilot_hum": 8
       },
@@ -297,9 +297,61 @@
             482,
             478
           ]
+        ],
+        "oss_psyll": [
+          [
+            900,
+            650
+          ]
         ]
       },
-      "under_note": "A lantern held in front of the pilot's coat (base prop 3, no face's own): his take, drawing his sleeve further left, was laid over most of it, and the rest showed as a bright sliver beside his sleeve with a dark bar across its foot (scripts/mask_scan.py; production log 43)."
+      "under_note": "A lantern held in front of the pilot's coat (base prop 3, no face's own): his take, drawing his sleeve further left, was laid over most of it, and the rest showed as a bright sliver beside his sleeve with a dark bar across its foot (scripts/mask_scan.py; production log 43). The maintainer's crop begins inside ChatGPT's lantern (x 843), its take's drawing of it a faint line down it (474): kept off it. (human interventions 40; scripts/mask_scan.py) Kept 4 px off it, the maintainer's take still showed its own drawing of ChatGPT's lantern round the base's, up to 13 px higher, 10 lower and 5 to the right: a doubled rim at its foot and top and a stepped right edge (scripts/mask_scan.py, 4684 and 464, production log 54): 14 px round it (\"under_ring\").",
+      "keep_props": [
+        "claude"
+      ],
+      "keep": {
+        "copilot_hum": [
+          {
+            "shape": [
+              "rect",
+              478,
+              580,
+              512,
+              630,
+              2
+            ]
+          }
+        ],
+        "oss_psyll": [
+          {
+            "shape": [
+              "rect",
+              876,
+              524,
+              994,
+              558,
+              4
+            ]
+          }
+        ],
+        "claude": [
+          {
+            "shape": [
+              "rect",
+              349,
+              522,
+              384,
+              556,
+              3
+            ]
+          }
+        ]
+      },
+      "keep_props_note": "The lead's take holds his lantern's handle where the base does; its fill drew a grey strip down the lantern's right edge (178): his lantern stays as the base has it (human interventions 40; scripts/mask_scan.py).",
+      "keep_note": "The pilot's lantern, a pale sliver behind the twin's arm: his fill drew a dark spike into it (292): the base stays there (human interventions 40; scripts/mask_scan.py). ChatGPT's lantern's top face: the maintainer's take draws it about 10 px higher than the base, and the base's mask of the lantern, its lit sides, stops below it, so 14 px round the mask left the take's top rim showing above the base's (458, 45 frames): the base stays over the top face (production log 54). Between the lead's hand, his lantern's string and its top, the twin's blue scarf shows through, a clean triangle in the base; his lantern kept as the base has it took only the part within 4 px of it, a ragged blue scrap (334, 120 frames): the base stays over the triangle, x 352-379 and y 524-555 in every frame (production log 54).",
+      "under_ring": {
+        "oss_psyll": 14
+      }
     },
     {
       "id": "v04_open",
@@ -577,7 +629,62 @@
       "note": "verse 8's opening on the snap plate (verse_08_snap), as x_v09_snapplate: the guide on the plate's hand, centre (399.7, 211.3) plate px, size 52.9, in crop px at 2; the crop and the rest as x_v08_snap_j7's face",
       "crops_note": "the three LongCat faces' crops pinned to v08_open's (the new plate's SAM mattes put their automatic crops 1 px left): copilot_hum's and oss_psyll's hold none of the changed pixels, so their takes are v08_open's, copied (the video and crop only: their mattes and props made again against the new plate's people); claude's holds 7661 changed px (his raised arm), so it is made again",
       "hand_note": "the snap plate's second arm (snap_arm2 s1226, the forearm across his coat): hand centre (411.1, 228.2), size 63.8 plate px, from its skin (Lab a*-b* > -1, L > 70, a* > 8, inside [372,150,452,290], closed, opened, filled): x 2 in the crop. The first (snap_arm s1228, the arm merged into his coat): (399.7, 211.3), 52.9, traced by hand",
-      "seed_note": "chatgpt_snap's LTX take at seed 1226 (config/seeds.json lipsync_test): motion peaks within a frame of 8 of the 9 hits (the last 3.7 frames early); 1225 had 4 (hit 95 6.4 frames early, 125/139/154 about 5 late); 1227 9 of 9 but turned his head away to his left over frames 40-95, eyes shut at 40, and the framing drifted"
+      "seed_note": "chatgpt_snap's LTX take at seed 1226 (config/seeds.json lipsync_test): motion peaks within a frame of 8 of the 9 hits (the last 3.7 frames early); 1225 had 4 (hit 95 6.4 frames early, 125/139/154 about 5 late); 1227 9 of 9 but turned his head away to his left over frames 40-95, eyes shut at 40, and the framing drifted",
+      "close": {
+        "copilot_hum": 10
+      },
+      "close_note": "The band between the lead's shoulder and the pilot behind him, where the base's pilot holds a white card that his humming take does not: a cream sliver and a dark outline along the shoulder (787); the pilot's take closes it (human interventions 40; scripts/mask_scan.py).",
+      "include": {
+        "copilot_hum": [
+          [
+            "poly",
+            [
+              [
+                666,
+                298
+              ],
+              [
+                700,
+                318
+              ],
+              [
+                724,
+                330
+              ],
+              [
+                748,
+                341
+              ],
+              [
+                770,
+                352
+              ],
+              [
+                770,
+                368
+              ],
+              [
+                744,
+                358
+              ],
+              [
+                718,
+                347
+              ],
+              [
+                696,
+                336
+              ],
+              [
+                666,
+                320
+              ]
+            ],
+            3
+          ]
+        ]
+      },
+      "include_note": "The pilot's take closing the band (\"close\") did not reach it: the band between the lead's take and the pilot's above it, along the lead's shoulder, was neither's, and the base's raised white card showed in it as a cream sliver (frames 30-166, 733 at frame 77): the pilot's take, his dark coat there and no card, is laid over the band, the lead's in front of it as before. The lead's take laid there drew a skin-coloured blob above his shoulder (136, frames 77-171): not his (production log 54; scripts/mask_scan.py)."
     },
     {
       "id": "v08_shout",
@@ -756,7 +863,35 @@
           ]
         ]
       },
-      "reach_note": "The pilot stands behind the lead, his white scarf against the lead's hair; SAM leaves the fringe of the base's hair out of its matte, and the hole behind the lead, kept off the pilot, left that fringe as a dark ring above the take's hair (human interventions 32: TM49 \"behind Claude\"); here the hole may reach into the pilot's edge (lipsync_faces.py matte \"reach\"; production log 41)."
+      "reach_note": "The pilot stands behind the lead, his white scarf against the lead's hair; SAM leaves the fringe of the base's hair out of its matte, and the hole behind the lead, kept off the pilot, left that fringe as a dark ring above the take's hair (human interventions 32: TM49 \"behind Claude\"); here the hole may reach into the pilot's edge (lipsync_faces.py matte \"reach\"; production log 41).",
+      "include": {
+        "claude": [
+          [
+            "ellipse",
+            352,
+            244,
+            408,
+            292,
+            6
+          ]
+        ]
+      },
+      "include_note": "The base's lead shouts with his head higher than his take's; the gap above the take's hair, never clear in any frame, was inpainted from the pilot's white scarf and dark coat as a grey smudge (950): the take's own drawing of them is laid there (human interventions 40; scripts/mask_scan.py).",
+      "keep": {
+        "claude": [
+          {
+            "shape": [
+              "rect",
+              476,
+              495,
+              514,
+              650,
+              4
+            ]
+          }
+        ]
+      },
+      "keep_note": "Near his crop's right edge the take draws the lead's coat narrower than the base, and its edge showed as a straight seam down the coat, the snow beside it ragged (906): the base stays in a strip at the coat's right edge, above his hand (human interventions 40; scripts/mask_scan.py)."
     },
     {
       "id": "v10_open",
@@ -859,7 +994,119 @@
           "name": "claude"
         }
       ],
-      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs."
+      "faces_note": "The whole choir belts FIVE HUNDREDS: the pilot and the maintainer stay the base take's, on the backing stem, and only the lead has a take of his own (decisions 15), so no breath puffs.",
+      "under": {
+        "claude": [
+          [
+            750,
+            660
+          ]
+        ]
+      },
+      "under_note": "The maintainer's lantern hangs in front of the lead's coat; his fill stepped its top corner (402): it stays as the base has it (human interventions 40; scripts/mask_scan.py).",
+      "keep": {
+        "claude": [
+          {
+            "shape": [
+              "ellipse",
+              660,
+              506,
+              764,
+              590,
+              5
+            ],
+            "frames": [
+              20,
+              91
+            ]
+          },
+          {
+            "shape": [
+              "poly",
+              [
+                [
+                  1040,
+                  425
+                ],
+                [
+                  1080,
+                  425
+                ],
+                [
+                  1080,
+                  720
+                ],
+                [
+                  1000,
+                  720
+                ],
+                [
+                  1002,
+                  710
+                ],
+                [
+                  1007,
+                  695
+                ],
+                [
+                  1012,
+                  680
+                ],
+                [
+                  1016,
+                  665
+                ],
+                [
+                  1019,
+                  650
+                ],
+                [
+                  1022,
+                  635
+                ],
+                [
+                  1024,
+                  605
+                ],
+                [
+                  1025,
+                  575
+                ],
+                [
+                  1025,
+                  560
+                ],
+                [
+                  1028,
+                  545
+                ],
+                [
+                  1034,
+                  530
+                ],
+                [
+                  1037,
+                  515
+                ],
+                [
+                  1039,
+                  485
+                ],
+                [
+                  1040,
+                  470
+                ]
+              ],
+              3
+            ],
+            "frames": [
+              18,
+              91
+            ]
+          }
+        ]
+      },
+      "keep_note": "The maintainer's ringed hand holds the lantern's handle in front of the lead's coat; his fill painted a flat brown patch over her fingers (521): the base stays round the hand. At the end the take draws his coat out to its crop's right edge, a straight seam (348): the base stays in a strip there (human interventions 40; scripts/mask_scan.py). The strip stopped at y 560, and below it the hole's fill (inpainted, dark) ran 10 to 24 px past both the take's coat edge and the base's from frame 18 on, so the edge stepped (258): the base stays to the right of a line both draw dark in every frame from 18 (x 1040 at y 470 to 1000 at the foot; production log 54)."
     },
     {
       "id": "v11_open",
@@ -907,7 +1154,68 @@
       "start": 232.2,
       "end": 239.08,
       "sings": "all",
-      "line": "In the twelfth month of outage, my true love gave to me"
+      "line": "In the twelfth month of outage, my true love gave to me",
+      "keep": {
+        "copilot_hum": [
+          {
+            "shape": [
+              "poly",
+              [
+                [
+                  440,
+                  248
+                ],
+                [
+                  548,
+                  248
+                ],
+                [
+                  548,
+                  440
+                ],
+                [
+                  503,
+                  440
+                ],
+                [
+                  503,
+                  392
+                ],
+                [
+                  500,
+                  372
+                ],
+                [
+                  497,
+                  340
+                ],
+                [
+                  494,
+                  300
+                ],
+                [
+                  488,
+                  288
+                ],
+                [
+                  449,
+                  278
+                ],
+                [
+                  440,
+                  262
+                ]
+              ],
+              3
+            ],
+            "frames": [
+              15,
+              118
+            ]
+          }
+        ]
+      },
+      "keep_note": "The twin's braid hangs over the pilot's coat beside her neck; his humming take paints his coat over it, and her hair's edge showed a straight-cut step (1840, the worst spot left in the 13 clips): the base stays there (human interventions 40; scripts/mask_scan.py). The base's pilot leans right over frames 15-118 and his take does not, his coat's edge up to 15 px apart: kept from y 372 down, the base's edge met the take's above it in a straight-cut dark notch over the light between his coat and her hair (303): the base stays from his shoulder (y 248) down, right of a line both draw dark in every frame (production log 54)."
     },
     {
       "id": "v12_shout",

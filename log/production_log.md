@@ -2900,3 +2900,77 @@ CHECK 45 (24), GAP 3 (4).
 on its hook (TM18); TM19's and TM61's lanterns hooked over their branches; verse 6 with the pilot; the cards at the
 hard cuts (TM29, TM40, TM74); TM41; G1e's push-in under TM61; TM65's freeze, December's card, G1f's drift, the tilt,
 the coda and the hold on the dark house. TM05's tree shows no lantern after G1a lit one: for the human.
+
+## 54. 2026-12-18 — M5: the masks mended, the month cards at the foot, the words on the surfaces in code; rough cut 4 (CPU)
+
+Human interventions 40 and 41; production log 53; decisions 24.
+
+- **The masks** (`config/verse_clips.json`, each change noted there; the configs made again by
+  `scripts/verse_clips.py`, nothing else in them changed). A first pass (run `m5_masks2`) on the five clips the scan
+  ranked worst, then a second (`m5_masks3`) on four of them, after the scan and the crops showed what the first had
+  left or made, and more on two (`m5_masks4`; `m5_masks5` to `m5_masks7`):
+
+  | Clip (shot) | Rough cut 3 | First pass | Then |
+  | --- | --- | --- | --- |
+  | v12_open (TM66) | 1840: the twin's braid over the pilot's coat | 303: the base kept from y 372 down met the take's narrower coat above, a dark notch (the base's pilot leans, his take does not) | 165 (a faint light sliver by the twin's sleeve, left): the base kept from his shoulder down, right of a line both draw dark in frames 15-118 |
+  | v09_shout (TM49) | 950, 906: a grey smudge above the lead's hair; a seam down his coat | 76 | - |
+  | v08_open (TM30) | 787: a cream sliver along the lead's shoulder | 733: the pilot's take's "close" did not reach it; the band between the two takes was neither's, the base's raised card in it | 136: the lead's take laid over the band ("include") put a skin-coloured blob of its own above his shoulder. Third: the pilot's take laid there instead, the lead's in front of it; left, the faint spots of before (384, 306, 180) |
+  | v10_shout (TM58) | 521, 402, 348: the maintainer's fingers, her lantern's corner, a seam at the right | 258: the strip kept at the right stopped at y 560; below it the hole's fill ran 10-24 px past both coats' edges | 203 (the maintainer's hand's edge over her lantern, down from 521, left): the base kept right of a line both draw dark in frames 18-91 |
+  | v02_open (TM08) | 474, 292, 178: the lanterns of ChatGPT, the pilot and the lead | 4684: the base's lantern brought back under the maintainer's take, whose own drawing of it, up to 13 px larger, showed round it | 458: 14 px round it ("under_ring"); its top face, outside the base's mask of it, still doubled. Third, 462: the base kept over the top face, no change: the clip's "patch" (human interventions 32: the base's ghost hand over ChatGPT's coat) mends the base from frames either side over a box that took in the lantern's top, which swings on its own. Fourth: the box ends above the lantern, the hand reaching no lower; left, 334, a ragged blue scrap where the twin's scarf shows between the lead's hand, string and lantern (his lantern, kept as the base has it, took only the part within 4 px). Fifth, 80: the base kept over that triangle |
+
+  The first pass's shapes were drawn round each flaw; where the take and the base draw an edge apart, a shape's own
+  border then made a new one. The second pass measured each edge in the base, the take and the composite frame by
+  frame, and put each shape's border where the base and the take draw the same. The composites of each pass before
+  it are in `archive/lipsync/<clip>/comp_rough_cut_3/`, `comp_masks2/`, `comp_masks3/`, `comp_masks5/` and `comp_masks6/`.
+- **TM08's lanterns** (human interventions 40): all three hands hold their handles. The pilot's (the dark spike his
+  fill drew), the lead's (the grey strip at its right edge, then the ragged blue scrap beside his hand) and ChatGPT's
+  (the line down it, then its doubled top) are each as the base has them now.
+- **The month's card at the foot of the frame** (`scripts/rough_cut.py` `CARD_Y`, 140 px from the bottom; the marks
+  stack above it while it shows), off the singers' faces.
+- **The surfaces tracked** (`scripts/track_surfaces.py`, new; `config/surfaces.json`; `timing/surfaces/`;
+  `review/m5/surfaces/`): written for these surfaces, then rewritten before its first run on the series' method, at
+  the human's pointer (human interventions 41): **taken** from Ever Present's `scripts/screen_comp.py`
+  `track_register`, each frame registered by ECC (full homography) to one reference frame over the object round the
+  surface, warm-started from its neighbour, a fit under 0.6 correlation or jumping 15% of the surface's size dropped
+  and interpolated, the corners smoothed (zero-lag Gaussian, 1.5 frames); from its composite, the overlay shrunk to
+  its shown size by area before a bicubic warp, and what passes in front kept in front; from Effective Immediately's
+  `scripts/track_display.py`, the corner jerk as the check. **Not taken:** Effective Immediately's edge-detected
+  corners and its edge check (these surfaces are small and soft; their corners are set by hand on a grid), and its pin
+  in Remotion (decisions 24). Its first run dropped every frame: OpenCV's ECC mask is the input frame's, not the
+  template's (a size mismatch, raised and caught as a failed fit); the mask is now the object's predicted region in
+  each frame. 12 surfaces, correlation median 0.999-1.000; the tag's frames 100-107, where the tilt is still moving,
+  fail and are interpolated (its words come in from 107).
+- **The words** (`config/lettering.json`; `scripts/cut_fx.py` `Lettering`; `scripts/rough_cut.py` `lettering()`,
+  through each source's in-point, speed, loop or clean ping-pong, and the street's pan): SOLD 2018 and SOLD 2020 on
+  the street's two signs (TM02) and SOLD 2020 on the shed's (TM03); PLATINUM MEMBER 2016 on the hall's plaque (TM04);
+  7:47 in seven segments on the three stopwatches (TM32, TM57, TM67); NOW GENERALLY AVAILABLE on the three banners
+  (TM56, fading in from frame 24 as it settles; TM67 twice); December 2026 on the calendar, the model's grid wiped
+  (a grey closing and a blur inside the page's corners) and the 31st circled (TM67); Planted June 2021 · technical
+  preview on the nursery tag (TM75). Multiplied in, only where the surface is bright (and, on the banner coming down,
+  not warm: the windows behind it); charcoal and engraving brown, no red or green (decisions 24).
+- **Rough cut 4** (`config/rough_cut_v4.json`, by `scripts/build_rough_cut_v4.py` from rough cut 3's): the same 161
+  events; the CODE marks the words answer become CHECK marks (10), and a CHECK mark on each mended clip, the
+  reverse-angle banner and the calendar (7). The calendar is indoors: rough cut 3 snowed on it (450 flakes a frame).
+
+**Runs:** `scripts/power_run.sh m5_masks2` (the five composites and their puffs: 1056 s; GPU 4.53 Wh, UPS 42.7 Wh;
+lowest available RAM 28.1 GB), `scripts/power_run.sh m5_masks3` (four: 1007 s; GPU 4.30 Wh, UPS 40.7 Wh; lowest
+available RAM 27.0 GB), `m5_masks4` (TM30: 396 s; GPU 1.68 Wh, UPS 15.7 Wh), `m5_masks5` to `m5_masks7` (TM08: 289, 288
+and 289 s; GPU 1.24, 1.27 and 1.26 Wh; UPS 11.7, 11.3 and 11.5 Wh), each `.venv/bin/python -I scripts/lipsync_faces.py
+--config config/lipsync_verse/<clip>.json --composite-only`, then `scripts/breath_puffs.py` for the openings;
+`.venv/bin/python -I scripts/mask_scan.py <clips>`; `.venv/bin/python -I scripts/track_surfaces.py` (CPU, 2 s);
+`.venv/bin/python -I scripts/build_rough_cut_v4.py`; `scripts/power_run.sh rough_cut_v4 '/usr/bin/time -v
+.venv/bin/python -I scripts/rough_cut.py v4' > log/render_logs/rough_cut_v4.out` (CPU, 2:01, 645% CPU, peak RSS 722 MB;
+127 s, GPU 0.79 Wh, UPS 7.9 Wh. `review/m5/rough_cut_v4.mp4` 5:26.40, 120.3 MB; the send copy at CRF 29 came to 30.02
+MiB, over the 30 MiB upload limit (`archive/review/m5/rough_cut_v4_send_crf29.mp4`), and was made again by hand at CRF
+30, `ffmpeg -i review/m5/rough_cut_v4.mp4 -c:v libx264 -preset slow -crf 30 -c:a aac -b:a 128k -movflags +faststart
+review/m5/rough_cut_v4_send.mp4`: 28.5 MB (27.20 MiB); `scripts/rough_cut.py` now steps the CRF up until the copy is
+under the limit. 161 events, 222 overlay spans, 74 marks (`review/m5/rough_cut_v4_marks.md`): AUDIO 0, CODE 10 (rough
+cut 3: 20), CHECK 61 (45), GAP 3 (3)).
+
+**Checked:** the sound against the post-filtered master by cross-correlation at 0, 60, 200 and 275 s: lag 0.0 ms
+(0.999-1.000). By frames: the words on every lettered shot, TM02's two signs through the pan (clear of the title's
+band), TM03, TM04, TM32, TM56 from frame 24, TM57, TM67's calendar, banners and stopwatch, TM75's tag; the month's cards
+at the foot (TM06, TM08, TM66), off every face; the five mended clips at their spots' frames (TM08, TM30, TM49, TM58,
+TM66); no snow over the calendar. The CODE marks left: the title's design (TM02), the breath clouds (TM06), the
+envelopes' corner marks (TM12), G6's half-light (TM21), the lanterns' flashes on 'Agents!' (TM38), the eleventh box
+(TM63, TM67), the ghost text and the stacked updates (TM65), the lanterns going out (TM76), the end cards (TM81).

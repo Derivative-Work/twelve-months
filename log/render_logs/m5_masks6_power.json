@@ -1,0 +1,82 @@
+{
+  "name": "m5_masks6",
+  "run": {
+    "window": [
+      "2026-12-18T09:19:06-05:00",
+      "2026-12-18T09:23:54-05:00"
+    ],
+    "seconds": 288.2,
+    "gpu": {
+      "energy_wh": 1.268,
+      "samples": 289,
+      "peak_power_w": 17.71,
+      "mean_power_w": 15.8,
+      "peak_mem_mib": 271.0,
+      "peak_util_pct": 75.0
+    },
+    "ups": {
+      "energy_wh": 11.348,
+      "samples": 286,
+      "failed_samples": 0,
+      "peak_power_w": 216.0,
+      "mean_power_w": 143.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T09:19:09-05:00",
+        "2026-12-18T09:23:42-05:00"
+      ],
+      "seconds": 273.0,
+      "gpu": {
+        "energy_wh": 1.199,
+        "samples": 273,
+        "peak_power_w": 17.71,
+        "mean_power_w": 15.9,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 44.0
+      },
+      "ups": {
+        "energy_wh": 10.796,
+        "samples": 273,
+        "failed_samples": 0,
+        "peak_power_w": 180.0,
+        "mean_power_w": 142.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T09:23:42-05:00",
+        "2026-12-18T09:23:51-05:00"
+      ],
+      "seconds": 9.0,
+      "gpu": {
+        "energy_wh": 0.035,
+        "samples": 9,
+        "peak_power_w": 16.71,
+        "mean_power_w": 15.6,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 19.0
+      },
+      "ups": {
+        "energy_wh": 0.362,
+        "samples": 9,
+        "failed_samples": 0,
+        "peak_power_w": 216.0,
+        "mean_power_w": 163.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4"
+    }
+  ]
+}

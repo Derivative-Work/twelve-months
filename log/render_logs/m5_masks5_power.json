@@ -1,0 +1,82 @@
+{
+  "name": "m5_masks5",
+  "run": {
+    "window": [
+      "2026-12-18T09:13:10-05:00",
+      "2026-12-18T09:17:59-05:00"
+    ],
+    "seconds": 289.1,
+    "gpu": {
+      "energy_wh": 1.238,
+      "samples": 290,
+      "peak_power_w": 16.93,
+      "mean_power_w": 15.4,
+      "peak_mem_mib": 271.0,
+      "peak_util_pct": 85.0
+    },
+    "ups": {
+      "energy_wh": 11.697,
+      "samples": 287,
+      "failed_samples": 0,
+      "peak_power_w": 279.0,
+      "mean_power_w": 147.3,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T09:13:13-05:00",
+        "2026-12-18T09:17:47-05:00"
+      ],
+      "seconds": 274.0,
+      "gpu": {
+        "energy_wh": 1.168,
+        "samples": 274,
+        "peak_power_w": 16.93,
+        "mean_power_w": 15.4,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 85.0
+      },
+      "ups": {
+        "energy_wh": 11.069,
+        "samples": 274,
+        "failed_samples": 0,
+        "peak_power_w": 216.0,
+        "mean_power_w": 145.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v02_open.json --composite-only"
+    },
+    {
+      "window": [
+        "2026-12-18T09:17:47-05:00",
+        "2026-12-18T09:17:56-05:00"
+      ],
+      "seconds": 9.0,
+      "gpu": {
+        "energy_wh": 0.035,
+        "samples": 9,
+        "peak_power_w": 16.22,
+        "mean_power_w": 15.6,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 0.0
+      },
+      "ups": {
+        "energy_wh": 0.397,
+        "samples": 9,
+        "failed_samples": 0,
+        "peak_power_w": 279.0,
+        "mean_power_w": 187.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v02_open.json --video assets/gen/lipsync/faces/verse_02/v02_open_v3/comp_s1225.mp4"
+    }
+  ]
+}

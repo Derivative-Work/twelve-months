@@ -1,0 +1,13 @@
+=== 09:06:31 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v08_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 2, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 254189, "behind px from the face take, in view": 1387939, "behind px inpainted, in view": 1014139, "mean IoU base/face": 0.875, "min IoU": 0.844, "grown px (all frames)": 0, "closed px (all frames)": 1394188}
+tracked chatgpt_snap: {"in front (base people)": [4], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 114310, "behind px from the face take, in view": 429187, "behind px inpainted, in view": 348746, "mean IoU base/face": 0.928, "min IoU": 0.877, "grown px (all frames)": 21, "closed px (all frames)": 521029}
+tracked claude: {"in front (base people)": [], "shift x": [-5.5, -2.2], "shift y": [-0.7, 2.4], "frames aligned by ECC": 129, "behind px from the faces behind, as their takes": 317817, "behind px from other frames": 38235, "behind px from the face take, in view": 527161, "behind px inpainted, in view": 565635, "mean IoU base/face": 0.954, "min IoU": 0.925, "grown px (all frames)": 33146}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [-2.7, -1.4], "shift y": [0.2, 2.0], "frames aligned by ECC": 95, "behind px from the faces behind, as their takes": 326501, "behind px from other frames": 325530, "behind px from the face take, in view": 929585, "behind px inpainted, in view": 53577, "mean IoU base/face": 0.958, "min IoU": 0.917, "grown px (all frames)": 65639}
+composite: assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4 (172 frames)
+=== 09:12:54 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v08_open.json --video assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225.mp4
+copilot on bass: 5 puffs
+assets/gen/lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs.mp4 (172 frames, 5 puffs)
+Memory: lowest available 27.7 GB, peak swap 4.5 GB, peak VRAM 0.3 GB
+Power, whole run: 396 s; GPU 1.683 Wh, mean 15.3 W, peak 16.98 W, peak 271.0 MiB; UPS 15.699 Wh, mean 144.0 W, peak 225.0 W, ONLINE
+  stage 1: 383 s; GPU 1.619 Wh, mean 15.3 W, peak 16.98 W, peak 271.0 MiB; UPS 15.24 Wh, mean 143.4 W, peak 216.0 W, ONLINE
+  stage 2: 6 s; GPU 0.021 Wh, mean 15.4 W, peak 16.1 W, peak 271.0 MiB; UPS 0.204 Wh, mean 163.5 W, peak 216.0 W, ONLINE

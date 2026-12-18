@@ -487,3 +487,24 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   retimed. TM83 (the overdub session) is retired; TM79 keeps Suno's voice; D9, D10 and D12 keep the take's shouts
   (their AUDIO marks closed). The intro stays as the take has it (10.2 s), and the audio starts on the first frame.
   The video notes: production logs 51 on.
+
+## 40. 2026-12-18 — Rough cut 3 approved but for the masks, TM08's lanterns and the month cards
+
+- **What:** after rough cut 3 (production log 53) and the agent's offer to fix the mask spots left in TM66, TM49,
+  TM30, TM58 and TM08 by re-compositing those clips and rendering again: "yes, then keep going. also check the
+  lanterns at TM08. put the month titles at the bottom so they don't cover the singers' faces. it's otherwise good".
+- **Why:** the month's card (the verse card, "JANUARY / 2 incidents") was drawn near the top of the frame, over the
+  faces in the shots facing the door (TM66's December over the pilot's).
+- **Effect:** production log 54: the five clips' masks, TM08's lanterns, the cards at the bottom
+  (`scripts/rough_cut.py`), rough cut 4; then M5 goes on.
+
+## 41. 2026-12-18 — The sibling projects' trackers
+
+- **What:** while the agent was writing a tracker for the cut's lettered surfaces (`scripts/track_surfaces.py`, not
+  yet run): "you might also want to see the trackers from the sibling projects - particularly Effective Immediately
+  and Ever Present".
+- **Why:** both pinned code-drawn screens onto moving footage, and Ever Present's notes record what failed there (KLT
+  and rigid trackers that drifted and warped; aliasing, then blur, in the composite).
+- **Effect:** production log 54: the tracker rewritten on their method before its first run (ECC homography to one
+  reference frame, warm-started, outliers dropped and interpolated, zero-lag smoothing; the composite's area
+  prefilter, bicubic warp and occluders kept on top). Both read, neither changed.

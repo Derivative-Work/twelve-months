@@ -25,6 +25,7 @@ import sys
 import textwrap
 from pathlib import Path
 
+import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
@@ -35,7 +36,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -165,8 +166,57 @@ def snow_density(ev, src):
     return max((d for t, d in lay["steps"] if t <= ev["t"]), default=0)
 
 
-def effects(i, ev, n):
-    """The event's code layers, in order: windows, signatures, push-in, snow. Each is fn(frame, k) -> frame."""
+LETTERS = json.load(open(ROOT / "config/lettering.json"))["letters"]
+
+
+def lettering(ev, n, inp, src):
+    """The words drawn on the event's surfaces (config/lettering.json), each corner-pinned to its tracked quad in the
+    clip frame the cut shows at frame k (25 fps both; "speed"; a loop wraps); a plate the cut pans across ("pan")
+    takes the pan's crop as ffmpeg makes it (x rounded down to an even pixel) and its scale."""
+    out = []
+    for name, spec in LETTERS.items():
+        if spec["source"] != ev["src"]:
+            continue
+        tr = json.load(open(ROOT / f"timing/surfaces/{spec['surface']}.json"))["frames"]
+        lo, hi = min(map(int, tr)), max(map(int, tr))
+        let = cut_fx.Lettering(spec)
+        speed = src.get("speed", 1)
+        pan = src.get("pan") if spec.get("pan") else None
+
+        show = spec.get("show")  # [clip frame, frames]: the words fade in from that frame (the banner coming down)
+        if "clean" in src:  # clean_loop(): the clean ranges forward, then all of it backward
+            seq = [f for a, b in src["clean"] for f in range(a, b)]
+            seq += seq[::-1]
+        else:
+            seq = None
+        cap = cv2.VideoCapture(str(pick_file(src["pick"])[0]))
+        nclip = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        cap.release()
+        wrap = nclip if src.get("loop") else 0
+
+        def fx(fr, k, tr=tr, lo=lo, hi=hi, let=let, speed=speed, pan=pan, show=show, seq=seq, wrap=wrap):
+            if seq:
+                raw_cf = seq[k % len(seq)]
+            else:
+                raw_cf = round(inp * FPS + k * speed)
+                raw_cf = raw_cf % wrap if wrap else raw_cf
+            cf = min(max(raw_cf, lo), hi)
+            gain = float(np.clip((raw_cf - show[0] + 1) / show[1], 0, 1)) if show else 1.0
+            q = np.float32(tr[str(cf)])
+            if pan:
+                ih = 672  # the street plate's height (1920x672)
+                cw = int(ih * 16 / 9)
+                x = pan[0] + (pan[1] - pan[0]) * min(k / FPS / (n / FPS), 1)
+                xi = int(x) - int(x) % 2
+                q = (q - [xi, 0]) * [W / cw, H / ih]
+            return let.apply(fr, q, gain)
+        out.append(fx)
+    return out
+
+
+def effects(i, ev, n, inp=0.0):
+    """The event's code layers, in order: windows, signatures, lettering, push-in, snow. Each is fn(frame, k) ->
+    frame."""
     src = CFG["sources"].get(ev["src"], {})
     out, seed = [], cut_fx.SEED + 7919 * i
     w = {**src.get("windows", {}), **ev.get("windows", {})}
@@ -198,6 +248,7 @@ def effects(i, ev, n):
                 box["s"] = cut_fx.Signatures(fr, quad, seed=cut_fx.SEED)
             return box["s"].apply(fr)
         out.append(sign_fx)
+    out += lettering(ev, n, inp, src)
     if "push" in ev:
         z0, z1 = ev["push"][:2]
         c = ev["push"][2:] or [W / 2, H / 2]
@@ -218,6 +269,9 @@ def fx_label(ev):
             parts.append(f"windows {','.join(map(str, w[key]))} {word}")
     if "sign" in src:
         parts.append("signatures")
+    lets = [n for n, sp in LETTERS.items() if sp["source"] == ev["src"]]
+    if lets:
+        parts.append("lettering " + ", ".join(lets))
     if "push" in ev:
         parts.append(f"push-in {ev['push'][0]:g}-{ev['push'][1]:g}")
     d = snow_density(ev, src)
@@ -229,7 +283,7 @@ def fx_label(ev):
 def segment(i, ev, n, sink):
     """One event's n frames, raw, into the picture's encoder (one encode, so no joins to mend)."""
     kind, f, inp, opts, _ = resolve(ev)
-    fx = effects(i, ev, n)
+    fx = effects(i, ev, n, inp)
     enc = ["-frames:v", str(n), "-an", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]
     fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
     if kind == "black":
@@ -304,10 +358,13 @@ def draw_slate(d, sl):
             y += 44
 
 
+CARD_Y = H - 48 - 92  # the month's card at the bottom, off the singers' faces (human interventions 40); it was at 78
+
+
 def draw_card(d, card):
     f1, f2 = font("DejaVuSerif-Bold.ttf", 30), font("DejaVuSerif.ttf", 21)
     w = max(d.textlength(card[0], font=f1), d.textlength(card[1], font=f2)) + 60
-    x0, y0 = (W - w) / 2, 78
+    x0, y0 = (W - w) / 2, CARD_Y
     box(d, (x0, y0, x0 + w, y0 + 92), (245, 238, 220, 225))
     centered(d, y0 + 12, card[0], f1, (40, 30, 30))
     centered(d, y0 + 54, card[1], f2, (60, 45, 40))
@@ -340,15 +397,16 @@ def draw_tm65(d, ex, phase):
         d.text((374, ty + 6), s, font=fs, fill=(30, 30, 30))
 
 
-def draw_notes(d, notes):
+def draw_notes(d, notes, bottom=H - 14, most=9):
+    """The marks, the last "most" lines, stacked up from "bottom" (above the month's card while it shows)."""
     lines = []
     for n in notes:
         k, text = n["kind"], n["text"]
         wrapped = textwrap.wrap(f"{n['tm']} · {text}", 118)
         lines.append((k, wrapped[0]))
         lines += [(None, w) for w in wrapped[1:]]
-    lines = lines[-9:]
-    y = H - 14 - 25 * len(lines)
+    lines = lines[-most:]
+    y = bottom - 25 * len(lines)
     for k, ln in lines:
         tx = 96
         tw = d.textlength(ln, font=F_NOTE)
@@ -378,7 +436,7 @@ def layer(ev, label, card, notes, tm65_phase):
     box(d, (8, 8, 8 + w + 20, 60), (0, 0, 0, 160))
     d.text((18, 12), head, font=F_LABEL, fill="white")
     d.text((18, 38), label, font=F_SMALL, fill=(200, 200, 200))
-    draw_notes(d, notes)
+    draw_notes(d, notes, *((CARD_Y - 10, 5) if card else (H - 14, 9)))
     return im
 
 
@@ -465,8 +523,12 @@ def main():
     ins = ["-i", WORK / "picture.mp4", "-i", WORK / "overlay.mov", "-i", WORK / "audio.wav"]
     run(["ffmpeg", "-v", "error", "-y"] + ins + common + ["-c:v", "libx264", "-preset", "medium", "-crf", "18",
                                                           "-c:a", "aac", "-b:a", "192k", main_out])
-    run(["ffmpeg", "-v", "error", "-y", "-i", main_out, "-c:v", "libx264", "-preset", "slow", "-crf", "29",
-         "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", OUT / f"rough_cut_{V}_send.mp4"])
+    send = OUT / f"rough_cut_{V}_send.mp4"
+    for crf in range(29, 40):  # the send copy under the 30 MiB upload limit, with a margin (rough cut 4 at 29: 20 KB over)
+        run(["ffmpeg", "-v", "error", "-y", "-i", main_out, "-c:v", "libx264", "-preset", "slow", "-crf", str(crf),
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", send])
+        if send.stat().st_size < 30 * 2 ** 20 - 2 ** 18:
+            break
 
     # the marks, listed
     md = [f"# Rough cut {V[1:]}: the marks", "",
