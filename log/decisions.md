@@ -506,3 +506,27 @@ Human interventions 46; production log 59; decisions 28.
 - **The click** now lands over the wind's lull (about 40 dB under the click's peak), not in silence, as decisions 28
   had it: the human asked for the wind to run on where the song comes back, and the click is the take's own (the
   song's return in TM40). Still marked CHECK against the brief's "the video's only sound effect".
+
+## 30. 2026-12-18 — The closing cards against the brief; the audit's material (agent, for the human)
+
+Human interventions 47; production log 60.
+
+- **The brief's drafts corrected before the audit**, not after (`log/fact_checks/2026-12-18_closing.md`): an auditor's
+  time is better spent on what the production can't see than on claims a source already contradicts. What changed:
+  every voice is Suno's; Claude Code's share is OfficeChai's report of SemiAnalysis's data; the Claude incidents are
+  told apart (GitHub's misconfiguration in November 2025, an unnamed provider in June 2026); "several" provider
+  incidents become two named ones (Opus 4.8, Kimi K3); "since April"; "technical preview"; the newsletter's point as
+  its supposition. Microsoft's investment in Anthropic is added to the disclosure: it cuts against the video's tilt in
+  both directions and an auditor would ask.
+- **The executive's remark dropped:** the brief cites Business Insider for a Microsoft executive speaking of
+  overhauling GitHub to compete with Cursor and Claude Code. No page that could be read carries it (RuntimeWire served
+  no article, Business Insider refused the fetch, TechRadar has only its own sentence). The disclosure keeps the plain
+  fact that Claude Code competes with Copilot. The human can restore the line from Business Insider's text.
+- **The cord kept, as a report:** the set's orange cord stands for capacity Business Insider reported GitHub sourcing
+  from AWS; Microsoft spoke of a multi-cloud strategy and declined to discuss AWS. The description says "reportedly";
+  the audit asks whether the picture claims more.
+- **The set's meanings go in the description**, not on screen (the brief's set cards): the prompt says so; whether
+  any goes on screen is the human's call.
+- **The auditors** (the series': Chapter One ran Copilot, ChatGPT and Gemini; All Systems Operational's plan added
+  Grok and an open-weights control): the human's choice. The prompt asks each to state its maker's stake first, and
+  lists Microsoft's, Amazon's, OpenAI's, Google's, Moonshot's and xAI's, and Anthropic's first.

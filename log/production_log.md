@@ -3187,3 +3187,35 @@ against -35, the pause after "Lessons." -46 against -32, gone under "Retry limit
 the end cards' wind -56 under the end of "uptime" (-34). The render's sound: the master alone at 0, 60, 200 and 276
 s (lag 0.0 ms, r 0.997-0.999); the master and the wind over each passage (lag 0.0 ms, r 0.994-0.998); the click's
 peak -8.9 dBFS over the wind's -49.5; silence after 291.45 s.
+
+## 60. 2026-12-18 — M6: the closing cards checked and drafted; the cross-lab audit's prompt (no GPU)
+
+Human interventions 47; decisions 30.
+
+- **The closing cards checked** (`log/fact_checks/2026-12-18_closing.md`): the brief's disclosure and fairness drafts
+  and the set's extension cord, read against their sources by five web-fetch agents and two web searches. Wrong now:
+  "the shouts, asides and last line are the creator's" (no overdubs). Overstated or unsupported: "OpenAI in January"
+  and "Anthropic in June" among provider-caused incidents (January began with GitHub's own configuration error; June's
+  provider is unnamed); Copilot as "mass-market" in 2021 (a technical preview); GitLab and Bitbucket under "similar"
+  load (the newsletter's supposition); a Microsoft executive on competing with Cursor and Claude Code (not readable
+  anywhere: dropped). Added: Microsoft's investment in Anthropic (Nov 18, 2025). The cord (AWS) holds as a report,
+  which Microsoft declined to confirm.
+- **The drafts** (`config/closing_cards.json`): the credit line (TM84), the disclosure card (TM85), the fairness card,
+  the review line, and what each of the set's pictures stands for with its sources (for the description).
+  "[creator]" stands for the creator's name. Nothing in the cut changes.
+- **The prompt** (`scripts/audit_prompt.py` → `docs/audit_prompt.md`, after Chapter One's): built from the cut list
+  and the configs, so every time, card and word on screen is the cut's own. Step 0 (the auditor's maker's stake, with
+  the known stakes), the project, twelve checks, the output format, then the material: A the 155 events to the end of
+  TM85; B the lyric as Suno was given it, timed, with the take's and the cut's differences; C every word on screen
+  (title, month cards, the 15 fact cards with their windows and links, the two cards on black, TM65, the set's
+  lettering, the end cards); D the closing cards; E the set's meanings; F the cast; G 35 links; H Claude's own choices
+  to check first; I what the production has already checked and changed.
+
+**Runs:** the web checks (agents and searches, summarized in the fact check); `.venv/bin/python -I
+scripts/audit_prompt.py` (`docs/audit_prompt.md`, 45,299 characters, 6,427 words; Chapter One's was 39,529).
+
+**Checked:** every link in the closing cards against the brief's Sources (all present but the five found today: the
+Microsoft and Anthropic announcements, the newsletter, Business Insider and TechRadar); one link form per page (the
+June report's two addresses folded into one); section I's claims against `log/fact_checks/2026-12-18_cards.md`; the
+prompt read through: the lyric's asides with their words, the set's words with their meanings, the GAP shots marked
+"not made yet".

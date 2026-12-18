@@ -563,3 +563,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** production log 59: the wind stays out of the post-filter, mixed after it (decisions 28); each passage
   starts under the outgoing music and runs on under the returning song for 2.6-2.8 s, ducking under the master so it
   backs off under the singing and the spoken lines and opens in their pauses (decisions 29).
+
+## 47. 2026-12-18 — What's left before the full render; the audit prompt
+
+- **What:** after rough cut 9 (production log 59): "much better -- what's left prior to the full resolution render?
+  IIRC I still need to run the audits (which could end up changing the contents of the cards) -- make the audit
+  prompt"
+- **Why:** M6: the audits come before the cards are locked and the full-resolution render.
+- **Effect:** production log 60: the closing cards checked against their sources and drafted
+  (`config/closing_cards.json`), the audit prompt generated (`docs/audit_prompt.md`) for the human to run in the other
+  labs' apps; decisions 30.
