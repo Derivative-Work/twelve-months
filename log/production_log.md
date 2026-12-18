@@ -2974,3 +2974,43 @@ at the foot (TM06, TM08, TM66), off every face; the five mended clips at their s
 TM66); no snow over the calendar. The CODE marks left: the title's design (TM02), the breath clouds (TM06), the
 envelopes' corner marks (TM12), G6's half-light (TM21), the lanterns' flashes on 'Agents!' (TM38), the eleventh box
 (TM63, TM67), the ghost text and the stacked updates (TM65), the lanterns going out (TM76), the end cards (TM81).
+
+## 55. 2026-12-18 — M5: the fact cards, one per incident where it is first sung, checked against their sources; rough cut 5 (CPU)
+
+Human interventions 42; decisions 25; production log 54.
+
+- **The sources read** (`log/fact_checks/2026-12-18_cards.md`): every claim on the brief's incident cards, its two
+  **verify** rows and each month's count, against the pages themselves: the CTO's posts of March 11 and April 28, the
+  availability reports for January to November (November's, of Dec 9, now out), the Aug 17 post, the status page
+  post, the Agentic Workflows changelog and the two Nov 25 incidents on the status page. Seven web-fetch agents, each
+  asked for CONFIRMED / WRONG / NOT ON PAGE with the page's words. Both **verify** rows hold, and every month's count
+  on the month cards. Seven claims needed new words: Oct 28's credential "became invalid", not "expired"; the Nov 25
+  afternoon's cause (a database write stall and a proxy overloaded, not "high database load") and its root cause
+  analysis (not promised); the Nov 25 morning's incident title (no "Copilot" in it); Sep 13's retry loop (it made the
+  incident worse; a cleanup job caused it); the deadline ("a line of sight", in GitHub's words); the status page rule's
+  start (no date on the page); Aug 17's length, 7 h 47 min in the CTO's post but 7 h 35 min and 6 h 44 min in the
+  August report (the card cites the post).
+- **The cards** (`config/fact_cards.json`, new): 14, F01 to F12 with F08b (the retry storm) and F11a (verse 11's own
+  card, with November's count, five, and both Nov 25 incidents); each anchored to its gift's shot and held its reading
+  time, 1 s and then 180 words a minute (decisions 25). Shortened to fit the short verses: F02 (the services), F03 (back
+  to the brief's three dates), F11a (no times); F01 and F07 come in earlier (on the lantern; on 'gave to me').
+- **Drawn** (`scripts/rough_cut.py` `draw_fact`, `fact_windows`): a cream card at the foot of the frame, centred, up to
+  900 px wide, the date in bold (or the month and its count), the fact wrapped to the width, the source in small type;
+  the marks stack above it; the cards' windows printed and listed in the marks file. Typographic apostrophes.
+- **Rough cut 5** (`config/rough_cut_v5.json`, by `scripts/build_rough_cut_v5.py` from rough cut 4's): the same 161
+  events; "fact_cards" set; verse 11's month card (TM62) dropped for F11a; the 16 CHECK marks production log 54 added
+  dropped (the human accepted rough cut 4: human interventions 42); four CHECK marks on the cards' choices (F07, F08b,
+  F11a, F12).
+
+**Runs:** `.venv/bin/python -I scripts/build_rough_cut_v5.py`; a test draw of each card over rough cut 4's frames
+(scratch); `scripts/power_run.sh rough_cut_v5 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v5' >
+log/render_logs/rough_cut_v5.out` (CPU, 2:01.77, 638% CPU, peak RSS 726 MB; 129 s, GPU 0.81 Wh, UPS 7.99 Wh; lowest
+available RAM 32.8 GB). `review/m5/rough_cut_v5.mp4` 5:26.40, 115.1 MB; `review/m5/rough_cut_v5_send.mp4` 30.1 MB
+(28.73 MiB, CRF 29); 161 events, 232 overlay spans, 62 marks (`review/m5/rough_cut_v5_marks.md`, with the cards' table):
+AUDIO 0, CODE 10, CHECK 49 (rough cut 4: 61), GAP 3.
+
+**Checked:** the sound against the post-filtered master by cross-correlation at 0, 60, 200 and 275 s: lag 0.0 ms
+(0.999-1.000). By frames (5, 27, 40, 113, 138, 219, 224 and 228 s, and each card at its start over rough cut 4 at 1:1):
+every card at the foot of the frame and off the faces, the marks above it, November's card in place of the month card,
+TM65 as before. The cards' windows: nine at or over their reading time; F01 (5.7 s for 6.7), F02 (6.2 for 7.0), F07
+(6.8 for 7.7), F11a (5.1 for 6.3) and F11 (4.2 for 5.0) read at 171-188 words a minute without the first second.

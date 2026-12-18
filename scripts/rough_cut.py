@@ -15,7 +15,9 @@ frames go to the encoder as raw RGB.
 Rough cut 3 on (production log 53): the human's audio cut from the first frame ("song_at" 0, "clock" "cut"); the
 events on the cut's clock, each lip-synced verse clip read by its event's take time ("take"), so the mouths stay on
 the take's voices; an event's "title" drawn over its footage.
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3]
+Rough cut 5 on (production log 55): the fact cards (config/fact_cards.json, named by the cut's "fact_cards"), one per
+incident where it first comes up, each held its reading time (human interventions 42; decisions 25).
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5]
 """
 import glob
 import hashlib
@@ -36,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -44,6 +46,7 @@ AT = CFG["song_at"]
 WORK = ROOT / "renders/rough" / V
 OUT = ROOT / "review/m5"
 FONT = "/usr/share/fonts/truetype/dejavu/"
+FACTS = json.load(open(ROOT / CFG["fact_cards"])) if CFG.get("fact_cards") else None
 KIND = {"A": ("AUDIO", (232, 84, 72)), "C": ("CODE", (240, 178, 40)), "R": ("CHECK", (76, 170, 232)),
         "G": ("GAP", (204, 96, 204))}
 
@@ -370,6 +373,76 @@ def draw_card(d, card):
     centered(d, y0 + 54, card[1], f2, (60, 45, 40))
 
 
+FACT_W, FACT_PAD, FACT_BOTTOM = 900, 20, H - 40
+
+
+def wrap(d, text, f, width):
+    """Lines of text no wider than width at font f, broken at spaces."""
+    out, cur = [], ""
+    for word in text.split():
+        t = f"{cur} {word}".strip()
+        if cur and d.textlength(t, font=f) > width:
+            out.append(cur)
+            cur = word
+        else:
+            cur = t
+    return out + [cur] if cur else out
+
+
+def draw_fact(d, fc):
+    """A fact card at the foot of the frame (rough: its design is M5's): the date (or, for a verse's own card, the month
+    and its count), the fact, and its source in small type. Returns its top, for the marks to stack above."""
+    fh, fs_, fb, fsrc = (font("DejaVuSerif-Bold.ttf", 30 if "month" in fc else 24), font("DejaVuSerif.ttf", 21),
+                         font("DejaVuSerif.ttf", 21), font("DejaVuSans.ttf", 14))
+    inner = FACT_W - 2 * FACT_PAD
+    body = wrap(d, fc["body"], fb, inner)
+    rows = ([(fc["month"][0], fh, 40), (fc["month"][1], fs_, 34)] if "month" in fc else [(fc["head"], fh, 34)])
+    rows += [(ln, fb, 28) for ln in body] + [(fc["source"], fsrc, 24)]
+    h = 2 * FACT_PAD - 4 + sum(r[2] for r in rows) + 6
+    w = max(d.textlength(t, font=f) for t, f, _ in rows) + 2 * FACT_PAD
+    x0, y0 = (W - w) / 2, FACT_BOTTOM - h
+    box(d, (x0, y0, x0 + w, FACT_BOTTOM), (245, 238, 220, 232))
+    y = y0 + FACT_PAD - 2
+    for k, (t, f, lh) in enumerate(rows):
+        if k == len(rows) - 1:
+            y += 6
+        col = (40, 30, 30) if f is fh else (110, 96, 84) if f is fsrc else (60, 45, 40)
+        if "month" in fc and k < 2:
+            centered(d, y, t, f, col)
+        else:
+            d.text((x0 + FACT_PAD, y), t, font=f, fill=col)
+        y += lh
+    return y0
+
+
+def fact_windows(evs, starts, card_len):
+    """Each fact card's frames [a, b): from its anchor event (+ offset), its reading time, giving way gap_s before the
+    next month card, slate, freeze or fact card."""
+    if not FACTS:
+        return []
+    out = []
+    for fc in FACTS["cards"]:
+        i = next(i for i, e in enumerate(evs) if e["tm"] == fc["tm"] and e.get("src") == fc["src"])
+        a = starts[i] + round(fc.get("offset", 0) * FPS)
+        words = len(fc["body"].split()) + len(" ".join(fc.get("month") or [fc["head"]]).split())
+        need = round((FACTS["lead_s"] + words * 60 / FACTS["wpm"]) * FPS)
+        out.append(dict(fc, a=a, need=need, i=i, words=words))
+    out.sort(key=lambda x: x["a"])
+    blocks = sorted({starts[i] for i, e in enumerate(evs) if "card" in e or e["src"] == "slate" or "tm65" in e}
+                    | {x["a"] for x in out})
+    gap = round(FACTS["gap_s"] * FPS)
+    for x in out:
+        nxt = min((b for b in blocks if b > x["a"]), default=starts[-1])
+        x["b"] = min(x["a"] + round(x.get("hold", 0) * FPS) if x.get("hold") else x["a"] + x["need"], nxt - gap)
+        prev_card = [starts[i] for i, e in enumerate(evs) if "card" in e and starts[i] <= x["a"]]
+        if prev_card and x["a"] < prev_card[-1] + card_len:
+            sys.exit(f"fact card {x['id']} starts under a month card")
+        print(f"fact card {x['id']:5s} {tc((x['a'] - starts[0]) / FPS)}-{tc((x['b'] - starts[0]) / FPS)} "
+              f"{(x['b'] - x['a']) / FPS:4.1f} s for {x['words']} words (reading time {x['need'] / FPS:.1f} s)"
+              + ("  SHORT" if x["b"] - x["a"] < x["need"] else ""))
+    return out
+
+
 def draw_title(d, lines):
     """The title over footage (rough: its design is M5's): two lines, centred, on a soft dark band."""
     f1, f2 = font("DejaVuSerif-Bold.ttf", 64), font("DejaVuSerif.ttf", 44)
@@ -420,7 +493,7 @@ def draw_notes(d, notes, bottom=H - 14, most=9):
         y += 25
 
 
-def layer(ev, label, card, notes, tm65_phase):
+def layer(ev, label, card, notes, tm65_phase, fact=None):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     if ev["src"] == "slate":
@@ -436,7 +509,9 @@ def layer(ev, label, card, notes, tm65_phase):
     box(d, (8, 8, 8 + w + 20, 60), (0, 0, 0, 160))
     d.text((18, 12), head, font=F_LABEL, fill="white")
     d.text((18, 38), label, font=F_SMALL, fill=(200, 200, 200))
-    draw_notes(d, notes, *((CARD_Y - 10, 5) if card else (H - 14, 9)))
+    if fact:
+        top = draw_fact(d, fact)
+    draw_notes(d, notes, *((top - 10, 5) if fact else (CARD_Y - 10, 5) if card else (H - 14, 9)))
     return im
 
 
@@ -482,6 +557,9 @@ def main():
             marks = [starts[i] + round(span * x) for x in (0.38, 0.53, 0.68, 0.84)]
             tm65[i] = marks
             cut_points |= set(marks)
+    facts = fact_windows(evs, starts, card_len)
+    for x in facts:
+        cut_points |= {x["a"], x["b"]}
     cuts = sorted(p for p in cut_points if f0 <= p <= f_end)
     lines = ["ffconcat version 1.0"]
     for a, b in zip(cuts, cuts[1:]):
@@ -494,7 +572,8 @@ def main():
                 card = evs[j]["card"]
         phase = sum(a >= m for m in tm65[i]) if i in tm65 else -1
         active = [n for n in notes if n["a"] <= a < n["b"]]
-        im = layer(ev, resolve(ev)[4] + fx_label(ev), card, active, phase)
+        fact = next((x for x in facts if x["a"] <= a < x["b"]), None)
+        im = layer(ev, resolve(ev)[4] + fx_label(ev), card, active, phase, fact)
         h = hashlib.sha1(im.tobytes()).hexdigest()[:16]
         p = WORK / f"overlay/{h}.png"
         if not p.exists():
@@ -548,6 +627,13 @@ def main():
     for x in notes:
         take = f"{x['t']:.1f} s" if x["t"] is not None and 0 <= x["t"] <= 283.6 else "—"
         md.append(f"| {tc((x['a'] - f0) / FPS)} | {take} | {x['tm']} | {KIND[x['kind']][0]} | {x['text']} |")
+    if facts:
+        md += ["", f"## The fact cards ({len(facts)}; `{CFG['fact_cards']}`)", "",
+               "| Cut | Shot | Line | Card | Held (reading time) |", "| --- | --- | --- | --- | --- |"]
+        for x in facts:
+            head = " · ".join(x["month"]) if "month" in x else x["head"]
+            md.append(f"| {tc((x['a'] - f0) / FPS)} | {x['tm']} | {x['line']} | **{head}.** {x['body']} ({x['source']}) | "
+                      f"{(x['b'] - x['a']) / FPS:.1f} s ({x['need'] / FPS:.1f} s) |")
     (OUT / f"rough_cut_{V}_marks.md").write_text("\n".join(md) + "\n")
     print(f"{len(evs)} events, {len(cuts) - 1} overlay spans, {len(notes)} marks, {total:.2f} s -> {main_out}")
 

@@ -399,3 +399,31 @@ Human interventions 40 and 41; production log 54.
   licence, on the machine) for now: the typefaces are M5's design pass.
 - **The banner's words fade in as it settles** (TM56, from frame 24): while it unrolls the cloth hangs lower than its
   settled corners and the words would ride off it; they are not shown unrolling.
+
+## 25. 2026-12-18 — The fact cards: one per incident where it is first sung, worded to the sources (agent, for the human)
+
+Human interventions 42; production log 55; `config/fact_cards.json`; `log/fact_checks/2026-12-18_cards.md`.
+
+- **Which cards.** One per incident, from the brief's Fact cards table: the eleven months' gifts (F02 to F12), the
+  agents' growth under "left the agents on" (F01, the brief's card for the intro and verse 1), and the retry storm as a
+  second card for Aug 17 (F08b), where the storm is (the brief's row; the human may drop it). Not on screen yet, as
+  not incidents: Ballmer's chant, the interlude's lessons, the limited-functionality line in verse 9, the coda's, and
+  the set's cards (SOLD 2018, SOLD 2020, the plaque, the tag, the roots).
+- **Where.** Each card comes in on its gift's own shot, which sits on the sung word, and stays its reading time (1 s,
+  then 180 words a minute, Effective Immediately's pace for its credit cards), giving way before the next month card,
+  slate, freeze or card. Verses 1, 2, 7 and 11 leave less: five cards read at 171-188 words a minute without the first
+  second. F07 comes in 2.3 s before its gift, as July's card goes. Verse 11's card (TM62) is the brief's Nov 25 card,
+  and both Nov 25 incidents come up on it (F11a): TM65's freeze, where they are sung about, lasts 1.92 s in the human's
+  cut. November's count (five, from the report of Dec 9) joins it, like every other month's.
+- **The words follow the sources where the brief does not** (each in the fact-check record): Oct 28's credential
+  "became invalid" (not "expired"); Nov 25's afternoon incident was a database write stall and a proxy overloaded (not
+  "high database load"), and no root cause analysis was promised, so the card names neither; Sep 13's retry loop made it
+  worse but was not its cause; the deadline is GitHub's own sentence, "a line of sight ... by the end of CY2026",
+  quoted and dated (Aug 12); the status page's rule has no start date on the page, so no "since Apr 17". Aug 17's
+  7 hours 47 minutes is the CTO's post's (the August report has 7 h 35 min and 6 h 44 min); the card cites the post.
+  The two **verify** rows (F01, F03) are confirmed against the CTO's posts themselves.
+- **The look** is rough, as the month cards': a carol-sheet card at the foot of the frame, the date in bold, the fact,
+  its source in small type; the design (and the move to Remotion) is M5's design pass (decisions 24).
+- **Open for the human:** the November report (Dec 9) expects the last database, for Git storage, to move in January,
+  and the end card "November availability report: due in December" is out of date; the ending's branch (brief, Ending
+  branches) is the human's to choose. The brief's Fact cards table is not changed; the differences are here.

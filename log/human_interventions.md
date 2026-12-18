@@ -508,3 +508,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** production log 54: the tracker rewritten on their method before its first run (ECC homography to one
   reference frame, warm-started, outliers dropped and interpolated, zero-lag smoothing; the composite's area
   prefilter, bicubic warp and occluders kept on top). Both read, neither changed.
+
+## 42. 2026-12-18 — Rough cut 4 accepted; fact cards for each incident
+
+- **What:** after rough cut 4 (production log 54): "eh good enough, keep going. I'd also like this one to have fact cards
+  for each incident (the first time they come up)".
+- **Why:** the cut showed each month's name and GitHub's count, but not what happened: the brief's fact cards (one
+  per line, in verse order) were not yet on screen.
+- **Effect:** production log 55: the brief's fact cards on screen where each line is first sung; then M5's code
+  layers go on.
