@@ -1,0 +1,130 @@
+{
+  "_doc": "Inputs to scripts/build_rough_cut_v2.py (production logs 47-50): 'in', each variation's in-point in its picked take (s; a key with _2 is a retry's); 'windows', the old house's window sets for scripts/cut_fx.py.",
+  "in": {
+    "g3_prim": 0,
+    "g3_twin": 0,
+    "g3_drift": 0,
+    "g3_heap": 0,
+    "g2_flood_q": 0,
+    "g2_flood_half": 0,
+    "g2_flood_most": 0.9,
+    "g2_spill": 0,
+    "g7_more": 1.7,
+    "g8_more": 0,
+    "g10_sag": 3.1,
+    "g11_back": 0,
+    "hang_lead": 0,
+    "hang_prim": 0,
+    "hang_twin": 0,
+    "g2_in_flood": 0.5,
+    "g2_slow": 1.3,
+    "g4_in": 0,
+    "g7_sill_tl": 1.36,
+    "hang_pilot": 0.9,
+    "hang_maint": 0.6,
+    "g3_pilot_2": 0.4,
+    "g3_maint_2": 0.3,
+    "g7_most": 0,
+    "g7_last": 0,
+    "g8_most": 2.9,
+    "g9_snow_l_2": 0,
+    "hang_lead_dark_2": 0,
+    "hang_pilot_dark": 0.4,
+    "door_slow_dec": 0.9,
+    "door_burst_env": 0.4,
+    "door_slam_env": 0.25,
+    "door_burst_half": 0.36,
+    "door_slam_half": 0.4,
+    "door_bang_env": 0.32,
+    "door_burst_dec": 0.4,
+    "door_slam_dec": 0.85,
+    "door_in_burst": 0.5,
+    "door_in_slam": 0.4
+  },
+  "windows": {
+    "_doc": "The old house's windows in code (scripts/cut_fx.py Windows): each set's masks where its lit still and its dark edit differ; ids in reading order, top row first (review/m5/windows_<set>.jpg). 'storm': TM37-TM38's four cuts to W, one more window going out at each; 'rev_oct', 'rev_dec': G10's one window in ten flickering from the new house's lot (12 windows: one; in December the banner hides all but 1, 2 and 8, so 2, on the same set: w_rev_banner's pick sits within 0.1 px of w_rev's).",
+    "front": {
+      "lit": "assets/gen/stills/set_old_house/set_old_house_s1228.png",
+      "dark": "assets/gen/stills/set_old_house_dark/set_old_house_dark_s1225.png"
+    },
+    "storm": [
+      {
+        "dark": [
+          1,
+          5
+        ],
+        "fade": [
+          12
+        ]
+      },
+      {
+        "dark": [
+          1,
+          5,
+          12,
+          3,
+          14,
+          7
+        ],
+        "fade": [
+          2,
+          16
+        ]
+      },
+      {
+        "dark": [
+          1,
+          5,
+          12,
+          3,
+          14,
+          7,
+          2,
+          16,
+          4,
+          10
+        ],
+        "fade": [
+          6,
+          15
+        ]
+      },
+      {
+        "dark": [
+          1,
+          5,
+          12,
+          3,
+          14,
+          7,
+          2,
+          16,
+          4,
+          10,
+          6,
+          15,
+          11
+        ],
+        "fade": [
+          8,
+          9,
+          13
+        ]
+      }
+    ],
+    "rev": {
+      "lit": "assets/gen/stills/w_rev/w_rev_v2_s1227.png",
+      "dark": "assets/gen/stills/w_rev_dark/w_rev_dark_s1227.png"
+    },
+    "rev_oct": {
+      "flicker": [
+        6
+      ]
+    },
+    "rev_dec": {
+      "flicker": [
+        2
+      ]
+    }
+  }
+}

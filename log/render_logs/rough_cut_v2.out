@@ -1,0 +1,25 @@
+1/171 events2/171 events3/171 events4/171 events5/171 events6/171 events7/171 events8/171 events9/171 events10/171 events11/171 events12/171 events13/171 events14/171 events15/171 events16/171 events17/171 events18/171 events19/171 events20/171 events21/171 events22/171 events23/171 events24/171 events25/171 events26/171 events27/171 events28/171 events29/171 events30/171 events31/171 events32/171 events33/171 events34/171 events35/171 events36/171 events37/171 events38/171 events39/171 events40/171 events41/171 events42/171 events43/171 events44/171 events45/171 events46/171 events47/171 events48/171 events49/171 events50/171 events51/171 events52/171 events53/171 events54/171 events55/171 events56/171 events57/171 events58/171 events59/171 events60/171 events61/171 events62/171 events63/171 events64/171 events65/171 events66/171 events67/171 events68/171 events69/171 events70/171 events71/171 events72/171 events73/171 events74/171 events75/171 events76/171 events77/171 events78/171 events79/171 events80/171 events81/171 events82/171 events83/171 events84/171 events85/171 events86/171 events87/171 events88/171 events89/171 events90/171 events91/171 events92/171 events93/171 events94/171 events95/171 events96/171 events97/171 events98/171 events99/171 events100/171 events101/171 events102/171 events103/171 events104/171 events105/171 events106/171 events107/171 events108/171 events109/171 events110/171 events111/171 events112/171 events113/171 events114/171 events115/171 events116/171 events117/171 events118/171 events119/171 events120/171 events121/171 events122/171 events123/171 events124/171 events125/171 events126/171 events127/171 events128/171 events129/171 events130/171 events131/171 events132/171 events133/171 events134/171 events135/171 events136/171 events137/171 events138/171 events139/171 events140/171 events141/171 events142/171 events143/171 events144/171 events145/171 events146/171 events147/171 events148/171 events149/171 events150/171 events151/171 events152/171 events153/171 events154/171 events155/171 events156/171 events157/171 events158/171 events159/171 events160/171 events161/171 events162/171 events163/171 events164/171 events165/171 events166/171 events167/171 events168/171 events169/171 events170/171 events171/171 events
+171 events, 231 overlay spans, 73 marks, 346.80 s -> /home/antiai-aiclub/Projects/twelve-months/review/m5/rough_cut_v2.mp4
+	Command being timed: ".venv/bin/python -I scripts/rough_cut.py v2"
+	User time (seconds): 725.87
+	System time (seconds): 66.72
+	Percent of CPU this job got: 680%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:56.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 727264
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 26
+	Minor (reclaiming a frame) page faults: 18013839
+	Voluntary context switches: 4050603
+	Involuntary context switches: 304796
+	Swaps: 0
+	File system inputs: 307480
+	File system outputs: 989360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

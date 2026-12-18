@@ -341,3 +341,13 @@ Append-only. Deviations from the brief and choices it leaves open, each with why
   (`scripts/cut_fx.py`).
 - **W from the new house's lot** in October and December (G10's lines), the old house across the street.
 - The agent picks the takes for the human at M4, as before; the old picks stay, used where the cut still has them.
+- **As made** (production logs 46-50): G9 low from the gate dropped (no take kept the house or the book; production log 46) and
+  October's G9 is the guestbook under a dusting, its signatures in code; December's under thick snow, a patch of the
+  model's handwriting cloned over. G7's build-up stops at July's end: FLUX.2's masked inpaints for a deeper drift came
+  back unchanged and LTX without a last frame never deepened it, so October's and December's G7 are the same picture,
+  December's pushed in (marked for the human). G8's waist-deep snow came from LTX as mounds rising in front of the
+  five. The twin's lantern goes on top of a higher branch: in every try at hooking it under the branch the hand took
+  it away. G4 from inside held still in every take: the push-in is code. December's porch: the banner, the boxes and
+  the envelopes laid back into the open-door still from the shut one (`scripts/paste_key.py`), every edit having
+  dropped them. D10's carolers from inside are four dark strangers, not the cast (marked). G10's flicker from across
+  the street is one window in twelve in October, and in December one of the three the banner leaves.

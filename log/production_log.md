@@ -2675,3 +2675,43 @@ and the hand took the lantern away in 6 of the 9 hanging takes.
 **Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 48 MP4s (manifest). `scripts/clip_check.py`'s
 sheets for groups `vary_b` and `vary_c` (production logs 48, 49) in `review/m4/clips/`, committed with entry 49's
 correction (its heading first had 14 picked).
+
+## 50. 2026-12-18 — Rough cut 2: the B-roll's variations in the cut, and the first code layers (CPU)
+
+Human interventions 38; decisions 22 (its "As made" added here); production logs 45-49.
+
+- `scripts/build_rough_cut_v2.py` (new): `config/rough_cut_v2.json` from rough cut 1's `config/rough_cut.json`. It
+  keeps every verse clip, every take time and the cut's order, and swaps the countdowns' returning B-roll for the
+  variations: 53 new sources, used by 75 of the 171 events; 84 events new or changed. The 11 more than rough cut 1's
+  160 are the lantern hung in the tree in seven verses (each tree shot after it starts later), D6's second bang and
+  the appendix's door handle frosted, iced and snowed over. A variation whose clip has no pick in `config/picks.json`
+  leaves rough cut 1's shot (none now). In-points and window sets are in `config/rough_cut_v2_inputs.json`; a few sources play clean frame ranges forward and back
+  (`w_rev` 87-120, `w_rev_banner` 0-25, `g4_in_frost` 58-120). Each new shot carries its CHECK mark, and the
+  variations' shortfalls their own: G7's October and December drift no deeper than July's (the same picture,
+  December's pushed in), D10's carolers from inside are four dark strangers, the twin's lantern on top of a branch,
+  W's lit lanterns round from across the street, and G4 from inside held still.
+- `scripts/cut_fx.py` (new): the code layers, applied frame by frame in RGB and seeded from `config/seeds.json`.
+  **Windows**: each of the old house's windows a mask where its lit still and its dark edit differ (16 on the front,
+  12 from across the street), dimmed toward the dark still: in the storm's four cuts to W (TM37-38) 2, 6, 10 and 13
+  of the 16 dark, each cut fading out 1-3 more after a flicker; W from the new house's lot flickers one window in
+  October and one of the banner's three in December. **Signatures**: one ruled line in ten on the guestbook's page
+  signed with a scribble (not words), inked only where the page is bright (G9, its October dusting). **Push**: a slow
+  crop for a shot that comes back unchanged (8 events: the tree's returns, G4 from inside, December's G7). **Snow**:
+  flakes in front of the outdoor B-roll, none to April, then 60, 120, 160, 220, 280 and 450 a frame by verse to
+  December, none in the coda.
+- `scripts/rough_cut.py`: reads `config/rough_cut_<v>.json` (`v1` keeps `config/rough_cut.json`); the picture's frames
+  go to the encoder as raw RGB through `cut_fx`'s layers; each event's caption names its layers.
+
+**Run:** `.venv/bin/python -I scripts/build_rough_cut_v2.py`, then `/usr/bin/time -v .venv/bin/python -I
+scripts/rough_cut.py v2 > log/render_logs/rough_cut_v2.out 2>&1` (CPU only, 1:57, 680% CPU, peak RSS 727 MB).
+`review/m5/rough_cut_v2.mp4` 5:46.80, 121.8 MB; `rough_cut_v2_send.mp4` 31.3 MB (29.8 MiB); intermediates in
+`renders/rough/v2/` (338 MB). 171 events, 231 overlay spans, 73 marks (`review/m5/rough_cut_v2_marks.md`): AUDIO 25,
+CODE 20, CHECK 24 (rough cut 1 had 11), GAP 4 (6). Checked by frames at every new shot and the storm's W cuts:
+the windows' masks hold on their clips, the pushes and the clean loops play, the shirt hangs on its hook in every
+door shot. The marks file's header was first written with rough cut 1's config and log; `rough_cut.py` now names
+each cut's own.
+
+**The variations, all told** (production logs 46-49): 200 FLUX.2 stills, 52 picked; 58 LTX-2.3 clips in 174 takes,
+55 picked (the retries counted). GPU 2,802 Wh over 6.05 h of runs (`m4_vary_a` stopped, 0.42 h, 172.7 Wh; `m4_vary_a2`
+2.80 h, 1,184.2 Wh; `m4_vary_b` 1.64 h, 840.3 Wh; `m4_vary_c` 0.94 h, 480.2 Wh; `m4_vary_d` 0.25 h, 124.9 Wh); the
+UPS 3,984.6 Wh (an undercount where samples failed).

@@ -8,7 +8,11 @@ Three passes, all CPU (ffmpeg and Pillow):
      CHECK, GAP), each mark held at least note_min_s -> renders/rough/<v>/overlay/*.png, then overlay.mov;
   3. both with the take (delayed by song_at, padded with silence past its end) and a running timecode ->
      review/m5/rough_cut_<v>.mp4 and a _send copy under the 30 MiB upload limit; the marks listed in review/m5/rough_cut_<v>_marks.md.
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1]
+Rough cut 2 on (production log 47): the cut list in config/rough_cut_<v>.json (v1's stays config/rough_cut.json),
+and code layers on the picture, frame by frame (scripts/cut_fx.py: the old house's windows going dark or flickering,
+the guestbook's signatures, slow push-ins, falling snow heavier as the year goes on; decisions 22). The picture's
+frames go to the encoder as raw RGB.
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2]
 """
 import glob
 import hashlib
@@ -18,11 +22,17 @@ import sys
 import textwrap
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+sys.path.insert(0, str(Path(__file__).parent))
+import cut_fx  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
-CFG = json.load(open(ROOT / "config/rough_cut.json"))
+CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
+CFG = json.load(open(ROOT / CFG_NAME))
+LOG = {"v1": 45, "v2": 50}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -108,15 +118,20 @@ def resolve(ev):
 
 
 # ---------- pass 1: the picture ----------
-def raw(cmd, n, sink):
-    """Run an ffmpeg that writes raw yuv420p frames to stdout; copy exactly n frames into sink."""
-    size = W * H * 3 // 2
+def raw(cmd, n, sink, fx=()):
+    """Run an ffmpeg that writes raw RGB frames to stdout; copy exactly n frames into sink, through the code layers."""
+    size = W * H * 3
     p = subprocess.Popen([str(c) for c in cmd], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     got = 0
     while got < n:
         buf = p.stdout.read(size)
         if len(buf) < size:
             break
+        if fx:
+            fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
+            for fn in fx:
+                fr = fn(fr, got)
+            buf = np.ascontiguousarray(fr).tobytes()
         sink.write(buf)
         got += 1
     p.stdout.close()
@@ -126,20 +141,103 @@ def raw(cmd, n, sink):
         sys.exit(f"{got}/{n} frames from {' '.join(map(str, cmd))}\n{err[-2000:]}")
 
 
+WINDOWS = {}
+
+
+def windows(name):
+    if name not in WINDOWS:
+        w = CFG["windows"][name]
+        WINDOWS[name] = cut_fx.Windows(ROOT / w["lit"], ROOT / w["dark"], WORK / f"src/windows_{name}.npz",
+                                       roi=w.get("roi"))
+    return WINDOWS[name]
+
+
+def snow_density(ev, src):
+    """The snow layer's flakes a frame: the event's own, else by the take's time, on outdoor shots only."""
+    if "snow" in ev:
+        return ev["snow"]
+    lay = CFG.get("snow_layer")
+    if not lay or ev["src"] == "slate" or ev["src"].startswith("verse:") or src.get("indoor"):
+        return 0
+    return max((d for t, d in lay["steps"] if t <= ev["t"]), default=0)
+
+
+def effects(i, ev, n):
+    """The event's code layers, in order: windows, signatures, push-in, snow. Each is fn(frame, k) -> frame."""
+    src = CFG["sources"].get(ev["src"], {})
+    out, seed = [], cut_fx.SEED + 7919 * i
+    w = {**src.get("windows", {}), **ev.get("windows", {})}
+    if w:
+        win = windows(w["set"])
+        base = {k: 1.0 for k in w.get("dark", [])}
+        flick = {k: cut_fx.flicker(n, seed + k) for k in w.get("flicker", [])}
+        fade = {}
+        rng = np.random.default_rng(seed)
+        for k in w.get("fade", []):  # goes out during the shot, flickering first
+            at = int(rng.uniform(0.25, 0.75) * n)
+            seq = np.zeros(n, np.float32)
+            seq[at:] = 1.0
+            a0 = max(0, at - 8)
+            seq[a0:at] = cut_fx.flicker(8, seed + 100 + k)[8 - (at - a0):]
+            fade[k] = seq
+
+        def win_fx(fr, k, win=win, base=base, flick=flick, fade=fade):
+            am = dict(base)
+            am.update({j: float(s[k]) for j, s in flick.items()})
+            am.update({j: float(s[k]) for j, s in fade.items()})
+            return win.apply(fr, am)
+        out.append(win_fx)
+    if "sign" in src:
+        box = {}
+
+        def sign_fx(fr, k, quad=src["sign"], box=box):
+            if "s" not in box:
+                box["s"] = cut_fx.Signatures(fr, quad, seed=cut_fx.SEED)
+            return box["s"].apply(fr)
+        out.append(sign_fx)
+    if "push" in ev:
+        z0, z1 = ev["push"][:2]
+        c = ev["push"][2:] or [W / 2, H / 2]
+        out.append(lambda fr, k: cut_fx.push(fr, z0 + (z1 - z0) * k / max(n - 1, 1), *c))
+    d = snow_density(ev, src)
+    if d:
+        sn = cut_fx.Snow(d, seed)
+        out.append(lambda fr, k: sn.apply(fr, k / FPS))
+    return out
+
+
+def fx_label(ev):
+    src = CFG["sources"].get(ev["src"], {})
+    parts = []
+    w = {**src.get("windows", {}), **ev.get("windows", {})}
+    for key, word in (("dark", "dark"), ("fade", "going out"), ("flicker", "flickering")):
+        if w.get(key):
+            parts.append(f"windows {','.join(map(str, w[key]))} {word}")
+    if "sign" in src:
+        parts.append("signatures")
+    if "push" in ev:
+        parts.append(f"push-in {ev['push'][0]:g}-{ev['push'][1]:g}")
+    d = snow_density(ev, src)
+    if d:
+        parts.append(f"snow {d}")
+    return (" · code: " + "; ".join(parts)) if parts else ""
+
+
 def segment(i, ev, n, sink):
     """One event's n frames, raw, into the picture's encoder (one encode, so no joins to mend)."""
     kind, f, inp, opts, _ = resolve(ev)
-    enc = ["-frames:v", str(n), "-an", "-pix_fmt", "yuv420p", "-f", "rawvideo", "-"]
+    fx = effects(i, ev, n)
+    enc = ["-frames:v", str(n), "-an", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]
     fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
     if kind == "black":
         raw(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}"] + enc, n, sink)
     elif kind == "still":
-        raw(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f, "-vf", f"{fit},fps={FPS}"] + enc, n, sink)
+        raw(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f, "-vf", f"{fit},fps={FPS}"] + enc, n, sink, fx)
     elif kind == "freeze":
         png = WORK / f"src/freeze_{i:04d}.png"
         png.parent.mkdir(parents=True, exist_ok=True)
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{inp:.3f}", "-i", f, "-frames:v", "1", png])
-        raw(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", png, "-vf", f"{fit},fps={FPS}"] + enc, n, sink)
+        raw(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", png, "-vf", f"{fit},fps={FPS}"] + enc, n, sink, fx)
     else:
         vf = []
         if "speed" in opts:
@@ -152,7 +250,7 @@ def segment(i, ev, n, sink):
             vf.append(fit)
         vf += [f"fps={FPS}", "tpad=stop_mode=clone:stop_duration=60"]
         pre = ["-ss", f"{inp:.3f}"] + (["-stream_loop", "-1"] if opts.get("loop") else [])
-        raw(["ffmpeg", "-v", "error", "-y"] + pre + ["-i", f, "-vf", ",".join(vf)] + enc, n, sink)
+        raw(["ffmpeg", "-v", "error", "-y"] + pre + ["-i", f, "-vf", ",".join(vf)] + enc, n, sink, fx)
 
 
 # ---------- pass 2: the layer drawn in code ----------
@@ -279,7 +377,7 @@ def main():
     f0, f_end = starts[0], starts[-1]
 
     # pass 1: every event's frames, raw, into one encoder
-    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}",
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
                             "-pix_fmt", "yuv420p", str(WORK / "picture.mp4")], stdin=subprocess.PIPE)
     for i, ev in enumerate(evs):
@@ -323,7 +421,7 @@ def main():
                 card = evs[j]["card"]
         phase = sum(a >= m for m in tm65[i]) if i in tm65 else -1
         active = [n for n in notes if n["a"] <= a < n["b"]]
-        im = layer(ev, resolve(ev)[4], card, active, phase)
+        im = layer(ev, resolve(ev)[4] + fx_label(ev), card, active, phase)
         h = hashlib.sha1(im.tobytes()).hexdigest()[:16]
         p = WORK / f"overlay/{h}.png"
         if not p.exists():
@@ -356,8 +454,8 @@ def main():
 
     # the marks, listed
     md = [f"# Rough cut {V[1:]}: the marks", "",
-          f"`review/m5/rough_cut_{V}.mp4` ({tc(total)}), from `config/rough_cut.json` by `scripts/rough_cut.py`: every "
-          "shot made so far on the Suno take as it is (production log 45). Cut time is the video's; take time is "
+          f"`review/m5/rough_cut_{V}.mp4` ({tc(total)}), from `{CFG_NAME}` by `scripts/rough_cut.py`: every "
+          f"shot made so far on the Suno take as it is (production log {LOG[V]}). Cut time is the video's; take time is "
           f"the Suno take's (the take starts at {tc(off)}).", ""]
     for k, (name, _) in KIND.items():
         n = sum(1 for x in notes if x["kind"] == k)
