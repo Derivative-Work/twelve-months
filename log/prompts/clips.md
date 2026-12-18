@@ -221,3 +221,81 @@ Append-only: every clip, kept or rejected (scripts/shot_clips.py). LTX-2.3: `ltx
 | c1_v03_2 | 1225 | 121 | 1280x736 | `c1_v03` | the first (loop, 1.0) | `assets/gen/clips/c1_v03_2/c1_v03_2_s1225.mp4` | 27.1 | 2026-12-17T08:31:12-05:00 |
 | c1_v03_2 | 1226 | 121 | 1280x736 | `c1_v03` | the first (loop, 1.0) | `assets/gen/clips/c1_v03_2/c1_v03_2_s1226.mp4` | 25.0 | 2026-12-17T08:31:37-05:00 |
 | c1_v03_2 | 1227 | 121 | 1280x736 | `c1_v03` | the first (loop, 1.0) | `assets/gen/clips/c1_v03_2/c1_v03_2_s1227.mp4` | 25.0 | 2026-12-17T08:32:02-05:00 |
+| g3_pilot | 1225 | 121 | 1280x736 | `g3_pilot` | — | `assets/gen/clips/g3_pilot/g3_pilot_s1225.mp4` | 34.4 | 2026-12-17T22:27:31-05:00 |
+| g3_pilot | 1226 | 121 | 1280x736 | `g3_pilot` | — | `assets/gen/clips/g3_pilot/g3_pilot_s1226.mp4` | 24.1 | 2026-12-17T22:27:55-05:00 |
+| g3_pilot | 1227 | 121 | 1280x736 | `g3_pilot` | — | `assets/gen/clips/g3_pilot/g3_pilot_s1227.mp4` | 23.4 | 2026-12-17T22:28:19-05:00 |
+| g3_prim | 1225 | 121 | 1280x736 | `g3_prim` | — | `assets/gen/clips/g3_prim/g3_prim_s1225.mp4` | 27.1 | 2026-12-17T22:28:46-05:00 |
+| g3_prim | 1226 | 121 | 1280x736 | `g3_prim` | — | `assets/gen/clips/g3_prim/g3_prim_s1226.mp4` | 24.0 | 2026-12-17T22:29:10-05:00 |
+| g3_prim | 1227 | 121 | 1280x736 | `g3_prim` | — | `assets/gen/clips/g3_prim/g3_prim_s1227.mp4` | 23.4 | 2026-12-17T22:29:33-05:00 |
+| g3_twin | 1225 | 121 | 1280x736 | `g3_twin` | — | `assets/gen/clips/g3_twin/g3_twin_s1225.mp4` | 25.3 | 2026-12-17T22:29:59-05:00 |
+| g3_twin | 1226 | 121 | 1280x736 | `g3_twin` | — | `assets/gen/clips/g3_twin/g3_twin_s1226.mp4` | 24.0 | 2026-12-17T22:30:23-05:00 |
+| g3_twin | 1227 | 121 | 1280x736 | `g3_twin` | — | `assets/gen/clips/g3_twin/g3_twin_s1227.mp4` | 23.3 | 2026-12-17T22:30:46-05:00 |
+| g3_maint | 1225 | 121 | 1280x736 | `g3_maint` | — | `assets/gen/clips/g3_maint/g3_maint_s1225.mp4` | 25.2 | 2026-12-17T22:31:12-05:00 |
+| g3_maint | 1226 | 121 | 1280x736 | `g3_maint` | — | `assets/gen/clips/g3_maint/g3_maint_s1226.mp4` | 24.0 | 2026-12-17T22:31:36-05:00 |
+| g3_maint | 1227 | 121 | 1280x736 | `g3_maint` | — | `assets/gen/clips/g3_maint/g3_maint_s1227.mp4` | 23.4 | 2026-12-17T22:31:59-05:00 |
+| g3_drift | 1225 | 121 | 1280x736 | `g3_drift` | — | `assets/gen/clips/g3_drift/g3_drift_s1225.mp4` | 25.2 | 2026-12-17T22:32:25-05:00 |
+| g3_drift | 1226 | 121 | 1280x736 | `g3_drift` | — | `assets/gen/clips/g3_drift/g3_drift_s1226.mp4` | 24.0 | 2026-12-17T22:32:49-05:00 |
+| g3_drift | 1227 | 121 | 1280x736 | `g3_drift` | — | `assets/gen/clips/g3_drift/g3_drift_s1227.mp4` | 23.4 | 2026-12-17T22:33:12-05:00 |
+| g3_heap | 1225 | 121 | 1280x736 | `g3_heap` | — | `assets/gen/clips/g3_heap/g3_heap_s1225.mp4` | 25.2 | 2026-12-17T22:33:38-05:00 |
+| g3_heap | 1226 | 121 | 1280x736 | `g3_heap` | — | `assets/gen/clips/g3_heap/g3_heap_s1226.mp4` | 24.0 | 2026-12-17T22:34:02-05:00 |
+| g3_heap | 1227 | 121 | 1280x736 | `g3_heap` | — | `assets/gen/clips/g3_heap/g3_heap_s1227.mp4` | 23.4 | 2026-12-17T22:34:25-05:00 |
+| g2_flood_q | 1225 | 73 | 1280x736 | `g2_q` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_q/g2_flood_q_s1225.mp4` | 18.1 | 2026-12-17T22:34:44-05:00 |
+| g2_flood_q | 1226 | 73 | 1280x736 | `g2_q` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_q/g2_flood_q_s1226.mp4` | 15.5 | 2026-12-17T22:34:59-05:00 |
+| g2_flood_q | 1227 | 73 | 1280x736 | `g2_q` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_q/g2_flood_q_s1227.mp4` | 15.5 | 2026-12-17T22:35:15-05:00 |
+| g2_flood_half | 1225 | 73 | 1280x736 | `assets/gen/stills/g2_q/g2_q_s1227.png` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_half/g2_flood_half_s1225.mp4` | 17.2 | 2026-12-17T22:35:32-05:00 |
+| g2_flood_half | 1226 | 73 | 1280x736 | `assets/gen/stills/g2_q/g2_q_s1227.png` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_half/g2_flood_half_s1226.mp4` | 15.5 | 2026-12-17T22:35:48-05:00 |
+| g2_flood_half | 1227 | 73 | 1280x736 | `assets/gen/stills/g2_q/g2_q_s1227.png` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_half/g2_flood_half_s1227.mp4` | 15.5 | 2026-12-17T22:36:03-05:00 |
+| g2_flood_most | 1225 | 73 | 1280x736 | `g2_most` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_most/g2_flood_most_s1225.mp4` | 17.2 | 2026-12-17T22:36:21-05:00 |
+| g2_flood_most | 1226 | 73 | 1280x736 | `g2_most` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_most/g2_flood_most_s1226.mp4` | 16.1 | 2026-12-17T22:36:37-05:00 |
+| g2_flood_most | 1227 | 73 | 1280x736 | `g2_most` | `g2_cards` (0.7) | `assets/gen/clips/g2_flood_most/g2_flood_most_s1227.mp4` | 15.5 | 2026-12-17T22:36:52-05:00 |
+| g2_spill | 1225 | 73 | 1280x736 | `g2_roof` | — | `assets/gen/clips/g2_spill/g2_spill_s1225.mp4` | 15.0 | 2026-12-17T22:37:08-05:00 |
+| g2_spill | 1226 | 73 | 1280x736 | `g2_roof` | — | `assets/gen/clips/g2_spill/g2_spill_s1226.mp4` | 13.2 | 2026-12-17T22:37:21-05:00 |
+| g2_spill | 1227 | 73 | 1280x736 | `g2_roof` | — | `assets/gen/clips/g2_spill/g2_spill_s1227.mp4` | 13.2 | 2026-12-17T22:37:34-05:00 |
+| g4_snow_l | 1225 | 121 | 1280x736 | `g4_snow` | the first (loop, 1.0) | `assets/gen/clips/g4_snow_l/g4_snow_l_s1225.mp4` | 27.0 | 2026-12-17T22:38:01-05:00 |
+| g4_snow_l | 1226 | 121 | 1280x736 | `g4_snow` | the first (loop, 1.0) | `assets/gen/clips/g4_snow_l/g4_snow_l_s1226.mp4` | 25.1 | 2026-12-17T22:38:27-05:00 |
+| g4_snow_l | 1227 | 121 | 1280x736 | `g4_snow` | the first (loop, 1.0) | `assets/gen/clips/g4_snow_l/g4_snow_l_s1227.mp4` | 25.1 | 2026-12-17T22:38:52-05:00 |
+| g4_deep_l | 1225 | 121 | 1280x736 | `g4_deep` | the first (loop, 1.0) | `assets/gen/clips/g4_deep_l/g4_deep_l_s1225.mp4` | 27.0 | 2026-12-17T22:39:19-05:00 |
+| g4_deep_l | 1226 | 121 | 1280x736 | `g4_deep` | the first (loop, 1.0) | `assets/gen/clips/g4_deep_l/g4_deep_l_s1226.mp4` | 25.1 | 2026-12-17T22:39:44-05:00 |
+| g4_deep_l | 1227 | 121 | 1280x736 | `g4_deep` | the first (loop, 1.0) | `assets/gen/clips/g4_deep_l/g4_deep_l_s1227.mp4` | 25.3 | 2026-12-17T22:40:09-05:00 |
+| g6_close_l | 1225 | 121 | 1280x736 | `g6_close` | the first (loop, 1.0) | `assets/gen/clips/g6_close_l/g6_close_l_s1225.mp4` | 27.0 | 2026-12-17T22:40:37-05:00 |
+| g6_close_l | 1226 | 121 | 1280x736 | `g6_close` | the first (loop, 1.0) | `assets/gen/clips/g6_close_l/g6_close_l_s1226.mp4` | 25.1 | 2026-12-17T22:41:02-05:00 |
+| g6_close_l | 1227 | 121 | 1280x736 | `g6_close` | the first (loop, 1.0) | `assets/gen/clips/g6_close_l/g6_close_l_s1227.mp4` | 25.2 | 2026-12-17T22:41:27-05:00 |
+| g7_more | 1225 | 121 | 1280x736 | `g7_dark` | `g7_deeper` (0.7) | `assets/gen/clips/g7_more/g7_more_s1225.mp4` | 29.1 | 2026-12-17T22:41:56-05:00 |
+| g7_more | 1226 | 121 | 1280x736 | `g7_dark` | `g7_deeper` (0.7) | `assets/gen/clips/g7_more/g7_more_s1226.mp4` | 27.1 | 2026-12-17T22:42:24-05:00 |
+| g7_more | 1227 | 121 | 1280x736 | `g7_dark` | `g7_deeper` (0.7) | `assets/gen/clips/g7_more/g7_more_s1227.mp4` | 27.1 | 2026-12-17T22:42:51-05:00 |
+| g8_more | 1225 | 121 | 1280x736 | `g8_wait_snow` | `g8_deeper` (0.7) | `assets/gen/clips/g8_more/g8_more_s1225.mp4` | 28.5 | 2026-12-17T22:43:20-05:00 |
+| g8_more | 1226 | 121 | 1280x736 | `g8_wait_snow` | `g8_deeper` (0.7) | `assets/gen/clips/g8_more/g8_more_s1226.mp4` | 27.1 | 2026-12-17T22:43:47-05:00 |
+| g8_more | 1227 | 121 | 1280x736 | `g8_wait_snow` | `g8_deeper` (0.7) | `assets/gen/clips/g8_more/g8_more_s1227.mp4` | 27.1 | 2026-12-17T22:44:14-05:00 |
+| g8_watch_frost_l | 1225 | 73 | 1280x736 | `g8_watch_frost` | the first (loop, 1.0) | `assets/gen/clips/g8_watch_frost_l/g8_watch_frost_l_s1225.mp4` | 17.0 | 2026-12-17T22:44:31-05:00 |
+| g8_watch_frost_l | 1226 | 73 | 1280x736 | `g8_watch_frost` | the first (loop, 1.0) | `assets/gen/clips/g8_watch_frost_l/g8_watch_frost_l_s1226.mp4` | 15.0 | 2026-12-17T22:44:46-05:00 |
+| g8_watch_frost_l | 1227 | 73 | 1280x736 | `g8_watch_frost` | the first (loop, 1.0) | `assets/gen/clips/g8_watch_frost_l/g8_watch_frost_l_s1227.mp4` | 15.0 | 2026-12-17T22:45:01-05:00 |
+| g9_snow_l | 1225 | 121 | 1280x736 | `g9_snow` | the first (loop, 1.0) | `assets/gen/clips/g9_snow_l/g9_snow_l_s1225.mp4` | 27.0 | 2026-12-17T22:45:28-05:00 |
+| g9_snow_l | 1226 | 121 | 1280x736 | `g9_snow` | the first (loop, 1.0) | `assets/gen/clips/g9_snow_l/g9_snow_l_s1226.mp4` | 25.1 | 2026-12-17T22:45:54-05:00 |
+| g9_snow_l | 1227 | 121 | 1280x736 | `g9_snow` | the first (loop, 1.0) | `assets/gen/clips/g9_snow_l/g9_snow_l_s1227.mp4` | 25.2 | 2026-12-17T22:46:19-05:00 |
+| g9_dust_l | 1225 | 121 | 1280x736 | `assets/gen/stills/g9_snow/g9_snow_s1226.png` | the first (loop, 1.0) | `assets/gen/clips/g9_dust_l/g9_dust_l_s1225.mp4` | 27.1 | 2026-12-17T22:46:46-05:00 |
+| g9_dust_l | 1226 | 121 | 1280x736 | `assets/gen/stills/g9_snow/g9_snow_s1226.png` | the first (loop, 1.0) | `assets/gen/clips/g9_dust_l/g9_dust_l_s1226.mp4` | 25.1 | 2026-12-17T22:47:11-05:00 |
+| g9_dust_l | 1227 | 121 | 1280x736 | `assets/gen/stills/g9_snow/g9_snow_s1226.png` | the first (loop, 1.0) | `assets/gen/clips/g9_dust_l/g9_dust_l_s1227.mp4` | 25.4 | 2026-12-17T22:47:36-05:00 |
+| g10_sag_l | 1225 | 121 | 1280x736 | `g10_sag` | the first (loop, 1.0) | `assets/gen/clips/g10_sag_l/g10_sag_l_s1225.mp4` | 27.0 | 2026-12-17T22:48:04-05:00 |
+| g10_sag_l | 1226 | 121 | 1280x736 | `g10_sag` | the first (loop, 1.0) | `assets/gen/clips/g10_sag_l/g10_sag_l_s1226.mp4` | 25.1 | 2026-12-17T22:48:29-05:00 |
+| g10_sag_l | 1227 | 121 | 1280x736 | `g10_sag` | the first (loop, 1.0) | `assets/gen/clips/g10_sag_l/g10_sag_l_s1227.mp4` | 25.4 | 2026-12-17T22:48:54-05:00 |
+| g11_back | 1225 | 121 | 1280x736 | `g11_back` | — | `assets/gen/clips/g11_back/g11_back_s1225.mp4` | 25.4 | 2026-12-17T22:49:20-05:00 |
+| g11_back | 1226 | 121 | 1280x736 | `g11_back` | — | `assets/gen/clips/g11_back/g11_back_s1226.mp4` | 24.0 | 2026-12-17T22:49:44-05:00 |
+| g11_back | 1227 | 121 | 1280x736 | `g11_back` | — | `assets/gen/clips/g11_back/g11_back_s1227.mp4` | 24.0 | 2026-12-17T22:50:08-05:00 |
+| hang_lead | 1225 | 73 | 1280x736 | `hang_lead` | — | `assets/gen/clips/hang_lead/hang_lead_s1225.mp4` | 15.1 | 2026-12-17T22:50:23-05:00 |
+| hang_lead | 1226 | 73 | 1280x736 | `hang_lead` | — | `assets/gen/clips/hang_lead/hang_lead_s1226.mp4` | 13.3 | 2026-12-17T22:50:37-05:00 |
+| hang_lead | 1227 | 73 | 1280x736 | `hang_lead` | — | `assets/gen/clips/hang_lead/hang_lead_s1227.mp4` | 13.2 | 2026-12-17T22:50:50-05:00 |
+| hang_prim | 1225 | 73 | 1280x736 | `hang_prim` | — | `assets/gen/clips/hang_prim/hang_prim_s1225.mp4` | 15.2 | 2026-12-17T22:51:05-05:00 |
+| hang_prim | 1226 | 73 | 1280x736 | `hang_prim` | — | `assets/gen/clips/hang_prim/hang_prim_s1226.mp4` | 13.4 | 2026-12-17T22:51:19-05:00 |
+| hang_prim | 1227 | 73 | 1280x736 | `hang_prim` | — | `assets/gen/clips/hang_prim/hang_prim_s1227.mp4` | 13.3 | 2026-12-17T22:51:32-05:00 |
+| hang_twin | 1225 | 73 | 1280x736 | `hang_twin` | — | `assets/gen/clips/hang_twin/hang_twin_s1225.mp4` | 15.1 | 2026-12-17T22:51:47-05:00 |
+| hang_twin | 1226 | 73 | 1280x736 | `hang_twin` | — | `assets/gen/clips/hang_twin/hang_twin_s1226.mp4` | 13.3 | 2026-12-17T22:52:00-05:00 |
+| hang_twin | 1227 | 73 | 1280x736 | `hang_twin` | — | `assets/gen/clips/hang_twin/hang_twin_s1227.mp4` | 13.2 | 2026-12-17T22:52:14-05:00 |
+| door_handle_frost_l | 1225 | 49 | 1280x736 | `door_handle_frost` | the first (loop, 1.0) | `assets/gen/clips/door_handle_frost_l/door_handle_frost_l_s1225.mp4` | 12.0 | 2026-12-17T22:52:26-05:00 |
+| door_handle_frost_l | 1226 | 49 | 1280x736 | `door_handle_frost` | the first (loop, 1.0) | `assets/gen/clips/door_handle_frost_l/door_handle_frost_l_s1226.mp4` | 10.0 | 2026-12-17T22:52:36-05:00 |
+| door_handle_frost_l | 1227 | 49 | 1280x736 | `door_handle_frost` | the first (loop, 1.0) | `assets/gen/clips/door_handle_frost_l/door_handle_frost_l_s1227.mp4` | 10.0 | 2026-12-17T22:52:46-05:00 |
+| door_handle_ice_l | 1225 | 49 | 1280x736 | `door_handle_ice` | the first (loop, 1.0) | `assets/gen/clips/door_handle_ice_l/door_handle_ice_l_s1225.mp4` | 12.0 | 2026-12-17T22:52:58-05:00 |
+| door_handle_ice_l | 1226 | 49 | 1280x736 | `door_handle_ice` | the first (loop, 1.0) | `assets/gen/clips/door_handle_ice_l/door_handle_ice_l_s1226.mp4` | 10.0 | 2026-12-17T22:53:08-05:00 |
+| door_handle_ice_l | 1227 | 49 | 1280x736 | `door_handle_ice` | the first (loop, 1.0) | `assets/gen/clips/door_handle_ice_l/door_handle_ice_l_s1227.mp4` | 10.0 | 2026-12-17T22:53:18-05:00 |
+| door_handle_snow_l | 1225 | 49 | 1280x736 | `door_handle_snow` | the first (loop, 1.0) | `assets/gen/clips/door_handle_snow_l/door_handle_snow_l_s1225.mp4` | 12.0 | 2026-12-17T22:53:31-05:00 |
+| door_handle_snow_l | 1226 | 49 | 1280x736 | `door_handle_snow` | the first (loop, 1.0) | `assets/gen/clips/door_handle_snow_l/door_handle_snow_l_s1226.mp4` | 10.0 | 2026-12-17T22:53:41-05:00 |
+| door_handle_snow_l | 1227 | 49 | 1280x736 | `door_handle_snow` | the first (loop, 1.0) | `assets/gen/clips/door_handle_snow_l/door_handle_snow_l_s1227.mp4` | 10.0 | 2026-12-17T22:53:51-05:00 |

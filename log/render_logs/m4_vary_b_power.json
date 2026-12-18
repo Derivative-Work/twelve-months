@@ -1,0 +1,82 @@
+{
+  "name": "m4_vary_b",
+  "run": {
+    "window": [
+      "2026-12-17T21:15:45-05:00",
+      "2026-12-17T22:54:00-05:00"
+    ],
+    "seconds": 5895.0,
+    "gpu": {
+      "energy_wh": 840.263,
+      "samples": 5889,
+      "peak_power_w": 584.11,
+      "mean_power_w": 513.1,
+      "peak_mem_mib": 32087.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 1140.848,
+      "samples": 5285,
+      "failed_samples": 138,
+      "peak_power_w": 828.0,
+      "mean_power_w": 694.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-17T21:15:54-05:00",
+        "2026-12-17T22:26:53-05:00"
+      ],
+      "seconds": 4259.0,
+      "gpu": {
+        "energy_wh": 611.54,
+        "samples": 4254,
+        "peak_power_w": 583.03,
+        "mean_power_w": 517.0,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 839.215,
+        "samples": 3632,
+        "failed_samples": 61,
+        "peak_power_w": 801.0,
+        "mean_power_w": 688.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage m4_vary_b"
+    },
+    {
+      "window": [
+        "2026-12-17T22:26:56-05:00",
+        "2026-12-17T22:53:51-05:00"
+      ],
+      "seconds": 1615.0,
+      "gpu": {
+        "energy_wh": 228.02,
+        "samples": 1613,
+        "peak_power_w": 584.11,
+        "mean_power_w": 508.6,
+        "peak_mem_mib": 32087.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 300.068,
+        "samples": 1642,
+        "failed_samples": 77,
+        "peak_power_w": 828.0,
+        "mean_power_w": 709.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group vary_a"
+    }
+  ]
+}

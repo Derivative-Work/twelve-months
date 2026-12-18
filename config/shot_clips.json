@@ -588,6 +588,13 @@
       "for": "G3 again, TM14 (April) (decisions 22); g3_slot_2's prompt, the hand named",
       "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into an older man's open hand in a long black wool overcoat sleeve waiting below the slot, which closes on it; only his hand and coat sleeve are seen; warm light glows through the slot."
     },
+    "g3_pilot_2": {
+      "group": "vary_c",
+      "image": "g3_pilot",
+      "frames": 73,
+      "for": "G3 again, TM14 (April) (decisions 22); g3_slot_2's prompt, the hand named; second try: every first take printed an address, a letterhead or a crest on the envelopes as they fell",
+      "prompt": "A locked-off shot on a tripod: the camera does not move, zoom or pan. At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one plain cream envelope, its blank back toward the camera, pushes out through the brass letter slot, the flap snapping open, and drops flat into an older man's open hand in a long black wool overcoat sleeve waiting below the slot, which closes behind it; the envelope is plain paper on both sides, nothing printed, written or stamped anywhere on it; only his hand and coat sleeve are seen; warm light glows through the slot."
+    },
     "g3_prim": {
       "group": "vary_a",
       "image": "g3_prim",
@@ -608,6 +615,13 @@
       "frames": 121,
       "for": "G3 again, TM53 (September) (decisions 22); g3_slot_2's prompt, the hand named",
       "prompt": "At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one after another, three plain cream envelopes with nothing on them (no address, no label, no stamp, no seal) push out through the brass letter slot, its flap snapping open each time, and each drops straight down into an older woman's open hand in a worn olive-green jacket sleeve waiting below the slot, which closes on it; only her hand and coat sleeve are seen; warm light glows through the slot. The heap of envelopes already dropped lies still in the snow below."
+    },
+    "g3_maint_2": {
+      "group": "vary_c",
+      "image": "g3_maint",
+      "frames": 73,
+      "for": "G3 again, TM53 (September) (decisions 22); g3_slot_2's prompt, the hand named; second try: every first take wrote script or print on the envelopes as they fell, from frame 30-60",
+      "prompt": "A locked-off shot on a tripod: the camera does not move, zoom or pan. At night on a snowy porch, a close view of the lower half of a white front door, the camera still: one plain cream envelope, its blank back toward the camera, pushes out through the brass letter slot, the flap snapping open, and drops flat into an older woman's open hand in a worn olive-green waxed jacket sleeve with a cream knit cuff waiting below the slot, which closes behind it; the envelope is plain paper on both sides, nothing printed, written or stamped anywhere on it; only his hand and coat sleeve are seen; warm light glows through the slot."
     },
     "g3_drift": {
       "group": "vary_a",
@@ -735,7 +749,7 @@
       "prompt": "Time-lapse at night: the dark windows of a long side wing of an old house, the camera still, as hours pass in seconds: snow piles up fast on the sills and the roof, and icicles grow from the eaves; the windows stay dark."
     },
     "g7_most": {
-      "group": "vary_b",
+      "group": "vary_c",
       "image": "g7_deeper",
       "last": "g7_deepest",
       "frames": 121,
@@ -767,7 +781,7 @@
       "prompt": "Time-lapse at night: five carolers stand still on a porch with their backs to the camera, waiting before closed doors, as hours pass in seconds and the snow already on them piles up higher on their hats, hair and shoulders and drifts up their legs; they barely move, only shifting a little; the camera does not move."
     },
     "g8_most": {
-      "group": "vary_b",
+      "group": "vary_c",
       "image": "g8_deeper",
       "last": "g8_buried",
       "frames": 121,
@@ -776,10 +790,10 @@
     },
     "g8_watch_door_l": {
       "group": "vary_b",
-      "image": "g8_watch_door",
+      "image": "assets/gen/stills/g8_watch_door/g8_watch_door_s1227_crop.png",
       "frames": 73,
       "loop": 1.0,
-      "for": "G8's stopwatch again, TM57 (October) (decisions 22)",
+      "for": "G8's stopwatch again, TM57 (October) (decisions 22); from v1 s1227 cropped (scripts/crop_still.py, x1.243): its bare head at the left edge cropped out; v2 drew it again",
       "prompt": "At night on a snowy porch, a hand in a camel coat sleeve holds a plain silver stopwatch up at arm's length toward the closed, lit front doors, steady, with only a slight tremble, its blank screen toward the camera; snow falls."
     },
     "g8_watch_frost_l": {
@@ -804,6 +818,14 @@
       "frames": 121,
       "loop": 1.0,
       "for": "G9 again, TM67 (December): snow on the pages (decisions 22)",
+      "prompt": "At night by a snowy picket gate, an open guestbook on a wooden stand, its pages under fresh snow: snow keeps falling softly on it; nothing else moves."
+    },
+    "g9_snow_l_2": {
+      "group": "vary_c",
+      "image": "g9_snow",
+      "frames": 121,
+      "loop": 1.0,
+      "for": "G9 again, TM67 (December): snow on the pages (decisions 22); second try from the g9_snow v2 pick: under v1's snow, made-up handwriting showed on the right-hand page",
       "prompt": "At night by a snowy picket gate, an open guestbook on a wooden stand, its pages under fresh snow: snow keeps falling softly on it; nothing else moves."
     },
     "g9_dust_l": {
@@ -856,6 +878,13 @@
       "frames": 73,
       "for": "G1, TM19 (May): one more lantern hung (decisions 22)",
       "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a dove-grey wool coat sleeve lifts one more glowing paper lantern by its wire handle, hooks it over a branch and lets go, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
+    },
+    "hang_twin_2": {
+      "group": "vary_c",
+      "image": "hang_twin",
+      "frames": 73,
+      "for": "G1, TM19 (May): one more lantern hung (decisions 22); second try: s1225 lifted the lantern up onto the top of a higher branch, half out of the picture; s1226 dropped it; s1227 took it down again",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with glowing paper lanterns, the camera still: a hand in a dove-grey wool coat sleeve lifts one more glowing paper lantern by its wire handle, hooks its wire handle over the snowy branch right in front of it, at the same height, and lets go, so the lantern hangs below the branch, then draws back down out of the picture; the lantern swings gently and settles; snow falls."
     },
     "hang_maint": {
       "group": "vary_b",
@@ -943,7 +972,7 @@
       "prompt": "At night on a snowy porch: the pair of white front doors creaks open slowly inward, and the warm light from inside flickers and stutters as they open; inside, an empty shirt hangs on a hook; nobody is in the doorway; the boxes, the banner's edge and the envelopes stay where they are."
     },
     "door_in_burst": {
-      "group": "vary_b",
+      "group": "vary_c",
       "image": "door_in_closed",
       "last": "door_in_open",
       "frames": 49,
@@ -951,7 +980,7 @@
       "prompt": "At night inside an empty lamp-lit front hall, the camera still, an empty shirt hanging on a hook in the foreground: the pair of front doors bursts open inward all at once, swinging wide toward the camera, and the snowy night shows through the doorway, carolers with lanterns standing out in the snow; snow blows in over the threshold; nobody is in the hall and nobody wears the shirt."
     },
     "door_in_slam": {
-      "group": "vary_b",
+      "group": "vary_c",
       "image": "door_in_open",
       "last": "door_in_closed",
       "frames": 49,

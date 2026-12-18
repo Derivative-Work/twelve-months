@@ -2452,3 +2452,110 @@ camera's drift by ORB features and a RANSAC similarity, kept under 6 px; `config
 
 **Run:** the commands above; picks with `/tmp/.../takes.py <item>` (a labelled sheet of the takes) and an ORB
 drift check, by hand. 114 PNGs, 1536x864 (manifest).
+
+## 47. 2026-12-17 — The B-roll's variations, round B: 54 FLUX.2 stills, 15 picked; the first 26 clips, 25 picked; three small tools (GPU: FLUX.2, LTX-2.3; CPU)
+
+Human interventions 38; decisions 22; production log 46. (Production log 46 said the code layers, `scripts/cut_fx.py`,
+were in entry 47: they come with rough cut 2, a later entry.)
+
+**New**
+
+- `scripts/crop_still.py <in> <out> <x> <y> <w>`: a crop w wide at the picture's aspect, scaled back to its size
+  (Lanczos).
+- `scripts/band_mask.py <out> <w> <h> <feather> x,y ...`: a polygon mask (white = redraw) with a Gaussian edge, for an
+  inpaint (`init` + `mask` + `denoise` in `config/stills.json`).
+- `scripts/paste_key.py <target> <source> <out> x0,y0,x1,y1 [b_min L_min close feather]`: lays a prop back from
+  another take: the source aligned to the target by ORB features and a RANSAC similarity, the prop keyed inside the box
+  by warmth and lightness (Lab b* and L), closed, holes filled, its largest part kept and feathered; writes `<out>` and
+  a `_paste.jpg` check.
+- `config/stills.json`, stage `m4_vary_c` (10 items, round C): `g4_in_frost`, `hang_pilot_dark`, `door_open_dec`,
+  `w_rev_dark`, `w_rev_banner`; and, inpainted inside a mask from a pick: `g7_deepest` v2 and `g7_buried` from
+  `g7_deeper` (`assets/gen/masks/g7_deepest.png`, 37.5% of the picture, and `g7_buried.png`, 45.5%; denoise 0.92),
+  `g8_buried` v2 from `g8_deeper` (`g8_buried.png`, 26.2%), `g9_snow` v2 from its own pick (`g9_snow.png`, 12.6%,
+  denoise 0.9: below); `door_in_open` v2 (dark silhouettes, faces in the lanterns' shadow, `prop_lantern` as image 2).
+- `config/shot_clips.json`: `g9_low_l` dropped and `g9_dust_l` (from `g9_snow` s1226) in its place; second tries in
+  group `vary_c`: `g3_pilot_2`, `g3_maint_2` (one envelope, its blank back to the camera, 73 frames), `hang_twin_2`
+  (the handle hooked over the branch in front, at the same height), `g9_snow_l_2` (from `g9_snow` v2's pick). Clips
+  waiting on round C's picks moved to `vary_c`: `g4_in_frost_l`, `hang_pilot_dark`, `w_rev_banner_l`, `g7_most`,
+  `g8_most`, `door_in_burst`, `door_in_slam`; `g8_watch_door_l`, `g4_in_l`, `hang_pilot`, `hang_maint`, `w_rev_l` to
+  `vary_b`, from round B's picks.
+
+**Run `m4_vary_b`** (`scripts/comfy_batch.sh m4_vary_b '.venv/bin/python -I scripts/stills.py --stage m4_vary_b'
+'.venv/bin/python -I scripts/shot_clips.py --group vary_a' > log/render_logs/m4_vary_b.out`; 21:15:54 to 22:53:51):
+54 stills (67-116 s a take), then 78 clips (26 clips, 3 takes each, 13-27 s a take). 5895 s; GPU 840.3 Wh (mean
+513 W, peak 584 W, peak 32.1 GB); UPS 1140.8 Wh (mean 694 W, peak 828 W; 138 of 5,424 UPS samples failed). Stills
+4259 s (GPU 611.5 Wh, UPS 839.2 Wh); clips 1615 s (228.0 Wh, 300.1 Wh). Lowest available RAM 28.9 GB, peak swap
+7.0 GB, peak VRAM 31.3 GB; 35.8 GB available after.
+
+**Picks, stills** (each take whole and at 1:1, hands, sleeves and props; drift by ORB and RANSAC against the still it
+follows; `config/picks.json`):
+
+| Item | Pick | Why; the others |
+| --- | --- | --- |
+| door_closed_dec | v2 s1226 | The blank banner on its snowy pole under the porch ceiling, its hem at the doors' top, the doors whole below; boxes snowed on at the far left; the envelopes' heap; 4.8 px. s1225 no banner; s1227 the pole across the doors' upper panels. |
+| g8_watch_door | v1 s1227, cropped | Every v2 take failed (s1227 the bare head again and another shoulder; s1225 the door with nobody; s1226 the stopwatch pick). v1 s1227 cropped by 1.243 (`scripts/crop_still.py assets/gen/stills/g8_watch_door/g8_watch_door_s1227.png assets/gen/stills/g8_watch_door/g8_watch_door_s1227_crop.png 300 96 1236`), the head out of the picture; `g8_watch_door_l` starts from it. |
+| g4_in | v2 s1227 | From the dark room, four sleeves outside the frosted lower panes, charcoal, black, camel, dove-grey, raising four lanterns to the glass; no head; hands soft behind the frost. s1225 three people, torsos to the shoulders; s1226 the arms inside the room. |
+| hang_pilot | v2 s1226 | `hang_lead`'s framing, an older dark-brown hand in a long black sleeve (a white cuff's edge): each caroler's turn at the same branch. s1227 nearly the same; s1225 the lead's tweed sleeve. |
+| hang_maint | v2 s1227 | An older brown hand, the olive waxed sleeve and cream knit cuff, the lanterns behind as in `hang_lead`. s1226 the lanterns gone, a yard instead; s1225 an olive tweed sleeve. |
+| w_rev | v2 s1227 | The unlit lanterns now boxes on wire handles; the lit ones still round glows, which at this distance read as their bloom: marked in rough cut 2. 7.2 px from v1 s1226. s1225 a pear tree with pears in front; s1226 unchanged. |
+| g2_in_cards | s1226 | Blank cards pressed over the panes, a lantern glowing through a gap, more on the floorboards; framed as `g2_in` by eye (ORB finds little in plain walls). s1225 23 px off; s1227 unchanged. |
+| g2_drift | s1227 | Cards loose in the open sash, the porch roof heaped: the first frame of `g2_slow`. s1226 fewer in the air; s1225 unchanged. None put dozens in the air. |
+| g6_close_snow | s1227 | A cap of snow on the rim, frost round the glass's edge, the needle where it was; a loop of its own, so 10 px off is no matter. s1226 a smaller cap; s1225 unchanged. |
+| g6_close_clean | s1227 | A deep heap on the rim, the glass wiped clear, a streak at its right edge, the needle where it was. s1226 less snow; s1225 unchanged. |
+| g7_sill_deep | s1227 | Snow and icicles along the sash's meeting rail, the sill's ridge higher, the window dark; 3.9 px: `g7_sill_tl`'s last frame. s1225 icicles in one corner; s1226 the window lit orange, icicles inside the glass. None drifted the snow up the pane. |
+| hang_lead_dark | s1227 | The lanterns behind dark grey paper, a snapped branch hanging at the left, the house as in `hang_lead`; the hand's lantern glowing. s1225 no broken branch; s1226 the house gone. |
+| door_open_env | s1228 | The doors open inward, lamplight on the porch, the empty shirt on a brass hook inside the right door, blue damp patches on its chest at 1:1, nobody; the envelopes where they were; 2.2 px. s1227 the chest stain a navy blot like ink; s1226 the shirt small in a narrow gap; s1225 barely ajar. |
+| door_open_half | s1227, the envelopes laid back | The doors open on a dim hall, one lamp, the shirt on the right door's hook, blue damp patches at 1:1; every take dropped the envelopes' heap, so it is laid back from `door_closed_half`'s pick: `scripts/paste_key.py assets/gen/stills/door_open_half/door_open_half_s1227.png assets/gen/stills/door_closed_half/door_closed_half_s1226.png assets/gen/stills/door_open_half/door_open_half_s1227_env.png 690,580,1110,790 12 120 7 2` (aligned 0.6 px; a closing of 15 took in the door's panel through the heap's gaps, 7 does not). s1228 a third door in the opening; s1226 the shirt hung outside; s1225 the doors shut. |
+
+**Not kept, tried again** (kept in `assets/gen/stills/`):
+
+- `g7_deepest`, `g8_buried` (v1): the edits held to image 1 (0.1-10 px), the drifts as they were. v2 and `g7_buried`
+  in round C inpaint a band from the pick (above).
+- `door_in_open` (v1): s1226 kept the framing but drew round paper-ball lanterns; s1225, s1227 and s1228 moved the
+  camera 12-17 px and showed the carolers' faces, strangers unlike the cast. v2 in round C; `door_in_burst` and
+  `door_in_slam` to `vary_c`.
+- `g9_snow` (round A's pick, s1227): reviewing its clip, made-up handwriting shows through the snow on the right-hand
+  page, missed in round A (words on screen come from code). v2 in round C, the right-hand page inpainted under thick
+  snow (`scripts/band_mask.py assets/gen/masks/g9_snow.png 1536 864 30 1030,290 1450,300 1465,440 1330,725 1060,725
+  1015,470`), and clip `g9_snow_l_2` from its pick; `g9_snow_l` s1225 stands in.
+
+**Picks, clips** (`scripts/clip_check.py <id>`: a sheet of five frames a take in `review/m4/clips/`, sharpness and
+drift; every take also seen every 8-20 frames, and the stretch the cut uses frame by frame; `config/picks.json`,
+"clips"):
+
+| Clip | Pick | Why; the others |
+| --- | --- | --- |
+| g3_pilot | none | LTX printed on the envelopes as they fell: s1225 an address and a crest from frame 24; s1226 a letter unfolding, lines and a crest; s1227 letterheads with a red seal. `g3_pilot_2` in `vary_c`. |
+| g3_prim | s1227 | An envelope out through the slot into the camel sleeve's hand, blank to frame 64 (the cut needs 58). s1225 a small crest on each; s1226 slides 16 px. |
+| g3_twin | s1225 | Envelope after envelope, some caught by the dove-grey sleeve's hand, some to the heap; blank to frame 80. s1227 blank but fewer; s1226 slides 16 px. |
+| g3_maint | s1227, for now | Blank to frame 44, then a faint scribble on the falling envelope; slides 25 px late. s1225 script from frame 30; s1226 print and a 70 px slide. `g3_maint_2` in `vary_c`. |
+| g3_drift | s1225 | Envelopes onto the lead's hand over the drift, blank; past frame 85 the flap becomes two bars (unused). s1227 shapes like a 0 in the open slot; s1226 slides 20 px. |
+| g3_heap | s1225 | Envelopes push out and tumble onto the heap, blank throughout; 0.6 px. s1226 print on each; s1227 a tripod and a handwritten list come in. |
+| g2_flood_q | s1227 | From a few cards, the window floods with blank cards from frame 9, packed by 36; 1.4 px. s1225 cards fly out past it; s1226 waits, then jumps. |
+| g2_flood_half | s1227 | From the lower half covered, packed by 36. s1225 a passer-by in a cap crosses in front at 33-48; s1226 waits to frame 30. |
+| g2_flood_most | s1226, from 0.9 s | Still to frame 30, then cards pour in from the top, packed by 54; the sharpest. s1227 an orange blur at 18; s1225 cards fly out past it. |
+| g2_spill | s1225, 2 s | Cards pour out under the raised sash onto the roof; 0.7 px. From frame 56 a stranger's gloved arm with a rake comes in at the right: the cut ends by frame 50. s1226 the window empties; s1227 zooms in 6%. |
+| g4_snow_l | s1225 | The four at the frosted window, snow on their shoulders; a quiet loop, nobody turns; 0.1 px, sharpness 1.0. s1227 alike; s1226 one soft frame. |
+| g4_deep_l | s1226 | Deep in snow at the window, flakes falling in front; nobody turns; 0.1 px. s1225 nearly frozen; s1227 zooms in 2%. |
+| g6_close_l | s1226 | The gauge, tick marks only, the needle steady, flakes past it. All three alike; this one the most snow. |
+| g7_more | s1226, from 1.7 s | The drift deep along the wing, the stars fading (frames 42-80). Every take reaches the last-frame guide through a wipe: s1225 a curtain of icicles; s1226 a slab of snow off the roof at 20-36 and a tripod at 8-12; s1227 a tripod and a walking figure. |
+| g8_more | s1227 | The five wait, backs only, the snow on them and at their feet piling up over frames 0-40; smooth. s1226 jumps at 38; s1225 the door turns glazed at 30-75. |
+| g8_watch_frost_l | s1226 | The camel sleeve's hand holds the frosted stopwatch up, the screen blank, three plain buttons, a tremble; sharpness 1.0. s1225 tilts it about; s1227 a little softer. |
+| g9_snow_l | s1225, for now | The snowed-over book, nothing moving but flakes; but the still's handwriting (above): `g9_snow_l_2`. s1226 and s1227 a hand reaches in to brush the page. |
+| g9_dust_l | s1225 | The ruled pages blank under a dusting, flakes falling; 0 px: the code's signatures go on its page. s1226 soft; s1227 a bamboo tripod and a hand at 40-110. |
+| g10_sag_l | s1225, from 3.1 s | The blank banner sagging under snow, stirring (frames 78-120). A dark car drives past in front at 15-76; s1226 the banner jumps 55 px; s1227 a stranger with a tripod at 20-80. |
+| g11_back | s1226 | The mover walks back up the path and steps, back to the camera, arms empty; the boxes stay; the camera creeps in 6%. s1225 pushes in 19%; s1227 a second man walks in past the camera. |
+| hang_lead | s1227 | The pale hand in the charcoal sleeve hooks the boxy lantern on the branch, lets go at 24-28 and draws away; it swings; 3.3 px. s1226 the hand never lets go; s1225 a second lantern floats up, 78 px. |
+| hang_prim | s1227 | The camel sleeve over the dark cuff hooks the tall lantern, lets go at 28, draws away by 56; the lanterns behind shift a little; 9.8 px. s1225 the lantern tumbles off; s1226 swings 65 px. |
+| hang_twin | s1225, for now | The dove-grey sleeve sets the lantern on top of a higher branch, half out of the picture, lets go at 48. s1226 drops it; s1227 unhooks it and takes it down. `hang_twin_2` in `vary_c`. |
+| door_handle_frost_l | s1225 | The frosted knob, the keyhole's glow, flakes past; 0.2 px. s1226 a flicker at 21; s1227 hardly any snow. |
+| door_handle_ice_l | s1225 | The icicle stays on the knob. s1226 it fades from frame 24; s1227 hardly any snow. |
+| door_handle_snow_l | s1225 | The knob under its cap of snow, icicles, flakes. s1226 jumps at 23; s1227 hardly any snow. |
+
+LTX drew people, hands, tripods or a car into a still camera's picture in 11 of the 78 takes (a passer-by, a raking
+arm, tripods, a second mover, a car, a walking figure, hands brushing a page): each is in a take not picked or outside
+the stretch the cut uses.
+
+**Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 54 PNGs, 78 MP4s
+(manifest). Still to come: round C's 32 stills and group `vary_b`'s 16 clips (run `m4_vary_c`, running), then group
+`vary_c`'s 15.

@@ -7406,7 +7406,7 @@
       "subject": "Image 1 is a photograph, only a reference for the white picket gate and the wooden lectern stand with its open guestbook and pen on a beaded chain; its framing is not used. Image 2 is a photograph, only a reference for the old house: keep its design exactly, its faded grey-blue clapboard and white trim, its deep porch of white columns, its pair of tall white-painted panelled front doors with brass knobs and a lit transom window above them, its tall sash windows lit warm yellow behind plain curtains; its framing is not used. At night, a low angle from the snow beside the white picket gate from image 1: the wooden lectern stand and the open guestbook on it seen from below against the dark sky, falling snow lit by the porch light, the pen on its beaded chain hanging down over the book's edge; beyond, the snowy front path leading up to the old house from image 2, its windows lit warm"
     },
     "g9_snow": {
-      "stage": "m4_vary",
+      "stage": "m4_vary_c",
       "style": "set",
       "size": [
         1536,
@@ -7414,10 +7414,14 @@
       ],
       "takes": 3,
       "refs": [
-        "g9_guestbook"
+        "assets/gen/stills/g9_snow/g9_snow_s1227.png"
       ],
-      "_note": "G9 again, TM67 (December): snow on the pages (decisions 22); an edit of the g9_guestbook pick.",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same picket gate, lectern stand, open guestbook and pen, the same snow, night sky and light, except for what follows. Now a layer of fresh snow covers the open pages, the ruled lines showing through only in places, snow heaped on the pen and along the stand"
+      "_note": "G9 again, TM67 (December): snow on the pages (decisions 22); an edit of the g9_guestbook pick. v2 (round C), inpainted from the v1 pick (s1227) inside a mask over the right-hand page (scripts/band_mask.py; production log 47): under v1's snow, lines of made-up handwriting showed through on that page, and words on screen come from code.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same picket gate, lectern stand, open guestbook and pen, the same snow, night sky and light, except for what follows. Now a thick, even layer of fresh snow covers the whole right-hand page as deeply as the left one, so that no paper, no ruled line and no writing shows anywhere on it, the snow soft and heaped at the page's edge",
+      "v": 2,
+      "init": "assets/gen/stills/g9_snow/g9_snow_s1227.png",
+      "mask": "assets/gen/masks/g9_snow.png",
+      "denoise": 0.9
     },
     "g10_sag": {
       "stage": "m4_vary",
@@ -7666,7 +7670,7 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same dark sash window, its white sash bars and trim, the grey-blue clapboard, the same snow, night sky and light, except for what follows. Now it is hours later: the snow is piled high on the sill, up over the bottom of the lower pane, and icicles hang from the top of the window frame; the window still dark"
     },
     "g7_deepest": {
-      "stage": "m4_vary_b",
+      "stage": "m4_vary_c",
       "style": "set",
       "size": [
         1536,
@@ -7674,13 +7678,17 @@
       ],
       "takes": 3,
       "refs": [
-        "g7_deeper"
+        "assets/gen/stills/g7_deeper/g7_deeper_s1225.png"
       ],
-      "_note": "G7 in October, its end; an edit of the g7_deeper pick, the last frame of g7_most (decisions 22).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, the corner of the main house, the same snow, night sky and light, except for what follows. Now the snow has drifted up the wall over the bottom half of the lower panes of every window, deep on the sills and the roof, and long icicles hang from the eaves; the windows still dark"
+      "_note": "G7 in October, its end; an edit of the g7_deeper pick, the last frame of g7_most (decisions 22). v2 (round C), inpainted from the g7_deeper pick inside a mask from halfway up the wing's windows to the ground (scripts/band_mask.py; production log 47): every v1 take barely changed the picture (0.1-3.5 px, the drifts as they were), an edit holding to image 1 too tightly to bury anything.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, its snowy roof and icicles, the corner of the main house and its lit porch and doors, the same night sky and light, except for what follows. Now the snow has drifted deep against the whole wall of the wing, one smooth wind-sculpted bank of fresh snow burying the lower half of every dark window, only the upper panes still showing above it, and the yard in front deep and smooth with new snow; the windows above the drift stay dark",
+      "v": 2,
+      "init": "assets/gen/stills/g7_deeper/g7_deeper_s1225.png",
+      "mask": "assets/gen/masks/g7_deepest.png",
+      "denoise": 0.92
     },
     "g8_buried": {
-      "stage": "m4_vary_b",
+      "stage": "m4_vary_c",
       "style": "film",
       "size": [
         1536,
@@ -7688,10 +7696,14 @@
       ],
       "takes": 3,
       "refs": [
-        "g8_deeper"
+        "assets/gen/stills/g8_deeper/g8_deeper_s1225.png"
       ],
-      "_note": "G8 in December, its end; an edit of the g8_deeper pick, the last frame of g8_most (decisions 22).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are in the same poses with their backs to the camera, the same porch, doors and lanterns, the same snow, night sky and light, except for what follows. Now it is many hours later still: the snow is up to their waists, tall heaps of snow on their heads and shoulders, their lanterns' glow showing through the snow; they have not moved"
+      "_note": "G8 in December, its end; an edit of the g8_deeper pick, the last frame of g8_most (decisions 22). v2 (round C), inpainted from the g8_deeper pick inside a mask from the five's hips to the ground (scripts/band_mask.py; production log 47): every v1 take barely changed it (0.1-10 px, no deeper).",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same five people standing exactly where they are with their backs to the camera, their coats, hats and scarves and the snow heaped on their heads and shoulders, the same porch, doors, columns and lit windows, the same night and light, except for what follows. Now it is many hours later: fresh snow has drifted up to the five people's waists, one smooth deep bank of snow round all of them and across the porch steps, burying their legs; their paper lanterns are buried in it too, each one's warm glow showing through the snow round it; they have not moved",
+      "v": 2,
+      "init": "assets/gen/stills/g8_deeper/g8_deeper_s1225.png",
+      "mask": "assets/gen/masks/g8_buried.png",
+      "denoise": 0.92
     },
     "hang_lead_dark": {
       "stage": "m4_vary_b",
@@ -7767,7 +7779,7 @@
       "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same porch, clapboard wall, white trim, transom window, eaves and doorframe, the same windows and columns, the same snow, night sky and light, except for what follows. Image 2 is a photograph, only a reference for the shirt: keep its design exactly, a single empty pale blue cotton dress shirt hanging by its collar on a plain brass hook, its long sleeves hanging straight down, darker blue damp sweat patches on its chest and big sweat stains under both arms; its hall is not used. Now the pair of front doors has swung wide open inward, and warm golden lamplight pours out of the doorway onto the snowy porch; inside, just past the doorway, on a plain brass hook on the wall of the hall, hangs the empty shirt from image 2, nobody wearing it; the hall behind it empty and lamp-lit, nobody inside; the banner's edge, the boxes and the envelopes stay exactly where they are"
     },
     "door_in_open": {
-      "stage": "m4_vary_b",
+      "stage": "m4_vary_c",
       "style": "film",
       "size": [
         1536,
@@ -7775,10 +7787,12 @@
       ],
       "takes": 4,
       "refs": [
-        "door_in_closed"
+        "door_in_closed",
+        "prop_lantern"
       ],
-      "_note": "D10 from inside, open: the doors burst open onto the carolers, small in the snow outside (no face to read); an edit of the door_in_closed pick (decisions 22). The shirt never worn.",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same lamp-lit hall, floorboards and walls, the same empty shirt on its brass hook in the foreground, nobody wearing it, the same snow, night sky and light, except for what follows. Now the pair of front doors has burst wide open inward toward the camera, and through the doorway the snowy night outside: the porch, snow blowing in over the threshold, and small in the distance on the snowy path beyond the porch steps, five carolers holding glowing paper lanterns, one in a brown leather aviator cap, one in a teal knit beanie, one with a long blue-to-violet scarf, too far away for their faces to be seen; nobody in the hall"
+      "_note": "D10 from inside, open: the doors burst open onto the carolers, small in the snow outside (no face to read); an edit of the door_in_closed pick (decisions 22). The shirt never worn. v2 (round C): v1's s1226 kept the framing but drew round paper-ball lanterns; s1225, s1227 and s1228 moved the camera 12-17 px and showed the carolers' faces, five strangers unlike the cast (a light-skinned man in the aviator cap); v2 makes them dark silhouettes, their faces in shadow.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same lamp-lit hall, floorboards and walls, the same doorway and its frame, the same empty shirt on its brass hook in the foreground, nobody wearing it, the same light, except for what follows. Image 2 is a studio photograph, only a reference for the paper lantern: a box of white paper panels on a thin dark wire frame with an arched wire handle; its backdrop is not used. Now the pair of front doors has burst wide open inward toward the camera, and through the doorway the snowy night outside: the porch, snow blowing in over the threshold, and far off on the snowy path beyond the porch steps, five carolers standing in a row, small, dark silhouettes against the blue snow, each holding a glowing box-shaped paper lantern like the one in image 2 low in front of them, so the lanterns' glare leaves their faces in shadow and nothing of their faces can be seen; one wears a leather cap with ear flaps, one a knit beanie, one a long scarf; nobody in the hall",
+      "v": 2
     },
     "w_rev_dark": {
       "stage": "m4_vary_c",
@@ -7818,10 +7832,13 @@
       ],
       "takes": 3,
       "refs": [
-        "g7_deepest"
+        "assets/gen/stills/g7_deeper/g7_deeper_s1225.png"
       ],
-      "_note": "G7 in December, its end; an edit of the g7_deepest pick, the last frame of g7_last (decisions 22).",
-      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, the corner of the main house, the same snow, night sky and light, except for what follows. Now the snow has drifted up over most of every window of the wing, only their tops showing above the drifts, the roof deep in snow, long icicles hanging from the eaves"
+      "_note": "G7 in December, its end: the last frame of g7_last (decisions 22). Inpainted from the g7_deeper pick inside a mask from near the tops of the wing's windows to the ground (scripts/band_mask.py; production log 47), as g7_deepest v2: an edit of g7_deepest's pick would have held to it as tightly as g7_deepest held to g7_deeper.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same side wing, its dark windows, white trim and clapboard, its snowy roof and icicles, the corner of the main house and its lit porch and doors, the same night sky and light, except for what follows. Now the snow has drifted over the wing almost to its eaves, one smooth wind-sculpted bank of fresh snow burying every dark window but the very tops of their frames, and the yard in front deep and smooth with new snow",
+      "init": "assets/gen/stills/g7_deeper/g7_deeper_s1225.png",
+      "mask": "assets/gen/masks/g7_buried.png",
+      "denoise": 0.92
     }
   }
 }
