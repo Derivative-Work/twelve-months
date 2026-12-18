@@ -461,3 +461,29 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** rough cut 1 played each gift from one clip, mostly from the same in-point: G2 and G3 came back seven times,
   G4, G6 and G7 five, and D9, D10 and D12 were cut from the same two door clips as the verse 8 storm (29 cuts).
 - **Effect:** decisions 22; the variations' stills and clips (production log 46) and rough cut 2 (production log 47).
+
+## 39. 2026-12-18 01:41-01:42 (file times) — The audio cut; notes on rough cut 2
+
+- **What:** the human's edit of the Suno take and its stems, then notes on rough cut 2 (production log 50):
+  - "New audio cut is in ~/Downloads/twelve-months-cut.wav (still needs the postfilter). Corresponding stems are in
+    ~/Downloads/twelve-months-cut-stems. I did not lengthen the intro, as that is a viewer retention risk, so the shots
+    that were supposed to go there will need a new home. I also left the mini-storms alone as they were already mostly
+    aligned, and the shushing carries the policy change. I also left the generated "uptime" alone at the end. Since I
+    don't have any of my own audio in here now, the shot of me recording is also no longer necessary. I did add the hard
+    cuts (with reverb throws so they read as intentional) as well as shorten the big storm."
+  - Video notes: "The audio needs to start immediately with the video -- anything else is also a viewer retention
+    risk. This means that the title card will need to be over footage."; "TM05: the singers are all too tall relative
+    to the house, and step on an imaginary step"; "Many of the shots are far too static: TM06, TM07, TM11, TM18,
+    TM26"; "TM12 is frozen at the beginning"; "Check masks throughout, but particularly: TM15, TM20, TM68"; "TM19:
+    where is that lantern going"; "TM20: don't give the line to Gemini, the voice doesn't match the singer. maybe
+    Copilot?"; "TM61: lantern hanging in thin air".
+- **Files** (copied to `audio/cut/`, git-ignored, in the manifest): `twelve-months-cut.wav`, the Logic master, 48 kHz
+  stereo f32, 283.91 s, sample peak −1.04 dBFS, −13.9 LUFS, sha256 `a6740129…`; `stems/` the eight stems Logic
+  exported (lead and backing vocals, drums, bass, guitar, keyboard, percussion, synth), AIFF 48 kHz stereo s16,
+  281.94 s each. Suno's other four stems (strings, other, brass, woodwinds) are not among them.
+- **Why:** M1's edit (the brief: cuts, rests, holds, overdubs), done by the human in Logic; no overdubs: the take's
+  own voices throughout, Suno's "uptime" included.
+- **Effect:** M1 resumes: the post-filter, the edit mapped against the take (`timing/edit_map.json`), the cut list
+  retimed. TM83 (the overdub session) is retired; TM79 keeps Suno's voice; D9, D10 and D12 keep the take's shouts
+  (their AUDIO marks closed). The intro stays as the take has it (10.2 s), and the audio starts on the first frame.
+  The video notes: production logs 51 on.

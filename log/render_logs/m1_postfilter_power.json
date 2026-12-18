@@ -1,0 +1,56 @@
+{
+  "name": "m1_postfilter",
+  "run": {
+    "window": [
+      "2026-12-18T02:05:29-05:00",
+      "2026-12-18T02:06:09-05:00"
+    ],
+    "seconds": 40.0,
+    "gpu": {
+      "energy_wh": 2.28,
+      "samples": 41,
+      "peak_power_w": 559.73,
+      "mean_power_w": 200.5,
+      "peak_mem_mib": 4111.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 3.731,
+      "samples": 31,
+      "failed_samples": 0,
+      "peak_power_w": 720.0,
+      "mean_power_w": 386.1,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T02:05:32-05:00",
+        "2026-12-18T02:06:07-05:00"
+      ],
+      "seconds": 35.0,
+      "gpu": {
+        "energy_wh": 2.249,
+        "samples": 35,
+        "peak_power_w": 559.73,
+        "mean_power_w": 231.6,
+        "peak_mem_mib": 4111.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 3.633,
+        "samples": 28,
+        "failed_samples": 0,
+        "peak_power_w": 720.0,
+        "mean_power_w": 415.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "cd ~/Code/music-deslop && /usr/bin/time -v uv run --frozen python -m postfilter.infer --in /home/antiai-aiclub/Projects/twelve-months/audio/cut/twelve-months-cut.wav --out /home/antiai-aiclub/Projects/twelve-months/audio/postfilter/.new-cut-deslopped.wav --ckpt ../music-deslop-data/release/m6f_10k.safetensors --source suno"
+    }
+  ]
+}

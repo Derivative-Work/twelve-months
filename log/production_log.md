@@ -2715,3 +2715,49 @@ each cut's own.
 55 picked (the retries counted). GPU 2,802 Wh over 6.05 h of runs (`m4_vary_a` stopped, 0.42 h, 172.7 Wh; `m4_vary_a2`
 2.80 h, 1,184.2 Wh; `m4_vary_b` 1.64 h, 840.3 Wh; `m4_vary_c` 0.94 h, 480.2 Wh; `m4_vary_d` 0.25 h, 124.9 Wh); the
 UPS 3,984.6 Wh (an undercount where samples failed).
+
+## 51. 2026-12-18 — M1: the human's audio cut post-filtered and mapped against the take (GPU: music-deslop; CPU)
+
+Human interventions 39.
+
+- **Inputs** (copied from `~/Downloads` with `cp -p`; git-ignored, in the manifest): `audio/cut/twelve-months-cut.wav`
+  (the Logic master: 48 kHz stereo f32, 283.91 s, sample peak −1.04 dBFS, −13.9 LUFS, sha256 `a6740129…`) and
+  `audio/cut/stems/` (eight AIFF stems, 48 kHz stereo s16, 281.94 s; the master runs 2 s longer, its reverb tail).
+- **Post-filter:** music-deslop M6f, the release chain as in the earlier projects. `~/Code/music-deslop` is on its
+  local branch `ryr-yue2` at `bb374a4`, clean; against `68441e2` (the commit the other projects used) it adds only
+  training configs, data loaders and the audition page, nothing on the inference path, and `uv.lock` is the same.
+  `scripts/power_run.sh m1_postfilter "cd ~/Code/music-deslop && /usr/bin/time -v uv run --frozen python -m
+  postfilter.infer --in <repo>/audio/cut/twelve-months-cut.wav --out <repo>/audio/postfilter/.new-cut-deslopped.wav
+  --ckpt ../music-deslop-data/release/m6f_10k.safetensors --source suno" > log/render_logs/m1_postfilter.log`:
+  34.3 s, 7.4 GB peak RSS, peak VRAM 4.0 GB; GPU 2.28 Wh (peak 560 W), UPS 3.73 Wh; lowest available RAM 29.1 GB.
+  Renamed to `audio/postfilter/twelve-months-cut-deslopped.wav`: s24, 283.91 s, sample peak −0.66 dBFS, −13.8 LUFS,
+  LRA 9.2 LU, sha256 `70ef7c1a…`. Against the cut: 0-sample lag; the change is −36.5 dB re the music (−41.4 to −24.9
+  dB per 2 s window, the most at 258 s, D12's shouts), in line with the earlier projects (−33 to −36); the reverb
+  throws and silences are kept as they were (within 0.4 dB).
+- **The edit map:** `.venv/bin/python -I scripts/edit_map.py` (new; 7 s) -> `timing/edit_map.json`. The cut's eight
+  stems against the same eight of Suno's, summed to mono at 8 kHz, 1 s windows every 0.25 s: each window's offset into
+  the take by normalized correlation (the running offset first, the whole take when that fails, a jump kept only if
+  it holds a second); windows that match nothing are tried on the lead and backing stems alone at a neighbour's
+  offset (the human muted the instruments there); each boundary placed to 5 ms. The master plays 0.98 ms (47 samples)
+  behind its stems, as in All Systems Operational; the take 0 behind Suno's stems.
+
+| Cut (s) | Take (s) | Shift | What |
+| --- | --- | --- | --- |
+| 0-116.25 | 0-116.25 | 0 | The intro and verses 1-7, as the take has them |
+| 116.25-117.50 | — | | The hard cut after "(doesn't co-": stems silent 1.25 s, the master's reverb throw dying away (TM28, TM29) |
+| 117.50-144.75 | 116.28-143.53 | +1.22 | Verse 8 and the storm, which stops on "agents" before "Developers!" (TM30-TM38) |
+| 144.75-148.61 | — | | The storm's throw, then silence: stems silent 3.25 s; at 148.08 the take's own hit at 151.58 s, a click (TM40) |
+| 148.61-226.81 | 152.18-230.38 | −3.58 | The interlude and verses 9-11; the 8.05 s of the storm from 143.53 to 151.58 s are gone |
+| 226.81-228.00 | — | | The hard cut on "a-fail-": stems silent 1.0 s, the throw (TM64, TM65) |
+| 228.00-267.82 | 231.58-271.39 | −3.58 | Verse 12, its first 1.75 s the choir's pickup alone (instruments muted) |
+| 267.82-271.00 | — | | The hard cut after "pear tree": stems silent 3.18 s, the throw (TM73, TM74) |
+| 271.00-281.50 | 272.94-283.44 | −1.94 | "(planted twenty twenty-one)", the lead alone (instruments muted to 272.5), then the coda and "uptime" |
+| 281.50-283.91 | — | | The last chord's fade, then the master's throw (TM80) |
+
+- Not changed: the intro (the take's 10.2 s; human interventions 39), the rests, holds and shout counts of D5-D12, the
+  coda, Suno's "uptime". So the AUDIO marks of rough cuts 1 and 2 are closed: what the cut does, and the rest as the
+  take has it.
+- TM83 (the human's overdub session) is retired: there are no overdubs. TM79's line is Suno's.
+
+**Run:** the two commands above. `audio/postfilter/twelve-months-cut-deslopped.wav` is the video's audio from rough
+cut 3 on.
