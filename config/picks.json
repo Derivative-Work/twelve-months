@@ -204,7 +204,10 @@
     "door_open_dec": "door_open_dec_s1228_props",
     "door_in_open": "door_in_open_v2_s1226",
     "w_rev_dark": "w_rev_dark_s1227",
-    "w_rev_banner": "w_rev_banner_s1227"
+    "w_rev_banner": "w_rev_banner_s1227",
+    "tm05_arrive_2": "tm05_arrive_2_s1225_fix",
+    "hang_twin_hook": "hang_twin_hook_s1226",
+    "hang_pilot_dark_hook": "hang_pilot_dark_hook_s1226"
   },
   "clips": {
     "street": "street_l_s1225",
@@ -310,6 +313,16 @@
     "door_slow_dec": "door_slow_dec_s1225",
     "door_in_burst": "door_in_burst_s1225",
     "door_in_slam": "door_in_slam_s1227",
-    "w_rev_banner_l": "w_rev_banner_l_s1225"
+    "w_rev_banner_l": "w_rev_banner_l_s1225",
+    "c1_v01_m": "c1_v01_m_s1225",
+    "c1_v03_m": "c1_v03_m_s1227",
+    "c1_v07_m": "c1_v07_m_s1227",
+    "g1a_m": "g1a_m_s1227",
+    "shirt_lit_m": "shirt_lit_m_s1227",
+    "tm05_arrive_2": "tm05_arrive_2_s1226",
+    "hang_twin_hook": "hang_twin_hook_s1225",
+    "hang_pilot_dark_hook": "hang_pilot_dark_hook_s1226",
+    "g1e_m": "g1e_m_s1227",
+    "g1f_m": "g1f_m_s1227"
   }
 }

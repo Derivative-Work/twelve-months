@@ -1296,3 +1296,15 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | g7_buried (refs: assets/gen/stills/g7_deeper/g7_deeper_s1225.png) (from assets/gen/stills/g7_deeper/g7_deeper_s1225.png, denoise 0.92) (mask assets/gen/masks/g7_buried.png) | 1225 | 1536×864 | `assets/gen/stills/g7_buried/g7_buried_s1225.png` | 65.2 | 2026-12-17T23:33:33-05:00 |
 | g7_buried (refs: assets/gen/stills/g7_deeper/g7_deeper_s1225.png) (from assets/gen/stills/g7_deeper/g7_deeper_s1225.png, denoise 0.92) (mask assets/gen/masks/g7_buried.png) | 1226 | 1536×864 | `assets/gen/stills/g7_buried/g7_buried_s1226.png` | 63.1 | 2026-12-17T23:34:36-05:00 |
 | g7_buried (refs: assets/gen/stills/g7_deeper/g7_deeper_s1225.png) (from assets/gen/stills/g7_deeper/g7_deeper_s1225.png, denoise 0.92) (mask assets/gen/masks/g7_buried.png) | 1227 | 1536×864 | `assets/gen/stills/g7_buried/g7_buried_s1227.png` | 63.1 | 2026-12-17T23:35:39-05:00 |
+| tm05_arrive_2 (refs: set_old_house, assets/gen/refs/cast_backs5.png, prop_lantern) | 1225 | 1536×864 | `assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1225.png` | 162.3 | 2026-12-18T02:17:22-05:00 |
+| tm05_arrive_2 (refs: set_old_house, assets/gen/refs/cast_backs5.png, prop_lantern) | 1226 | 1536×864 | `assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1226.png` | 156.3 | 2026-12-18T02:19:58-05:00 |
+| tm05_arrive_2 (refs: set_old_house, assets/gen/refs/cast_backs5.png, prop_lantern) | 1227 | 1536×864 | `assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1227.png` | 155.2 | 2026-12-18T02:22:33-05:00 |
+| tm05_arrive_2 (refs: set_old_house, assets/gen/refs/cast_backs5.png, prop_lantern) | 1228 | 1536×864 | `assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1228.png` | 155.3 | 2026-12-18T02:25:08-05:00 |
+| hang_twin_hook (refs: hang_twin) | 1225 | 1536×864 | `assets/gen/stills/hang_twin_hook/hang_twin_hook_s1225.png` | 94.4 | 2026-12-18T02:26:43-05:00 |
+| hang_twin_hook (refs: hang_twin) | 1226 | 1536×864 | `assets/gen/stills/hang_twin_hook/hang_twin_hook_s1226.png` | 92.1 | 2026-12-18T02:28:15-05:00 |
+| hang_twin_hook (refs: hang_twin) | 1227 | 1536×864 | `assets/gen/stills/hang_twin_hook/hang_twin_hook_s1227.png` | 92.1 | 2026-12-18T02:29:47-05:00 |
+| hang_twin_hook (refs: hang_twin) | 1228 | 1536×864 | `assets/gen/stills/hang_twin_hook/hang_twin_hook_s1228.png` | 93.1 | 2026-12-18T02:31:20-05:00 |
+| hang_pilot_dark_hook (refs: hang_pilot_dark) | 1225 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1225.png` | 95.1 | 2026-12-18T02:32:55-05:00 |
+| hang_pilot_dark_hook (refs: hang_pilot_dark) | 1226 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1226.png` | 92.1 | 2026-12-18T02:34:27-05:00 |
+| hang_pilot_dark_hook (refs: hang_pilot_dark) | 1227 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1227.png` | 91.4 | 2026-12-18T02:35:59-05:00 |
+| hang_pilot_dark_hook (refs: hang_pilot_dark) | 1228 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1228.png` | 91.1 | 2026-12-18T02:37:30-05:00 |

@@ -373,5 +373,47 @@
         565
       ]
     }
+  },
+  "tm05_arrive_2_s1225": {
+    "item": "tm05_arrive_2",
+    "out": "tm05_arrive_2_s1225_fix",
+    "note": "TM05's arrival (human interventions 39): the prompt asked for the pear tree's one lantern unlit, and the take hung it lit under a branch with nothing holding it, in the air beside the house's corner (the human's TM61 note: 'lantern hanging in thin air'); G1a lights the tree's first lantern in the next shot. Cleared, the night sky to its right carried over.",
+    "clear": [
+      [
+        "poly",
+        [
+          [
+            1145,
+            126
+          ],
+          [
+            1268,
+            126
+          ],
+          [
+            1268,
+            252
+          ],
+          [
+            1154,
+            252
+          ],
+          [
+            1154,
+            168
+          ],
+          [
+            1145,
+            168
+          ]
+        ],
+        [
+          1268,
+          126,
+          1391,
+          252
+        ]
+      ]
+    ]
   }
 }

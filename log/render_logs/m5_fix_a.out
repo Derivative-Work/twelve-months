@@ -1,0 +1,39 @@
+=== 02:14:39 .venv/bin/python -I scripts/stills.py --stage m5_fix
+tm05_arrive_2 seed 1225: assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1225.png (162.3 s)
+tm05_arrive_2 seed 1226: assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1226.png (156.3 s)
+tm05_arrive_2 seed 1227: assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1227.png (155.2 s)
+tm05_arrive_2 seed 1228: assets/gen/stills/tm05_arrive_2/tm05_arrive_2_s1228.png (155.3 s)
+hang_twin_hook seed 1225: assets/gen/stills/hang_twin_hook/hang_twin_hook_s1225.png (94.4 s)
+hang_twin_hook seed 1226: assets/gen/stills/hang_twin_hook/hang_twin_hook_s1226.png (92.1 s)
+hang_twin_hook seed 1227: assets/gen/stills/hang_twin_hook/hang_twin_hook_s1227.png (92.1 s)
+hang_twin_hook seed 1228: assets/gen/stills/hang_twin_hook/hang_twin_hook_s1228.png (93.1 s)
+hang_pilot_dark_hook seed 1225: assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1225.png (95.1 s)
+hang_pilot_dark_hook seed 1226: assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1226.png (92.1 s)
+hang_pilot_dark_hook seed 1227: assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1227.png (91.4 s)
+hang_pilot_dark_hook seed 1228: assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1228.png (91.1 s)
+=== 02:37:33 .venv/bin/python -I scripts/shot_clips.py --group m5_motion
+c1_v01_m seed 1225: assets/gen/clips/c1_v01_m/c1_v01_m_s1225.mp4 (30.7 s)
+c1_v01_m seed 1226: assets/gen/clips/c1_v01_m/c1_v01_m_s1226.mp4 (24.0 s)
+c1_v01_m seed 1227: assets/gen/clips/c1_v01_m/c1_v01_m_s1227.mp4 (24.1 s)
+c1_v03_m seed 1225: assets/gen/clips/c1_v03_m/c1_v03_m_s1225.mp4 (26.5 s)
+c1_v03_m seed 1226: assets/gen/clips/c1_v03_m/c1_v03_m_s1226.mp4 (24.0 s)
+c1_v03_m seed 1227: assets/gen/clips/c1_v03_m/c1_v03_m_s1227.mp4 (24.0 s)
+c1_v07_m seed 1225: assets/gen/clips/c1_v07_m/c1_v07_m_s1225.mp4 (26.0 s)
+c1_v07_m seed 1226: assets/gen/clips/c1_v07_m/c1_v07_m_s1226.mp4 (24.0 s)
+c1_v07_m seed 1227: assets/gen/clips/c1_v07_m/c1_v07_m_s1227.mp4 (24.0 s)
+g1a_m seed 1225: assets/gen/clips/g1a_m/g1a_m_s1225.mp4 (26.0 s)
+g1a_m seed 1226: assets/gen/clips/g1a_m/g1a_m_s1226.mp4 (24.0 s)
+g1a_m seed 1227: assets/gen/clips/g1a_m/g1a_m_s1227.mp4 (23.4 s)
+shirt_lit_m seed 1225: assets/gen/clips/shirt_lit_m/shirt_lit_m_s1225.mp4 (25.2 s)
+shirt_lit_m seed 1226: assets/gen/clips/shirt_lit_m/shirt_lit_m_s1226.mp4 (24.0 s)
+shirt_lit_m seed 1227: assets/gen/clips/shirt_lit_m/shirt_lit_m_s1227.mp4 (23.4 s)
+=== 02:43:51 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json --takes-only
+verse_06_v06_open copilot_part_s1225: assets/gen/lipsync/faces/verse_06/v06_open/copilot_part_s1225.mp4 (324.9 s)
+mattes copilot_part: assets/gen/lipsync/faces/verse_06/v06_open/copilot_part_s1225_mattes.npz (1, 252, 1168, 480), people found: 1 (15.0 s)
+props copilot_part: assets/gen/lipsync/faces/verse_06/v06_open/copilot_part_s1225_props.npz (2, 252, 1168, 480), found: ['paper lantern', 'sleigh bells'] (49.3 s)
+Memory: lowest available 23.1 GB, peak swap 5.3 GB, peak VRAM 31.3 GB
+After stop: 36180 MB available
+Power, whole run: 2174 s; GPU 274.797 Wh, mean 454.9 W, peak 583.2 W, peak 32101.0 MiB; UPS 390.019 Wh, mean 615.8 W, peak 837.0 W, ONLINE, 40 failed
+  stage 1: 1371 s; GPU 165.852 Wh, mean 435.8 W, peak 581.82 W, peak 32081.0 MiB; UPS 244.296 Wh, mean 615.4 W, peak 828.0 W, ONLINE
+  stage 2: 375 s; GPU 52.255 Wh, mean 501.6 W, peak 581.13 W, peak 31867.0 MiB; UPS 68.651 Wh, mean 634.2 W, peak 837.0 W, ONLINE, 25 failed
+  stage 3: 404 s; GPU 56.159 Wh, mean 501.3 W, peak 583.2 W, peak 32101.0 MiB; UPS 75.396 Wh, mean 655.9 W, peak 801.0 W, ONLINE, 15 failed

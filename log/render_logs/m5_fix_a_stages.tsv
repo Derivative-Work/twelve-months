@@ -1,0 +1,4 @@
+start	end	stage
+2026-12-18T02:14:39-05:00	2026-12-18T02:37:30-05:00	.venv/bin/python -I scripts/stills.py --stage m5_fix
+2026-12-18T02:37:33-05:00	2026-12-18T02:43:48-05:00	.venv/bin/python -I scripts/shot_clips.py --group m5_motion
+2026-12-18T02:43:51-05:00	2026-12-18T02:50:35-05:00	.venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json --takes-only

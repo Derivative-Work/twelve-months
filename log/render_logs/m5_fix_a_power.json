@@ -1,0 +1,108 @@
+{
+  "name": "m5_fix_a",
+  "run": {
+    "window": [
+      "2026-12-18T02:14:30-05:00",
+      "2026-12-18T02:50:44-05:00"
+    ],
+    "seconds": 2173.5,
+    "gpu": {
+      "energy_wh": 274.797,
+      "samples": 2173,
+      "peak_power_w": 583.2,
+      "mean_power_w": 454.9,
+      "peak_mem_mib": 32101.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 390.019,
+      "samples": 1616,
+      "failed_samples": 40,
+      "peak_power_w": 837.0,
+      "mean_power_w": 615.8,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T02:14:39-05:00",
+        "2026-12-18T02:37:30-05:00"
+      ],
+      "seconds": 1371.0,
+      "gpu": {
+        "energy_wh": 165.852,
+        "samples": 1370,
+        "peak_power_w": 581.82,
+        "mean_power_w": 435.8,
+        "peak_mem_mib": 32081.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 244.296,
+        "samples": 1343,
+        "failed_samples": 0,
+        "peak_power_w": 828.0,
+        "mean_power_w": 615.4,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py --stage m5_fix"
+    },
+    {
+      "window": [
+        "2026-12-18T02:37:33-05:00",
+        "2026-12-18T02:43:48-05:00"
+      ],
+      "seconds": 375.0,
+      "gpu": {
+        "energy_wh": 52.255,
+        "samples": 375,
+        "peak_power_w": 581.13,
+        "mean_power_w": 501.6,
+        "peak_mem_mib": 31867.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 68.651,
+        "samples": 115,
+        "failed_samples": 25,
+        "peak_power_w": 837.0,
+        "mean_power_w": 634.2,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group m5_motion"
+    },
+    {
+      "window": [
+        "2026-12-18T02:43:51-05:00",
+        "2026-12-18T02:50:35-05:00"
+      ],
+      "seconds": 404.0,
+      "gpu": {
+        "energy_wh": 56.159,
+        "samples": 403,
+        "peak_power_w": 583.2,
+        "mean_power_w": 501.3,
+        "peak_mem_mib": 32101.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 75.396,
+        "samples": 142,
+        "failed_samples": 15,
+        "peak_power_w": 801.0,
+        "mean_power_w": 655.9,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json --takes-only"
+    }
+  ]
+}

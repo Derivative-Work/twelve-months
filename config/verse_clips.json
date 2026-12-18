@@ -342,7 +342,20 @@
         "oss_psyll",
         "claude"
       ],
-      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last."
+      "order_note": "The faces are laid back to front by how low each head is, which put the shorter maintainer in front of the lead; he stands in front of her, his lantern hand across her coat, and her fill behind her drew his moving hand from other frames as a pink stroke over her coat (production log 41). Here he is laid last.",
+      "include": {
+        "claude": [
+          [
+            "ellipse",
+            650,
+            512,
+            714,
+            628,
+            5
+          ]
+        ]
+      },
+      "include_note": "The lead's hand on his lantern in front of the maintainer's scarf: his take draws it a few px off the base's, and the base's knuckles showed as a dark outline round his (scripts/mask_scan.py, 259, frames 1-170; human interventions 39: TM15); here the hand comes from his take alone, feathered."
     },
     {
       "id": "v06_open",
@@ -369,23 +382,11 @@
             ]
           ],
           "lantern": false,
-          "follow": 64
-        },
-        {
-          "caroler": "gemini",
-          "drive": "lead",
-          "action": "sing",
-          "name": "gemini_part",
-          "parts": [
-            [
-              85.03,
-              87.05
-            ],
-            [
-              89.2,
-              90.75
-            ]
-          ]
+          "follow": 64,
+          "follow_band": {
+            "left": 72
+          },
+          "follow_band_note": "Moved right by 'follow' (to 50 px), his take's coat, drawn out to its crop's left edge, was cut off straight down there with snow beside it (scripts/mask_scan.py: 4411 px; human interventions 39: 'Check masks throughout, but particularly: TM15, TM20, TM68'); over 72 px inside that edge the take now fades into the base's own frame, the base's coat outline kept."
         },
         {
           "caroler": "chatgpt",
@@ -405,9 +406,19 @@
         },
         {
           "caroler": "copilot",
-          "drive": "bass",
-          "action": "hum",
-          "name": "copilot_hum"
+          "drive": "lead",
+          "action": "sing",
+          "name": "copilot_part",
+          "parts": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
         },
         {
           "caroler": "oss",
@@ -416,19 +427,8 @@
           "name": "oss_psyll"
         }
       ],
-      "puffs": [
-        "copilot:bass:0.35"
-      ],
-      "faces_note": "The lead line shared out as a group would sing it (human interventions 32): the lead stem drives Claude on 'In the sixth month of outage,' (82.52-85.00 s in the lead's WhisperX words), the twin on 'my true love gave to me:' (85.06-86.97), ChatGPT on 'six degraded' (87.11-88.51), the three of them on 'FIVE HUNDREDS!' (89.40-90.70) and Claude on the 'Developers!' after it, as in the shout clips; each face take is silent between its parts. The pilot hums the bass and the maintainer mouths the beat, as on every opening (decisions 14). The lead's part take is the third (production log 41): no lantern in the prompt, his hands at his sides, his head steady, and laid with \"follow\" onto the base's lead, who leans towards the others and back by up to 60 px (the first leaned away and left the fill behind him to smear).",
-      "hold": {
-        "gemini_part": [
-          [
-            648,
-            520
-          ]
-        ]
-      },
-      "hold_note": "The twin's lantern hangs from her glove, but its top edge lies against ChatGPT's coat, so the top-third rule gave it to ChatGPT, whose take would then have drawn it; here it is hers (lipsync_faces.py \"hold\"; production log 41).",
+      "puffs": [],
+      "faces_note": "The lead line shared out as a group would sing it (human interventions 32): the lead stem drives Claude on 'In the sixth month of outage,' (82.52-85.00 s in the lead's WhisperX words), the pilot on 'my true love gave to me:' (85.06-86.97; the twin's until human interventions 39: 'don't give the line to Gemini, the voice doesn't match the singer. maybe Copilot?'), ChatGPT on 'six degraded' (87.11-88.51), the three of them on 'FIVE HUNDREDS!' (89.40-90.70) and Claude on the 'Developers!' after it, as in the shout clips; each face take is silent between its parts, so the pilot does not hum the bass here; the twin is the base take's. The maintainer mouths the beat, as on every opening (decisions 14). The lead's part take is the third (production log 41): no lantern in the prompt, his hands at his sides, his head steady, and laid with \"follow\" onto the base's lead, who leans towards the others and back by up to 60 px (the first leaned away and left the fill behind him to smear).",
       "drop": {
         "oss_psyll": [
           {
@@ -454,18 +454,34 @@
             480,
             640
           ]
+        ],
+        "chatgpt_part": [
+          [
+            650,
+            520
+          ]
+        ],
+        "oss_psyll": [
+          [
+            650,
+            520
+          ]
         ]
       },
-      "under_note": "The maintainer's lantern hangs in front of the lead's coat, and his take, laid last and moved by \"follow\", covered its left side with his coat; its fill showed a bright wedge and a white blob below it in every frame (scripts/mask_scan.py; lipsync_faces.py matte \"under\"; production log 43).",
+      "under_note": "The maintainer's lantern hangs in front of the lead's coat, and his take, laid last and moved by \"follow\", covered its left side with his coat; its fill showed a bright wedge and a white blob below it in every frame (scripts/mask_scan.py; lipsync_faces.py matte \"under\"; production log 43). The twin's lantern hangs from her glove in front of ChatGPT and the maintainer (650, 520): with her own take gone (human interventions 39), their takes, each drawing it a few px off the base's, showed its edges doubled, a dark notch on the left beside the bells (scripts/mask_scan.py, 3229) and a bright rim on the right (3634, once his take was kept 4 px off it): it stays as the base has it, with 20 px round it for his take (aligned to the base, it moves up to 17 px) and 10 for hers (\"under_ring\").",
       "keep_props": [
-        "gemini_part",
         "oss_psyll"
       ],
-      "keep_props_note": "The twin's take draws her lantern lower and further left than the base, cut at her crop's edge (x 684) while the base's runs 20 px past it: two lanterns side by side, with snow showing under the join; the maintainer's take draws hers higher than the base, and the fills round it showed as a white wedge and a step down the lead's coat. Both keep their lanterns as the base has them, and their takes' are not laid (scripts/mask_scan.py; lipsync_faces.py matte \"keep_props\"; production log 43).",
+      "keep_props_note": "The twin's take draws her lantern lower and further left than the base, cut at her crop's edge (x 684) while the base's runs 20 px past it: two lanterns side by side, with snow showing under the join; the maintainer's take draws hers higher than the base, and the fills round it showed as a white wedge and a step down the lead's coat. Both keep their lanterns as the base has them, and their takes' are not laid (scripts/mask_scan.py; lipsync_faces.py matte \"keep_props\"; production log 43). The twin's entry dropped with her take (human interventions 39).",
       "close": {
         "chatgpt_part": 10
       },
-      "close_note": "ChatGPT's take is kept off the band round the twin's lantern in front of him, and his fill there showed as a pale outline round its right side and snow under it (scripts/mask_scan.py); \"close\" lays his take there (production log 43)."
+      "close_note": "ChatGPT's take is kept off the band round the twin's lantern in front of him, and his fill there showed as a pale outline round its right side and snow under it (scripts/mask_scan.py); \"close\" lays his take there (production log 43).",
+      "puffs_note": "No breath puffs: they stood for the pilot's hummed bass (decisions 14), and here he sings the lead's middle line instead (human interventions 39).",
+      "under_ring": {
+        "chatgpt_part": 20,
+        "oss_psyll": 10
+      }
     },
     {
       "id": "v08_open",

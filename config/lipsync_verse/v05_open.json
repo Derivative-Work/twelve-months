@@ -120,7 +120,17 @@
           "sleigh bells"
         ],
         "grow": 40,
-        "grow_top": 360
+        "grow_top": 360,
+        "include": [
+          [
+            "ellipse",
+            650,
+            512,
+            714,
+            628,
+            5
+          ]
+        ]
       }
     }
   ],

@@ -395,3 +395,33 @@ Append-only: every clip, kept or rejected (scripts/shot_clips.py). LTX-2.3: `ltx
 | w_rev_banner_l | 1225 | 121 | 1280x736 | `w_rev_banner` | the first (loop, 1.0) | `assets/gen/clips/w_rev_banner_l/w_rev_banner_l_s1225.mp4` | 27.0 | 2026-12-18T00:05:52-05:00 |
 | w_rev_banner_l | 1226 | 121 | 1280x736 | `w_rev_banner` | the first (loop, 1.0) | `assets/gen/clips/w_rev_banner_l/w_rev_banner_l_s1226.mp4` | 25.1 | 2026-12-18T00:06:17-05:00 |
 | w_rev_banner_l | 1227 | 121 | 1280x736 | `w_rev_banner` | the first (loop, 1.0) | `assets/gen/clips/w_rev_banner_l/w_rev_banner_l_s1227.mp4` | 25.4 | 2026-12-18T00:06:42-05:00 |
+| c1_v01_m | 1225 | 121 | 1280x736 | `c1_v01` | — | `assets/gen/clips/c1_v01_m/c1_v01_m_s1225.mp4` | 30.7 | 2026-12-18T02:38:04-05:00 |
+| c1_v01_m | 1226 | 121 | 1280x736 | `c1_v01` | — | `assets/gen/clips/c1_v01_m/c1_v01_m_s1226.mp4` | 24.0 | 2026-12-18T02:38:28-05:00 |
+| c1_v01_m | 1227 | 121 | 1280x736 | `c1_v01` | — | `assets/gen/clips/c1_v01_m/c1_v01_m_s1227.mp4` | 24.1 | 2026-12-18T02:38:52-05:00 |
+| c1_v03_m | 1225 | 121 | 1280x736 | `c1_v03` | — | `assets/gen/clips/c1_v03_m/c1_v03_m_s1225.mp4` | 26.5 | 2026-12-18T02:39:19-05:00 |
+| c1_v03_m | 1226 | 121 | 1280x736 | `c1_v03` | — | `assets/gen/clips/c1_v03_m/c1_v03_m_s1226.mp4` | 24.0 | 2026-12-18T02:39:43-05:00 |
+| c1_v03_m | 1227 | 121 | 1280x736 | `c1_v03` | — | `assets/gen/clips/c1_v03_m/c1_v03_m_s1227.mp4` | 24.0 | 2026-12-18T02:40:07-05:00 |
+| c1_v07_m | 1225 | 121 | 1280x736 | `c1_v07` | — | `assets/gen/clips/c1_v07_m/c1_v07_m_s1225.mp4` | 26.0 | 2026-12-18T02:40:33-05:00 |
+| c1_v07_m | 1226 | 121 | 1280x736 | `c1_v07` | — | `assets/gen/clips/c1_v07_m/c1_v07_m_s1226.mp4` | 24.0 | 2026-12-18T02:40:57-05:00 |
+| c1_v07_m | 1227 | 121 | 1280x736 | `c1_v07` | — | `assets/gen/clips/c1_v07_m/c1_v07_m_s1227.mp4` | 24.0 | 2026-12-18T02:41:21-05:00 |
+| g1a_m | 1225 | 121 | 1280x736 | `tree_g1a` | — | `assets/gen/clips/g1a_m/g1a_m_s1225.mp4` | 26.0 | 2026-12-18T02:41:47-05:00 |
+| g1a_m | 1226 | 121 | 1280x736 | `tree_g1a` | — | `assets/gen/clips/g1a_m/g1a_m_s1226.mp4` | 24.0 | 2026-12-18T02:42:11-05:00 |
+| g1a_m | 1227 | 121 | 1280x736 | `tree_g1a` | — | `assets/gen/clips/g1a_m/g1a_m_s1227.mp4` | 23.4 | 2026-12-18T02:42:35-05:00 |
+| shirt_lit_m | 1225 | 121 | 1280x736 | `shirt` | — | `assets/gen/clips/shirt_lit_m/shirt_lit_m_s1225.mp4` | 25.2 | 2026-12-18T02:43:00-05:00 |
+| shirt_lit_m | 1226 | 121 | 1280x736 | `shirt` | — | `assets/gen/clips/shirt_lit_m/shirt_lit_m_s1226.mp4` | 24.0 | 2026-12-18T02:43:24-05:00 |
+| shirt_lit_m | 1227 | 121 | 1280x736 | `shirt` | — | `assets/gen/clips/shirt_lit_m/shirt_lit_m_s1227.mp4` | 23.4 | 2026-12-18T02:43:48-05:00 |
+| tm05_arrive_2 | 1225 | 121 | 1280x736 | `tm05_arrive_2` | — | `assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1225.mp4` | 38.6 | 2026-12-18T02:51:53-05:00 |
+| tm05_arrive_2 | 1226 | 121 | 1280x736 | `tm05_arrive_2` | — | `assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1226.mp4` | 23.4 | 2026-12-18T02:52:16-05:00 |
+| tm05_arrive_2 | 1227 | 121 | 1280x736 | `tm05_arrive_2` | — | `assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1227.mp4` | 24.1 | 2026-12-18T02:52:40-05:00 |
+| hang_twin_hook | 1225 | 73 | 1280x736 | `hang_twin_hook` | — | `assets/gen/clips/hang_twin_hook/hang_twin_hook_s1225.mp4` | 23.1 | 2026-12-18T02:53:04-05:00 |
+| hang_twin_hook | 1226 | 73 | 1280x736 | `hang_twin_hook` | — | `assets/gen/clips/hang_twin_hook/hang_twin_hook_s1226.mp4` | 13.2 | 2026-12-18T02:53:17-05:00 |
+| hang_twin_hook | 1227 | 73 | 1280x736 | `hang_twin_hook` | — | `assets/gen/clips/hang_twin_hook/hang_twin_hook_s1227.mp4` | 13.2 | 2026-12-18T02:53:30-05:00 |
+| hang_pilot_dark_hook | 1225 | 73 | 1280x736 | `hang_pilot_dark_hook` | — | `assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1225.mp4` | 15.1 | 2026-12-18T02:53:45-05:00 |
+| hang_pilot_dark_hook | 1226 | 73 | 1280x736 | `hang_pilot_dark_hook` | — | `assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1226.mp4` | 13.1 | 2026-12-18T02:53:59-05:00 |
+| hang_pilot_dark_hook | 1227 | 73 | 1280x736 | `hang_pilot_dark_hook` | — | `assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1227.mp4` | 13.1 | 2026-12-18T02:54:12-05:00 |
+| g1e_m | 1225 | 121 | 1280x736 | `tree_g1e` | — | `assets/gen/clips/g1e_m/g1e_m_s1225.mp4` | 26.0 | 2026-12-18T02:54:38-05:00 |
+| g1e_m | 1226 | 121 | 1280x736 | `tree_g1e` | — | `assets/gen/clips/g1e_m/g1e_m_s1226.mp4` | 24.0 | 2026-12-18T02:55:02-05:00 |
+| g1e_m | 1227 | 121 | 1280x736 | `tree_g1e` | — | `assets/gen/clips/g1e_m/g1e_m_s1227.mp4` | 24.0 | 2026-12-18T02:55:26-05:00 |
+| g1f_m | 1225 | 121 | 1280x736 | `tree_g1f_wide` | — | `assets/gen/clips/g1f_m/g1f_m_s1225.mp4` | 25.4 | 2026-12-18T02:55:52-05:00 |
+| g1f_m | 1226 | 121 | 1280x736 | `tree_g1f_wide` | — | `assets/gen/clips/g1f_m/g1f_m_s1226.mp4` | 24.1 | 2026-12-18T02:56:16-05:00 |
+| g1f_m | 1227 | 121 | 1280x736 | `tree_g1f_wide` | — | `assets/gen/clips/g1f_m/g1f_m_s1227.mp4` | 24.0 | 2026-12-18T02:56:40-05:00 |

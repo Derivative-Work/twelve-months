@@ -16,17 +16,7 @@
   },
   "out": "verse_06/v06_open",
   "track": true,
-  "hold": {
-    "gemini_part": [
-      [
-        648,
-        520
-      ]
-    ]
-  },
-  "puffs": [
-    "copilot:bass:0.35"
-  ],
+  "puffs": [],
   "plate": "assets/gen/stills/verse_06/verse_06_v3_s1226_pp_fp.png",
   "people": 5,
   "plate_mattes": "assets/gen/face_pass/verse_06_v3_s1226_pp/mattes.npz",
@@ -42,10 +32,22 @@
   },
   "faces": [
     {
-      "name": "copilot_hum",
+      "name": "copilot_part",
       "caroler": "copilot",
       "drive": [
-        "audio/stems/suno/3 Bass.wav"
+        {
+          "path": "audio/stems/suno/0 Lead Vocals.wav",
+          "gate": [
+            [
+              85.03,
+              87.05
+            ],
+            [
+              89.2,
+              90.75
+            ]
+          ]
+        }
       ],
       "crop": [
         819,
@@ -54,7 +56,7 @@
         720
       ],
       "scale": 2,
-      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and hums the low bass part of a Christmas carol with his lips closed, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
+      "prompt": "A broad-shouldered man in his mid-fifties with a close-cropped grey beard, a brown leather aviator cap with sheepskin ear flaps and goggles pushed up on it, a black wool overcoat and a white knit scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. His face is lit warmly from below by the lantern, and snow lies on his shoulders and hats. Medium shot from the side, still camera.",
       "point": [
         977,
         238
@@ -111,50 +113,14 @@
         ],
         "grow": 40,
         "grow_top": 360,
-        "close": 10
-      }
-    },
-    {
-      "name": "gemini_part",
-      "caroler": "gemini",
-      "drive": [
-        {
-          "path": "audio/stems/suno/0 Lead Vocals.wav",
-          "gate": [
-            [
-              85.03,
-              87.05
-            ],
-            [
-              89.2,
-              90.75
-            ]
+        "close": 10,
+        "under": [
+          [
+            650,
+            520
           ]
-        }
-      ],
-      "crop": [
-        476,
-        176,
-        684,
-        720
-      ],
-      "scale": 2,
-      "prompt": "A woman in her mid-forties with a long black braid, blue-violet bead earrings, a dove-grey coat and a blue-to-violet ombre scarf, holds a glowing paper lantern and sings a Christmas carol, outdoors on a snowy street at night. Her face is lit warmly from below by the lantern, and snow lies on her shoulders and hats. Medium shot from the side, still camera.",
-      "point": [
-        580,
-        269
-      ],
-      "matte": {
-        "dilate": 6,
-        "feather": 1.5,
-        "people": 3,
-        "props": [
-          "paper lantern",
-          "sleigh bells"
         ],
-        "grow": 40,
-        "grow_top": 360,
-        "keep_props": true
+        "under_ring": 20
       }
     },
     {
@@ -185,6 +151,13 @@
         ],
         "grow": 40,
         "grow_top": 360,
+        "under": [
+          [
+            650,
+            520
+          ]
+        ],
+        "under_ring": 10,
         "keep_props": true,
         "drop": [
           {
@@ -245,6 +218,9 @@
         "grow": 40,
         "grow_top": 360,
         "follow": 64,
+        "follow_band": {
+          "left": 72
+        },
         "under": [
           [
             480,

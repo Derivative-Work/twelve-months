@@ -1,0 +1,20 @@
+=== 02:51:14 .venv/bin/python -I scripts/shot_clips.py --group m5_fix2
+tm05_arrive_2 seed 1225: assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1225.mp4 (38.6 s)
+tm05_arrive_2 seed 1226: assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1226.mp4 (23.4 s)
+tm05_arrive_2 seed 1227: assets/gen/clips/tm05_arrive_2/tm05_arrive_2_s1227.mp4 (24.1 s)
+hang_twin_hook seed 1225: assets/gen/clips/hang_twin_hook/hang_twin_hook_s1225.mp4 (23.1 s)
+hang_twin_hook seed 1226: assets/gen/clips/hang_twin_hook/hang_twin_hook_s1226.mp4 (13.2 s)
+hang_twin_hook seed 1227: assets/gen/clips/hang_twin_hook/hang_twin_hook_s1227.mp4 (13.2 s)
+hang_pilot_dark_hook seed 1225: assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1225.mp4 (15.1 s)
+hang_pilot_dark_hook seed 1226: assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1226.mp4 (13.1 s)
+hang_pilot_dark_hook seed 1227: assets/gen/clips/hang_pilot_dark_hook/hang_pilot_dark_hook_s1227.mp4 (13.1 s)
+g1e_m seed 1225: assets/gen/clips/g1e_m/g1e_m_s1225.mp4 (26.0 s)
+g1e_m seed 1226: assets/gen/clips/g1e_m/g1e_m_s1226.mp4 (24.0 s)
+g1e_m seed 1227: assets/gen/clips/g1e_m/g1e_m_s1227.mp4 (24.0 s)
+g1f_m seed 1225: assets/gen/clips/g1f_m/g1f_m_s1225.mp4 (25.4 s)
+g1f_m seed 1226: assets/gen/clips/g1f_m/g1f_m_s1226.mp4 (24.1 s)
+g1f_m seed 1227: assets/gen/clips/g1f_m/g1f_m_s1227.mp4 (24.0 s)
+Memory: lowest available 29.5 GB, peak swap 6.1 GB, peak VRAM 31.2 GB
+After stop: 36108 MB available
+Power, whole run: 344 s; GPU 43.586 Wh, mean 454.5 W, peak 581.92 W, peak 31955.0 MiB; UPS 59.353 Wh, mean 602.2 W, peak 774.0 W, ONLINE, 15 failed
+  stage 1: 326 s; GPU 43.238 Wh, mean 477.4 W, peak 581.92 W, peak 31955.0 MiB; UPS 58.517 Wh, mean 615.3 W, peak 774.0 W, ONLINE, 14 failed

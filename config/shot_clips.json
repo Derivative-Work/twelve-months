@@ -1030,6 +1030,84 @@
       "loop": 1.0,
       "for": "W again, TM67 (December): the reverse angle, the banner up (decisions 22)",
       "prompt": "At night, from across a snowy street behind a chain-link fence: snow falls steadily over a large old grey-blue clapboard house, its tall windows glowing warm, its old pear tree hung with paper lanterns, a long blank white banner sagging across its porch; the camera does not move; nothing else moves."
+    },
+    "c1_v01_m": {
+      "group": "m5_motion",
+      "image": "c1_v01",
+      "frames": 121,
+      "for": "C1, verse 1 (TM06), moving (human interventions 39: 'far too static'; the default camera sentence locked it off)",
+      "camera": "The camera dollies slowly forward, gliding in toward the doors between the carolers' shoulders. ",
+      "prompt": "At night, five carolers stand with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns, singing a carol: they sway gently from side to side in time with the music, their heads lifting and nodding with the phrases, their shoulders rising with each breath, their lanterns swinging on their handles; snow falls steadily through the cold blue night light past them. They stay facing the doors, seen from behind the whole time; they do not turn round."
+    },
+    "c1_v03_m": {
+      "group": "m5_motion",
+      "image": "c1_v03",
+      "frames": 121,
+      "for": "C1, verse 3 (TM11), moving (human interventions 39: 'far too static'; the default camera sentence locked it off)",
+      "camera": "The camera tracks slowly sideways from left to right behind the carolers, keeping the doors in view. ",
+      "prompt": "At night, five carolers stand with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns, singing a carol: they sway gently from side to side in time with the music, their heads lifting and nodding with the phrases, their shoulders rising with each breath, their lanterns swinging on their handles; snow falls steadily through the cold blue night light past them. They stay facing the doors, seen from behind the whole time; they do not turn round."
+    },
+    "c1_v07_m": {
+      "group": "m5_motion",
+      "image": "c1_v07",
+      "frames": 121,
+      "for": "C1, verse 7 (TM26), moving (human interventions 39: 'far too static'; the default camera sentence locked it off)",
+      "camera": "The camera pushes in slowly over the carolers' shoulders while drifting a little to the left. ",
+      "prompt": "At night, five carolers stand with their backs to the camera, facing an old house's front doors, holding glowing paper lanterns, singing a carol: they sway gently from side to side in time with the music, their heads lifting and nodding with the phrases, their shoulders rising with each breath, their lanterns swinging on their handles; snow falls steadily through the cold blue night light past them. They stay facing the doors, seen from behind the whole time; they do not turn round."
+    },
+    "g1a_m": {
+      "group": "m5_motion",
+      "image": "tree_g1a",
+      "frames": 121,
+      "for": "G1a (TM07), moving (human interventions 39: 'far too static'; the default camera sentence locked it off)",
+      "camera": "The camera glides slowly in toward the lantern and drifts a little to the left, so the trunk and branches pass in front of the house. ",
+      "prompt": "At night, a single glowing paper lantern hangs by its wire handle from a low branch of an old bare pear tree in front of a grey-blue clapboard house; a light wind sways the lantern on its handle and stirs the thin bare branches; snow falls steadily through the cold blue night light. Nobody in the picture."
+    },
+    "shirt_lit_m": {
+      "group": "m5_motion",
+      "image": "shirt",
+      "frames": 121,
+      "for": "S1 lit (TM18), moving (human interventions 39: 'far too static'; the default camera sentence locked it off)",
+      "camera": "The camera creeps slowly forward through the open doorway toward the shirt. ",
+      "prompt": "Inside the front hall of an old house at night, seen from the open front doorway: an empty pale blue dress shirt hangs by its collar on a plain brass hook just inside the door, nobody wearing it; a cold gust blows in from the doorway, lifting and fluttering the shirt's sleeves and hem and swinging it a little on its hook; snowflakes blow in over the threshold and swirl past; the lamp further down the hall glows steadily. Nobody is in the hall and nobody wears the shirt."
+    },
+    "tm05_arrive_2": {
+      "group": "m5_fix2",
+      "image": "tm05_arrive_2",
+      "frames": 121,
+      "for": "TM05 again: the five halfway up the path, at the house's scale (human interventions 39)",
+      "camera": "The camera follows slowly behind them at walking pace. ",
+      "prompt": "At night, five carolers carrying glowing paper lanterns walk slowly up the snowy front path toward the porch steps of an old grey-blue clapboard house, seen from behind, walking away from the camera side by side, their lanterns swinging gently; they stay on the flat snowy path and do not reach the steps; the house's windows glow steady; snow falls steadily through the cold blue night light."
+    },
+    "hang_twin_hook": {
+      "group": "m5_fix2",
+      "image": "hang_twin_hook",
+      "frames": 73,
+      "for": "G1, TM19 (May): the twin's lantern already hooked, her hand drawing away (human interventions 39)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree, the camera still: a glowing paper lantern hangs from the snowy branch by its wire handle, the handle hooked over the branch; the hand just below it, already let go, draws back down out of the picture, empty, and does not touch the lantern again; the lantern stays hanging from the branch, swings gently on its handle and settles; snow falls."
+    },
+    "hang_pilot_dark_hook": {
+      "group": "m5_fix2",
+      "image": "hang_pilot_dark_hook",
+      "frames": 73,
+      "for": "G1, TM61 (October): the pilot's lantern already hooked among the dark ones, his hand drawing away (human interventions 39)",
+      "prompt": "At night, a close view in the snowy branches of a pear tree hung with dark, unlit grey paper lanterns, the camera still: a glowing paper lantern hangs from the snowy branch by its wire handle, the handle hooked over the branch; the hand just below it, already let go, draws back down out of the picture, empty, and does not touch the lantern again; the lantern stays hanging from the branch, swings gently on its handle and settles; snow falls."
+    },
+    "g1e_m": {
+      "group": "m5_fix2",
+      "image": "tree_g1e",
+      "frames": 121,
+      "for": "G1e (TM53, TM61), moving: the same locked-off tree as G1a, held 3.3 and 5.1 s (human interventions 39: 'Many of the shots are far too static'; production log 52)",
+      "camera": "The camera drifts slowly to the right and pushes in a little toward the broken branch, so the trunk passes in front of the house. ",
+      "prompt": "At night, an old pear tree full of paper lanterns, half of them dark grey and half still glowing; one big branch has broken from the trunk and hangs down to the snow; the broken branch sways a little in the wind, its dark lanterns turning on their handles; snow falls steadily through the cold blue night light."
+    },
+    "g1f_m": {
+      "group": "m5_fix2",
+      "image": "tree_g1f_wide",
+      "frames": 121,
+      "for": "G1f wide (TM73), moving: locked off and held 4.7 s (human interventions 39: 'Many of the shots are far too static'; production log 52)",
+      "camera": "The camera tracks slowly to the left along the fallen trunk, from its torn-out roots toward the porch, and pushes in a little. ",
+      "prompt": "At night, an old pear tree has fallen over onto a grey-blue clapboard house, its roots torn out of the snow, its crown lying across the porch roof, covered in glowing paper lanterns; the lanterns sway a little in the wind and the bent gutter creaks; snow falls steadily through the cold blue night light."
     }
   }
 }

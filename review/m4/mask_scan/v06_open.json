@@ -7,58 +7,44 @@
  "spots": [
   {
    "box": [
-    30,
-    462,
-    85,
-    718
-   ],
-   "px": 2816,
-   "score": 4410.9,
-   "frames flagged": 237,
-   "peak frame": 178,
-   "first": 10,
-   "last": 251
-  },
-  {
-   "box": [
     383,
     215,
     405,
     258
    ],
-   "px": 615,
-   "score": 1234.6,
-   "frames flagged": 192,
+   "px": 623,
+   "score": 1235.6,
+   "frames flagged": 193,
    "peak frame": 99,
    "first": 33,
    "last": 233
   },
   {
    "box": [
-    696,
-    467,
-    716,
-    503
+    33,
+    621,
+    50,
+    702
    ],
-   "px": 542,
-   "score": 846.0,
-   "frames flagged": 154,
-   "peak frame": 234,
-   "first": 44,
+   "px": 795,
+   "score": 878.8,
+   "frames flagged": 148,
+   "peak frame": 181,
+   "first": 42,
    "last": 251
   },
   {
    "box": [
-    613,
-    263,
-    625,
-    295
+    687,
+    438,
+    723,
+    508
    ],
-   "px": 241,
-   "score": 639.4,
-   "frames flagged": 114,
-   "peak frame": 104,
-   "first": 26,
+   "px": 412,
+   "score": 728.2,
+   "frames flagged": 202,
+   "peak frame": 195,
+   "first": 8,
    "last": 251
   },
   {
@@ -68,8 +54,8 @@
     240,
     310
    ],
-   "px": 146,
-   "score": 486.9,
+   "px": 144,
+   "score": 488.0,
    "frames flagged": 96,
    "peak frame": 105,
    "first": 48,
@@ -77,16 +63,16 @@
   },
   {
    "box": [
-    656,
-    457,
-    693,
-    467
+    675,
+    585,
+    709,
+    605
    ],
-   "px": 226,
-   "score": 265.9,
-   "frames flagged": 206,
-   "peak frame": 249,
-   "first": 0,
+   "px": 313,
+   "score": 413.9,
+   "frames flagged": 210,
+   "peak frame": 192,
+   "first": 8,
    "last": 251
   },
   {
@@ -96,12 +82,26 @@
     400,
     464
    ],
-   "px": 264,
-   "score": 225.5,
+   "px": 265,
+   "score": 225.0,
    "frames flagged": 57,
    "peak frame": 251,
    "first": 153,
    "last": 251
+  },
+  {
+   "box": [
+    512,
+    216,
+    525,
+    257
+   ],
+   "px": 237,
+   "score": 193.0,
+   "frames flagged": 88,
+   "peak frame": 103,
+   "first": 49,
+   "last": 247
   },
   {
    "box": [
@@ -110,8 +110,8 @@
     394,
     383
    ],
-   "px": 153,
-   "score": 181.2,
+   "px": 157,
+   "score": 183.2,
    "frames flagged": 63,
    "peak frame": 54,
    "first": 44,
@@ -119,45 +119,45 @@
   },
   {
    "box": [
-    595,
-    474,
-    602,
-    498
+    553,
+    511,
+    573,
+    542
    ],
-   "px": 92,
-   "score": 106.3,
-   "frames flagged": 55,
-   "peak frame": 186,
-   "first": 24,
-   "last": 241
+   "px": 181,
+   "score": 166.4,
+   "frames flagged": 214,
+   "peak frame": 187,
+   "first": 1,
+   "last": 251
   },
   {
    "box": [
-    587,
-    509,
-    595,
-    547
+    44,
+    563,
+    62,
+    623
    ],
-   "px": 104,
-   "score": 99.7,
-   "frames flagged": 11,
-   "peak frame": 225,
-   "first": 221,
-   "last": 247
+   "px": 306,
+   "score": 158.2,
+   "frames flagged": 70,
+   "peak frame": 179,
+   "first": 102,
+   "last": 251
   },
   {
    "box": [
-    512,
-    216,
-    525,
-    231
+    701,
+    520,
+    709,
+    577
    ],
-   "px": 132,
-   "score": 96.6,
-   "frames flagged": 89,
-   "peak frame": 138,
-   "first": 0,
-   "last": 234
+   "px": 170,
+   "score": 153.9,
+   "frames flagged": 9,
+   "peak frame": 226,
+   "first": 213,
+   "last": 228
   },
   {
    "box": [
@@ -166,96 +166,68 @@
     411,
     307
    ],
-   "px": 114,
-   "score": 93.5,
-   "frames flagged": 67,
-   "peak frame": 173,
+   "px": 113,
+   "score": 92.4,
+   "frames flagged": 68,
+   "peak frame": 172,
    "first": 49,
    "last": 245
   },
   {
    "box": [
-    672,
-    578,
-    695,
-    588
+    45,
+    706,
+    64,
+    718
    ],
-   "px": 97,
-   "score": 62.6,
-   "frames flagged": 84,
-   "peak frame": 15,
-   "first": 0,
-   "last": 251
-  },
-  {
-   "box": [
-    515,
-    234,
-    523,
-    249
-   ],
-   "px": 73,
-   "score": 59.7,
-   "frames flagged": 47,
-   "peak frame": 107,
-   "first": 95,
-   "last": 199
-  },
-  {
-   "box": [
-    68,
-    398,
-    79,
-    409
-   ],
-   "px": 45,
-   "score": 42.1,
-   "frames flagged": 41,
-   "peak frame": 244,
-   "first": 154,
-   "last": 251
-  },
-  {
-   "box": [
-    804,
-    400,
-    808,
-    421
-   ],
-   "px": 64,
-   "score": 39.4,
-   "frames flagged": 14,
-   "peak frame": 197,
-   "first": 190,
-   "last": 203
-  },
-  {
-   "box": [
-    589,
-    554,
-    596,
-    568
-   ],
-   "px": 53,
-   "score": 37.4,
-   "frames flagged": 30,
-   "peak frame": 226,
-   "first": 184,
+   "px": 78,
+   "score": 50.9,
+   "frames flagged": 112,
+   "peak frame": 243,
+   "first": 10,
    "last": 251
   },
   {
    "box": [
     805,
-    427,
+    426,
     810,
     451
    ],
-   "px": 77,
-   "score": 37.3,
+   "px": 86,
+   "score": 48.8,
    "frames flagged": 13,
-   "peak frame": 196,
+   "peak frame": 195,
    "first": 190,
    "last": 202
+  },
+  {
+   "box": [
+    622,
+    596,
+    632,
+    604
+   ],
+   "px": 57,
+   "score": 41.8,
+   "frames flagged": 103,
+   "peak frame": 125,
+   "first": 46,
+   "last": 160
+  },
+  {
+   "box": [
+    804,
+    401,
+    808,
+    420
+   ],
+   "px": 61,
+   "score": 37.9,
+   "frames flagged": 14,
+   "peak frame": 197,
+   "first": 190,
+   "last": 203
   },
   {
    "box": [
@@ -265,7 +237,7 @@
     718
    ],
    "px": 64,
-   "score": 36.1,
+   "score": 36.2,
    "frames flagged": 10,
    "peak frame": 214,
    "first": 207,
@@ -273,59 +245,101 @@
   },
   {
    "box": [
-    520,
-    325,
-    525,
-    339
+    583,
+    564,
+    590,
+    575
    ],
-   "px": 33,
-   "score": 24.4,
-   "frames flagged": 47,
-   "peak frame": 78,
-   "first": 74,
-   "last": 185
+   "px": 50,
+   "score": 31.4,
+   "frames flagged": 71,
+   "peak frame": 38,
+   "first": 15,
+   "last": 244
   },
   {
    "box": [
-    611,
-    296,
-    622,
+    531,
+    385,
+    538,
+    398
+   ],
+   "px": 26,
+   "score": 27.1,
+   "frames flagged": 39,
+   "peak frame": 219,
+   "first": 181,
+   "last": 249
+  },
+  {
+   "box": [
+    617,
+    300,
+    631,
     306
    ],
-   "px": 51,
-   "score": 22.3,
-   "frames flagged": 65,
-   "peak frame": 251,
-   "first": 55,
+   "px": 46,
+   "score": 23.9,
+   "frames flagged": 15,
+   "peak frame": 247,
+   "first": 211,
    "last": 251
   },
   {
    "box": [
-    1031,
-    267,
-    1034,
-    278
+    643,
+    427,
+    649,
+    441
    ],
-   "px": 24,
-   "score": 15.0,
-   "frames flagged": 20,
-   "peak frame": 190,
-   "first": 167,
-   "last": 198
+   "px": 40,
+   "score": 20.6,
+   "frames flagged": 100,
+   "peak frame": 64,
+   "first": 52,
+   "last": 163
   },
   {
    "box": [
-    499,
-    528,
-    510,
-    537
+    73,
+    518,
+    78,
+    534
    ],
-   "px": 29,
-   "score": 14.8,
-   "frames flagged": 25,
-   "peak frame": 195,
-   "first": 175,
-   "last": 204
+   "px": 39,
+   "score": 20.0,
+   "frames flagged": 15,
+   "peak frame": 243,
+   "first": 237,
+   "last": 251
+  },
+  {
+   "box": [
+    519,
+    271,
+    524,
+    279
+   ],
+   "px": 20,
+   "score": 18.0,
+   "frames flagged": 24,
+   "peak frame": 100,
+   "first": 92,
+   "last": 118
+  },
+  {
+   "box": [
+    63,
+    553,
+    68,
+    563
+   ],
+   "px": 30,
+   "score": 16.9,
+   "frames flagged": 31,
+   "peak frame": 174,
+   "first": 169,
+   "last": 251
   },
   {
    "box": [
@@ -334,10 +348,10 @@
     378,
     412
    ],
-   "px": 27,
-   "score": 14.2,
-   "frames flagged": 40,
-   "peak frame": 85,
+   "px": 26,
+   "score": 13.2,
+   "frames flagged": 39,
+   "peak frame": 82,
    "first": 49,
    "last": 89
   },
@@ -346,14 +360,14 @@
     805,
     459,
     810,
-    469
+    470
    ],
    "px": 31,
-   "score": 12.5,
-   "frames flagged": 12,
+   "score": 11.8,
+   "frames flagged": 11,
    "peak frame": 193,
    "first": 189,
-   "last": 200
+   "last": 199
   },
   {
    "box": [
@@ -362,54 +376,82 @@
     376,
     390
    ],
-   "px": 21,
+   "px": 19,
    "score": 11.5,
-   "frames flagged": 41,
+   "frames flagged": 42,
    "peak frame": 42,
    "first": 36,
-   "last": 238
+   "last": 239
   },
   {
    "box": [
-    81,
-    438,
-    88,
-    442
-   ],
-   "px": 23,
-   "score": 9.2,
-   "frames flagged": 37,
-   "peak frame": 172,
-   "first": 101,
-   "last": 188
-  },
-  {
-   "box": [
-    386,
-    319,
-    397,
-    325
-   ],
-   "px": 24,
-   "score": 8.8,
-   "frames flagged": 31,
-   "peak frame": 250,
-   "first": 43,
-   "last": 251
-  },
-  {
-   "box": [
-    705,
-    452,
-    710,
-    461
+    601,
+    299,
+    606,
+    304
    ],
    "px": 20,
-   "score": 8.4,
-   "frames flagged": 8,
-   "peak frame": 213,
-   "first": 210,
-   "last": 217
+   "score": 11.4,
+   "frames flagged": 44,
+   "peak frame": 163,
+   "first": 46,
+   "last": 166
+  },
+  {
+   "box": [
+    1031,
+    264,
+    1034,
+    279
+   ],
+   "px": 30,
+   "score": 11.3,
+   "frames flagged": 23,
+   "peak frame": 190,
+   "first": 110,
+   "last": 196
+  },
+  {
+   "box": [
+    583,
+    545,
+    589,
+    554
+   ],
+   "px": 27,
+   "score": 10.6,
+   "frames flagged": 54,
+   "peak frame": 119,
+   "first": 28,
+   "last": 243
+  },
+  {
+   "box": [
+    716,
+    535,
+    718,
+    547
+   ],
+   "px": 20,
+   "score": 10.3,
+   "frames flagged": 13,
+   "peak frame": 185,
+   "first": 181,
+   "last": 193
+  },
+  {
+   "box": [
+    565,
+    547,
+    567,
+    556
+   ],
+   "px": 15,
+   "score": 7.8,
+   "frames flagged": 11,
+   "peak frame": 16,
+   "first": 12,
+   "last": 223
   },
   {
    "box": [
@@ -418,8 +460,8 @@
     376,
     228
    ],
-   "px": 18,
-   "score": 8.1,
+   "px": 16,
+   "score": 7.3,
    "frames flagged": 7,
    "peak frame": 248,
    "first": 245,
@@ -427,73 +469,31 @@
   },
   {
    "box": [
-    533,
-    220,
-    541,
-    224
+    38,
+    707,
+    43,
+    713
    ],
-   "px": 15,
-   "score": 7.7,
-   "frames flagged": 32,
-   "peak frame": 196,
-   "first": 52,
-   "last": 198
+   "px": 16,
+   "score": 6.6,
+   "frames flagged": 20,
+   "peak frame": 170,
+   "first": 154,
+   "last": 173
   },
   {
    "box": [
-    643,
-    579,
-    660,
-    587
+    48,
+    701,
+    54,
+    706
    ],
-   "px": 31,
-   "score": 7.6,
-   "frames flagged": 22,
-   "peak frame": 223,
-   "first": 13,
-   "last": 229
-  },
-  {
-   "box": [
-    552,
-    542,
-    559,
-    546
-   ],
-   "px": 15,
-   "score": 7.2,
-   "frames flagged": 11,
-   "peak frame": 188,
-   "first": 182,
-   "last": 192
-  },
-  {
-   "box": [
-    546,
-    245,
-    548,
-    261
-   ],
-   "px": 18,
-   "score": 5.2,
-   "frames flagged": 9,
-   "peak frame": 229,
-   "first": 224,
-   "last": 232
-  },
-  {
-   "box": [
-    397,
-    312,
-    401,
-    319
-   ],
-   "px": 19,
-   "score": 4.9,
-   "frames flagged": 14,
-   "peak frame": 111,
-   "first": 99,
-   "last": 114
+   "px": 16,
+   "score": 5.5,
+   "frames flagged": 33,
+   "peak frame": 182,
+   "first": 103,
+   "last": 251
   }
  ]
 }

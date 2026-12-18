@@ -2761,3 +2761,108 @@ Human interventions 39.
 
 **Run:** the two commands above. `audio/postfilter/twelve-months-cut-deslopped.wav` is the video's audio from rough
 cut 3 on.
+
+## 52. 2026-12-18 — The video notes on rough cut 2: the stills, the moving takes and the pilot's line (GPU: FLUX.2, LTX-2.3, LongCat; CPU)
+
+Human interventions 39; production log 50.
+
+**What the notes found** (rough cut 2's frames, and each clip's mean change a frame, 0-255, at 320x184):
+
+- TM05 (`tm05_arrive` s1227 from `tm05_arrive_lead` s1228): the lead close to the camera, the four at the porch as
+  tall as its doors; the clip walked them up onto the porch where the steps were not.
+- TM06, TM07, TM11, TM18, TM26: every one locked off. `config/shot_clips.json` puts "A locked-off shot on a tripod:
+  the camera does not move, zoom or pan." before every prompt (round 1's takes slid and pushed in where nothing
+  should move), and the loops (`_l`) hold still by design. `g1a_l` 0.12, `shirt_lit_l` 0.21, `c1_v03_2` 0.36; the C1s
+  move only their people (`c1_v01` 2.7, `c1_v07` 2.2). G1e (TM53, TM61, 3.3 and 5.1 s) and G1f (TM73, 4.7 s) are the
+  same kind of tree shot, held as long: they get the same fix, unasked (marked).
+- TM12 (`g3_slot_2` s1227): the take holds still for its first 21 frames (0.07-0.78 a frame), then the envelope moves.
+- TM19 (`hang_twin` s1225): the hand lifts the lantern up out of the picture. TM61 (`hang_pilot_dark` s1226): from
+  1.0 s the handle's top is in the air under the branch. The other hanging inserts (TM10, TM12, TM14, TM25, TM53),
+  checked at their in-point, middle and last frame: each lantern's handle on the branch.
+
+**Run `m5_fix_a`** (`scripts/comfy_batch.sh m5_fix_a '.venv/bin/python -I scripts/stills.py --stage m5_fix'
+'.venv/bin/python -I scripts/shot_clips.py --group m5_motion' '.venv/bin/python -I scripts/lipsync_faces.py --config
+config/lipsync_verse/v06_open.json --takes-only' > log/render_logs/m5_fix_a.out`): 2026-12-18 02:14:39 to 02:50:53,
+2174 s; GPU 274.8 Wh (mean 455 W, peak 583 W, peak 32.1 GB), UPS 390.0 Wh (mean 616 W, peak 837 W; 40 samples failed); lowest
+available RAM 23.1 GB, peak swap 5.3 GB, peak VRAM 31.3 GB; 36.2 GB available after. The 12 stills 1371 s (165.9 Wh),
+the 15 clips 375 s (52.3 Wh, 23-31 s a take), the pilot's take 404 s (56.2 Wh).
+
+**The stills** (FLUX.2 [dev] edits, 1536x864; stage `m5_fix`; `config/picks.json` "stills"):
+
+| Item | Pick | Why; the others |
+| --- | --- | --- |
+| tm05_arrive_2 (set_old_house, cast_backs5, prop_lantern) | s1225, fixed | The five from behind halfway up the path, one lantern each (the pilot's in front of him), feet on the flat path, heads level with the porch roof but well in front of it: with the people 1.75 m and the porch posts 2.8 m, the two agree on a camera 1.3 m up. It hung the tree's lantern lit, under a branch with nothing holding it: cleared in code (`config/set_fix.json`; `scripts/set_fix.py fix tm05_arrive_2_s1225`), the night to its right mirrored in; G1a lights the tree's first lantern in the next shot. s1226 heads at the first-floor windows' tops and the house close behind: the same giants; s1227 a sixth person, the lead with two lanterns; s1228 four, at the porch, as tall as its doors. |
+| hang_twin_hook (hang_twin) | s1226 | The wire handle hooked over the branch at 1:1, the lantern hanging from it; her open hand below in the dove-grey sleeve, empty. s1225 her hand still grips the branch and the handle; s1227 the hook under the branch, unclear; s1228 the handle hooked on a twig. |
+| hang_pilot_dark_hook (hang_pilot_dark) | s1226 | The handle over the branch's knot, the lit lantern among the dark ones; his open hand below in the black sleeve. s1225 the hand still holds the handle; s1227 the hook into the branch's underside; s1228 hung from a blurred twig. |
+
+**The moving takes** (LTX-2.3, 121 frames, each with its own camera sentence in place of the default; group
+`m5_motion`; `review/m4/clips/<id>_takes.jpg`, `review/m4/clips/clip_check.json`):
+
+| Clip | Pick | Why; the others |
+| --- | --- | --- |
+| c1_v01_m (TM06; "dolly forward") | s1225, frames 0-85 | The five sway and edge toward the doors while the picture drifts and, from 40, eases back (clip_check: 149 px, scale 0.78 by the end); backs only to 80, where the maintainer starts to turn her head (her profile from 86, not used). s1226 the lead turns his face to the camera, and from 85 everyone lifts their lanterns overhead, a sixth hanging at the top right; s1227 barely moves (12 px). |
+| c1_v03_m (TM11; "track left to right") | s1227 | The camera pulls back as the five walk up the path to the door, the lead's hand on the pilot's shoulder, backs only (177 px, 0.86). s1225 the house's windows go dark at 60 and come back; s1226 tracks right and pushes in until the lead leaves the picture at 45, the maintainer's face in profile from 60. |
+| c1_v07_m (TM26; "push in, drift left") | s1227 | A smooth push-in past the pilot's cap onto ChatGPT and the twin at the doors (697 px; the lead leaves at 55), the twin's cheek at the edge of her profile from 70. s1225 pulls back and the five swap places at 85-100, the twin's head a child's size; s1226 ChatGPT turns round to the camera. |
+| g1a_m (TM07; "glide in, drift left") | s1227 | A slow push-in on the tree (scale 1.40), the lantern hanging by its handle from the branch throughout. s1225 a figure leaps through the picture and the lantern goes; s1226 a branch sweeps across the lens. |
+| shirt_lit_m (TM18; "creep forward; the gust lifts the sleeves") | s1227, from 0.32 s | The gust swings the shirt out on its hanger and back, snow blowing in across the hall; it never leaves the hook, its damp patches blue. The camera holds (18 px): the shirt's motion is the move. s1225 the shirt flies off the hook and back; s1226 it floats free in the hall, arms out as if worn: rejected. |
+
+**The pilot's line** (TM20, `v06_open`; human interventions 39: "TM20: don't give the line to Gemini, the voice
+doesn't match the singer. maybe Copilot?"): `config/verse_clips.json` gives "my true love gave to me:" (85.03-87.05 s)
+and "FIVE HUNDREDS!" (89.2-90.75 s) to the pilot, driven by the lead stem in those spans only, prompt "sings a
+Christmas carol"; the twin is the base take's, singing with the choir; the pilot no longer hums the bass there.
+Take `copilot_part` s1225 (480x1168 from the crop [819, 136, 1059, 720] x2; 325 s, mattes 15 s, props 49 s): mouth shut
+before 85.0 s and through ChatGPT's "six degraded", singing his line, wide open on "FIVE HUNDREDS!"; the cap, goggles
+and white scarf as the cast.
+
+**Run `m5_fix2`** (`scripts/comfy_batch.sh m5_fix2 '.venv/bin/python -I scripts/shot_clips.py --group m5_fix2' >
+log/render_logs/m5_fix2.out`; 02:51:14 to 02:57:00): 15 clips, 344 s; GPU 43.6 Wh (mean 455 W, peak 582 W, peak
+32.0 GB), UPS 59.4 Wh (mean 602 W, peak 774 W; 15 samples failed); lowest available RAM 29.5 GB, peak swap 6.1 GB, peak
+VRAM 31.2 GB; 36.1 GB available after.
+
+| Clip | Pick | Why; the others |
+| --- | --- | --- |
+| tm05_arrive_2 (TM05; 121 frames; the camera follows at walking pace) | s1226, frames 0-100 | The five walk away up the flat path, the camera behind them, smaller as they go and short of the steps at the end; their heads stay below the porch roof, and the porch and the people agree on a camera about 1.35 m up. All three takes alike; s1226 eases in, s1227 jolts at 20 (clip_check 50 px), s1225 creeps in 5%. |
+| hang_twin_hook (TM19; 73 frames) | s1225, frames 0-50 | Her open hand under the hooked lantern draws away at 20-30; the lantern swings on its handle, still over the branch, and settles by 50. s1226 alike, the hand gone by 18 and the lantern barely moving; s1227 the hand comes back and takes hold of it. |
+| hang_pilot_dark_hook (TM61; 73 frames) | s1226, frames 0-50 | His open hand flicks up and nudges the lantern from below at 20, lets go; it swings and hangs from the branch's knot among the dark ones. s1225 the arm flies up out of the picture at 36; s1227 the lit lantern turns dark. |
+| g1e_m (TM43, TM53, TM61; unasked) | s1227, x0.94 | A push-in toward the broken branch, the dark lanterns turning on it, some on the snow (scale 1.79). s1225 and s1226 a dark figure walks through the picture carrying a lantern. |
+| g1f_m (TM73; unasked) | s1227 | The camera drifts along the fallen trunk toward the porch, its crown full of lanterns on the roof, the porch's hanging from it (scale 1.17). s1225 travels so far that the crown leaves the roof; s1226 alike, rougher at 40. |
+
+**Masks** (human interventions 39: "Check masks throughout, but particularly: TM15, TM20, TM68"; `scripts/mask_scan.py`
+on every clip, its sheets in `review/m4/mask_scan/`):
+
+- **TM20** (`v06_open`): the worst spot of all 13 clips (4411) was the lead's coat at the frame's left edge, cut off
+  straight down: "follow" moves his take up to 50 px right with his base, and his take's coat ran out to its crop's
+  edge. New matte option `"follow_band"` (`scripts/lipsync_faces.py`, set through `scripts/verse_clips.py`): over 72
+  px inside the moved take's edge, on the side named, the take fades into the base's own frame and the matte takes in
+  the base's person; the seam is gone, and a faint outline along the coat stays (877). With the twin's take gone, the
+  twin's lantern, hanging in front of ChatGPT and the maintainer, was drawn by both their takes a few px off the base's:
+  a dark notch beside the bells (3229). An `"under"` point on it for ChatGPT's take alone moved the fault to its right
+  edge (3634); on both takes, with 12 px round it for his and 10 for hers (`"under_ring"`, now passed through by
+  `scripts/verse_clips.py`), the notch went and the right edge's doubled rim fell to 1483, a pale sliver beside it
+  where his take, aligned to the base, moves up to 17 px; with 20 px round it for his, to 728, a faint pale edge at
+  the lantern's top right late in the clip. That region (130 by 180 px round the lantern) changes from frame to frame
+  by 1.61 levels, against the base's 1.47 and rough cut 2's 1.65, and stands 3.99 levels from the base, against rough
+  cut 2's 8.41. The pilot sings in the composite: his mouth on the line, closed between.
+- **TM15** (`v05_open`): the lead's knuckles' outline on the maintainer's scarf (259): `"include"` lays his hand there
+  from his take alone, feathered; gone. The bottom edge's 2-row line (411): a `"keep"` strip of the bottom 5 rows
+  brought back the base's hand under his coat as a pink strip (1750), so it went again and the line stays. After: 21
+  spots, the worst the bottom edge's line (410, dark on dark), then two faint lines on coats (225, 212).
+- **TM68** (`v12_shout`): clean by every measure: the mask scan finds one spot (37); the matte's edge changes from frame
+  to frame less than the base does there (3.45 against 4.34 levels a frame); the pilot's white scarf by the lead's hair,
+  which flickered in round 1, holds (white pixels as the base's within 2%). Nothing changed. What the human saw there is
+  asked in the report.
+- **The rest**, as production logs 43 and 46 left them: TM66's notch in the twin's hair (1840), TM49's straight seam
+  down the lead's coat at his crop's edge (906) and grey smudge above his hair (950), TM30's (787), TM58's (521), TM08's
+  (474). Not changed this round.
+
+**Runs** (`scripts/power_run.sh`, CPU): each clip `.venv/bin/python -I scripts/lipsync_faces.py --config
+config/lipsync_verse/<id>.json --composite-only`, then `.venv/bin/python -I scripts/breath_puffs.py --config ...
+--video <out>/comp_s1225.mp4`, then `scripts/mask_scan.py v05_open v06_open` (28 s). `m5_comp_fix`, both clips (794 s;
+GPU 3.6 Wh; UPS 32.2 Wh; lowest available RAM 27.0 GB); `m5_comp_fix2`, both (773 s; GPU 3.4 Wh; UPS 30.9 Wh; 25.1 GB);
+`m5_comp_fix3`, verse 6 (446 s; GPU 1.9 Wh; UPS 17.8 Wh; 25.6 GB); `m5_comp_fix4`, verse 6 (452 s; GPU 2.0 Wh; UPS
+18.2 Wh; 27.0 GB). Rough cut 2's composites are archived in `archive/lipsync/<out>/comp_rough_cut_2/`, the tries in
+`comp_m5_try1/` to `comp_m5_try3/` (verse 5: `comp_m5_try1/`). The before and after, crops at 1:1 and larger:
+`review/m5/masks_tm15_tm20.jpg`.
+
+**Run:** the commands above; the picks in `config/picks.json`; the prompts in `log/prompts/stills/`,
+`log/prompts/clips/` and `log/prompts/lipsync/`, by the scripts.

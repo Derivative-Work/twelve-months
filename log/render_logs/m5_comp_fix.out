@@ -1,0 +1,22 @@
+=== 02:57:19 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v06_open.json --composite-only
+tracked copilot_part: {"in front (base people)": [], "shift x": [-5.3, 0.6], "shift y": [0.6, 2.3], "frames aligned by ECC": 153, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 309591, "behind px from the face take, in view": 1212750, "behind px inpainted, in view": 184902, "mean IoU base/face": 0.941, "min IoU": 0.887, "grown px (all frames)": 377674}
+tracked chatgpt_part: {"in front (base people)": [], "shift x": [-11.6, 17.2], "shift y": [-1.1, 3.7], "frames aligned by ECC": 173, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 284351, "behind px from the face take, in view": 1569442, "behind px inpainted, in view": 308932, "mean IoU base/face": 0.868, "min IoU": 0.79, "grown px (all frames)": 52410, "closed px (all frames)": 80204}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 7, "behind px from the faces behind, as their takes": 31069, "behind px from other frames": 767055, "behind px from the face take, in view": 168276, "behind px inpainted, in view": 729884, "mean IoU base/face": 0.642, "min IoU": 0.565, "grown px (all frames)": 20466}
+tracked claude_part_bs: {"in front (base people)": [], "shift x": [-6.2, 13.7], "shift y": [0.7, 6.0], "frames aligned by ECC": 80, "behind px from the faces behind, as their takes": 430850, "behind px from other frames": 683481, "behind px from the face take, in view": 1501773, "behind px inpainted, in view": 1300641, "follow x": [-64.0, 3.1], "follow y": [-12.0, 4.0], "follow band px (all frames)": 10229964, "mean IoU base/face": 0.961, "min IoU": 0.901, "grown px (all frames)": 141670}
+composite: assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4 (252 frames)
+=== 03:04:43 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v06_open.json --video assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225.mp4
+assets/gen/lipsync/faces/verse_06/v06_open/comp_s1225_puffs.mp4 (252 frames, 0 puffs)
+=== 03:04:52 .venv/bin/python -I scripts/lipsync_faces.py --config config/lipsync_verse/v05_open.json --composite-only
+tracked copilot_hum: {"in front (base people)": [3], "shift x": [-1.0, 2.4], "shift y": [-3.7, 5.4], "frames aligned by ECC": 147, "behind px from the faces behind, as their takes": 0, "behind px from other frames": 7686, "behind px from the face take, in view": 430535, "behind px inpainted, in view": 311107, "mean IoU base/face": 0.953, "min IoU": 0.906, "grown px (all frames)": 0}
+tracked oss_psyll: {"in front (base people)": [], "shift x": [0.0, 0.0], "shift y": [0.0, 0.0], "frames aligned by ECC": 0, "behind px from the faces behind, as their takes": 247895, "behind px from other frames": 68438, "behind px from the face take, in view": 558274, "behind px inpainted, in view": 676683, "mean IoU base/face": 0.933, "min IoU": 0.864, "grown px (all frames)": 77655}
+tracked claude: {"in front (base people)": [3], "shift x": [-1.9, 0.7], "shift y": [-2.6, 1.5], "frames aligned by ECC": 85, "behind px from the faces behind, as their takes": 393141, "behind px from other frames": 1048234, "behind px from the face take, in view": 1127603, "behind px inpainted, in view": 492126, "mean IoU base/face": 0.937, "min IoU": 0.873, "grown px (all frames)": 142692}
+composite: assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4 (172 frames)
+=== 03:10:20 .venv/bin/python -I scripts/breath_puffs.py --config config/lipsync_verse/v05_open.json --video assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225.mp4
+copilot on bass: 3 puffs
+assets/gen/lipsync/faces/verse_05/v05_open/comp_s1225_puffs.mp4 (172 frames, 3 puffs)
+Memory: lowest available 27.0 GB, peak swap 4.6 GB, peak VRAM 0.3 GB
+Power, whole run: 794 s; GPU 3.646 Wh, mean 16.5 W, peak 20.79 W, peak 271.0 MiB; UPS 32.151 Wh, mean 145.8 W, peak 297.0 W, ONLINE
+  stage 1: 444 s; GPU 2.094 Wh, mean 17.0 W, peak 20.79 W, peak 271.0 MiB; UPS 18.169 Wh, mean 147.8 W, peak 297.0 W, ONLINE
+  stage 2: 9 s; GPU 0.037 Wh, mean 16.5 W, peak 17.59 W, peak 271.0 MiB; UPS 0.355 Wh, mean 166.0 W, peak 234.0 W, ONLINE
+  stage 3: 328 s; GPU 1.436 Wh, mean 15.8 W, peak 17.56 W, peak 271.0 MiB; UPS 12.933 Wh, mean 142.2 W, peak 297.0 W, ONLINE
+  stage 4: 6 s; GPU 0.022 Wh, mean 15.9 W, peak 16.76 W, peak 271.0 MiB; UPS 0.224 Wh, mean 165.0 W, peak 261.0 W, ONLINE

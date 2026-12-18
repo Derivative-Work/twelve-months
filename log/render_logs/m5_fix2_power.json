@@ -1,0 +1,56 @@
+{
+  "name": "m5_fix2",
+  "run": {
+    "window": [
+      "2026-12-18T02:51:05-05:00",
+      "2026-12-18T02:56:49-05:00"
+    ],
+    "seconds": 344.3,
+    "gpu": {
+      "energy_wh": 43.586,
+      "samples": 345,
+      "peak_power_w": 581.92,
+      "mean_power_w": 454.5,
+      "peak_mem_mib": 31955.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 59.353,
+      "samples": 111,
+      "failed_samples": 15,
+      "peak_power_w": 774.0,
+      "mean_power_w": 602.2,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-18T02:51:14-05:00",
+        "2026-12-18T02:56:40-05:00"
+      ],
+      "seconds": 326.0,
+      "gpu": {
+        "energy_wh": 43.238,
+        "samples": 326,
+        "peak_power_w": 581.92,
+        "mean_power_w": 477.4,
+        "peak_mem_mib": 31955.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 58.517,
+        "samples": 107,
+        "failed_samples": 14,
+        "peak_power_w": 774.0,
+        "mean_power_w": 615.3,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group m5_fix2"
+    }
+  ]
+}

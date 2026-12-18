@@ -96,7 +96,11 @@ plate is made of several LongCat takes composited.
         "follow" (px) then moves the take's person, frame by frame, onto the base's (the shift that best overlaps
         them, within that many px across and half as many up and down, smoothed over time), for a base person who
         moves where the take does not (verse 6's lead leans towards the others and back); the fills behind stay as
-        they were, and what the shift brings in from outside the take's crop is the base's own person.
+        they were, and what the shift brings in from outside the take's crop is the base's own person. Its
+        "follow_band" ({"left" | "right": px}) fades the take, on that side, into the base's own frame over that many
+        px inside the edge of what the moved take still draws (at the crop's edge when it draws to it), its matte
+        taking in the base's person there: verse 6's lead's take drew his coat out to its crop's left edge, and moved
+        right with him, the coat was cut off straight down there, snow beside it (human interventions 39).
         A matte's "close" (px) closes the band between its person and those in front, which neither the take nor the
         base filled, so the hole's fill showed (verse 8's snapper: the base draws Gemini 4 to 6 px inside his take's
         drawing of her as she leans in, a dark edge along her shoulder; Claude's take sits inside the band kept off
@@ -962,6 +966,7 @@ def tracked(cfg, out_dir, seed, base):
         if m.get("follow"):  # the take's person moved onto the base's, frame by frame (the fills behind keep the
             # take as aligned on the background): verse 6's lead, whose base leans towards the others and back
             e = follow_shift(t["b_own"][:n], t["c_own"][:n], m["follow"])
+            band, banded = m.get("follow_band", {}), 0
             t["f"] = np.stack([shifted(t["f"][i], e[i]) for i in range(n)])
             for k in ("c_own", "c_others"):
                 t[k] = np.stack([shifted(t[k][i].astype(np.uint8), e[i], nearest=True).astype(bool) for i in range(n)])
@@ -977,9 +982,23 @@ def tracked(cfg, out_dir, seed, base):
                 t["f"][i][no] = base[i, y0:y1, x0:x1][no]
                 t["c_own"][i] = (t["c_own"][i] & valid) | bo
                 t["c_others"][i] &= valid
+                for side, px in band.items():  # the band inside that edge, on the side named, continuous as dx
+                    # crosses 0 (else a band that comes and goes flickers)
+                    xx = np.arange(w, dtype=np.float32)
+                    dist = (xx - max(0, int(np.ceil(-dx))) + 1) if side == "left" else (min(w, int(np.floor(w - dx))) - xx)
+                    wb = np.clip((px - dist) / px, 0, 1) * (dist > 0)
+                    wb = np.broadcast_to(wb[None, :], (h, w)) * valid
+                    sel = wb > 0
+                    mix = (t["f"][i].astype(np.float32) * (1 - wb[..., None])
+                           + orig[i, y0:y1, x0:x1].astype(np.float32) * wb[..., None])
+                    t["f"][i][sel] = np.clip(mix[sel] + 0.5, 0, 255).astype(t["f"].dtype)
+                    t["c_own"][i] |= sel & t["b_own"][i]
+                    banded += int(sel.sum())
             t["shift"] = t["shift"][:n] + e
             t["report"]["follow x"] = [round(float(e[:, 0].min()), 1), round(float(e[:, 0].max()), 1)]
             t["report"]["follow y"] = [round(float(e[:, 1].min()), 1), round(float(e[:, 1].max()), 1)]
+            if band:
+                t["report"]["follow band px (all frames)"] = banded
         for i in range(n):
             u = t["c_own"][i] & ~t["b_front"][i] & ~(t["keep"][i] > 0.5) & ~t["b_under"][i]
             ious.append((t["b_own"][i] & t["c_own"][i]).sum() / max(1, (t["b_own"][i] | t["c_own"][i]).sum()))

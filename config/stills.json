@@ -7839,6 +7839,50 @@
       "init": "assets/gen/stills/g7_deeper/g7_deeper_s1225.png",
       "mask": "assets/gen/masks/g7_buried.png",
       "denoise": 0.92
+    },
+    "tm05_arrive_2": {
+      "stage": "m5_fix",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "set_old_house",
+        "assets/gen/refs/cast_backs5.png",
+        "prop_lantern"
+      ],
+      "_note": "TM05 again (human interventions 39: 'the singers are all too tall relative to the house, and step on an imaginary step'): tm05_arrive_lead put the lead close to the camera and the four at the porch as tall as its doors, where the clip walked them up onto the porch with no steps under them. The five now halfway up the path, nearer the camera than the porch, at the house's scale; the clip walks them toward the steps without reaching them.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same old grey-blue house with its porch, white columns, porch steps, doors and lit windows, the same pear tree, the same snow, night sky and light, except for what follows. Image 2 is a row of five studio photographs of five people seen from behind, only a reference for who they are: keep each one's hair, hat and clothes; their backdrops are not used. From left to right: a young man with glossy black hair in a charcoal overcoat and an oatmeal scarf; a broad-shouldered older man in a brown leather aviator cap and a long black overcoat; a trim man in a teal-green beanie and a camel overcoat; a woman with a long black braid, a blue-to-violet ombre scarf and a dove-grey coat; a silver-haired older woman in an olive-green waxed jacket and a patchwork scarf. Image 3 is a studio photograph, only a reference for the paper lantern: keep its design exactly. Now the five people from image 2 walk side by side in a loose row up the snowy front path, about halfway between the camera and the porch steps, much nearer the camera than the house, seen from behind, their faces turned away toward the house, each carrying a glowing paper lantern like the one in image 3 by its wire handle; all five are the same size, their feet on the snowy ground of the path, and in true proportion to the house: grown people of ordinary height beside a two-storey house, their heads far below the porch roof; from one low branch of the pear tree hangs a single paper lantern like the one in image 3, unlit and dark"
+    },
+    "hang_twin_hook": {
+      "stage": "m5_fix",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "hang_twin"
+      ],
+      "_note": "G1, TM19 (May; human interventions 39: 'where is that lantern going'): every hang_twin take lifted the lantern on top of a higher branch or took it away. An edit of the hang_twin pick with the lantern already hooked and the hand letting go, so the clip has only the hand to draw away.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same glowing lanterns nearby, the same house behind, the same snow, night sky and light, the same glowing lantern and the same hand in the same dove-grey wool coat sleeve, except for what follows. Now the glowing lantern hangs from the snowy branch by its own arched wire handle: the handle is hooked right over the top of the branch, the branch holding its weight, and the lantern hangs straight down below the branch; the hand has just let go of it and is open just below and beside the lantern, fingers loose, not touching the wire handle or the lantern; still only the hand and the sleeve in the picture, nobody's head or face"
+    },
+    "hang_pilot_dark_hook": {
+      "stage": "m5_fix",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "hang_pilot_dark"
+      ],
+      "_note": "G1, TM61 (October; human interventions 39: 'lantern hanging in thin air'): hang_pilot_dark s1226's lantern hangs below the branch with its handle on nothing. An edit of the hang_pilot_dark pick with the lantern already hooked and the hand letting go.",
+      "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same dark unlit lanterns nearby and the broken branch, the same house behind, the same snow, night sky and light, the same glowing lantern and the same older man's hand in the same long black wool overcoat sleeve, except for what follows. Now the glowing lantern hangs from the snowy branch by its own arched wire handle: the handle is hooked right over the top of the branch, the branch holding its weight, and the lantern hangs straight down below the branch; the hand has just let go of it and is open just below and beside the lantern, fingers loose, not touching the wire handle or the lantern; still only the hand and the sleeve in the picture, nobody's head or face"
     }
   }
 }
