@@ -17,11 +17,16 @@ events on the cut's clock, each lip-synced verse clip read by its event's take t
 the take's voices; an event's "title" drawn over its footage.
 Rough cut 5 on (production log 55): the fact cards (config/fact_cards.json, named by the cut's "fact_cards"), one per
 incident where it first comes up, each held its reading time (human interventions 42; decisions 25).
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6]
+Rough cut 7 on (production log 57): the cards (the title, the month and fact cards, the slates' cards, the end cards)
+drawn as carol cards that land and blow away (scripts/carol_cards.py, config/cards.json, named by the cut's "cards").
+Every cut: the words on the surfaces read the clip frame ffmpeg shows (clip_frame), and a pan's crop is one even
+position in both (pan_x, pan_filter) (human interventions 44: the lettering jumped).
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7]
 """
 import glob
 import hashlib
 import json
+import math
 import subprocess
 import sys
 import textwrap
@@ -38,7 +43,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -47,6 +52,9 @@ WORK = ROOT / "renders/rough" / V
 OUT = ROOT / "review/m5"
 FONT = "/usr/share/fonts/truetype/dejavu/"
 FACTS = json.load(open(ROOT / CFG["fact_cards"])) if CFG.get("fact_cards") else None
+CARDS = bool(CFG.get("cards"))  # the carol cards (rough cut 7 on)
+if CARDS:
+    import carol_cards as cc  # noqa: E402
 KIND = {"A": ("AUDIO", (232, 84, 72)), "C": ("CODE", (240, 178, 40)), "R": ("CHECK", (76, 170, 232)),
         "G": ("GAP", (204, 96, 204))}
 
@@ -63,6 +71,24 @@ def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode:
         sys.exit(f"failed: {' '.join(map(str, cmd))}\n{r.stderr[-2000:]}")
+
+
+def clip_frame(inp, k, speed=1.0):
+    """The clip frame the cut shows at its frame k: ffmpeg's accurate seek starts on the first frame at or after the
+    in-point (an in-point on a half frame, 1.7 s = 42.5, starts on 43; round() went to 42 and every other frame lagged
+    one behind: human interventions 44), then steps by speed."""
+    return math.ceil(inp * FPS - 1e-6) + int(k * speed + 0.5)
+
+
+def pan_x(x0, x1, k, n):
+    """A pan's crop at frame k of n: an even pixel, computed the same here and in ffmpeg (pan_filter). Flooring
+    420 * k / 105 in floating point gave one even pixel less on some frames than ffmpeg's crop, a 2 px jump (TM02)."""
+    return 2 * int((x0 + (x1 - x0) * min(k / n, 1)) / 2 + 1e-4)
+
+
+def pan_filter(x0, x1, n):
+    return (f"crop=ih*16/9:ih:x=2*trunc(({x0}+({x1}-{x0})*min(n/{n}\\,1))/2+0.0001):y=0,"
+            f"scale={W}:{H},setsar=1")
 
 
 def tc(t):
@@ -201,7 +227,7 @@ def lettering(ev, n, inp, src):
             if seq:
                 raw_cf = seq[k % len(seq)]
             else:
-                raw_cf = round(inp * FPS + k * speed)
+                raw_cf = clip_frame(inp, k, speed)
                 raw_cf = raw_cf % wrap if wrap else raw_cf
             cf = min(max(raw_cf, lo), hi)
             gain = float(np.clip((raw_cf - show[0] + 1) / show[1], 0, 1)) if show else 1.0
@@ -209,9 +235,7 @@ def lettering(ev, n, inp, src):
             if pan:
                 ih = 672  # the street plate's height (1920x672)
                 cw = int(ih * 16 / 9)
-                x = pan[0] + (pan[1] - pan[0]) * min(k / FPS / (n / FPS), 1)
-                xi = int(x) - int(x) % 2
-                q = (q - [xi, 0]) * [W / cw, H / ih]
+                q = (q - [pan_x(pan[0], pan[1], k, n), 0]) * [W / cw, H / ih]
             return let.apply(fr, q, gain)
         out.append(fx)
     return out
@@ -302,10 +326,9 @@ def segment(i, ev, n, sink):
         vf = []
         if "speed" in opts:
             vf.append(f"setpts=(PTS-STARTPTS)/{opts['speed']}")
-        if "pan" in opts:  # a 16:9 window moving across a wide plate
-            x0, x1 = opts["pan"]
-            d = n / FPS
-            vf.append(f"crop=ih*16/9:ih:x={x0}+({x1}-{x0})*min(t/{d:.3f}\\,1):y=0,scale={W}:{H},setsar=1")
+        if "pan" in opts:  # a 16:9 window moving across a wide plate, by frame number (pan_x)
+            assert "speed" not in opts and not inp, "a pan counts the clip's frames from its first"
+            vf.append(pan_filter(*opts["pan"], n))
         else:
             vf.append(fit)
         vf += [f"fps={FPS}", "tpad=stop_mode=clone:stop_duration=60"]
@@ -327,7 +350,7 @@ def centered(d, y, text, f, fill):
     d.text(((W - w) / 2, y), text, font=f, fill=fill)
 
 
-def draw_slate(d, sl):
+def draw_slate(d, sl, carol=False):
     style, lines = sl["style"], sl["lines"]
     if style == "legend":
         y = 90
@@ -350,7 +373,7 @@ def draw_slate(d, sl):
     elif style == "title":
         centered(d, 270, lines[0], font("DejaVuSerif-Bold.ttf", 64), (245, 238, 220))
         centered(d, 360, lines[1], font("DejaVuSerif.ttf", 44), (245, 238, 220))
-    elif style == "card":  # one line at 330, as before; more lines centred round it (rough cut 6's end cards)
+    elif style == "card" and not carol:  # one line at 330, as before; more lines centred round it (rough cut 6's end cards)
         for k, ln in enumerate(lines):
             centered(d, 330 + (k - (len(lines) - 1) / 2) * 54, ln, font("DejaVuSerif.ttf", 36), (245, 238, 220))
     elif style == "gap":
@@ -494,12 +517,42 @@ def draw_notes(d, notes, bottom=H - 14, most=9):
         y += 25
 
 
-def layer(ev, label, card, notes, tm65_phase, fact=None):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+def carol_cards(evs, starts, facts, card_len):
+    """Every card as a carol card (rough cut 7 on): the title (there from the first frame, gone with its shot), each
+    month's card (2.4 s from its verse, then blown away), the fact cards (their windows, then blown away), the
+    slates' cards (there on the cut to black, or landing after another card; gone with the slate, a short slate's
+    blown away over the next shot)."""
+    enter, ex = round(cc.CFG["enter_s"] * FPS), round(cc.CFG["exit_s"] * FPS)
+    out = []
+    for i, ev in enumerate(evs):
+        a, b = starts[i], starts[i + 1]
+        if "title" in ev:
+            out.append(cc.Card("title", {"lines": ev["title"]}, a, b - ex, 0, "title", f"title{i}"))
+        if "card" in ev:
+            out.append(cc.Card("month", {"month": ev["card"][0], "count": ev["card"][1]}, a, a + card_len, enter,
+                               "bottom", f"month{i}"))
+        if ev["src"] == "slate" and ev["slate"]["style"] == "card":
+            hold = b - ex if b - a >= 2 * FPS else b  # a short slate (TM29, 1.27 s) keeps its card to the cut
+            after = i > 0 and evs[i - 1]["src"] == "slate" and evs[i - 1]["slate"]["style"] == "card"
+            out.append(cc.Card("slate", {"lines": ev["slate"]["lines"]}, a, hold, enter if after else 0, "center",
+                               f"slate{i}"))  # on a cut it is simply there; after another card it lands
+    for x in facts:
+        out.append(cc.Card("fact", x, x["a"], x["b"], enter, "bottom", x["id"]))
+    return out
+
+
+def layer(ev, label, card, notes, tm65_phase, fact=None, cards=(), f=0):
+    if cards:
+        canvas = np.zeros((H, W, 4), np.float32)
+        for c in cards:
+            c.draw(canvas, f)
+        im = cc.to_image(canvas)
+    else:
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     if ev["src"] == "slate":
-        draw_slate(d, ev["slate"])
-    if "title" in ev:
+        draw_slate(d, ev["slate"], CARDS)
+    if "title" in ev and not CARDS:
         draw_title(d, ev["title"])
     if card:
         draw_card(d, card)
@@ -512,7 +565,11 @@ def layer(ev, label, card, notes, tm65_phase, fact=None):
     d.text((18, 38), label, font=F_SMALL, fill=(200, 200, 200))
     if fact:
         top = draw_fact(d, fact)
-    draw_notes(d, notes, *((top - 10, 5) if fact else (CARD_Y - 10, 5) if card else (H - 14, 9)))
+    low = [c.top for c in cards if c.pos == "bottom"]
+    if low:
+        draw_notes(d, notes, min(low) - 10, 5)
+    else:
+        draw_notes(d, notes, *((top - 10, 5) if fact else (CARD_Y - 10, 5) if card else (H - 14, 9)))
     return im
 
 
@@ -561,6 +618,9 @@ def main():
     facts = fact_windows(evs, starts, card_len)
     for x in facts:
         cut_points |= {x["a"], x["b"]}
+    cards = carol_cards(evs, starts, facts, card_len) if CARDS else []
+    for c in cards:  # each frame a card moves on is a span of its own
+        cut_points |= {c.a, c.a + c.enter, c.hold_end, c.end} | set(c.frames())
     cuts = sorted(p for p in cut_points if f0 <= p <= f_end)
     lines = ["ffconcat version 1.0"]
     for a, b in zip(cuts, cuts[1:]):
@@ -574,7 +634,10 @@ def main():
         phase = sum(a >= m for m in tm65[i]) if i in tm65 else -1
         active = [n for n in notes if n["a"] <= a < n["b"]]
         fact = next((x for x in facts if x["a"] <= a < x["b"]), None)
-        im = layer(ev, resolve(ev)[4] + fx_label(ev), card, active, phase, fact)
+        if CARDS:
+            card = fact = None
+        im = layer(ev, resolve(ev)[4] + fx_label(ev), card, active, phase, fact,
+                   [c for c in cards if c.visible(a)], a)
         h = hashlib.sha1(im.tobytes()).hexdigest()[:16]
         p = WORK / f"overlay/{h}.png"
         if not p.exists():

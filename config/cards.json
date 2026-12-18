@@ -1,0 +1,24 @@
+{
+ "_doc": "The cards, drawn as printed carol cards (human interventions 44; decisions 27; scripts/carol_cards.py): opaque paper with its grain (seeded from config/seeds.json main and the card's id), square corners, a printed double rule, a drop shadow; each lands on the wind from the left and, when it is done, blows away to the right, as the snow drifts (scripts/cut_fx.py Snow, wind +12 px/s). 'head' and 'body' name the faces (assets/fonts/, each OFL with its OFL.txt; the human picks: review/m5/card_faces.jpg); weights apply to variable faces. Timings in seconds.",
+ "head": "imfellenglish",
+ "body": "librecaslontext",
+ "faces": {
+  "imfellenglish": {"name": "IM Fell English", "roman": "assets/fonts/imfellenglish/IMFeENrm28P.ttf", "italic": "assets/fonts/imfellenglish/IMFeENit28P.ttf", "bold": null, "scale": 1.08},
+  "librecaslontext": {"name": "Libre Caslon Text", "roman": "assets/fonts/librecaslontext/LibreCaslonText[wght].ttf", "italic": "assets/fonts/librecaslontext/LibreCaslonText-Italic[wght].ttf", "bold": 700, "scale": 0.92},
+  "ebgaramond": {"name": "EB Garamond", "roman": "assets/fonts/ebgaramond/EBGaramond[wght].ttf", "italic": "assets/fonts/ebgaramond/EBGaramond-Italic[wght].ttf", "bold": 600, "scale": 1.08},
+  "sortsmillgoudy": {"name": "Sorts Mill Goudy", "roman": "assets/fonts/sortsmillgoudy/SortsMillGoudy-Regular.ttf", "italic": "assets/fonts/sortsmillgoudy/SortsMillGoudy-Italic.ttf", "bold": null, "scale": 1.02},
+  "alegreya": {"name": "Alegreya", "roman": "assets/fonts/alegreya/Alegreya[wght].ttf", "italic": "assets/fonts/alegreya/Alegreya-Italic[wght].ttf", "bold": 700, "scale": 1.0},
+  "fraunces": {"name": "Fraunces", "roman": "assets/fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf", "italic": "assets/fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf", "bold": 600, "scale": 0.94},
+  "dejavuserif": {"name": "DejaVu Serif (rough cuts 1-6)", "roman": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", "italic": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", "bold": null, "scale": 0.9}
+ },
+ "paper": [243, 235, 216],
+ "back": [232, 223, 202],
+ "ink": [38, 28, 22],
+ "ink2": [104, 86, 70],
+ "rule": [122, 98, 74],
+ "shadow": {"dx": 6, "dy": 9, "blur": 7, "opacity": 0.55},
+ "enter_s": 0.28,
+ "exit_s": 0.8,
+ "bottom_margin": 40,
+ "fact_width": 900
+}

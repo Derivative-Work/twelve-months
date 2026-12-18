@@ -528,3 +528,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Effect:** production log 56: the interlude's card quotes GitHub (the Aug 17 post; every monthly report since May);
   GitHub's statements on the target read again, newest first; the end cards set for a release before January (the
   brief's branch C), the second one corrected to the November report (decisions 26).
+
+## 44. 2026-12-18 — Carol cards that blow away; other serifs; the lettering's jumps; TM75 nearer the tree
+
+- **What:** after rough cut 6 (production log 56): "Keep going. Let's make all of the cards (title, facts, etc.) look
+  like actual carol cards that blow away in the wind when they're done. It mostly just needs to be opaque, have shadow,
+  square corners (not rounded), and have the animation. Suggest other serif fonts that could work for this -- this one
+  seems a bit overused in this space. Also double check the composited text: it's jumping between positions in some
+  cuts (particularly bad at TM02). Make TM75 start closer to the tree so that there's more time for the tag to be
+  visible."
+- **Why:** the cards were rough placeholders (translucent, rounded, DejaVu Serif); the words on the surfaces jump in
+  some shots; TM75's tag shows for only the tilt's last moments.
+- **Effect:** production log 57.

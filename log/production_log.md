@@ -3049,3 +3049,57 @@ MB; 131 s, GPU 0.81 Wh, UPS 8.05 Wh; lowest available RAM 33.0 GB). `review/m5/r
 (0.999-1.000). By frames (149, 151, 154, 156.5, 285, 287.5, 290 and 312 s): FL over all four of the reader's lines,
 the marks above it; the three end cards centred, the widest line 971 px; the legend's name. The other cards as in rough
 cut 5 (their windows unchanged).
+
+## 57. 2026-12-18 — M5: carol cards that land and blow away; the faces to choose from; the lettering held still; TM75 nearer the tree; rough cut 7 (CPU)
+
+Human interventions 44; decisions 27; production log 56.
+
+- **The cards as carol cards** (`scripts/carol_cards.py`, new; `config/cards.json`, new): the title, the month cards,
+  the fact cards and the slates' cards (TM29, TM74, the end cards) are drawn as printed cards: opaque paper with a grain
+  (seeded from `config/seeds.json` main and the card's id), square corners, a printed double rule, a lozenge ornament,
+  dark-brown ink (no red or green), a soft drop shadow. Each lands from upwind (0.28 s: a little large, settling onto
+  its shadow) and, when its time is up, blows away to the right as the snow drifts (0.8 s: it lifts off its shadow,
+  rolls, tumbles over to its blank back and climbs out of frame). A moving card is drawn with a half-frame shutter,
+  its samples at most about 2 px apart, so it smears and never doubles. The title is there from the first frame and
+  blows off as the pan ends; a slate's card is there on the cut to black, or lands after another card (the end cards);
+  TM29's, on a 1.27 s slate, holds to the cut and blows away over TM30's first 0.8 s. TM65's caption and updates, the
+  GAP slates and the legend are not cards. `scripts/rough_cut.py` draws them when the cut names "cards" (the overlay
+  gets a span for every frame a card moves: 1010 spans, against 233).
+- **The faces** (`assets/fonts/`, new, from the google/fonts repository, each with its `OFL.txt`): IM Fell English
+  (Fell types, 1670s; heads), Libre Caslon Text (body), EB Garamond, Sorts Mill Goudy, Alegreya and Fraunces, for the
+  human to choose from (`scripts/card_faces.py` -> `review/m5/card_faces.jpg`: the title, a month card and a fact
+  card in each, and in DejaVu Serif for comparison). Rough cut 7 sets IM Fell English heads over Libre Caslon Text.
+  Ligatures are off on every card: Libre Caslon's italic sets "st" as a historical ligature ("Augu&t").
+- **The lettering held still** (`scripts/rough_cut.py`): two bugs of mine. (1) TM02's pan: the code put the words at
+  `int(420 * k / 105)` floored to an even pixel, in floating point, while ffmpeg's crop worked from the time with the
+  duration rounded to 3 decimals; on some frames they differed by an even pixel, so the words jumped 2 px against the
+  sign. Now one formula on the frame number in both (`pan_x`, `pan_filter`). (2) An in-point on a half frame (TM75's
+  1.7 s = frame 42.5; TM67's sagging banner, 3.1 s = 77.5): ffmpeg's accurate seek starts on the next whole frame (43,
+  78) and Python's `round()` rounds halves to even (42, 44, 44, 46...), so every other frame the words were one frame
+  behind the picture. Now the code reads ffmpeg's frame (`clip_frame`).
+- **TM75** starts 3.6 s into the tilt (frame 90, near the roots; it started at 1.7 s): the tag is in view from 0.56 s
+  into the shot and lettered from 0.72 s (the track starts at clip frame 108: before it the tag is a blur), 2.3 s of
+  words against 0.5 s; the tilt's last frame holds from 1.24 s (the camera has stopped; the tag barely sways).
+- **Rough cut 7** (`config/rough_cut_v7.json`, by `scripts/build_rough_cut_v7.py` from rough cut 6's): "cards" set;
+  TM75's in-point; the five CHECK marks on the cards' choices (production logs 55 and 56) dropped, the human having gone
+  on; TM02's CODE mark (the title) a CHECK mark; CHECK marks on the cards and their faces (TM06), the banner (TM67) and
+  TM75; the legend names the cut and the cards.
+
+**Runs:** a test draw of the cards over rough cut 4's and 6's frames (scratch); `.venv/bin/python -I
+scripts/card_faces.py`; `.venv/bin/python -I scripts/build_rough_cut_v7.py`; `scripts/power_run.sh rough_cut_v7
+'/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v7' > log/render_logs/rough_cut_v7.out` twice: the first
+(3:26.35; 212 s, GPU 1.16 Wh, UPS 11.53 Wh) drew the moving cards with three sub-frame samples, which doubled the words
+at speed, and faded the landing in, so its first frame was see-through: archived with its logs
+(`archive/review/m5/rough_cut_v7_try1.mp4`, `archive/log/render_logs/rough_cut_v7_try1*`). The second (CPU, 2:49.77,
+498% CPU, peak RSS 758 MB; 175 s, GPU 0.75 Wh, UPS 9.57 Wh; lowest available RAM 32.8 GB):
+`review/m5/rough_cut_v7.mp4` 5:26.40, 114.0 MB; `review/m5/rough_cut_v7_send.mp4` 30.1 MB (28.72 MiB); 161 events,
+1010 overlay spans, 61 marks (`review/m5/rough_cut_v7_marks.md`): AUDIO 0, CODE 9, CHECK 49, GAP 3.
+
+**Checked:** the sound against the post-filtered master by cross-correlation at 0, 60, 200 and 275 s: lag 0.0 ms
+(0.999-1.000). The lettering: every lettered shot's ffmpeg frames against the clip frame the code letters, offsets -2
+to +2 (scratch): 0 frames off in all but w_rev_banner, whose 24 are ties on still frames (MAE 1.8 against 1.8), as in
+rough cut 6; TM75 in the render itself against the clip: 0 of 77 frames off (rough cut 6: 39); TM02's ink against its
+sign's quad: x sd 0.21 px, at most 0.59 px frame to frame (rough cut 6: 0.97 px and 2.85 px). By frames (1.0, 3.56 to
+4.32, 12.72, 12.88, 116.8, 117.6, 175.72, 175.88, 271.6, 273.5 and 284 to 289.6 s; the cards at 1:1 in the test
+draws): the cards opaque on every frame, their shadows, the landing, the smear of the blow-away, the marks stacked
+above the cards, the end cards landing one after another, TM75's tag lettered.

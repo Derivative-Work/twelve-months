@@ -31,6 +31,9 @@ remixes of the holiday seeds for this release is an open question in the brief.
   domain.
 - **The generative models and node packs** (Suno, FLUX.2 [dev], LTX-2.3, LongCat-Video-Avatar 1.6 and its ComfyUI
   nodes, and any others logged) are used under their own licences and aren't offered here.
+- **The typefaces** in `assets/fonts/` (IM Fell English, Libre Caslon Text, EB Garamond, Sorts Mill Goudy, Alegreya,
+  Fraunces) are their designers', under the SIL Open Font License 1.1, each with its `OFL.txt` beside it; the cards set
+  in them are covered above.
 - **The Suno page records** in `docs/suno/` are Suno's metadata, kept as a record.
 - **Articles, posts, reports and status pages** cited on the fact cards and in the description are cited, not
   reproduced.

@@ -447,3 +447,27 @@ Human interventions 43; production log 56; `log/fact_checks/2026-12-18_cards.md`
   production traffic", the January move is one database's, and the reader draws the line.
 - **Before release:** read GitHub's blog and status page again on the day; a statement after Dec 18 (met, slipped, a
   December report) changes the cards (brief, Ending branches).
+
+## 27. 2026-12-18 — The cards as carol cards, their faces, and the lettering on ffmpeg's frames (agent, for the human)
+
+Human interventions 44; production log 57.
+
+- **The look:** a printed carol card, as asked ("opaque, have shadow, square corners (not rounded), and have the
+  animation"): cream paper with a grain, a double rule, a lozenge ornament, dark-brown ink. No red or green: the
+  guardrails keep those for nothing (no brand colours). One card style for the title, the months, the facts and the
+  slates' lines, so the cards read as one set; the month cards in tracked capitals.
+- **The animation** follows the snow's wind (`scripts/cut_fx.py` Snow, +x): a card lands from upwind and blows away
+  downwind, up and out of the frame, tumbling to its blank back. The exit starts where the card's time ends (its
+  reading time is untouched; the exit may cross the next card's landing). The title is on the first frame (music from
+  frame 0: human interventions 39). TM29's card, on a slate of 1.27 s, would get under half a second to read if it
+  blew away inside the slate, so it holds to the cut and blows across TM30's first 0.8 s, over the carolers: a CHECK
+  for the human.
+- **The faces:** six OFL serifs in `assets/fonts/` (in git, 4.1 MB, each with its licence; `LICENSE-media.md` names
+  them), for the human to pick (`review/m5/card_faces.jpg`). Rough cut 7's pick, IM Fell English heads over Libre
+  Caslon Text, for its period letterpress feel without the ubiquity of Garamond; the body in Caslon because Fell's
+  rough small sizes blur in a 1280x720 frame. A change of face is one line in `config/cards.json`.
+- **The lettering on ffmpeg's frames:** the code that letters a surface now reads the clip frame and the pan's crop as
+  ffmpeg makes them (`clip_frame`, `pan_x`, `pan_filter` in `scripts/rough_cut.py`), and a pan with a speed or an
+  in-point is refused, since the crop counts frames from the clip's first.
+- **Moving to Remotion** (decisions 24) is not done here: the cards are Pillow and OpenCV sprites on the cut's overlay,
+  enough for the rough cuts; the final design pass may move them.

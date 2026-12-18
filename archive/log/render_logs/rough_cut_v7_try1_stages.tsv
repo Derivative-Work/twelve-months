@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-18T10:38:37-05:00	2026-12-18T10:42:04-05:00	/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v7
