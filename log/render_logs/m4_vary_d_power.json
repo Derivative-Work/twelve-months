@@ -1,0 +1,56 @@
+{
+  "name": "m4_vary_d",
+  "run": {
+    "window": [
+      "2026-12-17T23:51:43-05:00",
+      "2026-12-18T00:06:51-05:00"
+    ],
+    "seconds": 907.8,
+    "gpu": {
+      "energy_wh": 124.902,
+      "samples": 908,
+      "peak_power_w": 582.39,
+      "mean_power_w": 494.8,
+      "peak_mem_mib": 32083.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 162.319,
+      "samples": 626,
+      "failed_samples": 46,
+      "peak_power_w": 837.0,
+      "mean_power_w": 691.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-17T23:51:53-05:00",
+        "2026-12-18T00:06:42-05:00"
+      ],
+      "seconds": 889.0,
+      "gpu": {
+        "energy_wh": 124.463,
+        "samples": 888,
+        "peak_power_w": 582.39,
+        "mean_power_w": 504.5,
+        "peak_mem_mib": 32083.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 161.442,
+        "samples": 620,
+        "failed_samples": 45,
+        "peak_power_w": 837.0,
+        "mean_power_w": 696.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/shot_clips.py --group vary_c"
+    }
+  ]
+}

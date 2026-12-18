@@ -2629,3 +2629,47 @@ take; in two it moves off its hook as if lifted (not picked).
 
 **Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 32 PNGs plus the
 clone and paste outputs, 48 MP4s (manifest). Group `vary_c`'s 16 clips are run `m4_vary_d` (next entry).
+
+## 49. 2026-12-18 — The B-roll's variations, group `vary_c`: the last 16 clips, 14 picked (GPU: LTX-2.3)
+
+Human interventions 38; decisions 22; production log 48.
+
+**Run `m4_vary_d`** (`scripts/comfy_batch.sh m4_vary_d '.venv/bin/python -I scripts/shot_clips.py --group vary_c' >
+log/render_logs/m4_vary_d.out`; 2026-12-17 23:51:53 to 2026-12-18 00:06:42): 48 clips (16 clips, 3 takes each,
+10-27 s a take). 908 s; GPU 124.9 Wh (mean 495 W, peak 582 W, peak 32.1 GB); UPS 162.3 Wh (mean 692 W, peak 837 W;
+46 samples failed). Lowest available RAM 27.9 GB, peak swap 4.5 GB, peak VRAM 31.3 GB; 36.0 GB available after.
+
+**Picks** (as in production log 47; `config/picks.json`, "clips"; the in-points and clean frames are rough cut 2's):
+
+| Clip | Pick | Why; the others |
+| --- | --- | --- |
+| g3_pilot_2 | s1227, from 0.4 s | One plain cream envelope pushes out under the brass flap, blank at 1:1; the older dark hand in the black sleeve waits below, then reaches up and takes it (48-66). s1225 and s1226 a letter with lines of print slides out instead. Replaces `g3`'s return in April (rough cut 1's). |
+| g3_maint_2 | s1225, from 0.3 s | One blank envelope into the maintainer's hand (olive sleeve, cream cuff); it tips off her palm onto the heap (48-58); the door holds still by phase correlation (clip_check's 24 px is the envelope). s1226 handwriting on the paper; s1227 she misses it, then a second hand at the left edge. Replaces `g3_maint` s1227, which drew a scribble at 44. |
+| g4_in_frost_l | s1225, clean frames 58-120, looped | The frosted panes and the four lanterns' blurred glows, nearly still; a dark shape like a head or a cap passes low in front of the glass at 21-57; a slow push-in in code. s1226 and s1227 a tripod walks across the window. |
+| g7_most | s1225, frames 0-41 | No take builds the drift up without a last frame: s1225 the wing's windows light up from inside from 60 (they must stay dark), s1226 pans off the house, s1227 the windows glow orange and it zooms 17%. Its first 41 frames are `g7_deeper`'s picture: October's G7 shows the drift no deeper than July's end. Marked in rough cut 2. |
+| g7_last | s1225, frames 0-37, pushed in | The same failure (s1225's first 48 frames match `g7_most` s1225's: the same seed and image). December's G7 is the same picture with a push-in in code. Marked. |
+| g8_most | s1227, from 2.9 s | Frames 72-120: the five wait, backs only, snow on their shoulders and caps, and soft mounds of snow rise in front of them to their waists, the lanterns at their feet glowing through; the picture eases back 13% over the take. s1225 the caroler in the camel coat turns into a column of snow from 24; s1226 pulls back 27% and the five shift about. |
+| g9_snow_l_2 | s1225 | The book under thick snow, both pages blank at 1:1, the pen in the gutter; held almost still (the snow layer in code adds December's flakes). s1226 and s1227 a hand reaches in to brush the page. Replaces `g9_snow_l` s1225 and its handwriting. |
+| hang_twin_2 | none | All three take the lantern away again: s1225 lifts it off the branch and out of the picture, s1226 lowers it out, s1227 carries it off. `hang_twin` s1225 stays (it sets the lantern on a higher branch). The stills have the hand holding the lantern by its handle under the branch, and LTX reads that as unhooking. |
+| hang_lead_dark_2 | s1226, frames 0-32 | The pale hand in the charcoal sleeve holds the lit lantern on the branch among the dark ones, lets go at 28 and draws back; at 32 the lantern hangs from the branch; from 34 it falls out of the picture, so the insert is cut to 1.3 s. s1225 and s1227 carry it away. |
+| hang_pilot_dark | s1226, from 0.4 s | The older hand lets go at 26 and drops away; the lit lantern hangs among the dark ones and sways to the end; a dark shoulder at the right edge at 30-40, no face. s1225 a face comes in at the right edge at 72; s1227 carries the lantern off. The rewritten prompt's only clean hang in six takes. |
+| door_burst_dec | s1225, from 0.4 s | Under the snowy banner the doors burst open at 12-14 in a blast of snow, then the hall and the shirt on its hook, blue patches; the boxes and envelopes stay. s1226 a flame-like glare in the doorway and the banner jerks; s1227 a small brown animal at the threshold at 22. |
+| door_slam_dec | s1227, from 0.85 s | The doors half open on the hall and the shirt, then shut in one frame (24-25), a hard slam; the banner, boxes and envelopes hold. s1225 an avalanche off the roof wipes the banner away and it comes back; s1226 a small figure in the hall at 12 and the banner gone at 36. |
+| door_slow_dec | s1225, from 0.9 s | Frames 22-70: both windows' light dims out, the doors creak open at 34-50 onto the hall and the shirt, then the windows' light comes back, filling down from the top like a blind. s1226 a snow cloud with a red spot in it bursts at the right; s1227 a tripod walks across. |
+| door_in_burst | s1225, from 0.5 s | From the hall, the shirt close at the right: the doors part at 14 and swing wide by 24 onto the blue snowy night, the carolers dark against it with their lanterns low, faces in shadow; they shuffle into a row by 30. s1226 a sweep of snow across the lens; s1227 the doors open less wide. |
+| door_in_slam | s1227, from 0.4 s | The doors swing shut on the carolers at 10-25, the night narrowing to a seam. s1225 alike, slower; s1226 a flash after they shut. |
+| w_rev_banner_l | s1225, clean frames 0-25, looped | The banner over the house's right half, the lanterns glowing, held; then every take pulls focus to the fence at 27-95, as `w_rev_l`'s did. s1227 a figure walks along the fence. |
+
+The door clips' in-points put each burst or slam inside its cut (rough cut 1's events there run 0.5-1.1 s): June's
+`door_burst_env` 0.4 s, `door_slam_env` 0.25 s, `door_bang_env` 0.32 s; September's `door_burst_half` 0.36 s,
+`door_slam_half` 0.4 s.
+
+Without a last frame, LTX kept the time-lapse's camera but not its build-up: the snow never deepened in `g7_most` or
+`g7_last`, and in four of six takes the wing's dark windows lit up. With last frames (production log 47) it wiped to
+them. G7's October and December returns are marked in rough cut 2 for a deeper drift made another way, or for the
+human to drop the build-up there.
+
+LTX drew a tripod, a figure, a face, a small animal or a flash into a still camera's picture in 7 of the 48 takes,
+and the hand took the lantern away in 6 of the 9 hanging takes.
+
+**Run:** the command above; picks by hand from `scripts/clip_check.py`'s sheets and frame strips. 48 MP4s (manifest).

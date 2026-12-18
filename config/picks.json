@@ -295,6 +295,21 @@
     "door_burst_half": "door_burst_half_s1227",
     "door_slam_half": "door_slam_half_s1227",
     "door_bang_env": "door_bang_env_s1225",
-    "w_rev_l": "w_rev_l_s1225"
+    "w_rev_l": "w_rev_l_s1225",
+    "g3_pilot_2": "g3_pilot_2_s1227",
+    "g3_maint_2": "g3_maint_2_s1225",
+    "g4_in_frost_l": "g4_in_frost_l_s1225",
+    "g7_most": "g7_most_s1225",
+    "g7_last": "g7_last_s1225",
+    "g8_most": "g8_most_s1227",
+    "g9_snow_l_2": "g9_snow_l_2_s1225",
+    "hang_lead_dark_2": "hang_lead_dark_2_s1226",
+    "hang_pilot_dark": "hang_pilot_dark_s1226",
+    "door_burst_dec": "door_burst_dec_s1225",
+    "door_slam_dec": "door_slam_dec_s1227",
+    "door_slow_dec": "door_slow_dec_s1225",
+    "door_in_burst": "door_in_burst_s1225",
+    "door_in_slam": "door_in_slam_s1227",
+    "w_rev_banner_l": "w_rev_banner_l_s1225"
   }
 }
