@@ -540,3 +540,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** the cards were rough placeholders (translucent, rounded, DejaVu Serif); the words on the surfaces jump in
   some shots; TM75's tag shows for only the tilt's last moments.
 - **Effect:** production log 57.
+
+## 45. 2026-12-18 — Wind in the largest gaps, and under the end cards
+
+- **What:** after rough cut 7 (production log 57): "Generate some wind sounds in code for use in the largest inserted
+  gaps", then, while that was under way, "(also for the end cards)".
+- **Why:** the hard cuts' silences (the human's audio cut, human interventions 39) and the end cards play over
+  nothing; the cards now blow away in a wind that makes no sound.
+- **Effect:** production log 58: wind made in code (`scripts/wind.py`, `config/wind.json`) for the two largest
+  inserted gaps (TM40, 3.9 s at 144.75 s; TM74, 3.2 s at 267.82 s) and under the end cards (TM81), a gust for each
+  card that blows away; mixed under the master in rough cut 8 (decisions 28: the brief keeps the flashlight click as
+  the only sound effect and the end cards in silence).

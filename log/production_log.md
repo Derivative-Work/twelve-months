@@ -3103,3 +3103,46 @@ sign's quad: x sd 0.21 px, at most 0.59 px frame to frame (rough cut 6: 0.97 px 
 4.32, 12.72, 12.88, 116.8, 117.6, 175.72, 175.88, 271.6, 273.5 and 284 to 289.6 s; the cards at 1:1 in the test
 draws): the cards opaque on every frame, their shadows, the landing, the smear of the blow-away, the marks stacked
 above the cards, the end cards landing one after another, TM75's tag lettered.
+
+## 58. 2026-12-18 — M5: wind made in code for the largest gaps and the end cards; rough cut 8 (CPU)
+
+Human interventions 45; decisions 28; production log 57.
+
+- **Where:** the inserted gaps of the human's cut (`timing/edit_map.json`: no part of the take plays there) are 1.25 s
+  at 116.25 s (TM29), 3.86 s at 144.75 s (TM40), 1.2 s at 226.8 s (TM65), 3.18 s at 267.82 s (TM74) and the 0.44 s
+  tail; the two largest get wind, and so do the end cards (TM81, after the master ends at 283.91 s). The master's level
+  through each (50 ms RMS): TM40's throw is under -60 dBFS by 145.6 s and the flashlight click is at 148.0 s; TM74's
+  under -80 dBFS by 269 s, the whisper at 271.0 s; the coda's tail under -90 dBFS by 283.2 s.
+- **The wind** (`scripts/wind.py`, new; `config/wind.json`, new): noise shaped frame by frame in the frequency domain
+  (STFT 4096, hop 512, 48 kHz) from a gust envelope: a pinkish rush whose low-pass opens from 250 Hz to near 3 kHz
+  with the gusts, three wandering resonances (about 420, 700 and 1200 Hz) for the howl, a faint whistle near 1650 Hz
+  above half strength, a little air above 4 kHz; left and right partly decorrelated (correlation 0.35); each gust
+  pans from left to right, downwind (about -5 dB to +2.6 dB right against left across a gust). Seeded from
+  `config/seeds.json` main and each passage's name. The gusts: TM40, 145.6 s and a smaller one at 146.85 s, all gone
+  by 147.9 s, before the click; TM74, a small one at 268.95 s and the one that takes the card at 270.55 s (the card
+  starts to blow away at 270.2 s), thinning under the whisper to nothing at 271.6 s; TM81, one per card, 0.35 s after
+  each starts to blow away (285.95, 288.47 and 290.95 s), over a breeze, done at 291.41 s as the last card leaves.
+  A card's gust is placed from the cut and `config/cards.json`, so it follows the card if the cut moves.
+- **Files** (`audio/fx/wind/`, git-ignored, in the manifest; 48 kHz, 24-bit): `wind_storm_gap.wav` (144.75-147.90 s),
+  `wind_pear_gap.wav` (267.85-271.60 s), `wind_end_cards.wav` (282.60-291.41 s), each starting at its passage's
+  start, and `wind_bed.wav`, all three on the cut's clock from 0:00 (292.41 s), to drop into the edit at its start.
+- **Rough cut 8** (`config/rough_cut_v8.json`, by `scripts/build_rough_cut_v8.py` from rough cut 7's): "wind" names the
+  bed, and `scripts/rough_cut.py` mixes it under the master (ffmpeg amix, no normalising); CHECK marks on TM40, TM74
+  and TM81; TM81 "in the wind", no longer "in silence"; the legend names the cut. A preview of the three passages in
+  context: `review/m5/rough_cut_v8_wind_preview.mp4` (27.6 s: 142.4-150.6, 265.6-273.6 and 281.0-292.4 s of the cut).
+
+**Runs:** `.venv/bin/python -I scripts/build_rough_cut_v8.py`; `.venv/bin/python -I scripts/wind.py` twice, the first
+with a sweep of about ±2 dB and a breeze under the end cards near -50 dBFS, too timid (overwritten: the wind is
+regenerated from the config and seed); a spectrogram and the levels against the master's (scratch);
+`scripts/power_run.sh rough_cut_v8 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v8' >
+log/render_logs/rough_cut_v8.out` (CPU, 2:51.25, 499% CPU, peak RSS 762 MB; 177 s, GPU 1.01 Wh, UPS 10.27 Wh; lowest
+available RAM 32.9 GB). `review/m5/rough_cut_v8.mp4` 5:26.40, 114.2 MB; `review/m5/rough_cut_v8_send.mp4` 30.3 MB
+(28.86 MiB); 161 events, 1010 overlay spans, 64 marks (`review/m5/rough_cut_v8_marks.md`): AUDIO 0, CODE 9, CHECK 52,
+GAP 3. The preview: ffmpeg trim and concat of the three spans (CRF 22).
+
+**Checked:** each passage: the loudest 100 ms -25 dBFS (TM40, TM74) and -26 dBFS (TM81), sample peaks -12.0 to
+-15.2 dBFS; between the fades, a median of -32 (TM40), -40 (TM74) and -43 dBFS (TM81). The render's sound: the
+master alone at 0, 60, 200 and 275 s (lag 0.0 ms, r 0.997-0.999); the master and the wind in the three passages (lag
+0.0 ms, r 0.994-0.998; against the master alone 0.04 and 0.88); before the click (147.80-147.97 s) -127 dBFS, the
+click itself intact (peak -9.1 dBFS); silence after 291.45 s. By frames (146.0, 270.6, 286.0 and 290.9 s): the marks,
+the cards blowing away over the black.

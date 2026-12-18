@@ -21,7 +21,8 @@ Rough cut 7 on (production log 57): the cards (the title, the month and fact car
 drawn as carol cards that land and blow away (scripts/carol_cards.py, config/cards.json, named by the cut's "cards").
 Every cut: the words on the surfaces read the clip frame ffmpeg shows (clip_frame), and a pan's crop is one even
 position in both (pan_x, pan_filter) (human interventions 44: the lettering jumped).
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7]
+Rough cut 8 on (production log 58): the cut's "wind", a bed on the cut's clock (scripts/wind.py), mixed under the master.
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8]
 """
 import glob
 import hashlib
@@ -43,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57, "v8": 58}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -652,9 +653,14 @@ def main():
     # pass 3
     total = (f_end - f0) / FPS
     off = (frame(0) - f0) / FPS  # the cut's time of the take's 0 s
-    run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-af",
-         f"adelay=delays={round(off * 1000)}:all=1,apad=whole_dur={total:.3f}",
-         "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
+    song = f"adelay=delays={round(off * 1000)}:all=1,apad=whole_dur={total:.3f}"
+    if CFG.get("wind"):  # the wind's bed (scripts/wind.py) under the master, both on the cut's clock
+        run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-i", ROOT / CFG["wind"], "-filter_complex",
+             f"[0:a]{song}[s];[1:a]aresample=48000,{song}[w];[s][w]amix=inputs=2:normalize=0:duration=first",
+             "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
+    else:
+        run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-af", song,
+             "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
     graph = (f"[0:v][1:v]overlay=0:0:eof_action=pass:format=auto,"
              f"drawtext=fontfile={FONT}DejaVuSansMono.ttf:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.6:"
              f"boxborderw=6:x=w-tw-14:y=14:text='" +

@@ -471,3 +471,23 @@ Human interventions 44; production log 57.
   in-point is refused, since the crop counts frames from the clip's first.
 - **Moving to Remotion** (decisions 24) is not done here: the cards are Pillow and OpenCV sprites on the cut's overlay,
   enough for the rough cuts; the final design pass may move them.
+
+## 28. 2026-12-18 — Wind in the largest gaps and under the end cards: against the brief, at the human's request (agent, for the human)
+
+Human interventions 45; production log 58.
+
+- **Against the brief:** the brief keeps the flashlight click as "the video's only sound effect" (TM40) and the end
+  cards "in silence" (TM81). The human asked for wind in the largest inserted gaps and under the end cards, so the
+  wind goes in, marked CHECK on each, and the click keeps its place: the wind in TM40's black is gone 0.1 s before
+  it, so the click still lands alone in silence.
+- **Which gaps:** the two longest the cut inserts (TM40's 3.9 s, TM74's 3.2 s). TM29's and TM65's (about 1.2 s each)
+  are left as they are: most of each is the reverb throw, and TM65's is the freeze with the ghost text. Each is one
+  more entry in `config/wind.json`.
+- **The sound:** synthesised, seeded and in code, as asked, from shaped noise (no recordings, no samples, so nothing
+  to license). It blows from left to right, the snow's and the cards' way, and its gusts are timed to the cards that
+  blow away (TM74, each end card), so the wind is what takes them. Levels: gusts at -25 to -26 dBFS (100 ms RMS),
+  about 11 dB under the master's -13.9 LUFS, a weather in the silence and not a sound over the song; breezes of -32
+  to -43 dBFS between them.
+- **For the edit:** `audio/fx/wind/wind_bed.wav` drops into the human's Logic session at the cut's start; the three
+  passages are also files of their own, their start times in `config/wind.json`. The rough cut mixes the bed under
+  the post-filtered master; the wind does not go through the post-filter (it is not the generator's sound).

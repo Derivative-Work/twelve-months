@@ -1,0 +1,2185 @@
+{
+ "_doc": "config/rough_cut_v8.json: rough cut 7's cut (config/rough_cut_v7.json) with the wind made in code under the master (production log 58; human interventions 45; decisions 28). Built by scripts/build_rough_cut_v8.py.",
+ "song": "audio/postfilter/twelve-months-cut-deslopped.wav",
+ "song_at": 0.0,
+ "fps": 25,
+ "size": [
+  1280,
+  720
+ ],
+ "note_min_s": 4.0,
+ "sources": {
+  "street_pan": {
+   "pick": "street",
+   "pan": [
+    0,
+    420
+   ]
+  },
+  "shed": {
+   "pick": "shed",
+   "in": 0.4
+  },
+  "hall": {
+   "pick": "hall",
+   "in": 0.4
+  },
+  "g1a_on": {
+   "pick": "g1a_on",
+   "in": 0
+  },
+  "arrive": {
+   "pick": "tm05_arrive_2",
+   "in": 0
+  },
+  "c1_v01": {
+   "pick": "c1_v01_m",
+   "in": 0
+  },
+  "c1_v03": {
+   "pick": "c1_v03_m",
+   "in": 0
+  },
+  "c1_v07": {
+   "pick": "c1_v07_m",
+   "in": 0
+  },
+  "g1a": {
+   "pick": "g1a_m",
+   "in": 0
+  },
+  "g1b": {
+   "pick": "g1b",
+   "loop": true
+  },
+  "g1c": {
+   "pick": "g1c",
+   "loop": true
+  },
+  "g1d": {
+   "pick": "g1d",
+   "clean": [
+    [
+     80,
+     121
+    ],
+    [
+     0,
+     15
+    ]
+   ],
+   "_clean": "frames 15-79 have a passer-by; 80-120 then 0-14 run on across the guided loop, played forward and back"
+  },
+  "g1d_crack": {
+   "pick": "g1d_crack",
+   "in": 1.02
+  },
+  "g1e": {
+   "pick": "g1e_m",
+   "in": 0,
+   "speed": 0.94
+  },
+  "g1f": {
+   "pick": "g1f_m",
+   "in": 0
+  },
+  "g2": {
+   "pick": "g2_flood",
+   "in": 0
+  },
+  "g2_ret": {
+   "pick": "g2_flood",
+   "in": 1.0
+  },
+  "g3": {
+   "pick": "g3_slot",
+   "in": 0.85
+  },
+  "g4": {
+   "pick": "g4_peer",
+   "loop": true
+  },
+  "n_04": {
+   "pick": "n_04",
+   "loop": true
+  },
+  "e_cord": {
+   "pick": "e_cord",
+   "loop": true
+  },
+  "door_handle": {
+   "pick": "door_handle",
+   "in": 0,
+   "indoor": true
+  },
+  "door_burst": {
+   "pick": "door_burst",
+   "in": 0.4
+  },
+  "door_slam": {
+   "pick": "door_slam",
+   "in": 0.3
+  },
+  "door_bang": {
+   "pick": "door_bang",
+   "in": 0.4
+  },
+  "door_slow": {
+   "pick": "door_slow",
+   "in": 1.4
+  },
+  "d5_gust": {
+   "pick": "d5_gust",
+   "in": 0.6
+  },
+  "shirt_lit": {
+   "pick": "shirt_lit_m",
+   "indoor": true,
+   "in": 0.32
+  },
+  "g6": {
+   "pick": "g6_dim",
+   "in": 0.6
+  },
+  "g6_hold": {
+   "pick": "g6_hold",
+   "in": 0
+  },
+  "g7": {
+   "pick": "g7_dark",
+   "in": 0,
+   "speed": 2.0
+  },
+  "g7_ret": {
+   "pick": "g7_dark",
+   "in": 2.6
+  },
+  "g8": {
+   "pick": "g8_timelapse",
+   "in": 0
+  },
+  "g8_ret": {
+   "pick": "g8_timelapse",
+   "in": 1.4
+  },
+  "g8_stopwatch": {
+   "pick": "g8_stopwatch",
+   "loop": true
+  },
+  "w_lit": {
+   "pick": "w_lit",
+   "loop": true
+  },
+  "w_dark": {
+   "still": "assets/gen/stills/set_old_house_dark/set_old_house_dark_s1225.png",
+   "indoor": true
+  },
+  "reader_read": {
+   "pick": "reader_read",
+   "in": 0,
+   "indoor": true
+  },
+  "reader_close": {
+   "pick": "reader_close",
+   "in": 0,
+   "indoor": true
+  },
+  "shirt_dark": {
+   "pick": "shirt_dark",
+   "loop": true,
+   "indoor": true
+  },
+  "g9": {
+   "pick": "g9",
+   "in": 3.2,
+   "sign": [
+    [
+     880,
+     235
+    ],
+    [
+     1218,
+     268
+    ],
+    [
+     1015,
+     610
+    ],
+    [
+     632,
+     518
+    ]
+   ],
+   "_in": "the pages settle by frame 80"
+  },
+  "shush": {
+   "pick": "tm52_shush",
+   "in": 0
+  },
+  "g10_unroll": {
+   "pick": "g10_unroll",
+   "in": 0
+  },
+  "g11": {
+   "pick": "g11",
+   "in": 0
+  },
+  "g12_van": {
+   "pick": "g12_van",
+   "loop": true
+  },
+  "g12_calendar": {
+   "pick": "g12_calendar",
+   "loop": true,
+   "indoor": true
+  },
+  "tilt": {
+   "pick": "tm71_tilt",
+   "in": 0,
+   "indoor": true
+  },
+  "tag": {
+   "pick": "tag_fallen",
+   "loop": true,
+   "indoor": true
+  },
+  "coda": {
+   "pick": "coda",
+   "in": 0,
+   "indoor": true
+  },
+  "g3_pilot": {
+   "pick": "g3_pilot_2",
+   "in": 0.4
+  },
+  "g3_prim": {
+   "pick": "g3_prim",
+   "in": 0
+  },
+  "g3_twin": {
+   "pick": "g3_twin",
+   "in": 0
+  },
+  "g3_maint": {
+   "pick": "g3_maint_2",
+   "in": 0.3
+  },
+  "g3_drift": {
+   "pick": "g3_drift",
+   "in": 0
+  },
+  "g3_heap": {
+   "pick": "g3_heap",
+   "in": 0
+  },
+  "g2_flood_q": {
+   "pick": "g2_flood_q",
+   "in": 0
+  },
+  "g2_flood_half": {
+   "pick": "g2_flood_half",
+   "in": 0
+  },
+  "g2_flood_most": {
+   "pick": "g2_flood_most",
+   "in": 0.9
+  },
+  "g2_spill": {
+   "pick": "g2_spill",
+   "in": 0
+  },
+  "g2_slow": {
+   "pick": "g2_slow",
+   "in": 1.3
+  },
+  "g7_more": {
+   "pick": "g7_more",
+   "in": 1.7
+  },
+  "g7_most": {
+   "pick": "g7_most",
+   "in": 0
+  },
+  "g7_last": {
+   "pick": "g7_last",
+   "in": 0
+  },
+  "g7_sill_tl": {
+   "pick": "g7_sill_tl",
+   "in": 1.36
+  },
+  "g8_more": {
+   "pick": "g8_more",
+   "in": 0
+  },
+  "g8_most": {
+   "pick": "g8_most",
+   "in": 2.9
+  },
+  "g11_back": {
+   "pick": "g11_back",
+   "in": 0
+  },
+  "door_bang_env": {
+   "pick": "door_bang_env",
+   "in": 0.32
+  },
+  "door_burst_env": {
+   "pick": "door_burst_env",
+   "in": 0.4
+  },
+  "door_slam_env": {
+   "pick": "door_slam_env",
+   "in": 0.25
+  },
+  "door_burst_half": {
+   "pick": "door_burst_half",
+   "in": 0.36
+  },
+  "door_slam_half": {
+   "pick": "door_slam_half",
+   "in": 0.4
+  },
+  "door_burst_dec": {
+   "pick": "door_burst_dec",
+   "in": 0.4
+  },
+  "door_slam_dec": {
+   "pick": "door_slam_dec",
+   "in": 0.85
+  },
+  "door_slow_dec": {
+   "pick": "door_slow_dec",
+   "in": 0.9
+  },
+  "hang_lead": {
+   "pick": "hang_lead",
+   "in": 0
+  },
+  "hang_pilot": {
+   "pick": "hang_pilot",
+   "in": 0.9
+  },
+  "hang_prim": {
+   "pick": "hang_prim",
+   "in": 0
+  },
+  "hang_twin": {
+   "pick": "hang_twin_hook",
+   "in": 0
+  },
+  "hang_maint": {
+   "pick": "hang_maint",
+   "in": 0.6
+  },
+  "hang_lead_dark": {
+   "pick": "hang_lead_dark_2",
+   "in": 0
+  },
+  "hang_pilot_dark": {
+   "pick": "hang_pilot_dark_hook",
+   "in": 0
+  },
+  "g2_in_flood": {
+   "pick": "g2_in_flood",
+   "indoor": true,
+   "in": 0.5
+  },
+  "door_in_burst": {
+   "pick": "door_in_burst",
+   "indoor": true,
+   "in": 0.5
+  },
+  "door_in_slam": {
+   "pick": "door_in_slam",
+   "indoor": true,
+   "in": 0.4
+  },
+  "g4_snow": {
+   "pick": "g4_snow_l",
+   "loop": true,
+   "in": 0
+  },
+  "g4_deep": {
+   "pick": "g4_deep_l",
+   "loop": true,
+   "in": 0
+  },
+  "g6_close": {
+   "pick": "g6_close_l",
+   "loop": true,
+   "in": 0
+  },
+  "g6_close_snow": {
+   "pick": "g6_close_snow_l",
+   "loop": true,
+   "in": 0
+  },
+  "g6_close_clean": {
+   "pick": "g6_close_clean_l",
+   "loop": true,
+   "in": 0
+  },
+  "g8_watch_door": {
+   "pick": "g8_watch_door_l",
+   "loop": true,
+   "in": 0
+  },
+  "g8_watch_frost": {
+   "pick": "g8_watch_frost_l",
+   "loop": true,
+   "in": 0
+  },
+  "g9_dust": {
+   "pick": "g9_dust_l",
+   "loop": true,
+   "in": 0,
+   "sign": [
+    [
+     880,
+     235
+    ],
+    [
+     1218,
+     268
+    ],
+    [
+     1015,
+     610
+    ],
+    [
+     632,
+     518
+    ]
+   ]
+  },
+  "g9_snow": {
+   "pick": "g9_snow_l_2",
+   "loop": true,
+   "in": 0
+  },
+  "g10_sag": {
+   "pick": "g10_sag_l",
+   "loop": true,
+   "in": 3.1
+  },
+  "w_rev": {
+   "pick": "w_rev_l",
+   "loop": true,
+   "in": 0,
+   "clean": [
+    [
+     87,
+     121
+    ]
+   ]
+  },
+  "w_rev_banner": {
+   "pick": "w_rev_banner_l",
+   "loop": true,
+   "in": 0,
+   "clean": [
+    [
+     0,
+     26
+    ]
+   ]
+  },
+  "door_handle_frost": {
+   "pick": "door_handle_frost_l",
+   "loop": true,
+   "in": 0,
+   "indoor": true
+  },
+  "door_handle_ice": {
+   "pick": "door_handle_ice_l",
+   "loop": true,
+   "in": 0,
+   "indoor": true
+  },
+  "door_handle_snow": {
+   "pick": "door_handle_snow_l",
+   "loop": true,
+   "in": 0,
+   "indoor": true
+  },
+  "g4_in": {
+   "pick": "g4_in_l",
+   "loop": true,
+   "indoor": true,
+   "in": 0
+  },
+  "g4_in_frost": {
+   "pick": "g4_in_frost_l",
+   "loop": true,
+   "indoor": true,
+   "in": 0,
+   "clean": [
+    [
+     58,
+     121
+    ]
+   ]
+  }
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "tm": "TM02",
+   "src": "street_pan",
+   "what": "The cul-de-sac; the pan passes the old house's sign",
+   "marks": [
+    "R: The title as a carol card from the first frame, blown away as the pan ends; the words on the signs hold still on them now (the pan's crop, one even pixel in both: human interventions 44; production log 57)"
+   ],
+   "take": 0.0,
+   "title": [
+    "The Twelve Months",
+    "(of Outage)"
+   ]
+  },
+  {
+   "t": 4.2,
+   "tm": "TM05",
+   "src": "g1a_on",
+   "what": "On 'on', one lantern in the pear tree switches on (G1a)",
+   "marks": [
+    "R: 'on' comes at 5.1 s, so the lantern switches on before the carolers reach the door; the brief has them arrive first"
+   ],
+   "take": 4.2
+  },
+  {
+   "t": 6.2,
+   "tm": "TM05",
+   "src": "arrive",
+   "what": "The carolers reach the door (the hold)",
+   "take": 6.2,
+   "marks": [
+    "R: TM05 again: the five walk up the flat path at the house's scale, the camera following, and stop short of the steps ('the singers are all too tall relative to the house, and step on an imaginary step') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 10.2,
+   "tm": "TM06",
+   "src": "c1_v01",
+   "what": "C1, verse 1",
+   "card": [
+    "JANUARY",
+    "2 incidents"
+   ],
+   "marks": [
+    "C: Breath clouds show who sings, in code, on every over-the-shoulder C1",
+    "R: C1 moving: the camera drifts, the five sway and edge toward the door ('far too static') (human interventions 39)",
+    "R: The cards as carol cards (config/cards.json): IM Fell English heads, Libre Caslon Text, landing from the left and blown away to the right; the faces for the human to choose (review/m5/card_faces.jpg) (production log 57)"
+   ],
+   "take": 10.2
+  },
+  {
+   "t": 13.6,
+   "tm": "TM03",
+   "src": "shed",
+   "what": "The parcel shed's sign",
+   "marks": [
+    "R: Moved from the intro (the take's 10.2 s, not lengthened: human interventions 39) to verse 1's over-the-shoulder C1, on 'my true love gave to me', after the month's card"
+   ]
+  },
+  {
+   "t": 15.2,
+   "tm": "TM07",
+   "src": "g1a",
+   "what": "G1a: an agent in a pear tree",
+   "take": 15.2,
+   "marks": [
+    "R: G1a moving: the camera pushes in slowly on the lantern ('far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 19.6,
+   "tm": "TM08",
+   "src": "verse:v02_open",
+   "what": "Verse 2 opening (lip-synced)",
+   "card": [
+    "FEBRUARY",
+    "6 incidents"
+   ],
+   "take": 19.6
+  },
+  {
+   "t": 24.7,
+   "tm": "TM09",
+   "src": "g2",
+   "what": "G2: two cache stampedes",
+   "take": 24.7
+  },
+  {
+   "t": 26.7,
+   "tm": "TM10",
+   "src": "hang_lead",
+   "what": "G1: the lead hangs one more lantern",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): each verse a different caroler hangs one more lantern in the tree (the brief: 'each verse the carolers hang their lanterns'), then the tree"
+   ],
+   "take": 26.7
+  },
+  {
+   "t": 28.7,
+   "tm": "TM10",
+   "src": "g1b",
+   "what": "G1b: and an agent in a pear tree",
+   "take": 28.7
+  },
+  {
+   "t": 31.3,
+   "tm": "TM11",
+   "src": "c1_v03",
+   "what": "C1, verse 3, the house in view",
+   "card": [
+    "MARCH",
+    "4 incidents"
+   ],
+   "take": 31.3,
+   "marks": [
+    "R: C1 moving: the camera pulls back as the five walk up to the door ('far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 34.8,
+   "tm": "TM04",
+   "src": "hall",
+   "what": "The community hall's plaque",
+   "marks": [
+    "R: Moved from the intro to verse 3's over-the-shoulder C1, on 'my true love gave to me'"
+   ]
+  },
+  {
+   "t": 36.4,
+   "tm": "TM12",
+   "src": "g3",
+   "what": "G3: three post-mortems",
+   "marks": [
+    "C: The envelopes' small corner marks painted out in code",
+    "R: Starts once the envelope moves: the take holds still for 0.85 s (human interventions 39: 'TM12 is frozen at the beginning')"
+   ],
+   "take": 36.4
+  },
+  {
+   "t": 38.7,
+   "tm": "TM12",
+   "src": "g2_flood_q",
+   "what": "G2: a few cards still on the glass",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): each return of G2 starts on a fuller pane; May's from inside the room; October's spill; December's in slow motion"
+   ],
+   "take": 38.7
+  },
+  {
+   "t": 40.7,
+   "tm": "TM12",
+   "src": "hang_pilot",
+   "what": "G1: the pilot hangs one",
+   "take": 40.7
+  },
+  {
+   "t": 42.7,
+   "tm": "TM12",
+   "src": "g1b",
+   "what": "G1b",
+   "push": [
+    1.0,
+    1.05,
+    760,
+    330
+   ],
+   "take": 42.7
+  },
+  {
+   "t": 45.3,
+   "tm": "TM13",
+   "src": "verse:v04_open",
+   "what": "Verse 4 opening (lip-synced)",
+   "card": [
+    "APRIL",
+    "10 incidents"
+   ],
+   "take": 45.3
+  },
+  {
+   "t": 47.8,
+   "tm": "TM13",
+   "src": "n_04",
+   "what": "Cutaway: the new house's walls (N)",
+   "take": 47.8
+  },
+  {
+   "t": 48.8,
+   "tm": "TM13",
+   "src": "verse:v04_open",
+   "what": "Verse 4 opening",
+   "take": 48.8
+  },
+  {
+   "t": 50.4,
+   "tm": "TM14",
+   "src": "g4",
+   "what": "G4: four April fools",
+   "take": 50.4
+  },
+  {
+   "t": 52.6,
+   "tm": "TM14",
+   "src": "g3_pilot",
+   "what": "G3: the pilot catches them",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): a different caroler catches the post-mortems each time, and the dropped ones pile up on the step (and at the doors from June); in December nobody catches them"
+   ],
+   "take": 52.6
+  },
+  {
+   "t": 55.1,
+   "tm": "TM14",
+   "src": "g2_flood_half",
+   "what": "G2: half the pane covered",
+   "take": 55.1
+  },
+  {
+   "t": 57.0,
+   "tm": "TM14",
+   "src": "hang_prim",
+   "what": "G1: the prim one hangs one",
+   "take": 57.0
+  },
+  {
+   "t": 59.0,
+   "tm": "TM14",
+   "src": "g1b",
+   "what": "G1b",
+   "push": [
+    1.05,
+    1.1,
+    760,
+    330
+   ],
+   "take": 59.0
+  },
+  {
+   "t": 61.6,
+   "tm": "TM15",
+   "src": "verse:v05_open",
+   "what": "Verse 5 opening (lip-synced)",
+   "card": [
+    "MAY",
+    "9 incidents"
+   ],
+   "take": 61.6
+  },
+  {
+   "t": 65.8,
+   "tm": "TM16",
+   "src": "verse:v05_open",
+   "what": "FIVE HUNDREDS!",
+   "take": 65.8
+  },
+  {
+   "t": 67.0,
+   "tm": "TM18",
+   "src": "door_burst",
+   "what": "D5: the door bursts open",
+   "take": 67.0
+  },
+  {
+   "t": 68.1,
+   "tm": "TM18",
+   "src": "shirt_lit",
+   "what": "S1, on the second shout",
+   "take": 68.1,
+   "marks": [
+    "R: S1 moving: the gust swings the shirt out on its hanger and back, snow blowing in ('far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 69.3,
+   "tm": "TM18",
+   "src": "d5_gust",
+   "what": "D5: the shouts blow the scarves back",
+   "take": 69.3
+  },
+  {
+   "t": 71.3,
+   "tm": "TM19",
+   "src": "g4_in",
+   "what": "G4: from inside the dark room",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): G4 from inside the dark room in May and October (shapes behind frosted glass, no faces); the snow on the four as their verse's",
+    "R: Every take of G4 from inside held still (or a tripod walked in): the push-in is code, and October's plays its clean frames forward and back"
+   ],
+   "push": [
+    1.0,
+    1.04,
+    640,
+    300
+   ],
+   "take": 71.3
+  },
+  {
+   "t": 73.6,
+   "tm": "TM19",
+   "src": "g3_prim",
+   "what": "G3: the prim one catches them",
+   "take": 73.6
+  },
+  {
+   "t": 75.9,
+   "tm": "TM19",
+   "src": "g2_in_flood",
+   "what": "G2: from inside the room",
+   "take": 75.9
+  },
+  {
+   "t": 77.8,
+   "tm": "TM19",
+   "src": "hang_twin",
+   "what": "G1: the twin hangs one",
+   "marks": [
+    "R: The twin's lantern already hooked over the branch: her hand draws away, the lantern swings on its handle and settles ('TM19: where is that lantern going') (human interventions 39)"
+   ],
+   "take": 77.8
+  },
+  {
+   "t": 79.8,
+   "tm": "TM19",
+   "src": "g1c",
+   "what": "G1c",
+   "take": 79.8
+  },
+  {
+   "t": 82.4,
+   "tm": "TM20",
+   "src": "verse:v06_open",
+   "what": "Verse 6 opening, the line shared out (lip-synced)",
+   "card": [
+    "JUNE",
+    "6 incidents"
+   ],
+   "marks": [
+    "R: The verse 6 split (decisions 18): the lead, then the pilot, then ChatGPT sing the opening; the pilot's part was the twin's until human interventions 39 ('don't give the line to Gemini, the voice doesn't match the singer. maybe Copilot?')"
+   ],
+   "take": 82.4
+  },
+  {
+   "t": 84.2,
+   "tm": "TM20",
+   "src": "e_cord",
+   "what": "Cutaway: the extension cord appears (E)",
+   "marks": [
+    "R: The brief's one-second cutaway to E hides part of the shared line"
+   ],
+   "take": 84.2
+  },
+  {
+   "t": 85.0,
+   "tm": "TM20",
+   "src": "verse:v06_open",
+   "what": "Verse 6 opening",
+   "take": 85.0
+  },
+  {
+   "t": 87.0,
+   "tm": "TM21",
+   "src": "verse:v06_open",
+   "what": "ChatGPT: six degraded",
+   "take": 87.0
+  },
+  {
+   "t": 88.0,
+   "tm": "TM21",
+   "src": "g6",
+   "what": "G6: (doesn't count), the gauge doesn't move",
+   "marks": [
+    "R: ChatGPT sings 'six degraded' on camera (decisions 18), so the cut goes to G6 only for '(doesn't count)'",
+    "C: G6's half-light in code"
+   ],
+   "take": 88.0
+  },
+  {
+   "t": 89.3,
+   "tm": "TM22",
+   "src": "verse:v06_open",
+   "what": "FIVE HUNDREDS!",
+   "take": 89.3
+  },
+  {
+   "t": 90.7,
+   "tm": "TM24",
+   "src": "door_bang_env",
+   "what": "D6: the door bangs open",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): the porch keeps the year: the dropped post-mortems at the door from June, half its light in September, the banner's edge, the boxes and deep snow in December; D10 from inside the hall"
+   ],
+   "take": 90.7
+  },
+  {
+   "t": 92.7,
+   "tm": "TM24",
+   "src": "door_slam_env",
+   "what": "D6: shut",
+   "take": 92.7
+  },
+  {
+   "t": 93.4,
+   "tm": "TM24",
+   "src": "door_bang_env",
+   "what": "D6: bangs open again",
+   "in": 0.3,
+   "take": 93.4
+  },
+  {
+   "t": 95.6,
+   "tm": "TM25",
+   "src": "g4_snow",
+   "what": "G4: more snow on them",
+   "take": 95.6
+  },
+  {
+   "t": 97.9,
+   "tm": "TM25",
+   "src": "g3_twin",
+   "what": "G3: the twin catches them",
+   "take": 97.9
+  },
+  {
+   "t": 100.2,
+   "tm": "TM25",
+   "src": "g2_flood_most",
+   "what": "G2: most of the pane covered",
+   "take": 100.2
+  },
+  {
+   "t": 102.2,
+   "tm": "TM25",
+   "src": "hang_maint",
+   "what": "G1: the maintainer hangs one",
+   "take": 102.2
+  },
+  {
+   "t": 104.2,
+   "tm": "TM25",
+   "src": "g1c",
+   "what": "G1c",
+   "push": [
+    1.0,
+    1.06,
+    700,
+    300
+   ],
+   "take": 104.2
+  },
+  {
+   "t": 106.7,
+   "tm": "TM26",
+   "src": "c1_v07",
+   "what": "C1, verse 7",
+   "card": [
+    "JULY",
+    "8 incidents"
+   ],
+   "take": 106.7,
+   "marks": [
+    "R: C1 moving: the camera pushes in past the pilot's shoulder to the twin and ChatGPT ('far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 111.4,
+   "tm": "TM27",
+   "src": "g7",
+   "what": "G7: seven hours of nothing",
+   "take": 111.4
+  },
+  {
+   "t": 113.9,
+   "tm": "TM28",
+   "src": "g6_close",
+   "what": "G6: the gauge close (doesn't co-",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): G6's gauge close in July, October and December, frosting over, snowed on, then wiped clean, its needle where it was"
+   ],
+   "take": 113.9
+  },
+  {
+   "t": 116.252,
+   "tm": "TM29",
+   "src": "slate",
+   "what": "Black, with the small card",
+   "slate": {
+    "style": "card",
+    "lines": [
+     "Partial outage: counts 30%"
+    ]
+   },
+   "marks": [
+    "R: The human's hard cut after 'doesn't co-', a reverb throw into 1.25 s of silence (the brief's about 1 s): the card fits it"
+   ]
+  },
+  {
+   "t": 117.52,
+   "tm": "TM30",
+   "src": "verse:v08_open",
+   "what": "Verse 8 opening (lip-synced)",
+   "card": [
+    "AUGUST",
+    "5 incidents"
+   ],
+   "take": 116.3
+  },
+  {
+   "t": 122.92,
+   "tm": "TM31",
+   "src": "g8",
+   "what": "G8: eight hours a-waiting (time-lapse)",
+   "take": 121.7
+  },
+  {
+   "t": 124.52,
+   "tm": "TM32",
+   "src": "g8_stopwatch",
+   "what": "G8 insert: the stopwatch",
+   "take": 123.3
+  },
+  {
+   "t": 125.42,
+   "tm": "TM33",
+   "src": "g7_more",
+   "what": "G7: the time-lapse goes on",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): G7's and G8's time-lapses go on from where they ended, so the snow is deeper at every return; September's G7 on one sill"
+   ],
+   "take": 124.2
+  },
+  {
+   "t": 126.92,
+   "tm": "TM34",
+   "src": "g6_hold",
+   "what": "G6",
+   "take": 125.7
+  },
+  {
+   "t": 127.72,
+   "tm": "TM35",
+   "src": "verse:v08_shout",
+   "what": "(doesn't count) FIVE HUNDREDS! (lip-synced)",
+   "marks": [
+    "R: On the shouts the whole choir sings (decisions 15), still open"
+   ],
+   "take": 126.5
+  },
+  {
+   "t": 129.52,
+   "tm": "TM37",
+   "src": "door_burst_env",
+   "what": "The storm: D8, open",
+   "take": 128.3
+  },
+  {
+   "t": 130.32,
+   "tm": "TM37",
+   "src": "door_slam_env",
+   "what": "D8, shut",
+   "take": 129.1
+  },
+  {
+   "t": 130.92,
+   "tm": "TM37",
+   "src": "door_burst_env",
+   "what": "D8, open",
+   "take": 129.7
+  },
+  {
+   "t": 131.42,
+   "tm": "TM37",
+   "src": "door_slam_env",
+   "what": "D8, shut",
+   "take": 130.2
+  },
+  {
+   "t": 132.02,
+   "tm": "TM37",
+   "src": "door_burst_env",
+   "what": "D8, open",
+   "take": 130.8
+  },
+  {
+   "t": 132.62,
+   "tm": "TM37",
+   "src": "door_slam_env",
+   "what": "D8, shut",
+   "take": 131.4
+  },
+  {
+   "t": 133.22,
+   "tm": "TM37",
+   "src": "w_lit",
+   "what": "W",
+   "windows": {
+    "set": "front",
+    "dark": [
+     1,
+     5
+    ],
+    "fade": [
+     12
+    ]
+   },
+   "take": 132.0
+  },
+  {
+   "t": 133.82,
+   "tm": "TM38",
+   "src": "door_burst_env",
+   "what": "D8: Developers!",
+   "take": 132.6
+  },
+  {
+   "t": 134.62,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "marks": [
+    "C: The lanterns flash on each 'Agents!', in code",
+    "R: Every steady G1d take has a passer-by (my pick's frames 15-79; I missed it at M4); the cut uses its clean frames. A retake, or G1d's still with the flashes in code"
+   ],
+   "take": 133.4
+  },
+  {
+   "t": 136.12,
+   "tm": "TM38",
+   "src": "door_slam_env",
+   "what": "D8: Developers!",
+   "take": 134.9
+  },
+  {
+   "t": 136.92,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "take": 135.7
+  },
+  {
+   "t": 138.42,
+   "tm": "TM38",
+   "src": "door_burst_env",
+   "what": "D8: Developers!",
+   "take": 137.2
+  },
+  {
+   "t": 139.22,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "take": 138.0
+  },
+  {
+   "t": 140.72,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "take": 139.5
+  },
+  {
+   "t": 141.52,
+   "tm": "TM38",
+   "src": "w_lit",
+   "what": "W",
+   "windows": {
+    "set": "front",
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7
+    ],
+    "fade": [
+     2,
+     16
+    ]
+   },
+   "take": 140.3
+  },
+  {
+   "t": 142.02,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "take": 140.8
+  },
+  {
+   "t": 142.72,
+   "tm": "TM38",
+   "src": "w_lit",
+   "what": "W",
+   "windows": {
+    "set": "front",
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7,
+     2,
+     16,
+     4,
+     10
+    ],
+    "fade": [
+     6,
+     15
+    ]
+   },
+   "take": 141.5
+  },
+  {
+   "t": 143.02,
+   "tm": "TM38",
+   "src": "g1d",
+   "what": "G1d: Agents!",
+   "take": 141.8
+  },
+  {
+   "t": 143.42,
+   "tm": "TM38",
+   "src": "w_lit",
+   "what": "W",
+   "windows": {
+    "set": "front",
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7,
+     2,
+     16,
+     4,
+     10,
+     6,
+     15,
+     11
+    ],
+    "fade": [
+     8,
+     9,
+     13
+    ]
+   },
+   "take": 142.2
+  },
+  {
+   "t": 143.92,
+   "take": 142.7,
+   "tm": "TM39",
+   "src": "g1d_crack",
+   "in": 1.25,
+   "what": "G1d: a branch cracks, on the hard cut",
+   "marks": [
+    "R: The human shortened the storm: it stops on 'agents' at the take's 143.5 s, before the eighth rounds' last 'Developers!' and the sixteenths, so TM39's quick cuts are gone; the branch breaks on the hard cut"
+   ]
+  },
+  {
+   "t": 144.752,
+   "tm": "TM40",
+   "src": "slate",
+   "what": "Black",
+   "slate": {
+    "style": "black",
+    "lines": []
+   },
+   "marks": [
+    "R: 3.33 s of silence (the brief's exactly 3), the storm's throw dying away, then the click (the take's own hit), the reader's shot on it",
+    "R: Wind in the black (scripts/wind.py; human interventions 45): it rises under the reverb throw, gusts left to right and is gone before the flashlight click, which the brief keeps as the only sound effect (decisions 28) (production log 58)"
+   ]
+  },
+  {
+   "t": 148.078,
+   "tm": "TM41",
+   "src": "reader_read",
+   "what": "The interlude: 'Lessons.'",
+   "marks": [
+    "R: The reader's face is lit more than the brief's 'in shadow': darken it in the grade, or retake"
+   ],
+   "take": 152.2
+  },
+  {
+   "t": 149.322,
+   "tm": "TM42",
+   "src": "shirt_dark",
+   "what": "S1 alone in the dark",
+   "take": 152.9
+  },
+  {
+   "t": 149.922,
+   "tm": "TM43",
+   "src": "reader_read",
+   "in": 0.7,
+   "what": "Retry limits. Retry budgets.",
+   "take": 153.5
+  },
+  {
+   "t": 152.371,
+   "tm": "TM43",
+   "src": "g1e",
+   "what": "Timeouts: the broken branch hanging (G1e)",
+   "take": 155.95,
+   "marks": [
+    "R: G1e moving, unasked: the camera pushes in toward the broken branch, in place of the code's push-in (the same locked-off tree as TM07, held 3.3 and 5.1 s; 'far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 153.222,
+   "tm": "TM44",
+   "src": "w_dark",
+   "what": "W: the whole house dark",
+   "take": 156.8
+  },
+  {
+   "t": 153.722,
+   "tm": "TM45",
+   "src": "reader_close",
+   "what": "Availability, then capacity, then features: the folder closes",
+   "take": 157.3
+  },
+  {
+   "t": 157.621,
+   "tm": "TM46",
+   "src": "verse:v09_open",
+   "what": "Verse 9 opening (lip-synced)",
+   "card": [
+    "SEPTEMBER",
+    "2 incidents · limited functionality"
+   ],
+   "take": 161.2
+  },
+  {
+   "t": 162.922,
+   "tm": "TM47",
+   "src": "g9",
+   "what": "G9: nine-tenths of signups",
+   "marks": [
+    "R: The guestbook's pages blow over in the clip's first 3 s; the cut starts once they settle, the signatures drawn in code (one line in ten)"
+   ],
+   "take": 166.5
+  },
+  {
+   "t": 164.722,
+   "tm": "TM48",
+   "src": "g7_sill_tl",
+   "what": "G7, a jump cut: one sill",
+   "take": 168.3
+  },
+  {
+   "t": 166.322,
+   "tm": "TM49",
+   "src": "verse:v09_shout",
+   "what": "FIVE HUNDREDS! (lip-synced)",
+   "take": 169.9
+  },
+  {
+   "t": 168.722,
+   "tm": "TM51",
+   "src": "door_burst_half",
+   "what": "D9: spaced openings",
+   "take": 172.3
+  },
+  {
+   "t": 169.422,
+   "tm": "TM51",
+   "src": "door_slam_half",
+   "what": "D9",
+   "take": 173.0
+  },
+  {
+   "t": 169.972,
+   "tm": "TM51",
+   "src": "door_burst_half",
+   "what": "D9",
+   "take": 173.55
+  },
+  {
+   "t": 170.572,
+   "tm": "TM51",
+   "src": "door_slam_half",
+   "what": "D9",
+   "take": 174.15
+  },
+  {
+   "t": 171.121,
+   "tm": "TM51",
+   "src": "door_burst_half",
+   "what": "D9: the early fourth",
+   "take": 174.7
+  },
+  {
+   "t": 171.722,
+   "tm": "TM52",
+   "src": "shush",
+   "what": "The carolers turn and shush the door",
+   "take": 175.3
+  },
+  {
+   "t": 172.922,
+   "tm": "TM53",
+   "src": "g3_maint",
+   "what": "G3: the maintainer catches them",
+   "take": 176.5
+  },
+  {
+   "t": 174.922,
+   "tm": "TM53",
+   "src": "hang_lead_dark",
+   "what": "G1: the lead hangs one among the dark ones",
+   "take": 178.5
+  },
+  {
+   "t": 176.222,
+   "tm": "TM53",
+   "src": "g1e",
+   "what": "G1e",
+   "take": 179.8,
+   "marks": [
+    "R: G1e moving, unasked: the camera pushes in toward the broken branch, in place of the code's push-in (the same locked-off tree as TM07, held 3.3 and 5.1 s; 'far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 179.522,
+   "tm": "TM54",
+   "src": "verse:v10_open",
+   "what": "Verse 10 opening (lip-synced)",
+   "card": [
+    "OCTOBER",
+    "8 incidents"
+   ],
+   "take": 183.1
+  },
+  {
+   "t": 184.722,
+   "tm": "TM55",
+   "src": "w_rev",
+   "what": "G10: ten percent a-failing, from across the street",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): W from the new house's lot in October and December; every tenth window flickers, in code",
+    "R: At this distance the tree's lit lanterns read as round glows, the unlit ones as boxes"
+   ],
+   "windows": {
+    "set": "rev",
+    "flicker": [
+     6
+    ]
+   },
+   "take": 188.3
+  },
+  {
+   "t": 187.121,
+   "tm": "TM56",
+   "src": "g10_unroll",
+   "what": "G10: the banner (Now generally available!)",
+   "marks": [
+    "R: The banner swoops in like a thrown sheet rather than unrolling from the porch roof"
+   ],
+   "take": 190.7
+  },
+  {
+   "t": 189.121,
+   "tm": "TM57",
+   "src": "g9_dust",
+   "what": "G9: snow dusting the pages",
+   "take": 192.7
+  },
+  {
+   "t": 191.621,
+   "tm": "TM57",
+   "src": "g8_more",
+   "what": "G8: the time-lapse goes on",
+   "take": 195.2
+  },
+  {
+   "t": 193.522,
+   "tm": "TM57",
+   "src": "g8_watch_door",
+   "what": "G8: (seven forty-seven), held up to the doors",
+   "take": 197.1
+  },
+  {
+   "t": 193.871,
+   "tm": "TM57",
+   "src": "g7_most",
+   "what": "G7: deeper still",
+   "marks": [
+    "R: October's and December's G7 show the drift no deeper than July's end: LTX without a last-frame guide never built it up (the windows lit up or the camera wandered instead), and FLUX.2's masked inpaints for a deeper drift came back unchanged (production logs 48, 49); December's pushes in"
+   ],
+   "take": 197.45
+  },
+  {
+   "t": 195.522,
+   "tm": "TM57",
+   "src": "g6_close_snow",
+   "what": "G6: the gauge frosted and snowed on",
+   "take": 199.1
+  },
+  {
+   "t": 196.722,
+   "tm": "TM58",
+   "src": "verse:v10_shout",
+   "what": "(doesn't count) FIVE HUNDREDS! (lip-synced)",
+   "take": 200.3
+  },
+  {
+   "t": 198.022,
+   "tm": "TM60",
+   "src": "door_in_burst",
+   "what": "D10: spaced openings",
+   "marks": [
+    "R: From inside the hall (October): four dark figures far off on the path, not five, in hats and coats unlike the cast's (two beanies, two aviator caps, a cream scarf); small and backlit, faces in shadow"
+   ],
+   "take": 201.6
+  },
+  {
+   "t": 198.922,
+   "tm": "TM60",
+   "src": "door_in_slam",
+   "what": "D10",
+   "take": 202.5
+  },
+  {
+   "t": 199.522,
+   "tm": "TM60",
+   "src": "door_in_burst",
+   "what": "D10",
+   "take": 203.1
+  },
+  {
+   "t": 200.121,
+   "tm": "TM60",
+   "src": "door_in_slam",
+   "what": "D10",
+   "take": 203.7
+  },
+  {
+   "t": 200.722,
+   "tm": "TM60",
+   "src": "door_in_burst",
+   "what": "D10",
+   "take": 204.3
+  },
+  {
+   "t": 201.322,
+   "tm": "TM60",
+   "src": "door_in_slam",
+   "what": "D10",
+   "take": 204.9
+  },
+  {
+   "t": 201.922,
+   "tm": "TM60",
+   "src": "door_in_burst",
+   "what": "D10",
+   "take": 205.5
+  },
+  {
+   "t": 203.121,
+   "tm": "TM61",
+   "src": "g4_in_frost",
+   "what": "G4: from inside, the glass frosted over",
+   "push": [
+    1.0,
+    1.04,
+    640,
+    300
+   ],
+   "take": 206.7
+  },
+  {
+   "t": 205.522,
+   "tm": "TM61",
+   "src": "g3_drift",
+   "what": "G3: the lead again, over the drift",
+   "take": 209.1
+  },
+  {
+   "t": 208.022,
+   "tm": "TM61",
+   "src": "g2_spill",
+   "what": "G2: the cards spill onto the porch roof",
+   "take": 211.6
+  },
+  {
+   "t": 210.022,
+   "tm": "TM61",
+   "src": "hang_pilot_dark",
+   "what": "G1: the pilot hangs one among the dark ones",
+   "take": 213.6,
+   "marks": [
+    "R: The pilot's lantern hooked over the branch's knot among the dark ones: his hand nudges it, it swings and hangs ('TM61: lantern hanging in thin air') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 212.022,
+   "tm": "TM61",
+   "src": "g1e",
+   "what": "G1e",
+   "take": 215.6,
+   "marks": [
+    "R: G1e moving, unasked: the camera pushes in toward the broken branch, in place of the code's push-in (the same locked-off tree as TM07, held 3.3 and 5.1 s; 'far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 217.121,
+   "tm": "TM62",
+   "src": "verse:v11_open",
+   "what": "Verse 11 opening (lip-synced)",
+   "take": 220.7
+  },
+  {
+   "t": 222.522,
+   "tm": "TM63",
+   "src": "g11",
+   "what": "G11: eleven still migrating",
+   "marks": [
+    "C: Eleven boxes: the porch shows ten, the eleventh in code"
+   ],
+   "take": 226.1
+  },
+  {
+   "t": 225.121,
+   "tm": "TM64",
+   "src": "verse:v11_open",
+   "what": "ten percent a-fail- (the lead, decisions 11)",
+   "take": 228.7
+  },
+  {
+   "t": 227.002,
+   "tm": "TM65",
+   "src": "verse:v11_open",
+   "freeze": true,
+   "what": "The frame freezes mid-word",
+   "tm65": {
+    "caption": "ten percent a-fail",
+    "ghost": "ing",
+    "line": "The degradation has been mitigated.",
+    "stamps": [
+     "16:44",
+     "16:45",
+     "16:47",
+     "16:48"
+    ]
+   },
+   "marks": [
+    "C: The ghost text and the four stacked updates, in code (rough here)",
+    "R: The hard cut on 'a-fail-' leaves 1.92 s before verse 12 (the brief's 3 s): about 1 s of silence, then the choir's pickup, a cappella; the ghost text and the four updates squeezed in"
+   ],
+   "take": 230.54
+  },
+  {
+   "t": 228.922,
+   "tm": "TM66",
+   "src": "verse:v12_open",
+   "what": "Verse 12 opening (lip-synced)",
+   "card": [
+    "DECEMBER",
+    "deadline: end of 2026"
+   ],
+   "take": 232.5
+  },
+  {
+   "t": 233.322,
+   "tm": "TM67",
+   "src": "g12_van",
+   "what": "G12: twelve months",
+   "take": 236.9
+  },
+  {
+   "t": 234.422,
+   "tm": "TM67",
+   "src": "g12_calendar",
+   "what": "G12: deadline coming",
+   "take": 238.0
+  },
+  {
+   "t": 236.022,
+   "tm": "TM67",
+   "src": "g11_back",
+   "what": "G11: back for another; still eleven",
+   "marks": [
+    "C: Eleven boxes, counted in code if not"
+   ],
+   "take": 239.6
+  },
+  {
+   "t": 238.522,
+   "tm": "TM67",
+   "src": "w_rev_banner",
+   "what": "G10: ten percent a-failing, the banner up",
+   "windows": {
+    "set": "rev",
+    "flicker": [
+     2
+    ]
+   },
+   "take": 242.1
+  },
+  {
+   "t": 240.922,
+   "tm": "TM67",
+   "src": "g10_sag",
+   "what": "G10: the banner, weeks later",
+   "marks": [
+    "R: New in rough cut 2 (decisions 22): the banner already up and sagging with snow, not unrolling again",
+    "R: The banner's words hold still now: its in-point (3.1 s) falls on a half frame, and every other frame of the words lagged one behind (production log 57)"
+   ],
+   "take": 244.5
+  },
+  {
+   "t": 242.121,
+   "tm": "TM67",
+   "src": "g9_snow",
+   "what": "G9: snow on the pages",
+   "take": 245.7
+  },
+  {
+   "t": 244.322,
+   "tm": "TM67",
+   "src": "g8_most",
+   "what": "G8: snow to their waists",
+   "take": 247.9
+  },
+  {
+   "t": 246.222,
+   "tm": "TM67",
+   "src": "g8_watch_frost",
+   "what": "G8: (seven forty-seven), frosted",
+   "take": 249.8
+  },
+  {
+   "t": 247.121,
+   "tm": "TM67",
+   "src": "g7_last",
+   "what": "G7: the windows nearly buried",
+   "push": [
+    1.0,
+    1.06,
+    640,
+    380
+   ],
+   "take": 250.7
+  },
+  {
+   "t": 248.621,
+   "tm": "TM67",
+   "src": "g6_close_clean",
+   "what": "G6: the gauge wiped clean, the same reading",
+   "take": 252.2
+  },
+  {
+   "t": 249.822,
+   "tm": "TM68",
+   "src": "verse:v12_shout",
+   "what": "(doesn't count) FIVE HUNDREDS! (lip-synced)",
+   "take": 253.4
+  },
+  {
+   "t": 251.322,
+   "tm": "TM70",
+   "src": "door_burst_dec",
+   "what": "D12: open",
+   "take": 254.9
+  },
+  {
+   "t": 252.121,
+   "tm": "TM70",
+   "src": "door_slam_dec",
+   "what": "D12",
+   "take": 255.7
+  },
+  {
+   "t": 252.722,
+   "tm": "TM70",
+   "src": "door_burst_dec",
+   "what": "D12",
+   "take": 256.3
+  },
+  {
+   "t": 253.821,
+   "tm": "TM70",
+   "src": "door_slam_dec",
+   "what": "D12",
+   "take": 257.4
+  },
+  {
+   "t": 254.422,
+   "tm": "TM70",
+   "src": "door_slow_dec",
+   "what": "D12: the slow third, the light flickering",
+   "take": 258.0
+  },
+  {
+   "t": 256.321,
+   "tm": "TM72",
+   "src": "g4_deep",
+   "what": "G4, the broad slowdown: deep snow on them",
+   "take": 259.9
+  },
+  {
+   "t": 258.621,
+   "tm": "TM72",
+   "src": "g3_heap",
+   "what": "G3: nobody catches them",
+   "take": 262.2
+  },
+  {
+   "t": 261.121,
+   "tm": "TM72",
+   "src": "g2_slow",
+   "what": "G2: slow motion, the cards drifting down",
+   "take": 264.7
+  },
+  {
+   "t": 263.121,
+   "tm": "TM73",
+   "src": "g1f",
+   "what": "G1f wide: and an agent in a pear-",
+   "take": 266.7,
+   "marks": [
+    "R: G1f moving, unasked: the camera drifts along the fallen trunk (locked off and held 4.7 s; 'far too static') (human interventions 39)"
+   ]
+  },
+  {
+   "t": 267.82,
+   "tm": "TM74",
+   "src": "slate",
+   "what": "Black, with one card",
+   "slate": {
+    "style": "card",
+    "lines": [
+     "Degraded performance (not counted)"
+    ]
+   },
+   "marks": [
+    "R: The hard cut after 'pear tree' (the brief: mid-word on 'pear-'), then 3.18 s of the throw and silence",
+    "R: Wind under the card: a small gust, then the one that takes the card, thinning under the whisper (production log 58)"
+   ]
+  },
+  {
+   "t": 270.998,
+   "tm": "TM75",
+   "src": "tilt",
+   "what": "(planted twenty twenty-one): the tilt down to the nursery tag (TM71)",
+   "in": 3.6,
+   "marks": [
+    "R: TM71's tilt to the nursery tag (no held chord for it in the take) under the whispered '(planted twenty twenty-one)', in place of TM75's black",
+    "R: Starts 3.6 s into the tilt, near the roots (human interventions 44): the tag in view from 0.56 s, its words from 0.68 s, the last frame held from 1.24 s; the words no longer lag every other frame (production log 57)"
+   ]
+  },
+  {
+   "t": 274.062,
+   "tm": "TM76",
+   "src": "coda",
+   "what": "The coda: the carolers in the dark, the tree's lanterns",
+   "marks": [
+    "C: One lantern goes out per phrase, four in all, in code (about ten are lit in the clip)"
+   ],
+   "take": 276.0
+  },
+  {
+   "t": 277.362,
+   "tm": "TM79",
+   "src": "coda",
+   "in": 3.3,
+   "what": "until we get some",
+   "take": 279.3,
+   "marks": [
+    "R: Suno's voice sings 'until we get some uptime' (human interventions 39): from behind, so it never comes out of a caroler's mouth"
+   ]
+  },
+  {
+   "t": 279.162,
+   "tm": "TM80",
+   "src": "w_dark",
+   "what": "(uptime), then a hold on the dark house",
+   "take": 281.1
+  },
+  {
+   "t": 283.912,
+   "tm": "TM81",
+   "src": "slate",
+   "what": "End cards, in the wind",
+   "slate": {
+    "style": "card",
+    "lines": [
+     "Datacenter exit target: end of 2026 (GitHub, Aug 12)"
+    ]
+   },
+   "marks": [
+    "C: The end cards, in code (rough here): branch C for a release before January, the second card from GitHub's November report of Dec 9 (decisions 26)",
+    "R: Wind under the end cards (the brief: in silence; decisions 28): a breeze, and a gust for each card as it blows away, done as the last one leaves (production log 58)"
+   ]
+  },
+  {
+   "t": 286.412,
+   "tm": "TM81",
+   "src": "slate",
+   "what": "End cards",
+   "slate": {
+    "style": "card",
+    "lines": [
+     "Last database, for Git storage:",
+     "expected to move in January (GitHub, Dec 9)"
+    ]
+   }
+  },
+  {
+   "t": 288.912,
+   "tm": "TM81",
+   "src": "slate",
+   "what": "End cards",
+   "slate": {
+    "style": "card",
+    "lines": [
+     "Check back: January 2027"
+    ]
+   }
+  },
+  {
+   "t": 291.412,
+   "tm": "TM82",
+   "src": "slate",
+   "what": "Closing segment: the generator attempts and the take",
+   "slate": {
+    "style": "gap",
+    "lines": [
+     "TM82 · real footage, 8 s",
+     "The earlier generator attempts with made-up tunes,",
+     "then Suno's Dec 2 holiday release and the take that worked"
+    ]
+   },
+   "marks": [
+    "G: Your screen recordings, with their own audio"
+   ]
+  },
+  {
+   "t": 299.412,
+   "tm": "TM84",
+   "src": "slate",
+   "what": "The credit line",
+   "slate": {
+    "style": "gap",
+    "lines": [
+     "TM84 · the credit line, 5 s"
+    ]
+   },
+   "marks": [
+    "G: The credit line, in code at M6"
+   ]
+  },
+  {
+   "t": 304.412,
+   "tm": "TM85",
+   "src": "slate",
+   "what": "The disclosure card",
+   "slate": {
+    "style": "gap",
+    "lines": [
+     "TM85 · the disclosure card, 6 s"
+    ]
+   },
+   "marks": [
+    "G: The disclosure card, in code at M6"
+   ]
+  },
+  {
+   "t": 310.412,
+   "tm": "Legend",
+   "src": "slate",
+   "slate": {
+    "style": "legend",
+    "lines": [
+     "Rough cut 8  ·  18 December 2026",
+     "Every shot made so far, on the human's audio cut, post-filtered (283.9 s); the legend is here at the end so the music starts on the first frame",
+     "Nothing is retimed, so the lip-synced verse clips stay in sync; where the brief needs room the take lacks, the cut squeezes and marks it.",
+     "",
+     "AUDIO  the brief needs room or a change in the take here: your edit",
+     "CODE  words, digits, window states and lanterns still to make in code (M5)",
+     "CHECK  for you: a flagged take, a deviation from the brief, or my choice",
+     "GAP  nothing made yet: a placeholder",
+     "",
+     "The cards are carol cards, drawn in code (config/cards.json); the slates are placeholders. Every take is my pick (config/picks.json), for you at M4."
+    ]
+   }
+  },
+  {
+   "t": 316.412,
+   "tm": "Appendix",
+   "src": "slate",
+   "what": "Made, not yet placed",
+   "slate": {
+    "style": "gap",
+    "lines": [
+     "Made, but no room for them in the take yet"
+    ]
+   }
+  },
+  {
+   "t": 318.412,
+   "tm": "TM17 etc.",
+   "src": "door_handle",
+   "what": "The rests: the door handle (TM17, TM23, TM36, TM50, TM59, TM69)",
+   "marks": [
+    "R: The knob doesn't turn in any take: a still close-up of the knob, the keyhole lit"
+   ]
+  },
+  {
+   "t": 320.412,
+   "tm": "TM23 etc.",
+   "src": "door_handle_frost",
+   "what": "The rests, June and August: frost on the knob"
+  },
+  {
+   "t": 322.412,
+   "tm": "TM23 etc.",
+   "src": "door_handle_ice",
+   "what": "The rests, September and October: ice"
+  },
+  {
+   "t": 324.412,
+   "tm": "TM23 etc.",
+   "src": "door_handle_snow",
+   "what": "The rests, December: snow and icicles"
+  }
+ ],
+ "end": 326.412,
+ "windows": {
+  "_doc": "The old house's windows in code (scripts/cut_fx.py Windows): each set's masks where its lit still and its dark edit differ; ids in reading order, top row first (review/m5/windows_<set>.jpg). 'storm': TM37-TM38's four cuts to W, one more window going out at each; 'rev_oct', 'rev_dec': G10's one window in ten flickering from the new house's lot (12 windows: one; in December the banner hides all but 1, 2 and 8, so 2, on the same set: w_rev_banner's pick sits within 0.1 px of w_rev's).",
+  "front": {
+   "lit": "assets/gen/stills/set_old_house/set_old_house_s1228.png",
+   "dark": "assets/gen/stills/set_old_house_dark/set_old_house_dark_s1225.png"
+  },
+  "storm": [
+   {
+    "dark": [
+     1,
+     5
+    ],
+    "fade": [
+     12
+    ]
+   },
+   {
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7
+    ],
+    "fade": [
+     2,
+     16
+    ]
+   },
+   {
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7,
+     2,
+     16,
+     4,
+     10
+    ],
+    "fade": [
+     6,
+     15
+    ]
+   },
+   {
+    "dark": [
+     1,
+     5,
+     12,
+     3,
+     14,
+     7,
+     2,
+     16,
+     4,
+     10,
+     6,
+     15,
+     11
+    ],
+    "fade": [
+     8,
+     9,
+     13
+    ]
+   }
+  ],
+  "rev": {
+   "lit": "assets/gen/stills/w_rev/w_rev_v2_s1227.png",
+   "dark": "assets/gen/stills/w_rev_dark/w_rev_dark_s1227.png"
+  },
+  "rev_oct": {
+   "flicker": [
+    6
+   ]
+  },
+  "rev_dec": {
+   "flicker": [
+    2
+   ]
+  }
+ },
+ "snow_layer": {
+  "_doc": "Flakes a frame in front of the outdoor B-roll, from each verse's start (the take's time): none to April, then heavier to December's 'heavy snow' (brief, TM66); none in the coda or after",
+  "steps": [
+   [
+    -99,
+    0
+   ],
+   [
+    61.6,
+    60
+   ],
+   [
+    117.52,
+    120
+   ],
+   [
+    157.621,
+    160
+   ],
+   [
+    179.522,
+    220
+   ],
+   [
+    217.121,
+    280
+   ],
+   [
+    228.922,
+    450
+   ],
+   [
+    271.062,
+    0
+   ]
+  ]
+ },
+ "clock": "cut",
+ "fact_cards": "config/fact_cards.json",
+ "cards": "config/cards.json",
+ "wind": "audio/fx/wind/wind_bed.wav"
+}
