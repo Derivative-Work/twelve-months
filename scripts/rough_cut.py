@@ -22,7 +22,7 @@ drawn as carol cards that land and blow away (scripts/carol_cards.py, config/car
 Every cut: the words on the surfaces read the clip frame ffmpeg shows (clip_frame), and a pan's crop is one even
 position in both (pan_x, pan_filter) (human interventions 44: the lettering jumped).
 Rough cut 8 on (production log 58): the cut's "wind", a bed on the cut's clock (scripts/wind.py), mixed under the master.
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8|v9]
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8|v9|v10]
 """
 import glob
 import hashlib
@@ -44,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
 CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57, "v8": 58, "v9": 59}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57, "v8": 58, "v9": 59, "v10": 65}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
@@ -277,6 +277,12 @@ def effects(i, ev, n, inp=0.0):
             return box["s"].apply(fr)
         out.append(sign_fx)
     out += lettering(ev, n, inp, src)
+    if "lift" in ev:  # a pool of light: gain g at (cx, cy), falling off over r px (production log 65: TM75's tag)
+        g, cx, cy, r = ev["lift"]
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        m = np.exp(-(((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * r * r)))[..., None]
+        gain = 1 + (g - 1) * m
+        out.append(lambda fr, k, gain=gain: np.clip(fr.astype(np.float32) * gain, 0, 255).astype(np.uint8))
     if "push" in ev:
         z0, z1 = ev["push"][:2]
         c = ev["push"][2:] or [W / 2, H / 2]
@@ -300,6 +306,8 @@ def fx_label(ev):
     lets = [n for n, sp in LETTERS.items() if sp["source"] == ev["src"]]
     if lets:
         parts.append("lettering " + ", ".join(lets))
+    if "lift" in ev:
+        parts.append(f"light x{ev['lift'][0]:g}")
     if "push" in ev:
         parts.append(f"push-in {ev['push'][0]:g}-{ev['push'][1]:g}")
     d = snow_density(ev, src)
@@ -377,6 +385,8 @@ def draw_slate(d, sl, carol=False):
     elif style == "card" and not carol:  # one line at 330, as before; more lines centred round it (rough cut 6's end cards)
         for k, ln in enumerate(lines):
             centered(d, 330 + (k - (len(lines) - 1) / 2) * 54, ln, font("DejaVuSerif.ttf", 36), (245, 238, 220))
+    elif style == "closing" and not carol:
+        centered(d, 330, sl["head"], font("DejaVuSerif.ttf", 36), (245, 238, 220))
     elif style == "gap":
         d.rectangle((150, 200, W - 150, 460), outline=KIND["G"][1] + (255,), width=3)
         y = 270
@@ -532,10 +542,15 @@ def carol_cards(evs, starts, facts, card_len):
         if "card" in ev:
             out.append(cc.Card("month", {"month": ev["card"][0], "count": ev["card"][1]}, a, a + card_len, enter,
                                "bottom", f"month{i}"))
-        if ev["src"] == "slate" and ev["slate"]["style"] == "card":
+        if ev["src"] == "slate" and ev["slate"]["style"] in ("card", "closing"):
+            sl = ev["slate"]
             hold = b - ex if b - a >= 2 * FPS else b  # a short slate (TM29, 1.27 s) keeps its card to the cut
-            after = i > 0 and evs[i - 1]["src"] == "slate" and evs[i - 1]["slate"]["style"] == "card"
-            out.append(cc.Card("slate", {"lines": ev["slate"]["lines"]}, a, hold, enter if after else 0, "center",
+            after = i > 0 and evs[i - 1]["src"] == "slate" and evs[i - 1]["slate"]["style"] in ("card", "closing")
+            if sl["style"] == "closing":  # the credit, disclosure and fairness cards (production log 65)
+                kind, content = "closing", {"head": sl["head"], "paras": sl["paras"], "foot": sl.get("foot")}
+            else:
+                kind, content = "slate", {"lines": sl["lines"], "source": sl.get("source")}
+            out.append(cc.Card(kind, content, a, hold, enter if after else 0, "center",
                                f"slate{i}"))  # on a cut it is simply there; after another card it lands
     for x in facts:
         out.append(cc.Card("fact", x, x["a"], x["b"], enter, "bottom", x["id"]))

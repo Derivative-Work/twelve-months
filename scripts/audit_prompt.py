@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-V = sys.argv[1] if len(sys.argv) > 1 else "v9"
+V = sys.argv[1] if len(sys.argv) > 1 else "v10"
 sys.argv = ["rough_cut.py", V]
 sys.path.insert(0, str(ROOT / "scripts"))
 with contextlib.redirect_stdout(io.StringIO()):
@@ -154,7 +154,8 @@ def words_on_screen(evs, starts):
     out.append("Cards on black (hard cuts):")
     for e in evs:
         if e["src"] == "slate" and e["slate"]["style"] == "card" and e["tm"] != "TM81":
-            out.append(f"- {mmss(e['t'])}  {e['tm']}: \"{' '.join(e['slate']['lines'])}\"")
+            src = f" / small: \"{e['slate']['source']}\"" if e["slate"].get("source") else ""
+            out.append(f"- {mmss(e['t'])}  {e['tm']}: \"{' '.join(e['slate']['lines'])}\"{src}")
     out.append("  (From GitHub's status-page post of April 17: a Partial Outage counts 30% of its length as downtime; a "
                "Degraded Performance incident counts 0%.)")
     out.append("")
@@ -164,7 +165,7 @@ def words_on_screen(evs, starts):
                f"text types \"{w['ghost']}\" after it and vanishes; then \"{w['line']}\" stacks up four times, stamped "
                + ", ".join(w["stamps"]) + ". From the creator's screenshot of GitHub's status page on Nov 25, 2026 (about "
                "16:48 UTC): during the 15:55-16:52 UTC incident, \"The degradation has been mitigated. We are monitoring "
-               "to ensure stability.\" was posted at those four times (likely one post per service); the picture shows "
+               "to ensure stability.\" was posted at those four times, each naming no service (earlier updates named theirs); the picture shows "
                "the first sentence and the stamps, and claims nothing about why.")
     out.append("")
     out.append("Words on the set (lettered in code onto signs and props in the picture; what each stands for is in "
@@ -177,7 +178,7 @@ def words_on_screen(evs, starts):
     for words, shots in groups.items():
         out.append(f"- {words} ({', '.join(sorted(shots))}): {LET_MEANING[words]}")
     out.append("")
-    out.append("End cards (TM81, after the music, each about 2.5 s; for a release before January, GitHub having said "
+    out.append("End cards (TM81, after the music, held 4, 3.5 and 3 s; for a release before January, GitHub having said "
                "nothing since Dec 9 on whether the end-of-2026 target holds):")
     for e in evs:
         if e["tm"] == "TM81":
@@ -193,16 +194,20 @@ def words_on_screen(evs, starts):
 
 def closing():
     out = []
-    for name, head in (("credit", "The credit line (TM84)"), ("disclosure", "The disclosure card (TM85)"),
-                       ("fairness", "The fairness card (after the disclosure card, or in the description: not settled)")):
-        out.append(head + ":")
-        for ln in CLOSE[name]:
+    for c in CLOSE["cards"]:
+        out.append(f"{c['tm']}, {c['role']}, headed \"{c['head']}\":")
+        for ln in c["lines"]:
             out.append(f"- {ln['text']}")
             for s in ln.get("sources", []):
                 out.append(f"    Link: {s}")
+        if c.get("foot"):
+            out.append(f"- (the foot, the review line) {c['foot']}")
         out.append("")
-    out.append("The review line (filled in after this audit): " + CLOSE["review"]["text"])
-    out.append("[creator] is the creator's name.")
+    out.append("For the description:")
+    for ln in CLOSE["description"]:
+        out.append(f"- {ln['text']}")
+        for s in ln.get("sources", []):
+            out.append(f"    Link: {s}")
     return out
 
 
@@ -345,7 +350,7 @@ CHECKED = [
 def shorts(evs, facts):
     """Each Short's stretch of the video and every word on screen in it, from the cut list and the cards' windows."""
     lay = SHORTS["layout"]
-    out = [f"Proposed: {len(SHORTS['shorts'])} Shorts, for the creator to choose from (not made yet). Each is one unbroken "
+    out = [f"{len(SHORTS['shorts'])} Shorts, chosen by the creator (not made yet). Each is one unbroken "
            "stretch of the video with its own sound, 1080x1920: " + lay["text"][0].lower() + lay["text"][1:],
            f"The foot line, on every Short: \"{lay['foot']}\"",
            f"Each Short's description: \"{lay['description']}\"",
@@ -392,6 +397,8 @@ def shorts(evs, facts):
         out.append("    On screen: " + "; ".join(seen) + ".")
         out.append(f"    Why this stretch: {sh['why']}")
         out.append(f"    What it loses alone: {sh['alone']}")
+        if sh.get("description"):
+            out.append(f"    Its description adds: {sh['description']}")
     return out
 
 
@@ -404,10 +411,9 @@ def links(facts):
     for c in FACTS:
         for r in c["refs"]:
             add(r)
-    for name in ("disclosure", "fairness"):
-        for ln in CLOSE[name]:
-            for s in ln.get("sources", []):
-                add(s)
+    for ln in [ln for c in CLOSE["cards"] for ln in c["lines"]] + CLOSE["description"]:
+        for s in ln.get("sources", []):
+            add(s)
     for s in CLOSE["set"]:
         for r in s["sources"]:
             add(r)
@@ -446,8 +452,8 @@ def main():
           f"- The material is current as of {DATE}; release is planned for {RELEASE}. If you know of anything later "
           "that changes a fact, above all about GitHub's datacenter exit, flag it.",
           "- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the "
-          "bottom are not in the release, and shots 82, 84 and 85 are placeholders. The closing cards' text is in "
-          "section D. The Shorts are proposals, described in section G.", ""]
+          "bottom are not in the release, and shot 82 is a placeholder. The closing cards are in section D, the Shorts "
+          "in section G.", ""]
     P += ["WHAT TO CHECK"]
     P += [f"{k}. {c}" for k, c in enumerate(CHECKS, 1)]
     P += ["", "OUTPUT FORMAT",
@@ -470,14 +476,14 @@ def main():
     P += ["", "C. EVERY WORD ON SCREEN, IN ORDER (cream printed cards with a drop shadow, which land and then blow away "
           "on the wind)"]
     P += words
-    P += ["", "D. THE CLOSING CARDS (drafts for this audit, checked against their sources by the production; their "
-          "layout is not settled)"]
+    P += ["", "D. THE CLOSING CARDS (on screen after the end cards, as revised after the M6 audits; checked against "
+          "their sources by the production)"]
     P += closing()
     P += ["", "E. THE SET: WHAT THE PICTURES STAND FOR"]
     P += the_set()
     P += ["", "F. THE CAST"]
     P += CAST
-    P += ["", "G. THE SHORTS (vertical cuts from the video, proposed)"]
+    P += ["", "G. THE SHORTS (vertical cuts from the video)"]
     P += shorts(evs, facts)
     P += ["", "H. THE DESCRIPTION'S LINKS (every source link)"]
     P += links(facts)
@@ -486,7 +492,8 @@ def main():
     P += ["", "J. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your effort elsewhere; check it "
           "anyway if you doubt it)"]
     P += [f"- {c}" for c in CHECKED]
-    P += ["- Nothing here has been checked by anyone outside the production yet: this audit is the first."]
+    P += ["- The M6 audits (Dec 18): Copilot, ChatGPT and Gemini read the prompt of production log 62; their findings "
+          "were checked at the sources and the cards changed as the creator ruled (log/audits/2026-12-18_m6_triage.md)."]
     text = "\n".join(P).rstrip() + "\n"
     out = ROOT / "docs/audit_prompt.md"
     out.write_text(text)

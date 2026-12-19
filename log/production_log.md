@@ -3295,3 +3295,63 @@ Human interventions 51.
   (production log 65).
 
 **Runs:** the commands above; `ffprobe`, `ffmpeg -af ebur128`, `sha256sum`; `scripts/manifest.sh`.
+
+## 65. 2026-12-18 — M6: the triage's rulings carried out; rough cut 10 on the second audio cut (CPU)
+
+Human interventions 51; decisions 32; the triage, `log/audits/2026-12-18_m6_triage.md`.
+
+- **The fact cards** (`config/fact_cards.json`; triage rows 2, 3, 7, 8, 9, 11): F06 says what a Degraded Performance
+  incident counts on GitHub's status page (0%) and that one of June's six hit Claude Opus 4.8 (an upstream provider);
+  F08 gives the outage as GitHub's CTO does (7 hours 47 minutes, "we let you down"); F08b gives GitHub's causes (a
+  traffic peak past one datacenter's load balancers; in recovery a client retry bug) and says neither GitHub report
+  blames AI agents; F09 the cleanup job; F11's head "Nov 9 · GitHub's latest count"; FL's head "From GitHub's
+  published lessons". F08b and F11 were cut down after the first render ran them short (below).
+- **The cards on black** (rows 1, 10): TM29 "Partial outage: counts 30% toward downtime" and TM74 "Degraded
+  performance: counts 0% toward downtime", each with a small line naming the method ("GitHub's published uptime method
+  (Apr 17)", a new `source` row in `scripts/carol_cards.py`'s slate); December's card "target: end of 2026".
+- **The end cards** (TM81; human interventions 51 A): GitHub's "a line of sight" (Aug 12), the last database in
+  January (Dec 9), and ChatGPT's "Target status: no newer update found (Dec 18, 2026)", to be dated again on the
+  release-day check; held 4, 3.5 and 3 s (Gemini: the second was gone too soon).
+- **The closing cards** (`config/closing_cards.json`, rewritten into cards; rows 4, 5, 6, 12-16; human interventions
+  51 B, C): a new "closing" card kind in `scripts/carol_cards.py` (a head, an ornament, paragraphs, a foot under a rule;
+  1080 px wide, 301-398 px tall) and `scripts/rough_cut.py`'s `carol_cards()`. TM84 the credit (75 words, 12 s), TM85
+  and TM85a the disclosure (87 and 98 words), TM85b and TM85c the fairness card (66 and 109 words, the review line as
+  the foot), each held for its words at four a second plus 2 s: 110 s in all, after TM82's 8 s. The description lines
+  (what the counts are, the three Aug 17 durations, eleven = 151 − 140, the "Agents!" as the song's image, TM65's
+  incident page, the cast's selection, the Ballmer line with the creator's offer, the reviewers' stakes and what each
+  could see) are in the same file.
+- **The Shorts** (`config/shorts.json`; human interventions 51 B, D): the foot "AI-generated satire by Claude
+  (Anthropic) and Suno · sources and conflicts in the description"; a description line for each; agents_on dropped,
+  with its reason.
+- **TM75** (row 17): "technical preview" in DejaVu Sans Bold at 80 px (was 70 px, regular: `config/lettering.json`);
+  a new `lift` layer in `scripts/rough_cut.py` (a pool of light, ×1.35 at the tag, falling off over 230 px, before the
+  push), and a push-in from 1.0 to 1.8 on the tag (592, 424).
+- **The cut** (`scripts/build_rough_cut_v10.py` -> `config/rough_cut_v10.json`, from rough cut 9's): through TM65
+  unchanged; verse 12 to TM74 0.8822 s later and TM75 to TM80 1.3356 s later (the change in each segment's shift,
+  production log 64), every event that plays the take checked against the new map to 3 ms; TM65's freeze now 2.80 s
+  (was 1.92 s); the end cards from the master's end (285.277 s); the snow's steps moved with their verses; marks for
+  every change; the legend "Rough cut 10". 164 events, 7:09.76; the video proper ends with TM85c at 6:53.8.
+- **The wind** (`config/wind.json`): the cut v10; the passage after "pear-" 267.48-275.54 s (gust 269.83 s) and under
+  the end cards 281.74-295.78 s, their "why"s updated. Rough cut 9's beds archived
+  (`archive/audio/fx/wind_rough_cut_9/`); `.venv/bin/python -I scripts/wind.py` -> `audio/fx/wind/` (296.78 s; card
+  gusts at 271.87, 288.83, 292.31 and 295.31 s; ducking at most 10 dB).
+- **Render, first try** (archived as `archive/review/m5/rough_cut_v10_try1*`, `archive/log/render_logs/rough_cut_v10_try1*`):
+  3:39, 781 MB peak RSS; GPU 1.23 Wh, UPS 13.36 Wh. Rejected: F08b ran 44 words in 10.6 s (15.7 s to read) and F11
+  18 words in 4.2 s. F08b cut to 28 words (it drops the CTO's "capacity failures at their core" and the endpoint) and
+  F11's "no newer count" moved into its head (16 words).
+- **Render** (`scripts/power_run.sh rough_cut_v10 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py v10' >
+  log/render_logs/rough_cut_v10.out`): 3:17, 772 MB peak RSS, 597% CPU; lowest available RAM 32.8 GB; GPU 0.90 Wh,
+  UPS 12.16 Wh. `review/m5/rough_cut_v10.mp4` (118 MB), `review/m5/rough_cut_v10_send.mp4` (27.6 MiB),
+  `review/m5/rough_cut_v10_marks.md` (80 marks: 9 CODE, 70 CHECK, 1 GAP). Fact cards: F08b now 10.3 s for 28 words
+  (fits); F11 still short (4.2 s for 16 words; 12 words were short in rough cut 9 too), as are F01, F02, F07, F11a, FL.
+- **Checks:** the sound against the post-filtered master plus the wind at 13 times (0.5 s to 287 s): lag 0 ms,
+  r 0.994-0.9996; silence after 296.5 s. The picture against rough cut 9 at five times from verse 12 to the coda
+  (MAE 0.3-1.6 on the shifted frame, 4.4-4.9 a frame off). Frames: TM65's updates over the longer freeze, TM74's card
+  and source line, TM75's tag read at the push's end, the end cards, F06, F08b, F11, and every closing card whole on
+  screen.
+- **The audit prompt** (`scripts/audit_prompt.py` -> `docs/audit_prompt.md`, now from rough cut 10): reads the
+  closing cards' new form and the Shorts' "dropped"; the TM65 guess ("likely one post per service") replaced by what
+  the page shows; the earlier audit named. A record of what the video now says, not a new audit run.
+
+**Runs:** the commands above; `ffmpeg -ss <t> -i review/m5/rough_cut_v10.mp4 -frames:v 1` (scratch); the sound and
+picture checks in numpy (scratch); `scripts/manifest.sh`.

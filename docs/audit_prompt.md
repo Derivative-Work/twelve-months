@@ -13,10 +13,10 @@ If your maker, its products, its investors or its executives appear anywhere in 
 
 THE PROJECT
 - A satirical music-video series about AI and tech ("Derivative Work"). Its rules: claims are sourced; the makers' conflicts of interest are disclosed; quotation marks mean verbatim words; no real person is depicted or imitated; no logos; every word on screen is set in code.
-- This video: "The Twelve Months (of Outage)", 5:10.4 long, 1280x720 for now. "The Twelve Days of Christmas" as a cumulative carol in which each verse is a month of 2026 and each gift a real GitHub reliability event. The arrangement acts out GitHub's own terms: a hard cut at 30% (a Partial Outage counts 30%), a whispered "(doesn't count)" (Degraded Performance counts 0%), a retry storm of shouts, a spoken interlude of GitHub's own lessons. The picture is one snowy night on a cul-de-sac (section E).
+- This video: "The Twelve Months (of Outage)", 6:53.8 long, 1280x720 for now. "The Twelve Days of Christmas" as a cumulative carol in which each verse is a month of 2026 and each gift a real GitHub reliability event. The arrangement acts out GitHub's own terms: a hard cut at 30% (a Partial Outage counts 30%), a whispered "(doesn't count)" (Degraded Performance counts 0%), a retry storm of shouts, a spoken interlude of GitHub's own lessons. The picture is one snowy night on a cul-de-sac (section E).
 - Authorship: lyrics drafted by Claude (Anthropic) and approved by the creator. Music and every voice: Suno v6, one take, a cover of Suno's public-domain seed, edited by the creator (cuts, silences) and post-filtered. Video: made by Claude (Claude Code) from generated stills and clips; every word on screen is set in code from the files quoted below. The creator approved each step.
 - The material is current as of December 18, 2026; release is planned for the weekend of December 19 and 20, 2026. If you know of anything later that changes a fact, above all about GitHub's datacenter exit, flag it.
-- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the bottom are not in the release, and shots 82, 84 and 85 are placeholders. The closing cards' text is in section D. The Shorts are proposals, described in section G.
+- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the bottom are not in the release, and shot 82 is a placeholder. The closing cards are in section D, the Shorts in section G.
 
 WHAT TO CHECK
 1. Facts. Every card, against its source: open the links. The month cards' counts against GitHub's monthly reports. The set's meanings (section E) against theirs. The closing cards (section D) line by line.
@@ -166,38 +166,41 @@ A. WHAT THE VIDEO SHOWS, SHOT BY SHOT (times are the video's; the descriptions a
 - 3:42.5  TM63: G11: eleven still migrating
 - 3:45.1  TM64: ten percent a-fail- (the lead, decisions 11)
 - 3:47.0  TM65: The frame freezes mid-word
-- 3:48.9  TM66: Verse 12 opening (lip-synced)
-- 3:53.3  TM67: G12: twelve months
-- 3:54.4  TM67: G12: deadline coming
-- 3:56.0  TM67: G11: back for another; still eleven
-- 3:58.5  TM67: G10: ten percent a-failing, the banner up
-- 4:00.9  TM67: G10: the banner, weeks later
-- 4:02.1  TM67: G9: snow on the pages
-- 4:04.3  TM67: G8: snow to their waists
-- 4:06.2  TM67: G8: (seven forty-seven), frosted
-- 4:07.1  TM67: G7: the windows nearly buried
-- 4:08.6  TM67: G6: the gauge wiped clean, the same reading
-- 4:09.8  TM68: (doesn't count) FIVE HUNDREDS! (lip-synced)
-- 4:11.3  TM70: D12: open
-- 4:12.1  TM70: D12
-- 4:12.7  TM70: D12
-- 4:13.8  TM70: D12
-- 4:14.4  TM70: D12: the slow third, the light flickering
-- 4:16.3  TM72: G4, the broad slowdown: deep snow on them
-- 4:18.6  TM72: G3: nobody catches them
-- 4:21.1  TM72: G2: slow motion, the cards drifting down
-- 4:23.1  TM73: G1f wide: and an agent in a pear-
-- 4:27.8  TM74: Black, with one card
-- 4:31.0  TM75: (planted twenty twenty-one): the tilt down to the nursery tag (TM71)
-- 4:34.1  TM76: The coda: the carolers in the dark, the tree's lanterns
-- 4:37.4  TM79: until we get some
-- 4:39.2  TM80: (uptime), then a hold on the dark house
-- 4:43.9  TM81: End cards, in the wind
-- 4:46.4  TM81: End cards
-- 4:48.9  TM81: End cards
-- 4:51.4  TM82: Closing segment: the generator attempts and the take (not made yet; The earlier generator attempts with made-up tunes, then Suno's Dec 2 holiday release and the take that worked)
-- 4:59.4  TM84: The credit line (not made yet)
-- 5:04.4  TM85: The disclosure card (not made yet)
+- 3:49.8  TM66: Verse 12 opening (lip-synced)
+- 3:54.2  TM67: G12: twelve months
+- 3:55.3  TM67: G12: deadline coming
+- 3:56.9  TM67: G11: back for another; still eleven
+- 3:59.4  TM67: G10: ten percent a-failing, the banner up
+- 4:01.8  TM67: G10: the banner, weeks later
+- 4:03.0  TM67: G9: snow on the pages
+- 4:05.2  TM67: G8: snow to their waists
+- 4:07.1  TM67: G8: (seven forty-seven), frosted
+- 4:08.0  TM67: G7: the windows nearly buried
+- 4:09.5  TM67: G6: the gauge wiped clean, the same reading
+- 4:10.7  TM68: (doesn't count) FIVE HUNDREDS! (lip-synced)
+- 4:12.2  TM70: D12: open
+- 4:13.0  TM70: D12
+- 4:13.6  TM70: D12
+- 4:14.7  TM70: D12
+- 4:15.3  TM70: D12: the slow third, the light flickering
+- 4:17.2  TM72: G4, the broad slowdown: deep snow on them
+- 4:19.5  TM72: G3: nobody catches them
+- 4:22.0  TM72: G2: slow motion, the cards drifting down
+- 4:24.0  TM73: G1f wide: and an agent in a pear-
+- 4:28.7  TM74: Black, with one card
+- 4:32.3  TM75: (planted twenty twenty-one): the tilt down to the nursery tag (TM71)
+- 4:35.4  TM76: The coda: the carolers in the dark, the tree's lanterns
+- 4:38.7  TM79: until we get some
+- 4:40.5  TM80: (uptime), then a hold on the dark house
+- 4:45.3  TM81: End cards, in the wind
+- 4:49.3  TM81: End cards
+- 4:52.8  TM81: End cards
+- 4:55.8  TM82: Closing segment: the generator attempts and the take (not made yet; The earlier generator attempts with made-up tunes, then Suno's Dec 2 holiday release and the take that worked)
+- 5:03.8  TM84: The credit line
+- 5:15.8  TM85: The disclosure card
+- 5:39.6  TM85a: The disclosure card, continued
+- 6:06.1  TM85b: The fairness card
+- 6:24.6  TM85c: The fairness card, continued
 
 B. THE LYRIC (as Suno was given it, with each section's start in the video; how the take and the cut differ follows it)
 [0:00.0] Intro
@@ -332,7 +335,7 @@ B. THE LYRIC (as Suno was given it, with each section's start in the video; how 
   [cut mid-word]
   [silence - 3 seconds]
 
-[3:48.9] Verse 12 (December)
+[3:49.8] Verse 12 (December)
   In the twelfth month of outage
   my true love gave to me
   twelve months, deadline coming,
@@ -357,10 +360,10 @@ B. THE LYRIC (as Suno was given it, with each section's start in the video; how 
   and an agent in a pear-
   [hard cut]
 
-[4:27.8] Silence; then, at 4:31.0, the aside:
+[4:28.7] Silence; then, at 4:32.3, the aside:
   (planted twenty twenty-one)
 
-[4:34.1] Coda
+[4:35.4] Coda
   We won't go, we won't go,
   we won't go until we get some.
   uptime   [spoken, small]
@@ -391,7 +394,7 @@ Month cards (2.4 s each from the verse's start; the count is GitHub's own for th
 - 1:57.5  TM30: AUGUST · 5 incidents
 - 2:37.6  TM46: SEPTEMBER · 2 incidents · limited functionality
 - 2:59.5  TM54: OCTOBER · 8 incidents
-- 3:48.9  TM66: DECEMBER · deadline: end of 2026
+- 3:49.8  TM66: DECEMBER · target: end of 2026
 - Verse 11's month card is the first line of the fact card F11a (below).
 
 Fact cards (one per incident, where it is first sung; the window is how long it holds; the source line is printed small on the card, the links go in the description):
@@ -420,9 +423,9 @@ Fact cards (one per incident, where it is first sung; the window is how long it 
     Body: HTTP 5xx codes are server errors. At peak, about 1.3% of GitHub’s requests returned one.
     Source line: GitHub availability report, May 2026
     Link: https://github.blog/news-insights/company-news/github-availability-report-may-2026/
-- F06, 1:27.0 to 1:34.7, while: "six degraded (doesn't count)"
+- F06, 1:27.0 to 1:39.0, while: "six degraded (doesn't count)"
     Head: June
-    Body: “Six incidents that resulted in degraded performance.” On GitHub’s status page, a Degraded Performance incident counts 0% toward downtime.
+    Body: “Six incidents that resulted in degraded performance.” On GitHub’s status page, a Degraded Performance incident counts 0% toward downtime. One, on Jun 16, hit Claude Opus 4.8: an upstream model provider’s issue.
     Source line: GitHub availability report, June 2026; status page post, Apr 17
     Link: https://github.blog/news-insights/company-news/github-availability-report-june-2026/
     Link: https://github.blog/news-insights/company-news/bringing-more-transparency-to-githubs-status-page/
@@ -431,27 +434,27 @@ Fact cards (one per incident, where it is first sung; the window is how long it 
     Body: Data-resident Enterprise Cloud customers lost the web, APIs, Actions, Packages, Copilot and Git for 7 hours 4 minutes.
     Source line: GitHub availability report, July 2026
     Link: https://github.blog/news-insights/company-news/github-availability-report-july-2026/
-- F08, 2:02.9 to 2:12.2, while: "eight hours a-waiting (seven forty-seven)"
+- F08, 2:02.9 to 2:12.6, while: "eight hours a-waiting (seven forty-seven)"
     Head: Aug 17
-    Body: An outage of 7 hours 47 minutes across github.com, sign-in, Actions, APIs, pull requests, issues and Copilot. GitHub’s CTO: “we let you down.”
+    Body: GitHub’s CTO puts the outage at 7 hours 47 minutes, across github.com, sign-in, Actions, APIs, pull requests, issues and Copilot: “we let you down.”
     Source line: “The August 17 outage and the work ahead”
     Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
-- F08b, 2:13.8 to 2:23.5, while: "the retry storm (Developers! Agents!)"
+- F08b, 2:13.8 to 2:24.2, while: "the retry storm (Developers! Agents!)"
     Head: Aug 17: the retry storm
-    Body: A new traffic peak pushed one datacenter’s load balancers past their limits. During recovery, a client-side retry loop added more traffic.
+    Body: A traffic peak overloaded one datacenter’s load balancers; in recovery, a client retry bug amplified the traffic. Neither GitHub report blames AI agents.
     Source line: GitHub availability report, August 2026; “The August 17 outage and the work ahead”
     Link: https://github.blog/news-insights/company-news/github-availability-report-august-2026/
     Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
 - FL, 2:28.1 to 2:37.3, while: "the interlude: Lessons. Retry limits. Retry budgets. Timeouts. Availability, then capacity, then features."
-    Head: GitHub’s own words
+    Head: From GitHub’s published lessons
     Body: After Aug 17: “consistent retry limits, retry budgets, and variable timeouts.” In every monthly report since May: “availability, then capacity, then features.”
     Source line: “The August 17 outage and the work ahead”; GitHub availability reports, May to November 2026
     Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
     Link: https://github.blog/news-insights/company-news/github-availability-report-may-2026/
     Link: https://github.blog/news-insights/company-news/github-availability-report-november-2026/
-- F09, 2:42.9 to 2:55.6, while: "nine-tenths of signups"
+- F09, 2:42.9 to 2:58.6, while: "nine-tenths of signups"
     Head: Sep 13
-    Body: About 96% of requests to create issues on the web were affected, and 90% of new signups hit intermittent failures. A retry loop around token creation kept resending writes that were already failing.
+    Body: About 96% of requests to create issues on the web were affected, and 90% of new signups hit intermittent failures. A cleanup job increased load on a shared database; a retry loop around token creation kept resending writes that were already failing.
     Source line: GitHub availability report, September 2026
     Link: https://github.blog/news-insights/company-news/github-availability-report-september-2026/
 - F10, 3:04.7 to 3:16.0, while: "ten percent a-failing (generally available!)"
@@ -468,22 +471,22 @@ Fact cards (one per incident, where it is first sung; the window is how long it 
     Link: https://www.githubstatus.com/incidents/m0wx9qml7yjh
     Link: https://www.githubstatus.com/incidents/qn8mfv6q5hlx
 - F11, 3:42.5 to 3:46.7, while: "eleven still migrating"
-    Head: Nov 9
+    Head: Nov 9 · GitHub’s latest count
     Body: 140 of 151 production services ran in Azure Central US.
     Source line: GitHub availability report, October 2026
     Link: https://github.blog/news-insights/company-news/github-availability-report-october-2026/
-- F12, 3:53.3 to 4:02.3, while: "twelve months, deadline coming"
+- F12, 3:54.2 to 4:03.2, while: "twelve months, deadline coming"
     Head: GitHub, Aug 12
     Body: “We now have a line of sight to get dotcom production traffic out of our datacenters by the end of CY2026.”
     Source line: GitHub availability report, July 2026
     Link: https://github.blog/news-insights/company-news/github-availability-report-july-2026/
 
 Cards on black (hard cuts):
-- 1:56.3  TM29: "Partial outage: counts 30%"
-- 4:27.8  TM74: "Degraded performance (not counted)"
+- 1:56.3  TM29: "Partial outage: counts 30% toward downtime" / small: "GitHub’s published uptime method (Apr 17)"
+- 4:28.7  TM74: "Degraded performance: counts 0% toward downtime" / small: "GitHub’s published uptime method (Apr 17)"
   (From GitHub's status-page post of April 17: a Partial Outage counts 30% of its length as downtime; a Degraded Performance incident counts 0%.)
 
-TM65, 3:47.0, the frozen frame after "ten percent a-fail-": the caption "ten percent a-fail"; grey ghost text types "ing" after it and vanishes; then "The degradation has been mitigated." stacks up four times, stamped 16:44, 16:45, 16:47, 16:48. From the creator's screenshot of GitHub's status page on Nov 25, 2026 (about 16:48 UTC): during the 15:55-16:52 UTC incident, "The degradation has been mitigated. We are monitoring to ensure stability." was posted at those four times (likely one post per service); the picture shows the first sentence and the stamps, and claims nothing about why.
+TM65, 3:47.0, the frozen frame after "ten percent a-fail-": the caption "ten percent a-fail"; grey ghost text types "ing" after it and vanishes; then "The degradation has been mitigated." stacks up four times, stamped 16:44, 16:45, 16:47, 16:48. From the creator's screenshot of GitHub's status page on Nov 25, 2026 (about 16:48 UTC): during the 15:55-16:52 UTC incident, "The degradation has been mitigated. We are monitoring to ensure stability." was posted at those four times, each naming no service (earlier updates named theirs); the picture shows the first sentence and the stamps, and claims nothing about why.
 
 Words on the set (lettered in code onto signs and props in the picture; what each stands for is in section E):
 - SOLD 2018 (TM02): the old house's sign (Microsoft bought GitHub)
@@ -494,50 +497,75 @@ Words on the set (lettered in code onto signs and props in the picture; what eac
 - Planted June 2021 technical preview (TM75): the pear tree's nursery tag, at the foot of the trunk (Copilot's technical preview)
 - DECEMBER 2026 (TM67): a wall calendar in the front window, the 31st circled (the deadline)
 
-End cards (TM81, after the music, each about 2.5 s; for a release before January, GitHub having said nothing since Dec 9 on whether the end-of-2026 target holds):
-- 4:43.9: "Datacenter exit target: end of 2026 (GitHub, Aug 12)"
-- 4:46.4: "Last database, for Git storage: expected to move in January (GitHub, Dec 9)"
-- 4:48.9: "Check back: January 2027"
+End cards (TM81, after the music, held 4, 3.5 and 3 s; for a release before January, GitHub having said nothing since Dec 9 on whether the end-of-2026 target holds):
+- 4:45.3: "GitHub, Aug 12: “a line of sight” to moving github.com’s traffic out of its own datacenters by the end of 2026"
+- 4:49.3: "GitHub, Dec 9: the last database, for Git storage, is expected to move in January"
+- 4:52.8: "Target status: no newer update found (Dec 18, 2026)"
   Sources: the July report (Aug 12): "We now have a line of sight to get dotcom production traffic out of our datacenters by the end of CY2026."; the November report (Dec 9): 46 of 51 production MySQL primaries in Azure, four more moving in December, the last, for Git storage, expected to move in January.
     Link: https://github.blog/news-insights/company-news/github-availability-report-july-2026/
     Link: https://github.blog/news-insights/company-news/github-availability-report-november-2026/
 
-D. THE CLOSING CARDS (drafts for this audit, checked against their sources by the production; their layout is not settled)
-The credit line (TM84):
-- The Twelve Months (of Outage)
-- Lyrics, cards and video by Claude (Anthropic), with Claude Code. Music and every voice by Suno v6, from its public-domain seed of "The Twelve Days of Christmas"; the audio edited by [creator].
-- Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Made on [creator]'s RTX 5090.
+D. THE CLOSING CARDS (on screen after the end cards, as revised after the M6 audits; checked against their sources by the production)
+TM84, credit, headed "The Twelve Months (of Outage)":
+- Lyrics, cards and video by Claude (Anthropic), with Claude Code.
+- Music and every voice generated by Suno v6, a cover of its public-domain seed of “The Twelve Days of Christmas”; the audio edited by the creator.
+- Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Made on the creator’s own RTX 5090.
 - The lead caroler is a recast of Claudia, an open character by anabology (claudia.gallery).
 
-The disclosure card (TM85):
-- AI-generated satire. Claude wrote the lyrics and every card, and made this video with Claude Code. Suno generated the music and every voice. [creator] edited the audio and approved each step.
-- Claude is part of the load this song is about: SemiAnalysis data put Claude Code at about 4% of public GitHub commits, over 135,000 a day (through Feb 2, 2026).
-    Link: https://officechai.com/ai/4-of-github-commits-are-now-made-by-claude-code-semianalysis-report
-- Claude models had Copilot incidents of their own: Claude Sonnet 4.5 on Nov 28, 2025 (a GitHub misconfiguration) and Opus 4.8 on Jun 16, 2026 (an upstream model provider).
-    Link: https://github.blog/news-insights/company-news/github-availability-report-november-2025/
-    Link: https://github.blog/news-insights/company-news/github-availability-report-june-2026/
-- Anthropic's Claude Code competes with GitHub Copilot. Microsoft has invested in Anthropic, which buys Azure compute; Amazon is Anthropic's main cloud partner.
-    Link: https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/
-    Link: https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships
-- [creator] worked on Outlook and Word at Microsoft from 2014 to 2017. Microsoft bought GitHub in 2018.
+TM85, disclosure, headed "Disclosure":
+- AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno generated the music and every voice. The creator edited the audio and approved each step.
+- Claude chose which incidents became gifts and cast its own stand-in as the lead.
+- The carolers stand in for Claude, Copilot, ChatGPT, Gemini and open-source agents: fan personifications, not affiliated with or endorsed by their makers.
+- The creator worked on Outlook and Word at Microsoft from 2014 to 2017. Microsoft bought GitHub in 2018.
     Link: https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/msft-10q_20181231.htm
 
-The fairness card (after the disclosure card, or in the description: not settled):
-- GitHub publishes a monthly availability report, its CTO writes up the major outages, and since April 17 its status page shows each service's uptime.
+TM85a, disclosure, headed "Disclosure, continued":
+- Claude is part of the load this song is about: SemiAnalysis data, as OfficeChai reports it, put Claude Code at about 4% of public GitHub commits in early 2026, over 135,000 a day. That is a share of commits, not of GitHub’s load.
+    Link: https://officechai.com/ai/4-of-github-commits-are-now-made-by-claude-code-semianalysis-report
+- Claude models had Copilot incidents too: Sonnet 4.5 on Nov 28, 2025 (a GitHub misconfiguration) and Opus 4.8 on Jun 16, 2026 (an upstream provider), one of June’s six.
+    Link: https://github.blog/news-insights/company-news/github-availability-report-november-2025/
+    Link: https://github.blog/news-insights/company-news/github-availability-report-june-2026/
+- Claude Code competes with GitHub Copilot. Microsoft has invested in Anthropic, which committed to buy $30 billion of Azure compute; Amazon is Anthropic’s main cloud partner.
+    Link: https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/
+    Link: https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships
+
+TM85b, fairness, headed "In fairness":
+- GitHub publishes a monthly availability report and its CTO writes up the major outages; since April 17 its status page shows each service’s uptime.
     Link: https://github.blog/news-insights/company-news/bringing-more-transparency-to-githubs-status-page/
 - The load is real: GitHub says monthly commits grew from 1.4 billion to 2.9 billion since April.
     Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
-- Some incidents began at outside model providers, GitHub says: Opus 4.8's on Jun 16, Kimi K3's on Aug 27.
+- This is a selection of GitHub’s reported incidents, not a reliability ranking; its reports trace many of them to its own changes and capacity limits.
+
+TM85c, fairness, headed "In fairness, continued":
+- Some incidents began at outside model providers, GitHub says: Opus 4.8’s on Jun 16, Kimi K3’s on Aug 27.
     Link: https://github.blog/news-insights/company-news/github-availability-report-june-2026/
     Link: https://github.blog/news-insights/company-news/github-availability-report-august-2026/
-- Copilot opened as a technical preview in June 2021; the 2026 surge is many makers' agents, Claude Code among them. That's why the tree holds everyone's lanterns.
+- Copilot opened as a technical preview in 2021; the 2026 surge is many makers’ agents, Claude Code among them, which is why the tree holds everyone’s lanterns.
     Link: https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/
     Link: https://officechai.com/ai/4-of-github-commits-are-now-made-by-claude-code-semianalysis-report
-- On the other side: The Pragmatic Engineer saw GitLab and Bitbucket going down less, presumably under similar load, and asked how much of GitHub's pain is self-inflicted: its move to Azure, 18 years of tech debt.
+- One outside critique, not a controlled comparison: The Pragmatic Engineer saw GitLab and Bitbucket going down less, presumably under similar load, and asked how much of GitHub’s pain is self-inflicted (its move to Azure, 18 years of tech debt).
     Link: https://blog.pragmaticengineer.com/the-pulse-ai-load-breaks-github
+- (the foot, the review line) Read for facts and bias by Copilot (Microsoft), ChatGPT (OpenAI) and Gemini (Google), Dec 18, 2026. Their makers have stakes too. Not a certification.
 
-The review line (filled in after this audit): Read for facts and bias by [auditors], [date]. Their makers have stakes too. Not a certification.
-[creator] is the creator's name.
+For the description:
+- The month cards count the incidents in GitHub’s monthly availability reports, not every status-page event.
+- Aug 17’s length: 7 hours 47 minutes is GitHub’s CTO’s figure; the August report gives 7 hours 35 minutes for the incident and about 6 hours 44 minutes of impact.
+    Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
+    Link: https://github.blog/news-insights/company-news/github-availability-report-august-2026/
+- “Eleven still migrating” is 151 production services less the 140 in Azure Central US on Nov 9; GitHub has published no newer count. Its MySQL migration is a separate count: 46 of 51 primaries in Azure by Dec 9.
+    Link: https://github.blog/news-insights/company-news/github-availability-report-october-2026/
+    Link: https://github.blog/news-insights/company-news/github-availability-report-november-2026/
+- The storm’s “Agents!” is the song’s image, not GitHub’s finding: GitHub traced the retry storm to a client retry bug, and the outage to capacity.
+    Link: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
+    Link: https://github.blog/news-insights/company-news/github-availability-report-august-2026/
+- The four “mitigated” updates frozen after “a-fail-” are on GitHub’s status page for the Nov 25 afternoon incident.
+    Link: https://www.githubstatus.com/incidents/qn8mfv6q5hlx
+- The cast is selective: Copilot also offers models from xAI, Moonshot AI and Microsoft itself. The carolers’ ages, looks and clothes are casting choices, not claims about anyone who makes or uses these tools.
+    Link: https://docs.github.com/en/copilot/reference/ai-models/supported-models
+- A carol of reported incidents, not twelve months of total outage.
+- The chant recalls Steve Ballmer’s “Developers!”; he stepped down as Microsoft’s CEO in February 2014, before Microsoft bought GitHub. The creator accepted a Microsoft offer while he was CEO and started after he left.
+- The reviewers’ makers: Microsoft owns GitHub, makes Copilot, runs Azure and invests in OpenAI and Anthropic; OpenAI’s ChatGPT and Codex compete with Copilot, and Microsoft is a major investor in OpenAI; Google’s Gemini competes with Copilot, and Google invests in Anthropic.
+- The review: Copilot read the script, the cards and their sources with web access; ChatGPT did too and then watched a rough cut; Gemini read them without web access and then watched it. None of them heard or saw the final cut.
 
 E. THE SET: WHAT THE PICTURES STAND FOR
 One snowy night on a cul-de-sac with one owner. The old house is GitHub's own datacenters: each lit window is a service, and outages go dark window by window. Across the street a new house is going up (Azure Central US); movers carry boxes over each verse, and eleven boxes are still on the porch in verses 11 and 12. The pear tree is AI coding: each verse the carolers hang their lanterns (their running agents, from every maker) in it; it bows under them in August, a branch breaks, and in December it is full again and bowing onto the roof. No brand appears anywhere. The set's pictures and what they stand for (for the description, not on screen as words):
@@ -550,7 +578,7 @@ One snowy night on a cul-de-sac with one owner. The old house is GitHub's own da
     Link: https://www.linuxfoundation.org/press/press-release/microsoft-fortifies-commitment-to-open-source-becomes-linux-foundation-platinum-member
     Link: https://techcrunch.com/2016/11/16/microsoft-joins-the-linux-foundation
     Link: https://thenextweb.com/news/microsoft-joins-the-linux-foundation-because-2016-isnt-weird-enough-already
-- The pear tree's nursery tag, Planted June 2021 · technical preview; the aside "(planted twenty twenty-one)": GitHub launched Copilot as a technical preview on June 29, 2021, powered by OpenAI's Codex.
+- The pear tree's nursery tag, Planted June 2021 · technical preview; the aside "(planted twenty twenty-one)": GitHub launched Copilot as a technical preview on June 29, 2021, powered by OpenAI's Codex. The tag marks Copilot's preview, not the birth of AI coding.
     Link: https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/
     Link: https://venturebeat.com/business/github-launches-copilot-to-power-pair-programming-with-ai
 - The tree's roots under the old house: OpenAI said Codex was trained on billions of lines of public source code, including code in public GitHub repositories.
@@ -572,10 +600,10 @@ Five carolers, generated faces, visibly different people, none modelled on a rea
 - The twin: Gemini (Google). An East Asian woman in her mid-forties, a long black braid, a blue-to-violet ombre scarf, two blue-violet bead earrings ("Gemini": twins), a grey coat.
 - The maintainer: open-source agents, no single maker. A South Asian woman in her early sixties, a darned olive field jacket, a patchwork scarf in mismatched wools, a brass pin shaped like an open padlock; she shakes the sleigh bells.
 
-G. THE SHORTS (vertical cuts from the video, proposed)
-Proposed: 6 Shorts, for the creator to choose from (not made yet). Each is one unbroken stretch of the video with its own sound, 1080x1920: the title above the picture; the video's own picture, enlarged and cropped to what matters in each shot; under it, the video's cards at the same moments (month, fact, the cards on black, TM65's words, the end cards); the sung line as a caption; the foot line.
-The foot line, on every Short: "The Twelve Months (of Outage) · AI-generated satire by Claude and Suno"
-Each Short's description: "From the full video: [link], with every source and the disclosure. Claude (Anthropic), which wrote and made this, is part of the load the song is about, and Claude Code competes with GitHub Copilot."
+G. THE SHORTS (vertical cuts from the video)
+5 Shorts, chosen by the creator (not made yet). Each is one unbroken stretch of the video with its own sound, 1080x1920: the title above the picture; the video's own picture, enlarged and cropped to what matters in each shot; under it, the video's cards at the same moments (month, fact, the cards on black, TM65's words, the end cards); the sung line as a caption; the foot line.
+The foot line, on every Short: "AI-generated satire by Claude (Anthropic) and Suno · sources and conflicts in the description"
+Each Short's description: "From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic."
 No Short carries the disclosure card, the fairness card or the set's meanings (sections D and E).
 
 1. Short "storm", titled "The Retry Storm": 1:57.5 to 2:37.6 of the video (TM30 to TM45, 40 s).
@@ -583,31 +611,31 @@ No Short carries the disclosure card, the fairness card or the set's meanings (s
     On screen: 1:57.5 the month card "AUGUST · 5 incidents"; 2:02.9 the fact card F08; 2:13.8 the fact card F08b; 2:28.1 the fact card FL; 7:47 lettered on the set (TM32); the dress shirt on its hook (TM42).
     Why this stretch: The song's centre: the outage, the storm, the cut, and GitHub's own lessons as the answer.
     What it loses alone: The shouts and the shirt (TM42) echo Ballmer, without the set's note that he left before the purchases. The storm's "Agents!" blames agents for a retry loop that GitHub's CTO calls client-side, without saying whose client.
-2. Short "deadline", titled "Deadline Coming": 3:48.9 to 4:51.4 of the video (TM66 to TM81, 62 s).
+    Its description adds: GitHub traced the Aug 17 outage to capacity and the retry storm to a client retry bug; the “Agents!” are the song’s image, not GitHub’s finding. The chant recalls Steve Ballmer’s “Developers!”; he stepped down as Microsoft’s CEO in 2014, before Microsoft bought GitHub.
+2. Short "deadline", titled "Deadline Coming": 3:49.8 to 4:55.8 of the video (TM66 to TM81, 66 s).
     Sung: Verse 12, all twelve gifts, cut on "pear-"; black with one card; the aside "(planted twenty twenty-one)"; the coda "We won't go until we get some (more) uptime"; the end cards in the wind.
-    On screen: 3:48.9 the month card "DECEMBER · deadline: end of 2026"; 3:53.3 the fact card F12; 4:27.8 "Degraded performance (not counted)"; 4:43.9 "Datacenter exit target: end of 2026 (GitHub, Aug 12)"; 4:46.4 "Last database, for Git storage: expected to move in January (GitHub, Dec 9)"; 4:48.9 "Check back: January 2027"; 7:47 lettered on the set (TM67); DECEMBER 2026 lettered on the set (TM67); NOW GENERALLY AVAILABLE lettered on the set (TM67); Planted June 2021 technical preview lettered on the set (TM75).
+    On screen: 3:49.8 the month card "DECEMBER · target: end of 2026"; 3:54.2 the fact card F12; 4:28.7 "Degraded performance: counts 0% toward downtime"; 4:45.3 "GitHub, Aug 12: “a line of sight” to moving github.com’s traffic out of its own datacenters by the end of 2026"; 4:49.3 "GitHub, Dec 9: the last database, for Git storage, is expected to move in January"; 4:52.8 "Target status: no newer update found (Dec 18, 2026)"; 7:47 lettered on the set (TM67); DECEMBER 2026 lettered on the set (TM67); NOW GENERALLY AVAILABLE lettered on the set (TM67); Planted June 2021 technical preview lettered on the set (TM75).
     Why this stretch: The whole year in one verse, then the deadline: the video's ending as a minute on its own.
     What it loses alone: The end cards speak of a target and a January move without the closing cards' context; the nursery tag credits Copilot (2021) without the fairness card's note that the surge is many makers' agents, Claude Code among them.
-3. Short "available", titled "Generally Available": 2:59.5 to 3:48.9 of the video (TM54 to TM65, 49 s).
+    Its description adds: GitHub’s target (Aug 12) is a “line of sight” to moving github.com’s traffic out of its datacenters by the end of 2026; its last database, for Git storage, is expected to move in January. No newer word on the target as of Dec 18.
+3. Short "available", titled "Generally Available": 2:59.5 to 3:49.8 of the video (TM54 to TM65, 50 s).
     Sung: Verse 10, "ten percent a-failing (generally available!)", the banner unrolling; verse 11, "eleven still migrating, ten percent a-fail-", cut mid-word; the frozen frame and the four status updates.
     On screen: 2:59.5 the month card "OCTOBER · 8 incidents"; 3:04.7 the fact card F10; 3:37.1 the fact card F11a; 3:42.5 the fact card F11; 3:47.0 TM65's caption, ghost text and four updates (section C); 7:47 lettered on the set (TM57); NOW GENERALLY AVAILABLE lettered on the set (TM56).
     Why this stretch: GitHub's own words as the two punchlines: "generally available" and "The degradation has been mitigated."
     What it loses alone: The four identical updates rest on the creator's screenshot; the banner pairs a launch with a failure on the same day (F10 says so).
+    Its description adds: The Oct 28 failures hit requests to several GPT-family models in Copilot (GitHub’s credential with the provider had become invalid); GitHub Agentic Workflows’ launch the same day was a separate event.
 4. Short "five_hundreds", titled "FIVE HUNDREDS!": 1:01.6 to 1:22.4 of the video (TM15 to TM19, 21 s).
     Sung: Verse 5 from its start: "FIVE HUNDREDS!", four "Developers!", then the gifts back down to "an agent in a pear tree".
     On screen: 1:01.6 the month card "MAY · 9 incidents"; 1:05.8 the fact card F05; the dress shirt on its hook (TM18).
     Why this stretch: The first chant: the door bursts open on the shout.
     What it loses alone: The shirt is cut in on the second shout (TM18): the Ballmer echo with nothing to say he left in 2014.
+    Its description adds: HTTP 5xx codes are server errors. The chant recalls Steve Ballmer’s “Developers!”; he stepped down as Microsoft’s CEO in 2014, before Microsoft bought GitHub.
 5. Short "doesnt_count", titled "Doesn't Count": 1:46.7 to 1:57.5 of the video (TM26 to TM29, 11 s).
     Sung: Verse 7: "seven hours of nothing, six degraded (doesn't co-", a hard cut to black and the card.
-    On screen: 1:46.7 the month card "JULY · 8 incidents"; 1:49.1 the fact card F07; 1:56.3 "Partial outage: counts 30%".
+    On screen: 1:46.7 the month card "JULY · 8 incidents"; 1:49.1 the fact card F07; 1:56.3 "Partial outage: counts 30% toward downtime".
     Why this stretch: Eleven seconds, one joke: the verse stops on "doesn't co-", and the card says what a Partial Outage counts.
     What it loses alone: Without F06 and the fairness card, "counts 30%" may read as GitHub hiding outages, though its method is public.
-6. Short "agents_on", titled "Left the Agents On": 0:00.0 to 0:19.6 of the video (TM02 to TM07, 20 s).
-    Sung: The intro, "We all went home for Christmas and left the agents on", and verse 1.
-    On screen: 0:00.0 the title card "The Twelve Months (of Outage)"; 0:04.2 the fact card F01; 0:10.2 the month card "JANUARY · 2 incidents"; SOLD 2018 lettered on the set (TM02); SOLD 2020 lettered on the set (TM02, TM03).
-    Why this stretch: The premise, for Christmas week.
-    What it loses alone: F01 (GitHub's CTO on agentic workflows) carries the premise; the SOLD signs go by without their meanings.
+    Its description adds: GitHub’s status page publishes its method: a Partial Outage counts 30% of its length toward downtime, a Degraded Performance incident 0%.
 
 H. THE DESCRIPTION'S LINKS (every source link)
 - https://github.blog/news-insights/company-news/an-update-on-github-availability/
@@ -626,13 +654,14 @@ H. THE DESCRIPTION'S LINKS (every source link)
 - https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available/
 - https://www.githubstatus.com/incidents/m0wx9qml7yjh
 - https://www.githubstatus.com/incidents/qn8mfv6q5hlx
+- https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/msft-10q_20181231.htm
 - https://officechai.com/ai/4-of-github-commits-are-now-made-by-claude-code-semianalysis-report
 - https://github.blog/news-insights/company-news/github-availability-report-november-2025/
 - https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/
 - https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships
-- https://www.sec.gov/Archives/edgar/data/789019/000156459019001392/msft-10q_20181231.htm
 - https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/
 - https://blog.pragmaticengineer.com/the-pulse-ai-load-breaks-github
+- https://docs.github.com/en/copilot/reference/ai-models/supported-models
 - https://github.blog/2020-04-15-npm-has-joined-github/
 - https://techcrunch.com/2020/03/16/github-nabs-javascript-packaging-vendor-npm/
 - https://www.linuxfoundation.org/press/press-release/microsoft-fortifies-commitment-to-open-source-becomes-linux-foundation-platinum-member
@@ -666,4 +695,4 @@ J. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your ef
 - The fact cards against their sources (Dec 18): corrected before this audit: Oct 28's credential "had become invalid" (not "expired"); Nov 25's afternoon incident was a database write stall overloading a proxy, with no root-cause analysis promised; Sep 13's retry loop worsened an incident a cleanup job caused; the target is quoted as "line of sight"; Aug 17's 7 h 47 min is the CTO's figure (the August report has 7 h 35 min and 6 h 44 min); the status page's 30% and 0% rule has no start date on the page.
 - GitHub's statements on the target, newest first (Dec 18): the July report's "line of sight" is the only one; the September report (Oct 14) says GitHub missed its Sep 30 goal for Azure Central US; the November report (Dec 9) says nothing on the target.
 - The closing cards (Dec 18), from the brief's drafts: no overdubs (every voice is Suno's); Claude Code's share worded as OfficeChai reports SemiAnalysis's data (SemiAnalysis's original not found); Sonnet 4.5's incident was GitHub's misconfiguration, Opus 4.8's an upstream provider's; "OpenAI in January" dropped (GitHub's own configuration error; OpenAI's degradation only extended the recovery); "Anthropic in June" dropped (the provider is unnamed); a Microsoft executive's reported remark about Cursor and Claude Code dropped (unverified); "since April" for the commit growth; "technical preview" for Copilot's 2021 launch; the newsletter's GitLab and Bitbucket point worded as its supposition; Microsoft's investment in Anthropic added.
-- Nothing here has been checked by anyone outside the production yet: this audit is the first.
+- The M6 audits (Dec 18): Copilot, ChatGPT and Gemini read the prompt of production log 62; their findings were checked at the sources and the cards changed as the creator ruled (log/audits/2026-12-18_m6_triage.md).

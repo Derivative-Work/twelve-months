@@ -119,7 +119,22 @@ def layout(kind, c):
     elif kind == "slate":
         f1 = face("body", 32)
         rows = [(ln, f1, 46, ink, "c", 0) for ln in c["lines"]]
+        if c.get("source"):  # a small line under it saying whose words (production log 65: TM29, TM74)
+            rows += [("", f1, 6, ink, "c", 0), (c["source"], face("body", 18, italic=True), 28, ink2, "c", 0)]
         pad_x, pad_y, width = 52, 30, None
+    elif kind == "closing":  # the credit, the disclosure and the fairness cards (production log 65)
+        fh, fb, ff = face("head", 34), face("body", 21), face("body", 16, italic=True)
+        width = CFG.get("closing_width", 1080)
+        pad_x, pad_y = 50, 30
+        inner = width - 2 * pad_x
+        rows = [(c["head"], fh, 46, ink, "c", 0), ("~", None, 24, ink2, "c", 0)]
+        for k, para in enumerate(c["paras"]):
+            if k:
+                rows.append(("", fb, 11, ink, "l", 0))
+            rows += [(ln, fb, 29, ink, "l", 0) for ln in wrap(probe, para, fb, inner)]
+        if c.get("foot"):
+            rows += [("", fb, 8, ink, "l", 0), ("-", None, 14, ink2, "l", 0)]
+            rows += [(ln, ff, 23, ink2, "l", 0) for ln in wrap(probe, c["foot"], ff, inner)]
     else:  # fact
         fh, fb, fs = face("head", 26), face("body", 20), face("body", 14, italic=True)
         inner = CFG["fact_width"] - 2 * 30

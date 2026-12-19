@@ -25,7 +25,7 @@
                  "items": [{"text": "NOW", "y": 165, "size": 122}, {"text": "GENERALLY", "y": 320, "size": 122}, {"text": "AVAILABLE", "y": 475, "size": 122}], "fact": "Verse 10: a NOW GENERALLY AVAILABLE banner unrolls over the porch"},
     "tilt_tag": {"surface": "tilt_tag", "source": "tilt", "plate": [560, 800], "ink": [30, 32, 40], "opacity": 0.9, "bright": [110, 160], "show": [107, 3],
                  "items": [{"text": "Planted", "y": 160, "size": 82}, {"text": "June 2021", "y": 270, "size": 82},
-                           {"text": "technical", "y": 445, "size": 70, "font": "DejaVuSans.ttf"}, {"text": "preview", "y": 535, "size": 70, "font": "DejaVuSans.ttf"}],
+                           {"text": "technical", "y": 440, "size": 80, "font": "DejaVuSans-Bold.ttf"}, {"text": "preview", "y": 540, "size": 80, "font": "DejaVuSans-Bold.ttf"}],
                  "fact": "The tree's nursery tag: Planted June 2021 · technical preview (brief, TM75)"},
     "calendar_page": {"surface": "calendar_page", "source": "g12_calendar", "plate": [1092, 912], "ink": [34, 34, 40], "opacity": 0.9, "bright": [55, 100],
                       "paper": {"close": 11, "blur": 3},

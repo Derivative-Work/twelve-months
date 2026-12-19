@@ -544,3 +544,25 @@ Human interventions 49; production log 62.
 - **No disclosure card in a Short:** a foot line names the makers ("AI-generated satire by Claude and Suno") and the
   description carries Claude's stake and links the full video. Each Short's "what it loses alone" is in the prompt, so
   the auditors judge the out-of-context reading, the Ballmer echo in two of them above all.
+
+## 32. 2026-12-18 — The triage carried out: what was trimmed, and the closing cards' length (agent, for the human)
+
+Human interventions 51; production log 65.
+
+- **"Not to agents" left off the fairness card.** The triage proposed "not a reliability ranking, and its reports trace
+  many of them to its own changes and capacity limits, not to agents". GitHub's CTO links the load's growth to agentic
+  workflows (F01), so "not to agents" says more than GitHub's reports do; the card says what they trace incidents to,
+  and F08b says neither Aug 17 report blames AI agents, which they support.
+- **F08b and F11 cut for reading time,** after the first render: F08b drops the CTO's "capacity failures at their core"
+  (the description keeps it) and the "internal authentication endpoint"; F11's "GitHub has published no newer count"
+  becomes its head, "Nov 9 · GitHub's latest count". F11 is still short in TM63's 4.2 s.
+- **The review's scope in the description,** not on the card: what each auditor could see (Copilot: the web, no video;
+  ChatGPT: the web, then the rough cut; Gemini: no web, then the rough cut). The card's foot names the three, the date,
+  their makers' stakes, and "Not a certification".
+- **The closing cards run 110 s** (1:50) after TM82: the credit 12 s, the rest four words a second plus 2 s. That is
+  long for a video whose song runs 4:45. Lines can move to the description (the credit's tool list; the disclosure's
+  Azure and Amazon line; the Pragmatic Engineer critique) or the hold can drop to the reader's pause key; the human's
+  call. They blow away in silence: the wind ends with the end cards (a CHECK).
+- **TM75:** bold lettering at 80 px, a pool of light, and a push to 1.8x, all in code; no new generation.
+- **The 30% and 0% cards name their source on the card,** in a small italic line, rather than in a fact card: they
+  sit on black between verses, where a fact card would need its own window.
