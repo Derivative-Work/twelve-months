@@ -663,10 +663,15 @@ here.)
   wrinkles faces and draws letter-like marks on the pilot's goggle strap (a "no lettering from the model" problem),
   and dark rims on the composites' seams; the 7B sharp model keeps faces as they are and gains less. So: 3B for the
   sets and the B-roll, 7B sharp for the verses and the three B-roll shots with faces in them (tm52_shush,
-  reader_close, reader_read: a contact sheet of every source, production log 68). The faces in the verses are
-  improved further by laying each face take over the upscaled composite at its own resolution (LongCat made each face
-  at 1.25-2.4 times its crop, and the composite shrank them), where the composite shows that take: production log 68
-  on.
+  reader_close, reader_read: a contact sheet of every source, production log 68).
+- **Not done: the face takes laid at their own resolution** (the recommendation the human approved: the face takes
+  and the plates upscaled apart, so the composite's seams aren't sharpened). LongCat made each face take at 1.25-2.4
+  times its crop and the composite shrank it, so the takes were laid again at x2 over the upscaled composite, where it
+  still shows them as laid (`scripts/face_detail.py`, production log 69): on verse 5 every face came out softer than
+  the 7B's upscale of the composite (the takes are soft at their own size, the lead's made at only 1.25 times), and
+  the 7B left the composite's seams as they were in the 720p. So the verses are the 7B's upscale of their composites;
+  upscaling the takes on their own with SeedVR2 as well would have cost about 1.5 h more of the GPU for what the 7B
+  already gives. Every face is still checked in the cut.
 - **The settings:** the template's graph; VAE tiles of 1536 px (the template's 512 took 5.7 s a frame, 1024 3.7 s,
   1536 3.2 s, the whole frame 3.1 s but with 8.7 GB of RAM left; production log 68); the temporal chunks overlapping
   by 2 latent frames (it doesn't change the flicker, measured, but nothing jumps between chunks); 49-frame pieces (the

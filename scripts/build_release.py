@@ -18,6 +18,10 @@ interventions 52).
   gas, its numbers from every logged run (scripts/power_card.py). It holds for its headline and note at four words a
   second, its table at Ration's pace for a list that is scanned (260 words a minute for its 160 of prose: 6.5 a
   second), and 2 s.
+- Production log 69 (human interventions 55): from release candidate 5, the release at 1440p: "picture_size" and
+  "out_size" 2560x1440, the picture made from the sources upscaled x2 with SeedVR2 ("upscaled":
+  scripts/upscale_sources.py); the credit names SeedVR2, and the power card counts the upscale in a row of its own.
+  (Candidates 1 to 4 were 1080p, from the sources at 720p.)
 
 Usage: .venv/bin/python -I scripts/build_release.py [rc]   (from the repo root; rc: the candidate's number, default 1)
 """
@@ -38,8 +42,13 @@ POWER = power_card.card(CLOSING["power"])
 v10 = json.loads(Path("config/rough_cut_v10.json").read_text())
 cut = copy.deepcopy(v10)
 cut["_doc"] = __doc__.split("\n\n")[0].replace("\n", " ") + " Built by scripts/build_release.py."
-cut["name"] = f"twelve-months_1080p_rc{RC}"
-cut["out_size"] = [1920, 1080]
+if RC >= 5:  # the 1440p release, from the upscaled sources (production log 69)
+    cut["name"] = f"twelve-months_1440p_rc{RC}"
+    cut["out_size"] = cut["picture_size"] = [2560, 1440]
+    cut["upscaled"] = json.loads(Path("config/upscale.json").read_text())["dir"]
+else:
+    cut["name"] = f"twelve-months_1080p_rc{RC}"
+    cut["out_size"] = [1920, 1080]
 
 evs = cut["events"]
 last = max(i for i, e in enumerate(evs) if e.get("slate", {}).get("style") == "closing")
@@ -49,7 +58,7 @@ t = evs[i82]["t"]  # the closing cards start where TM82 did
 assert CLOSE["TM84"]["head"] == " ".join(TITLE)
 i84 = next(i for i, e in enumerate(keep) if e["tm"] == "TM84")
 keep.insert(i84 + 1, {"t": keep[i84]["t"], "tm": CLOSING["power"]["tm"], "src": "slate",
-                      "what": "What it took: the power card (production log 67)",
+                      "what": "What it took: the power card (production logs 67, 69)",
                       "slate": {"style": "power", "lines": [POWER["head"]],
                                 **{k: POWER[k] for k in ("head", "columns", "table", "headline", "note")}}})
 for e in keep:

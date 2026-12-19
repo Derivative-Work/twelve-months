@@ -18,12 +18,15 @@ import re
 from pathlib import Path
 
 SCRIPTS = [  # (script, row): the first one a stage's command names decides its row
-    ("upscale_test.py", "tests"), ("rough_cut.py", "renders"), ("shorts.py", "renders"),
+    ("upscale_test.py", "upscale"), ("upscale_sources.py", "upscale"), ("face_detail.py", "upscale"),
+    ("upscale_compare.py", "upscale"),
+    ("rough_cut.py", "renders"), ("shorts.py", "renders"),
     ("shot_clips.py", "shots"), ("lipsync_faces.py", "verses"), ("ltx_take.py", "verses"),
     ("steady_take.py", "verses"), ("snap_guide.py", "verses"), ("breath_puffs.py", "verses"),
     ("verse_clips.py", "verses"), ("stills.py", "stills"), ("face_pass.py", "stills"), ("set_fix.py", "stills"),
 ]
-FIRST = [(r"^m6_", "tests"), (r"diag|measure", "checks")]  # (name pattern, row): before the scripts: M6's tests, checks
+FIRST = [(r"^m6_upscale", "upscale"), (r"^m6_", "tests"), (r"diag|measure", "checks")]  # (name pattern, row): before
+# the scripts: the upscale's test, probes and batch (production log 68), M6's other tests, the checks
 NAMES = [  # (name pattern, row): runs whose .out doesn't name the scripts (Dec 13)
     (r"^m1_postfilter", "audio"), (r"^m2_longcat|^m3_front_lipsync|^m4_snap_r_comp", "verses"),
     (r"^m3_", "stills"),

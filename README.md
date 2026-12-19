@@ -43,6 +43,7 @@ triage in [`log/audits/`](log/audits/).
 | Clips | Every moving shot from its still | LTX-2.3 image-to-video in ComfyUI |
 | Lip sync | The verses' openings and shouts, sung by the carolers in the take's voices | LongCat-Video-Avatar 1.6 (community node pack) |
 | Mattes | The cut-outs for the composites | SAM 3.1 |
+| Upscale | Every source the cut reads, x2, before any code layer, pan or push-in; the picture made at 2560x1440 ([`scripts/upscale_sources.py`](scripts/upscale_sources.py), [`config/upscale.json`](config/upscale.json)) | SeedVR2 3B and 7B sharp in ComfyUI |
 | Code layers | The words on the signs, the plaque, the stopwatch, the banner and the tag, corner-pinned to tracked surfaces; the old house's windows going dark; the snow; the push-ins ([`scripts/cut_fx.py`](scripts/cut_fx.py), [`config/lettering.json`](config/lettering.json)) | scripts (OpenCV, Pillow) |
 | Cards and edit | The title, month, fact, end and closing cards as printed carol cards that land and blow away ([`scripts/carol_cards.py`](scripts/carol_cards.py)); the cut ([`config/release.json`](config/release.json), [`scripts/rough_cut.py`](scripts/rough_cut.py)) | scripts (Pillow, ffmpeg) |
 | Checks | Contact sheets and marked rough cuts for every step ([`review/`](review/)); the fact checks; audits by other labs' models | scripts; a human; other labs' chat apps |

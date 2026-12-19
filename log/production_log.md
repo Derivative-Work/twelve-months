@@ -3509,9 +3509,50 @@ Human interventions 55; decisions 35.
   which now starts earlier (the overlap), 3.7 levels. The overlap doesn't change the flicker (high-frequency change
   between frames 1.66 times Lanczos's, the test's 1.61) nor the pulse every fourth frame.
 - **The batch** (`scripts/comfy_batch.sh m6_upscale '.venv/bin/python -I scripts/upscale_sources.py' >
-  log/render_logs/m6_upscale.out`), started at 01:58: the 7B sources first, then the 3B; each source's frames ->
+  log/render_logs/m6_upscale.out`), started at 01:31 (first logged as 01:58, a guess; corrected in production log 69): the 7B sources first, then the 3B; each source's frames ->
   `assets/gen/upscaled/_frames/<source>/<model>/<first>_<last>/`, assembled into
   `assets/gen/upscaled/<source>.mp4` (every frame at x2, H.264 4:4:4 CRF 10) and `.json`. About 6.5 h at the probe's
   speed. Its results: production log 69.
 
 **Runs:** the commands above; the frame differences and flicker in numpy (scratch).
+
+## 69. 2026-12-19 — M6: the 1440p cut's code; the face takes at their own resolution, tested and set aside; the power card's upscale row (CPU)
+
+Human interventions 55; decisions 35.
+
+- **The picture at 2560x1440** (`scripts/rough_cut.py`, `scripts/cut_fx.py`): a cut's `picture_size` makes pass 1's
+  picture at that size from the sources upscaled x2 (`upscaled`, the files of `scripts/upscale_sources.py`; a source
+  without one stops the render), its work in `renders/rough/<v>_<height>p/` (so the 720p clean loops aren't reused);
+  the layout stays in 1280x720 units (the cards, their places, the config's positions), scaled onto the picture: the
+  pan's ends, the lettering's tracked corners, the pools of light, the push-ins' centres, the snow (its flakes still
+  move in 720p units), the lettering's paper and blur. The windows' masks stay the 720p cut's, their darkening scaled
+  up (bilinear); the guestbook's lines are found on the frame shrunk to 720p, the ink drawn at the picture's size, so
+  the signatures fall where they did. Pass 2 already draws the cards at the output's size (now twice the layout's).
+- **Checked:** at scale 1 the new code against release candidate 4's own pass-1 picture
+  (`renders/rough/release/picture.mkv`), one event of each kind of layer (the pan with lettering, lettering, a verse,
+  a push-in, snow, black, windows, a clean loop, a still, signatures, a freeze, a pool of light: TM02, TM03, TM08,
+  TM12, TM18, TM29, TM37, TM38, TM44, TM47, TM65, TM75): byte-identical, all twelve (scratch harness). At 2560x1440,
+  from Lanczos x2 stand-ins of their sources, shrunk back to 720p against the 720p render: mean difference 0 to 2.4
+  grey levels; the difference maps show the lettering and the signatures' strokes drawn finer, and the pan's edges a
+  sub-pixel apart (at 2x the pan's crop moves in steps of one 720p pixel, not two); nothing misplaced.
+- **The face takes at their own resolution** (`scripts/face_detail.py`, new): each verse's face takes laid again at
+  x2 over the upscaled composite, moved by twice the composite's own shift for them (their `_alpha.npz`), weighted by
+  their alpha where the composite still shows the take as laid (within 3 grey levels, none past 8; so the breath
+  puffs, the fills and the faces in front stay the composite's). On the probe's frames of verse 5 (52, 64, 76; the
+  take covered 0.20-0.54 of each crop): every face softer than the 7B's upscale of the composite. Not used (decisions
+  35): the crops, Lanczos x2 | the 7B | the 7B with the takes laid, in `review/m6/upscale_sources/face_layer_v05_f64_*.png`.
+- **The first upscaled source checked:** `reader_close` (7B sharp): the reader the same person, the glasses' rim and
+  the coat's weave crisper, the face in shadow as before.
+- **The power card** (`scripts/power_card.py`, `config/closing_cards.json`): a row for the upscale, "The x2 upscale of
+  every source, its test and probes (SeedVR2)": every run named `m6_upscale*` and every stage of
+  `upscale_test.py`, `upscale_sources.py`, `upscale_compare.py` or `face_detail.py`; the tests row is the thumbnail
+  stills alone. Before the batch's own: 365 runs, 53:58, 32.55 kWh. The credit's tools line names "Upscaling: SeedVR2
+  (ByteDance)".
+- **Release candidate 5's cut** (`scripts/build_release.py`): from candidate 5, `twelve-months_1440p_rc<n>`, its
+  `picture_size` and `out_size` 2560x1440, from `assets/gen/upscaled`. Dry run (to the scratchpad; `config/release.json`
+  is left as the running batch read it): 159 events, ending at 7:37.38, the credit held 24.8 s, the power card 37.8 s.
+  Built when the batch's energy is logged.
+- **The thumbnail** (`scripts/thumbnail.py`) takes its frame from the 1440p picture, shrunk to 1280x720 (area); the
+  README's table has the upscale's row.
+
+**Runs:** the scratch harnesses (the regression, the geometry, the face layer, in numpy and OpenCV); the dry run.

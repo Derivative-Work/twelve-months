@@ -26,6 +26,10 @@ The release (production log 66): "release" reads config/release.json (scripts/bu
 review slates, placeholders and marks). The picture is made at 1280x720 as in the rough cuts, kept lossless (RGB),
 then scaled to the cut's "out_size" (1920x1080, Lanczos); the cards and TM65's words are drawn at that size, not
 scaled; no labels, marks or timecode; BT.709, tagged -> renders/final/<name>.mp4 and a _send copy.
+The 1440p release (production log 69): the cut's "picture_size" (2560x1440) for pass 1, from the sources upscaled x2
+("upscaled": scripts/upscale_sources.py), every code layer scaled to it (scripts/cut_fx.py set_size); the layout (the
+cards, their places, the effects' positions in the config) stays in 1280x720 units; its work in
+renders/rough/<v>_<height>p/.
 Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8|v9|v10|release]
 """
 import glob
@@ -55,7 +59,12 @@ PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
 AT = CFG["song_at"]
-WORK = ROOT / "renders/rough" / V
+PW, PH = CFG.get("picture_size", [W, H])  # pass 1's picture; the layout stays in W x H units, scaled by S onto it
+S = PW / W
+UP = ROOT / CFG["upscaled"] if CFG.get("upscaled") else None  # the sources upscaled (scripts/upscale_sources.py)
+if S != 1:
+    cut_fx.set_size(PW, PH)
+WORK = ROOT / "renders/rough" / (V if S == 1 else f"{V}_{PH}p")
 OUT = ROOT / ("renders/final" if RELEASE else "review/m5")
 OW, OH = CFG.get("out_size", [W, H])  # the output's size: the picture is scaled to it, the words drawn at it
 FONT = "/usr/share/fonts/truetype/dejavu/"
@@ -97,7 +106,7 @@ def pan_x(x0, x1, k, n):
 
 def pan_filter(x0, x1, n):
     return (f"crop=ih*16/9:ih:x=2*trunc(({x0}+({x1}-{x0})*min(n/{n}\\,1))/2+0.0001):y=0,"
-            f"scale={W}:{H},setsar=1")
+            f"scale={PW}:{PH},setsar=1")
 
 
 def tc(t):
@@ -114,6 +123,19 @@ def pick_file(key):
     return Path(found[0]), name
 
 
+def up(f):
+    """A source under assets/gen/, or its copy upscaled x2 when the cut is made from those (scripts/upscale_sources.py:
+    assets/gen/upscaled/<its path>.mp4, or .png for a still)."""
+    f = Path(f)
+    gen = ROOT / "assets/gen"
+    if UP is None or not f.resolve().is_relative_to(gen):
+        return f
+    g = UP / f.resolve().relative_to(gen).with_suffix(".png" if f.suffix == ".png" else ".mp4")
+    if not g.exists():
+        sys.exit(f"no upscaled copy of {f} ({g})")
+    return g
+
+
 def verse_file(vid):
     c = json.load(open(ROOT / f"config/lipsync_verse/{vid}.json"))
     stem = "comp_s1225_puffs" if vid.endswith("_open") else "comp_s1225"
@@ -123,6 +145,7 @@ def verse_file(vid):
 def clean_loop(key, src):
     """A source's clean frame ranges, joined and played forward then back, as a seamless loop."""
     f, name = pick_file(src["pick"])
+    f = up(f)
     out = WORK / f"src/{key}_clean.mp4"
     if not out.exists():
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -162,7 +185,7 @@ def resolve(ev):
 # ---------- pass 1: the picture ----------
 def raw(cmd, n, sink, fx=()):
     """Run an ffmpeg that writes raw RGB frames to stdout; copy exactly n frames into sink, through the code layers."""
-    size = W * H * 3
+    size = PW * PH * 3
     p = subprocess.Popen([str(c) for c in cmd], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     got = 0
     while got < n:
@@ -170,7 +193,7 @@ def raw(cmd, n, sink, fx=()):
         if len(buf) < size:
             break
         if fx:
-            fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
+            fr = np.frombuffer(buf, np.uint8).reshape(PH, PW, 3)
             for fn in fx:
                 fr = fn(fr, got)
             buf = np.ascontiguousarray(fr).tobytes()
@@ -240,11 +263,11 @@ def lettering(ev, n, inp, src):
                 raw_cf = raw_cf % wrap if wrap else raw_cf
             cf = min(max(raw_cf, lo), hi)
             gain = float(np.clip((raw_cf - show[0] + 1) / show[1], 0, 1)) if show else 1.0
-            q = np.float32(tr[str(cf)])
+            q = np.float32(tr[str(cf)]) * np.float32(S)  # the clip's 720p pixels, on the picture
             if pan:
-                ih = 672  # the street plate's height (1920x672)
+                ih = 672 * S  # the street plate's height (1920x672), at the picture's scale
                 cw = int(ih * 16 / 9)
-                q = (q - [pan_x(pan[0], pan[1], k, n), 0]) * [W / cw, H / ih]
+                q = (q - [pan_x(pan[0] * S, pan[1] * S, k, n), 0]) * [PW / cw, PH / ih]
             return let.apply(fr, q, gain)
         out.append(fx)
     return out
@@ -287,13 +310,14 @@ def effects(i, ev, n, inp=0.0):
     out += lettering(ev, n, inp, src)
     if "lift" in ev:  # a pool of light: gain g at (cx, cy), falling off over r px (production log 65: TM75's tag)
         g, cx, cy, r = ev["lift"]
-        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        cx, cy, r = cx * S, cy * S, r * S
+        yy, xx = np.mgrid[0:PH, 0:PW].astype(np.float32)
         m = np.exp(-(((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * r * r)))[..., None]
         gain = 1 + (g - 1) * m
         out.append(lambda fr, k, gain=gain: np.clip(fr.astype(np.float32) * gain, 0, 255).astype(np.uint8))
     if "push" in ev:
         z0, z1 = ev["push"][:2]
-        c = ev["push"][2:] or [W / 2, H / 2]
+        c = [v * S for v in (ev["push"][2:] or [W / 2, H / 2])]
         out.append(lambda fr, k: cut_fx.push(fr, z0 + (z1 - z0) * k / max(n - 1, 1), *c))
     d = snow_density(ev, src)
     if d:
@@ -327,11 +351,13 @@ def fx_label(ev):
 def segment(i, ev, n, sink):
     """One event's n frames, raw, into the picture's encoder (one encode, so no joins to mend)."""
     kind, f, inp, opts, _ = resolve(ev)
+    if f is not None:
+        f = up(f)  # a clean loop is in WORK, made from the upscaled pick already
     fx = effects(i, ev, n, inp)
     enc = ["-frames:v", str(n), "-an", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"]
-    fit = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1"
+    fit = f"scale={PW}:{PH}:force_original_aspect_ratio=increase,crop={PW}:{PH},setsar=1"
     if kind == "black":
-        raw(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}"] + enc, n, sink)
+        raw(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=black:s={PW}x{PH}:r={FPS}"] + enc, n, sink)
     elif kind == "still":
         raw(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f, "-vf", f"{fit},fps={FPS}"] + enc, n, sink, fx)
     elif kind == "freeze":
@@ -345,7 +371,7 @@ def segment(i, ev, n, sink):
             vf.append(f"setpts=(PTS-STARTPTS)/{opts['speed']}")
         if "pan" in opts:  # a 16:9 window moving across a wide plate, by frame number (pan_x)
             assert "speed" not in opts and not inp, "a pan counts the clip's frames from its first"
-            vf.append(pan_filter(*opts["pan"], n))
+            vf.append(pan_filter(*([v * S for v in opts["pan"]] if S != 1 else opts["pan"]), n))
         else:
             vf.append(fit)
         vf += [f"fps={FPS}", "tpad=stop_mode=clone:stop_duration=60"]
@@ -649,7 +675,7 @@ def main():
     pic = WORK / ("picture.mkv" if RELEASE else "picture.mp4")
     codec = (["-c:v", "libx264rgb", "-preset", "ultrafast", "-crf", "0"] if RELEASE else  # lossless RGB
              ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p"])
-    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{PW}x{PH}",
                             "-r", str(FPS), "-i", "-"] + codec + [str(pic)], stdin=subprocess.PIPE)
     for i, ev in enumerate(evs):
         segment(i, ev, starts[i + 1] - starts[i], enc.stdin)

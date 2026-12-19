@@ -20,6 +20,8 @@ import carol_cards as cc  # noqa: E402
 REL = json.loads(Path("config/release.json").read_text())
 TITLE = next(e["title"] for e in REL["events"] if "title" in e)
 PIC = Path("renders/rough/release/picture.mkv")
+if REL.get("picture_size", REL["size"]) != REL["size"]:  # the 1440p release's picture (production log 69), shrunk
+    PIC = Path(f"renders/rough/release_{REL['picture_size'][1]}p/picture.mkv")
 OUT = Path("renders/final")
 # id: (the cut's time or a still's path, the card's scale, its centre in the 1280x720 frame)
 CODA = "assets/gen/stills/coda_night/coda_night_s1228.png"  # the coda's still (picks: coda_night), 1536x864
@@ -36,9 +38,11 @@ def frame_at(t):
     if isinstance(t, str):  # a still: scaled down to the frame with area averaging
         im = cv2.cvtColor(cv2.imread(t, cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
         return cv2.resize(im, (1280, 720), interpolation=cv2.INTER_AREA)
+    w, h = REL.get("picture_size", REL["size"])
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.3f}", "-i", str(PIC), "-frames:v", "1", "-f", "rawvideo",
                         "-pix_fmt", "rgb24", "-"], capture_output=True, check=True)
-    return np.frombuffer(r.stdout, np.uint8).reshape(720, 1280, 3)
+    im = np.frombuffer(r.stdout, np.uint8).reshape(h, w, 3)
+    return im if w == 1280 else cv2.resize(im, (1280, 720), interpolation=cv2.INTER_AREA)
 
 
 def compose(img, scale, centre):

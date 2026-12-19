@@ -11,6 +11,9 @@
   its clip (scripts/track_surfaces.py, timing/surfaces/): the signs, the plaque, the stopwatch's 7:47, the banner.
 
 Every random draw is seeded from config/seeds.json "main" and the event's index.
+The picture may be larger than the cut's 1280x720 layout (the 1440p release, production log 69: set_size): the layers
+draw at the frame's own size, their positions given in 720p units and scaled; the windows' masks and the guestbook's
+lines are still measured at 720p, so they fall where they did.
 """
 import calendar
 import json
@@ -22,8 +25,15 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-W, H = 1280, 720
+W, H = 1280, 720  # the picture's size (set_size); the layout's is 1280x720
+S = 1.0  # the picture's size over the layout's
 SEED = json.load(open(ROOT / "config/seeds.json"))["main"]
+
+
+def set_size(w, h):
+    """The picture's size, when it is larger than the layout's 1280x720 (the 1440p release)."""
+    global W, H, S
+    W, H, S = w, h, w / 1280
 
 
 def fit_cut(img):
@@ -121,10 +131,12 @@ class Windows:
         if not amounts:
             return frame
         f = frame.astype(np.float32)
-        mult = np.ones_like(f)
+        mult = np.ones(self.ratio.shape, np.float32)
         for k, a in amounts.items():
             if a > 0:
                 mult -= self.soft(k) * a * (1 - self.ratio)
+        if mult.shape[:2] != f.shape[:2]:  # the masks are the 720p cut's; the picture is larger (set_size)
+            mult = cv2.resize(mult, (f.shape[1], f.shape[0]), interpolation=cv2.INTER_LINEAR)
         return np.clip(f * mult, 0, 255).astype(np.uint8)
 
     def review(self, lit, out):
@@ -155,13 +167,16 @@ def flicker(n, seed):
 
 class Signatures:
     """Scribbles on one ruled line in ten of a page given by its four corners (top-left, top-right, bottom-right,
-    bottom-left in the frame; the top edge along the lines). The lines are found on the page itself."""
+    bottom-left in the frame; the top edge along the lines). The lines are found on the page itself, at 720p (the
+    quad's units), and the ink drawn at the picture's size."""
 
     def __init__(self, frame, quad, every=10, first=4, seed=SEED, pw=900, ph=1200):
         quad = np.float32(quad)
         page = np.float32([[0, 0], [pw, 0], [pw, ph], [0, ph]])
         self.to_page = cv2.getPerspectiveTransform(quad, page)
-        self.to_frame = cv2.getPerspectiveTransform(page, quad)
+        self.to_frame = cv2.getPerspectiveTransform(page, quad * np.float32(S))
+        if frame.shape[1] != 1280:
+            frame = cv2.resize(frame, (1280, 720), interpolation=cv2.INTER_AREA)
         flat = cv2.warpPerspective(frame, self.to_page, (pw, ph)).astype(np.float32).mean(2)
         prof = flat[:, int(pw * 0.25):int(pw * 0.85)].mean(1)
         base = np.convolve(prof, np.ones(31) / 31, mode="same")
@@ -214,19 +229,22 @@ class Signatures:
 
 
 def push(frame, z, cx=W / 2, cy=H / 2):
+    """cx, cy in the frame's pixels."""
     M = np.float32([[z, 0, (1 - z) * cx], [0, z, (1 - z) * cy]])
-    return cv2.warpAffine(frame, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+    return cv2.warpAffine(frame, M, (frame.shape[1], frame.shape[0]), flags=cv2.INTER_CUBIC,
+                          borderMode=cv2.BORDER_REFLECT)
 
 
 class Snow:
-    """Flakes falling in front of the shot: density flakes per frame, near ones big and soft, far ones small."""
+    """Flakes falling in front of the shot: density flakes per frame, near ones big and soft, far ones small. They move
+    in 720p units and are drawn at the frame's size."""
 
     def __init__(self, density, seed, wind=12.0):
         rng = np.random.default_rng(seed)
         n = int(density)
         self.z = rng.uniform(0.0, 1.0, n) ** 1.6  # most far
-        self.x0 = rng.uniform(0, W, n)
-        self.y0 = rng.uniform(-40, H + 40, n)
+        self.x0 = rng.uniform(0, 1280, n)
+        self.y0 = rng.uniform(-40, 720 + 40, n)
         self.v = 30 + 150 * self.z
         self.r = 0.8 + 4.2 * self.z
         self.amp = rng.uniform(4, 22, n) * (0.4 + self.z)
@@ -236,16 +254,18 @@ class Snow:
         self.wind = wind
 
     def apply(self, frame, t):
-        far = np.zeros((H, W), np.float32)
-        near = np.zeros((H, W), np.float32)
-        span = H + 80
+        fh, fw = frame.shape[:2]
+        s = fw / 1280
+        far = np.zeros((fh, fw), np.float32)
+        near = np.zeros((fh, fw), np.float32)
+        span = 720 + 80
         y = (self.y0 + self.v * t + 40) % span - 40
-        x = (self.x0 + self.wind * t * (0.5 + self.z) + self.amp * np.sin(self.w * t + self.ph)) % W
+        x = (self.x0 + self.wind * t * (0.5 + self.z) + self.amp * np.sin(self.w * t + self.ph)) % 1280
         for i in range(len(x)):
             tgt = near if self.z[i] > 0.6 else far
-            cv2.circle(tgt, (int(x[i] * 4), int(y[i] * 4)), max(1, int(self.r[i] * 4)), float(self.a[i]), -1,
-                       cv2.LINE_AA, 2)
-        layer = cv2.GaussianBlur(far, (0, 0), 0.7) + cv2.GaussianBlur(near, (0, 0), 2.2)
+            cv2.circle(tgt, (int(x[i] * s * 4), int(y[i] * s * 4)), max(1, int(self.r[i] * s * 4)), float(self.a[i]),
+                       -1, cv2.LINE_AA, 2)
+        layer = cv2.GaussianBlur(far, (0, 0), 0.7 * s) + cv2.GaussianBlur(near, (0, 0), 2.2 * s)
         layer = np.clip(layer, 0, 1)[..., None]
         f = frame.astype(np.float32)
         tint = np.float32([226, 234, 248])
@@ -359,6 +379,9 @@ class Lettering:
         self.pw, self.ph = pw * ss, ph * ss
 
     def apply(self, frame, quad, gain=1.0):
+        """quad in the frame's pixels; the paper's and the blur's sizes in 720p units."""
+        fh, fw = frame.shape[:2]
+        s = fw / 1280
         q = np.float32(quad)
         ew = max(np.linalg.norm(q[1] - q[0]), np.linalg.norm(q[2] - q[3]))
         eh = max(np.linalg.norm(q[3] - q[0]), np.linalg.norm(q[2] - q[1]))
@@ -367,22 +390,22 @@ class Lettering:
         if k < 1:
             pl = cv2.resize(pl, (max(2, round(self.pw * k)), max(2, round(self.ph * k))), interpolation=cv2.INTER_AREA)
         if self.blur:
-            pl = cv2.GaussianBlur(pl, (0, 0), self.blur)
+            pl = cv2.GaussianBlur(pl, (0, 0), self.blur * s)
         h, w = pl.shape
         M = cv2.getPerspectiveTransform(np.float32([[0, 0], [w, 0], [w, h], [0, h]]), q)
-        a = np.clip(cv2.warpPerspective(pl, M, (W, H), flags=cv2.INTER_CUBIC), 0, 1)
+        a = np.clip(cv2.warpPerspective(pl, M, (fw, fh), flags=cv2.INTER_CUBIC), 0, 1)
         f = frame.astype(np.float32)
         if self.paper:  # inside the corners, the surface as it would be with nothing on it: a grey closing takes out
             # marks thinner than "close" px, a blur smooths what is left, the light across it kept (clear, then add)
-            x0, y0 = np.maximum(np.floor(q.min(0)).astype(int) - 12, 0)
-            x1, y1 = np.minimum(np.ceil(q.max(0)).astype(int) + 12, [W, H])
+            x0, y0 = np.maximum(np.floor(q.min(0)).astype(int) - round(12 * s), 0)
+            x1, y1 = np.minimum(np.ceil(q.max(0)).astype(int) + round(12 * s), [fw, fh])
             crop = frame[y0:y1, x0:x1]
-            k = int(self.paper.get("close", 9)) | 1
+            k = int(self.paper.get("close", 9) * s) | 1
             clean = cv2.morphologyEx(crop, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)))
-            clean = cv2.GaussianBlur(clean.astype(np.float32), (0, 0), self.paper.get("blur", 4))
+            clean = cv2.GaussianBlur(clean.astype(np.float32), (0, 0), self.paper.get("blur", 4) * s)
             m = np.zeros((y1 - y0, x1 - x0), np.float32)
             cv2.fillConvexPoly(m, np.int32(np.round((q - [x0, y0]) * 16)), 1.0, cv2.LINE_AA, 4)
-            m = cv2.GaussianBlur(m, (0, 0), self.paper.get("feather", 1.5))[..., None]
+            m = cv2.GaussianBlur(m, (0, 0), self.paper.get("feather", 1.5) * s)[..., None]
             f[y0:y1, x0:x1] = f[y0:y1, x0:x1] * (1 - m) + clean * m
         lum = f.mean(2)
         lo, hi = self.bright
