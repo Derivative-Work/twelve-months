@@ -3556,3 +3556,28 @@ Human interventions 55; decisions 35.
   README's table has the upscale's row.
 
 **Runs:** the scratch harnesses (the regression, the geometry, the face layer, in numpy and OpenCV); the dry run.
+
+## 70. 2026-12-19 — M6: the upscale's 7B part reviewed: every verse's faces, the three B-roll shots with faces (CPU)
+
+Human interventions 55; decisions 35. The batch of production log 68 (`m6_upscale`) still running, on the 3B sources.
+
+- **The 7B part done** (01:31 to 03:28): 16 sources, 48 pieces, 1,904 frames in 110.2 min of sampling and decoding,
+  3.47 s a frame (the probe's tile, 1536). The 3B part: 88 sources, 146 pieces, about 5,180 frames at 720p's size,
+  about 5 h at that rate, so the batch ends near 08:30.
+- **The review** (`scripts/upscale_review.py`, new): for each upscaled source, the middle frame of each piece against
+  the same frame scaled x2 with Lanczos. Detail (the frame less a 3-px blur, its mean, upscaled over Lanczos): x1.08
+  to x1.39 (the reader's shots the least, the verses x1.18 to x1.39). Marks (blobs of 300 px or more at x2 where the
+  Lanczos frame is flat, local deviation under 2 grey levels, and the upscaled one is not, over 10): none in the 16.
+  Table: `review/m6/upscale_sources/review.md`.
+- **Every verse's faces** (`review/m6/upscale_sources/faces/<verse>.jpg`, each face's head, Lanczos | 7B, at 100%,
+  13 verse composites): looked at face by face. Each caroler the same person as at 720p: eyes, brows, lashes, the
+  skin's pores and lines, the beard's grey, the glasses' rims, the knit and the hat's fleece sharper; no new feature,
+  no change of age or likeness, no face resembling a real person. Mouths as sung (the lip sync's shapes kept). The
+  matte seams already in the composites (the thin outline beside a few heads, verses 5, 9 and 10) are as visible as
+  at 720p, no worse. Nothing written, no mark, on any surface in the crops.
+- **The B-roll with faces:** `reader_close` (production log 69), `reader_read` (the reader in profile at the lectern,
+  the page blank and lit) and `tm52_shush` (the five at the door; heads at 100%, Lanczos above the 7B:
+  `review/m6/upscale_sources/tm52_shush_heads_f16.jpg`): the same people, sharper.
+
+**Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_review.py` (CPU, about 2 min; it reads every source's
+sidecar, so it is run again when the batch ends).
