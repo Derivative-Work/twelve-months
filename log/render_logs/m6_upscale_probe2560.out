@@ -1,0 +1,6 @@
+=== 01:27:33 .venv/bin/python -I scripts/upscale_sources.py --probe
+{"source": "lipsync/faces/verse_05/v05_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [40, 88], "seconds": 153.2, "s_per_frame": 3.13, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 2560, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+Memory: lowest available 8.7 GB, peak swap 4.5 GB, peak VRAM 20.3 GB
+After stop: 35366 MB available
+Power, whole run: 173 s; GPU 11.248 Wh, mean 232.8 W, peak 575.84 W, peak 20785.0 MiB; UPS 17.938 Wh, mean 373.8 W, peak 747.0 W, ONLINE, 5 failed
+  stage 1: 156 s; GPU 10.955 Wh, mean 254.7 W, peak 575.84 W, peak 20785.0 MiB; UPS 17.064 Wh, mean 399.0 W, peak 747.0 W, ONLINE, 5 failed

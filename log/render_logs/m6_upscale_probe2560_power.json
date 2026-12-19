@@ -1,0 +1,56 @@
+{
+  "name": "m6_upscale_probe2560",
+  "run": {
+    "window": [
+      "2026-12-19T01:27:24-05:00",
+      "2026-12-19T01:30:18-05:00"
+    ],
+    "seconds": 173.1,
+    "gpu": {
+      "energy_wh": 11.248,
+      "samples": 174,
+      "peak_power_w": 575.84,
+      "mean_power_w": 232.8,
+      "peak_mem_mib": 20785.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 17.938,
+      "samples": 119,
+      "failed_samples": 5,
+      "peak_power_w": 747.0,
+      "mean_power_w": 373.8,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T01:27:33-05:00",
+        "2026-12-19T01:30:09-05:00"
+      ],
+      "seconds": 156.0,
+      "gpu": {
+        "energy_wh": 10.955,
+        "samples": 155,
+        "peak_power_w": 575.84,
+        "mean_power_w": 254.7,
+        "peak_mem_mib": 20785.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 17.064,
+        "samples": 106,
+        "failed_samples": 5,
+        "peak_power_w": 747.0,
+        "mean_power_w": 399.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/upscale_sources.py --probe"
+    }
+  ]
+}

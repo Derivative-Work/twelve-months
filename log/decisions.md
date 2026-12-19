@@ -645,3 +645,36 @@ Human interventions 53; production log 67.
   of the cut that shows the card. The card holds 36.2 s by the pace rule (its prose at four words a second, its
   table at Ration's scanning pace); the closing cards now run 2:39, the video 7:35. Shorter if the human wants it.
 
+
+## 35. 2026-12-19 — The upscale: SeedVR2 x2 on every source, a 1440p picture (agent, the human's go-ahead)
+
+Human interventions 53 and 55; production logs 67 on. (Decisions 34's title names the upscaler; its reasoning is
+here.)
+
+- **Why the release looked soft:** not a bilinear filter (pass 3 scales with Lanczos): every source is 720p (LTX-2.3
+  at 1280x736, the lip-sync composites at 1280x720), the push-ins enlarge a 720p frame up to 1.8x with bicubic before
+  that, and the opening's pan crops the street plate (672 rows) and scales it to 720. Detail the sources don't have,
+  no resampling filter adds; an upscaler that draws detail, run on the sources before any code layer, does.
+- **The options weighed:** SeedVR2 (ByteDance, Apache-2.0; ComfyUI v0.42.1 runs it natively), tested (production log
+  67); FlashVSR, faster but not installed and reported to flicker; LTX-2.3's own x2 latent upscaler, installed, which
+  diffuses the motion again and would move the mouths off the song; per-frame upscalers (Real-ESRGAN and its kind),
+  which flicker on video (fine for stills, and the cut has one). SeedVR2 taken.
+- **Which model where:** the 3B draws far more detail (branches, the lanterns' wires, siding, window bars) but
+  wrinkles faces and draws letter-like marks on the pilot's goggle strap (a "no lettering from the model" problem),
+  and dark rims on the composites' seams; the 7B sharp model keeps faces as they are and gains less. So: 3B for the
+  sets and the B-roll, 7B sharp for the verses and the three B-roll shots with faces in them (tm52_shush,
+  reader_close, reader_read: a contact sheet of every source, production log 68). The faces in the verses are
+  improved further by laying each face take over the upscaled composite at its own resolution (LongCat made each face
+  at 1.25-2.4 times its crop, and the composite shrank them), where the composite shows that take: production log 68
+  on.
+- **The settings:** the template's graph; VAE tiles of 1536 px (the template's 512 took 5.7 s a frame, 1024 3.7 s,
+  1536 3.2 s, the whole frame 3.1 s but with 8.7 GB of RAM left; production log 68); the temporal chunks overlapping
+  by 2 latent frames (it doesn't change the flicker, measured, but nothing jumps between chunks); 49-frame pieces (the
+  test's: RAM), overlapping by 8 frames and cross-faded. The flicker the upscaler adds stays: high-frequency change
+  between frames about 1.6 times Lanczos's on faces with the 7B, a mild pulse every fourth frame (the VAE's four-frame
+  latents). Judged in the cut.
+- **The picture at 2560x1440:** the cut's layout stays in 720p units (the cards, their places, TM65's words); pass 1
+  makes the picture at 2560x1440 from the upscaled sources, every code layer scaled to it (the windows' darkening, the
+  signatures, the lettering's corners, the push-ins' centres, the snow, the pan); the windows' masks and the
+  guestbook's lines are still measured at 720p, so they fall where they did. Uploaded at 1440p (YouTube's higher
+  bitrate for 1440p uploads also reaches 1080p viewers); a 1080p copy if the human wants one.

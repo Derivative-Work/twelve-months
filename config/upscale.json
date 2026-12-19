@@ -1,0 +1,30 @@
+{
+  "_doc": "scripts/upscale_sources.py: every source the release's picture reads, upscaled x2 with SeedVR2 before any effect (production log 68; human interventions 55; decisions 35). 3B by default (the sharper: production log 67); the 7B sharp model, faithful to faces, for sources listed in 7b_sharp (path prefixes under assets/gen/). vae_tile: VAEEncodeTiled and VAEDecodeTiled's; chunk_overlap: latent frames shared by SeedVR2's temporal chunks, cross-faded at the merge (the test's chunks shared none). Runs of the cut's frames: gaps up to join frames filled, margin frames added each side, cut into pieces of segment frames (the test's 49: RAM) overlapping by overlap frames, cross-faded.",
+  "factor": 2,
+  "dir": "assets/gen/upscaled",
+  "models": {
+    "3b": "seedvr2_3b_int8_convrot.safetensors",
+    "7b_sharp": "seedvr2_7b_sharp_int8_convrot.safetensors"
+  },
+  "vae": "seedvr2_ema_vae_fp16.safetensors",
+  "default": "3b",
+  "7b_sharp": [
+    "lipsync/",
+    "clips/tm52_shush/",
+    "clips/reader_close/",
+    "clips/reader_read/"
+  ],
+  "vae_tile": {
+    "tile_size": 1536,
+    "overlap": 128,
+    "temporal_size": 64,
+    "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "join": 12,
+  "margin": 4,
+  "segment": 49,
+  "overlap": 8,
+  "crf": 10
+}

@@ -667,3 +667,17 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   is rendered again.
 - **Effect:** production log 67.
 - **Why:** M6.
+
+## 55. 2026-12-19 — The upscaled release at 1440p; its power on the card; the repo pushed
+
+- **What:** "go ahead with your recommendation. log the power and put it in the end card too. also prep the repo and
+  push now so I can inspect it while it's running"
+- **Read as** (the agent's reading): the agent's recommendation (production log 67's report): every source the cut
+  reads upscaled x2 with SeedVR2 before any code layer, pan or push-in: 3B for the sets and B-roll, the 7B sharp model
+  for the lip-synced verses, the face takes laid over them at their own resolution rather than sharpened through the
+  composite's seams, every face checked again; the picture made at 2560x1440 with every code layer scaled to it, and
+  the release uploaded at 1440p, an evening release. The upscale's energy logged like every run and counted on the
+  power card (TM84a) in a row of its own. The repo as it stands pushed to its private GitHub remote now (main), so the
+  human can read it while the upscale runs; pushed again as the work lands.
+- **Effect:** production logs 68 on.
+- **Why:** M6.

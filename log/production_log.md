@@ -3481,3 +3481,37 @@ Human interventions 53 and 54; decisions 34.
   the detail, with a mild pulse every fourth frame (the VAE's four-frame latents), strongest on faces.
 
 **Runs:** the commands above; `ffprobe`; the frame, colour and sound checks in numpy (scratch); `scripts/manifest.sh`.
+
+## 68. 2026-12-19 — M6: the repo pushed; the upscale's sources, probes and batch (GPU: SeedVR2)
+
+Human interventions 55; decisions 35.
+
+- **The repo pushed** (`git push origin main`): main at a33263d on the private remote
+  (github.com/Derivative-Work/twelve-months), for the human to read while the upscale runs. Checked first: no file
+  over 5 MB among the 32 new commits, no path of `assets/human/` or `assets/capture/` in any commit, no key or token
+  pattern in their added lines, the only e-mail addresses the fonts' designers' (their OFL files).
+- **Which sources, which frames** (`scripts/upscale_sources.py --list` -> `review/m6/upscale_sources/plan.txt`, new;
+  `config/upscale.json`, new): the release's cut read through `scripts/rough_cut.py`'s own functions: 104 sources
+  (89 LTX-2.3 clips, 13 lip-sync composites, the street plate, one still), the frames the cut shows in runs widened by
+  4 frames and cut into overlapping pieces of at most 49: 7,292 frames counted at 1280x720's size. A clean loop's
+  source is its pick, so the loop is made again from the upscaled pick.
+- **Which model:** a contact sheet of every B-roll source's middle frame (scratch OpenCV ->
+  `review/m6/upscale_sources/contact_0.jpg`, `contact_1.jpg`): faces clear in three, `tm52_shush` (the carolers at
+  the door), `reader_close` and `reader_read`; the rest are sets, hands or the carolers from behind. Those three and
+  the 13 composites go to the 7B sharp model, the rest to the 3B (decisions 35).
+- **Probes** (one 49-frame piece of verse 5, frames 40-88, the test's; `scripts/comfy_batch.sh m6_upscale_probe<N>
+  '.venv/bin/python -I scripts/upscale_sources.py --probe'` -> `assets/gen/upscaled/_probe/t<tile>/`): the 7B sharp
+  model with the temporal chunks overlapping by 2 latent frames and VAE tiles of 1024 px: 182.3 s (3.72 s a frame,
+  against the test's 5.7 with 512-px tiles; lowest available RAM 16.6 GB, peak VRAM 17.8 GB; UPS 20.7 Wh); 1536 px:
+  158.3 s (3.23 s; 16.4 GB; 17.8 Wh); the whole frame, 2560 px: 153.2 s (3.13 s; 8.7 GB, too close for the street
+  plate's 3840-px frames; 17.9 Wh). 1536 taken. The sampler's one step takes 2-4 s of each; the rest is the VAE, the
+  colour transfer and the PNGs. Against the test's frames: within about 1 level (the tiles) until the second chunk,
+  which now starts earlier (the overlap), 3.7 levels. The overlap doesn't change the flicker (high-frequency change
+  between frames 1.66 times Lanczos's, the test's 1.61) nor the pulse every fourth frame.
+- **The batch** (`scripts/comfy_batch.sh m6_upscale '.venv/bin/python -I scripts/upscale_sources.py' >
+  log/render_logs/m6_upscale.out`), started at 01:58: the 7B sources first, then the 3B; each source's frames ->
+  `assets/gen/upscaled/_frames/<source>/<model>/<first>_<last>/`, assembled into
+  `assets/gen/upscaled/<source>.mp4` (every frame at x2, H.264 4:4:4 CRF 10) and `.json`. About 6.5 h at the probe's
+  speed. Its results: production log 69.
+
+**Runs:** the commands above; the frame differences and flicker in numpy (scratch).
