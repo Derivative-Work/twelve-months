@@ -4,10 +4,17 @@ as a word; "words on screen come from code"), or the shirt's damp patches into a
 sweat).
 
 config/upscale_keep.json: {"<source key>": [{"what": ..., "frame": f, "box": [x0, y0, x1, y1], "running": bool,
-"static": bool, "clear": bool, "frames": [a, b]}]}, the box in the source's own pixels at clip frame f ("static": the
-same box in every frame, for where a mark turns away and a template loses it; "clear": a dark mark on a pale surface,
-a stray letter, taken out of the source's frame first: the pixels "dark" grey levels under the box's median (80 by
-default), grown by 2 px, inpainted (OpenCV's Telea, radius 3), so the Lanczos there shows the surface blank). Else the box is followed through the clip by
+"static": bool, "keys": {"<frame>": [x0, y0, x1, y1], ...}, "clear": bool, "dark": n, "paper": bool,
+"frames": [a, b]}]}, the box in the source's own pixels at clip frame f ("static": the same box in every frame, for
+where a mark turns away and a template loses it; "keys": boxes set by hand at some frames, moved in a straight line
+between them, for a mark that moves too fast for the template (production log 74), the box only from the first key to
+the last; "clear": a dark mark on a pale surface, a stray letter, taken out of the source's frame first: the pixels
+"dark" grey levels under the box's median (80 by default), grown by 2 px, inpainted (OpenCV's Telea, radius 3), so the
+Lanczos there shows the surface blank; with "paper", for a mark at the edge of an envelope with the dark night beside
+it: the median that of the paper in the box (red over 140 and over blue by 20, or the [red, red over blue] given, for
+paper in shadow), the mark only inside the outlines (convex hulls) of the box's pieces of paper, closed over 9 px so a
+stamp's hatching goes too, and the inpainting drawing on the paper alone, so the paper's edge and what lies past it
+stay as they were). Else the box is followed through the clip by
 template matching on the source (its own frames, grey; normalised cross-correlation within 24 px a frame of its last
 place, outward from f; the template the box at f, or with "running" the box as matched in the frame before, for a
 thing that turns), and inside it, feathered over 12 px at x2, in clip frames a to b (all by default), each frame of
@@ -62,6 +69,47 @@ def track(grey, f, box, running=False):
     return {k: (x, y, x + bw, y + bh, s) for k, (x, y, s) in sorted(at.items())}
 
 
+def between(keys):
+    """{frame: box} set by hand -> the box at every frame from the first key to the last, moved in a straight line."""
+    ks = sorted((int(k), v) for k, v in keys.items())
+    at = {}
+    for (fa, ba), (fb, bb) in zip(ks, ks[1:]):
+        for k in range(fa, fb + 1):
+            u = (k - fa) / (fb - fa)
+            at[k] = (*[int(round(p + (q - p) * u)) for p, q in zip(ba, bb)], 1.0)
+    if len(ks) == 1:
+        at[ks[0][0]] = (*ks[0][1], 1.0)
+    return at
+
+
+def clear_on_paper(rgb, dark, paper=(140, 20)):
+    """A dark mark on paper cleared inside the paper's outline only (see "paper" above): paper the pixels whose red is
+    over paper[0] and over their blue by paper[1]; the outline each piece of it of a tenth of the box or more, its convex
+    hull; the mark closed over 9 px (a stamp's hatching is filled) and grown by 2 px, inside the outlines."""
+    rgb = np.ascontiguousarray(rgb)
+    r, b = rgb[..., 0].astype(int), rgb[..., 2].astype(int)
+    pm = ((r > paper[0]) & (r - b > paper[1])).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(pm)
+    big = [i for i in range(1, n) if st[i, 4] >= 0.1 * pm.size]
+    if not big:
+        return rgb
+    hull = np.zeros_like(pm)
+    for i in big:
+        cv2.fillConvexPoly(hull, cv2.convexHull(np.argwhere(lab == i)[:, ::-1].astype(np.int32)), 1)
+    on = np.isin(lab, big)
+    g = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    m = (g < np.median(g[on]) - dark).astype(np.uint8) & hull
+    m = cv2.dilate(cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), np.ones((5, 5), np.uint8)) & hull
+    if not m.any():
+        return rgb
+    fill = rgb.copy()
+    fill[hull == 0] = np.median(rgb[on], axis=0).astype(np.uint8)  # the inpainting draws on paper only
+    out = rgb.copy()
+    done = cv2.inpaint(fill, m, 3, cv2.INPAINT_TELEA)
+    out[m > 0] = done[m > 0]
+    return out
+
+
 def mask(W2, H2, boxes):
     m = np.zeros((H2, W2), np.float32)
     for x0, y0, x1, y1, _ in boxes:
@@ -88,11 +136,17 @@ def keep(key, spots):
         a, b = s.get("frames", [0, side["n"] - 1])
         if s.get("static"):
             t = {k: (*s["box"], 1.0) for k in range(a, b + 1)}
+        elif s.get("keys"):
+            t = {k: v for k, v in between(s["keys"]).items() if a <= k <= b}
         else:
             t = {k: v for k, v in track(grey, s["frame"], s["box"], s.get("running", False)).items() if a <= k <= b}
         tracks.append(t)
         if s.get("clear"):
             for k, (x0, y0, x1, y1, _) in t.items():
+                if s.get("paper"):
+                    pp = s["paper"] if isinstance(s["paper"], list) else (140, 20)
+                    frames[k][y0:y1, x0:x1] = clear_on_paper(frames[k][y0:y1, x0:x1], s.get("dark", 80), pp)
+                    continue
                 g = grey[k][y0:y1, x0:x1]
                 m = cv2.dilate((g < np.median(g) - s.get("dark", 80)).astype(np.uint8), np.ones((5, 5), np.uint8))
                 frames[k][y0:y1, x0:x1] = cv2.inpaint(np.ascontiguousarray(frames[k][y0:y1, x0:x1]), m, 3,

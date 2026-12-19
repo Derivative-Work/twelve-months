@@ -3706,3 +3706,34 @@ clips/door_burst_env/door_burst_env_s1225 clips/door_burst_half/door_burst_half_
 clips/door_slow_dec/door_slow_dec_s1225 clips/door_burst_dec/door_burst_dec_s1225
 clips/door_slam_half/door_slam_half_s1227` (103 s, 3.7 GB); the same for `clips/g12_van/g12_van_s1225`;
 `.venv/bin/python -I -c "import sys; sys.path.insert(0,'scripts'); import upscale_review as r; r.kept()"`.
+
+## 74. 2026-12-19 — M6: the 7B's tree, flood and mail-slot shots reviewed; the marks on three envelopes in TM12 cleared, as planned at their pick (CPU)
+
+Decisions 36 and 37.
+
+- **The tree shots** (`g1a_m` to `g1f_m`): branches sharper, the lanterns' paper blank; in `g1f_m` the out-of-focus
+  lanterns behind the branches gain a fine twig-like mesh, read as more branches.
+- **The flood** (`g2_*`): the cards blank in all six shots.
+- **The hands** (`g3_maint_2`, `g3_pilot_2`, `g3_prim`, `g3_twin`, `g3_slot_2`, `g3_drift`; Lanczos | 7B at 100% of
+  1440p): the same hands, the fingers as in the clip, sharper skin and creases.
+- **The envelopes of TM12** (`g3_slot_2` s1227): when the take was picked (production log 39's second tries) it was
+  "three envelopes through the slot into the hand; a small mark at one corner of each, to paint out at M5 if it
+  shows". It was not painted out, and at 1440p it shows: a round seal on the front envelope (frames 40 on), a pen-like
+  scribble at the corner of the second (44 on), and a hatched stamp with a line under it on the back envelope as it
+  swings down past the slot's edge (59 to 86); the cut shows frames 22 to 79. Cleared (`config/upscale_keep.json`):
+  - `scripts/upscale_keep.py` takes two new options: "keys", boxes set by hand at some frames and moved in a straight
+    line between them, for the stamp, which moves too fast for the template (and the clip repeats each frame from 53
+    on, so each key holds for the pair); and "paper", the clearing kept inside the outline (convex hull) of the paper
+    in the box, the mark closed over 9 px so a stamp's hatching goes too, the inpainting drawing on paper only, so the
+    envelope's edge and the night past it stay as they were. The paper is red over 140 and over blue by 20, or the pair
+    given: [120, 10] for the second envelope while it is still dim, [45, 4] for the back one in shadow (grey about 70).
+  - The seal: tracked (running), dark 25. The scribble: tracked, dark 15, from frame 46 (in 44 and 45 the envelope
+    is coming out of the slot and the clearing showed as a pale patch). The stamp: 14 keys, 59 to 85, dark 25.
+  - Checked frame by frame (source | cleared, x3, frames 44 to 83) and in the kept file at 1440p (frames 46 to 79): the
+    three envelopes blank; a faint grey dot where the seal was in a few early frames; the stamp's last trace a
+    motion-blurred smear at the paper's edge in frames 77 to 79.
+  - The tests' plain clear ("dark" under the box's median, no outline) inpainted the porch beside the stamp in its last
+    frames, a box-shaped patch: so the outline.
+
+**Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/g3_slot_2/g3_slot_2_s1227`; the review's
+`kept()` (`review/m6/upscale_sources/keep/g3_slot_2_s1227_{0,1,2}.jpg`); scratch tests of the clearing.
