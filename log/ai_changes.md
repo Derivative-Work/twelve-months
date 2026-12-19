@@ -39,3 +39,10 @@ brief's lengths are its cut list's, at 110 bpm; the take runs at about 103.
 | Verse 12 | 232.6–271.0 s | about 52 s | Barely slower (about 99 bpm). "(generally available!)" inside the line; "(seven forty-seven)" sung; "FIVE HUNDREDS!" 0.6 s, no rest. Seven "Developers!" in 4.4 s, no rests, no "Developers?". No "(agents)" or held chord in the transcripts. "pear tree" sung through to the end: no cut, no silence. |
 | After | 271.0–276.1 s | about 4 s | "(planted twenty twenty-one)" sung by Suno at 273.0 s; about 2 s of sound before it, not silence. |
 | Coda | 276.1–283.6 s | about 15.5 s | One 5.6 s line: four "we won't go"s, then "until we get some (more) uptime", all Suno. No thinning, nothing left for the human's last line. |
+
+## 3. 2026-12-19 — The upscaler's changes (SeedVR2 3B; production log 71, decisions 36)
+
+- The pilot's cap badge (TM06): a blur in the clip, drawn by the upscaler as a crest with letters. Kept as the blur.
+- The shirt in the porch shots: its damp patches drawn as a line pattern, a print. Kept as at 720p.
+- An envelope's J-shaped mark (TM51 and the half-open door's shot): in the clip since it was made; the upscaler made
+  it a crisp J. Cleared.

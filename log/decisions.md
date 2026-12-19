@@ -683,3 +683,32 @@ here.)
   signatures, the lettering's corners, the push-ins' centres, the snow, the pan); the windows' masks and the
   guestbook's lines are still measured at 720p, so they fall where they did. Uploaded at 1440p (YouTube's higher
   bitrate for 1440p uploads also reaches 1080p viewers); a 1080p copy if the human wants one.
+
+## 36. 2026-12-19 — Where the upscale is not kept: letters the upscaler drew, the shirt's sweat, a stray letter (agent)
+
+The review of the 3B part (production log 71) found the upscaler adding what the brief rules out, in three kinds of
+place. Each is put back to the 720p cut's own picture, scaled x2 with Lanczos, inside a box that follows it
+(`scripts/upscale_keep.py`, `config/upscale_keep.json`), the rest of the frame SeedVR2's; the file it replaces is kept
+in `archive/upscaled/`. Before | after crops: `review/m6/upscale_sources/keep/`.
+
+- **Letters:** the pilot's cap has a small badge on its back (not in `docs/cast.md`; the clip made it, a blur at
+  720p). In TM06 (C1, the five walking to the door, `c1_v01_m`) the 3B drew it as a crest with letters on it. Words
+  on screen come from code, and a lettered badge is a mark: kept as the blur it was, while it faces the camera (frames
+  0 to 58). The other shots of the cap from behind (C1 in verses 3 and 7, the coda, the gust) show no badge.
+- **The shirt:** in the porch shots, where it hangs in the doorway at mid-distance, the 3B drew its damp patches as
+  crisp line-drawn swirls, a print or embroidery; the shirt must read as sweat. Kept as at 720p in all seven (TM15's
+  gust, the door shots of verses 4 to 8 and 11). In the two shots inside, where it hangs out of focus in front, the 3B
+  left it as soft as Lanczos and the patches still read damp: left as upscaled.
+- **A stray letter:** one envelope in the pile on the porch carries a dark mark shaped like a J, from the clip itself,
+  so it is in release candidate 4 too (TM51 and the half-open door's shot; about half a second each). The 3B made it
+  a crisp serif J. Cleared (the mark inpainted out of the source's frames, then Lanczos): the envelope blank, as the
+  brief asks of every page. A change from candidate 4, for the human to see.
+- **Why Lanczos and not a fix of the upscale:** it is what the cut showed at 720p, so it needs no new judgement; the
+  boxes are small (the badge 38x36 px at 720p, the shirt about 150x250, the envelope 32x27), and at 1440p they are as
+  sharp as the 720p cut was. A softer patch in a sharp frame can show; at these sizes, in these places (a cap's back,
+  a shirt in a doorway, a pile of envelopes), it reads as focus.
+- **The check that missed it:** `scripts/upscale_review.py`'s marks only flag strong edges drawn on what the source
+  shows flat; the badge, the shirt and the envelope are not flat. No OCR is installed and none was downloaded for
+  this; the review is by eye: the place in each source where the upscaler added the most detail, every lettered
+  surface, and every small prop that could take a letter (caps, pins, boxes, envelopes, plates, dials, the van, the
+  pages), at 100%.

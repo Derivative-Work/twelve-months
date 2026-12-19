@@ -3581,3 +3581,60 @@ Human interventions 55; decisions 35. The batch of production log 68 (`m6_upscal
 
 **Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_review.py` (CPU, about 2 min; it reads every source's
 sidecar, so it is run again when the batch ends).
+
+## 71. 2026-12-19 — M6: the upscale's 3B part reviewed as it comes (the door approaches, the coda, the gust, the door shots); a badge's letters, the shirt's pattern and an envelope's J kept at Lanczos or cleared (CPU)
+
+Decisions 36; AI changes 3. The batch (`m6_upscale`) still running.
+
+- **The review, extended** (`scripts/upscale_review.py`): `changed/sheet_<n>.jpg`, for each source the place where
+  it gained the most detail (its high frequencies over Lanczos's, averaged over 65 px), Lanczos | upscaled, four
+  sources a sheet; `surfaces/<name>.jpg`, every surface the code letters (`config/lettering.json`'s tracked quads,
+  the guestbook's quads), Lanczos above upscaled, at the middle and the last of the tracked frames the upscale covers;
+  `keep/`, below. Run when the batch ends.
+- **By eye, at 100%, as each source came** (scratch viewers: each source at half size with a grid, then zooms):
+  - `c1_v01_m` (TM06): its most-changed place was the pilot's cap badge, which the 3B drew as a crest with letters
+    (`review/m6/upscale_sources/keep/c1_v01_m_s1225_0.jpg`). The badge faces the camera to about frame 48, a sliver at
+    52, gone by 56.
+  - `c1_v03_m` (TM11), `c1_v07_m` (TM26), `coda`, `d5_gust_2`: the cap from behind, its strap and buckle, no badge;
+    the maintainer's darned patches as knit; a wall vent's plate plain.
+  - The shirt: in the porch shots the 3B drew the damp patches as line-drawn swirls (`door_burst_dec` frame 23, 4x).
+    In `door_in_burst` and `door_in_slam` it hangs out of focus in front, as soft upscaled as Lanczos, the patches
+    still damp.
+  - The door shots: the boxes' tape, the mail slots' brass plates, the banner, the envelope piles: blank, but for one
+    envelope's J-shaped mark (at 687-703, 572-586) in `door_slam_half` and `door_burst_half`, in the clip since it was
+    made, which the 3B made a crisp serif J.
+  - The 7B sources' most-changed places (`changed/sheet_00` to `04`): knit, the pins (the padlock a plain padlock),
+    rings, faces; the pilot's shoulder patch and the maintainer's darned elbow (in the composites already) as
+    embroidery-like texture, no letters.
+- **Kept at Lanczos** (`scripts/upscale_keep.py`, new; `config/upscale_keep.json`, new): a box in the source's
+  pixels, followed by template matching on the source or fixed, inside which (feathered over 12 px at x2) each frame
+  becomes the source's own scaled x2 with Lanczos; "clear" inpaints a dark mark out of the source first (the pixels 80
+  grey levels under the box's median, grown 2 px, OpenCV's Telea). The source is assembled again from its SeedVR2
+  frames (one encode); the file it replaces goes to `archive/upscaled/`, the boxes per frame to
+  `assets/gen/upscaled/_keep/`.
+  - `c1_v01_m`: the badge tracked from frame 23 (`[384, 256, 422, 292]`, frames 0-47, lowest match 0.51) and a fixed
+    box where it turns away (`[396, 252, 442, 300]`, 44-58). A running template on the whole cap was tried and
+    drifted onto the pillar after frame 52: not used.
+  - The shirt, a fixed box each (the union of its tracked places where matched at 0.6 or more, 12 px round; the
+    gust's at its reference place, the tracker losing it behind the snow): `d5_gust_2`, `door_bang_env`,
+    `door_burst`, `door_burst_env`, `door_burst_half`, `door_slow_dec`, `door_burst_dec`.
+  - The J cleared: `door_slam_half` and `door_burst_half` (`[680, 565, 712, 590/592]`, the envelope still, match
+    0.96-1.00). `door_burst_half` was done twice, for the shirt then for both (its first kept file in the scratchpad;
+    the archive keeps the 3B's).
+  - **Checked:** inside each box the kept frame against Lanczos x2 of the source: 1.0 to 1.35 grey levels (the
+    codec), where the 3B's was 6.5 to 20.3; the badge a blur in frames 0 to 62; the shirt as at 720p in all seven
+    (the faint lines on two of them are the clip's own); the envelopes blank. Crops, Lanczos | 3B | kept:
+    `review/m6/upscale_sources/keep/` (`scripts/upscale_review.py`'s `kept()`).
+
+- **The marks, run again** (`review.md`, `marks/`): nine door shots flagged, x1.42 to x1.95 detail (the 3B adds more
+  than the 7B did, x1.08 to x1.39); the flagged blobs are thin straight lines, the siding's seams and the doors' edges
+  sharpened where Lanczos is flat. But looking round them: on the door of `door_slam_half`, the grime along the bottom
+  rail (at 535-600, 456-464) drawn as a row of glyphs, like a line of script, and a smudge on the siding (430-475,
+  311-321) as small figures. The other door shots' weathering at about the 720p size: paint wear, cracks, streaks, no
+  words; the 3B draws most of the door's marks as wear, some as script. A scratch detector (ink the upscale drew where
+  Lanczos's was faint, on new edges) ranks the door's paint wear as high as the rail: not a filter. Open: the 7B on a
+  door shot when the batch ends; if it draws grime as grime, the door shots again with the 7B (about 25 min), else
+  those shots at Lanczos (production log 72).
+
+**Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py <source>` for each, about 25 s each (CPU);
+`scripts/upscale_review.py` (about 1 min).
