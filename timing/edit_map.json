@@ -2,9 +2,9 @@
  "_doc": "The human's cut (audio/cut, human interventions 39) against the Suno take, by scripts/edit_map.py. Each segment plays the take's [take] span at the cut's [cut] span (seconds; the stems' clock); shift = cut time minus take time. take null: no part of the take (a reverb throw, a tail, silence), stems_silent where its stems are silent. The cut's master plays lag_master_s behind its stems; the take lag_take_s behind the Suno stems.",
  "lag_master_s": 0.00098,
  "lag_take_s": 0.0,
- "cut_stems_s": 281.941,
+ "cut_stems_s": 283.307,
  "take_stems_s": 283.6,
- "master_s": 283.912,
+ "master_s": 285.277,
  "take_s": 283.6,
  "segments": [
   {
@@ -17,7 +17,7 @@
     116.25
    ],
    "shift": 0.0,
-   "ncc_min": 1.0
+   "ncc_min": 0.985
   },
   {
    "cut": [
@@ -40,7 +40,7 @@
     143.53
    ],
    "shift": 1.22,
-   "ncc_min": 0.854
+   "ncc_min": 0.852
   },
   {
    "cut": [
@@ -49,77 +49,77 @@
    ],
    "take": null,
    "stems_silent": [
-    144.752,
+    144.753,
     147.998
    ]
   },
   {
    "cut": [
     148.605,
-    226.805
+    227.0
    ],
    "take": [
     152.184,
-    230.384
+    230.579
    ],
    "shift": -3.5785,
-   "ncc_min": 0.915
+   "ncc_min": 0.922
   },
   {
    "cut": [
-    226.805,
-    228.0
+    227.0,
+    228.885
    ],
    "take": null,
    "stems_silent": [
     227.002,
-    227.998
+    228.88
    ]
   },
   {
    "cut": [
-    228.0,
-    267.815
+    228.885,
+    268.7
    ],
    "take": [
-    231.579,
-    271.394
+    231.581,
+    271.396
    ],
-   "shift": -3.5785,
-   "ncc_min": 0.654
+   "shift": -2.6963,
+   "ncc_min": 0.76
   },
   {
    "cut": [
-    267.815,
-    271.0
+    268.7,
+    272.335
    ],
    "take": null,
    "stems_silent": [
-    267.82,
-    270.998
+    268.703,
+    272.333
    ]
   },
   {
    "cut": [
-    271.0,
-    281.5
+    272.335,
+    282.75
    ],
    "take": [
-    272.939,
-    283.439
+    272.938,
+    283.353
    ],
-   "shift": -1.9385,
-   "ncc_min": 0.621
+   "shift": -0.6029,
+   "ncc_min": 0.672
   },
   {
    "cut": [
-    281.5,
-    281.941
+    282.75,
+    283.307
    ],
    "take": null,
    "stems_silent": [
-    281.664,
-    281.941
+    283.0,
+    283.307
    ]
   }
  ]

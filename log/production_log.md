@@ -3271,3 +3271,27 @@ Human interventions 50.
 
 **Runs:** the agents; `ffmpeg -ss <t> -i review/m5/rough_cut_v9.mp4 -frames:v 1` at six times (scratch); `grep` in
 `timing/whisper_*.json`.
+
+## 64. 2026-12-18 — M1: the human's second audio cut post-filtered and mapped (GPU: music-deslop; CPU)
+
+Human interventions 51.
+
+- **Inputs** (`cp -p` from `~/Downloads`; git-ignored, in the manifest): `audio/cut/twelve-months-cut.wav` (48 kHz
+  stereo f32, 285.28 s, −13.8 LUFS, LRA 9.4 LU, sha256 `343e7357…`) and `audio/cut/stems/` (the same eight AIFF stems,
+  48 kHz stereo s16, 283.31 s). The first cut, its stems, its post-filtered master and its map are archived
+  (`archive/audio/cut_1/`, `archive/audio/postfilter_cut_1/`, `archive/timing/edit_map_cut_1.json`).
+- **Post-filter**, as production log 51 (`~/Code/music-deslop` still `ryr-yue2` at `bb374a4`, clean):
+  `scripts/power_run.sh m1_postfilter_cut2 "cd ~/Code/music-deslop && /usr/bin/time -v uv run --frozen python -m
+  postfilter.infer --in <repo>/audio/cut/twelve-months-cut.wav --out <repo>/audio/postfilter/.new-cut-deslopped.wav
+  --ckpt ../music-deslop-data/release/m6f_10k.safetensors --source suno" > log/render_logs/m1_postfilter_cut2.log`:
+  30.7 s, 7.5 GB peak RSS, peak VRAM 4.0 GB; GPU 2.29 Wh (peak 558 W), UPS 3.66 Wh; lowest available RAM 28.9 GB.
+  Renamed to `audio/postfilter/twelve-months-cut-deslopped.wav`: 285.28 s, −13.7 LUFS, LRA 9.3 LU, sample peak
+  −0.6 dBFS, sha256 `2918be7a…`.
+- **The edit map** (`.venv/bin/python -I scripts/edit_map.py` -> `timing/edit_map.json`), against the first cut's:
+  the same up to "a-fail-", whose stems still go silent at 227.00 s (the segment's fitted end moves from 226.81 to
+  227.00 s); the silence after it 1.88 s (it was 1.00 s), so verse 12 starts 0.88 s later (shift −2.696, was
+  −3.579); the silence after "pear-" 3.63 s (3.18 s), so the aside, the coda and the tail start 1.34 s later (shift
+  −0.603, was −1.939); the master 1.37 s longer. Each event keeps its take time, so its cut time follows the map
+  (production log 65).
+
+**Runs:** the commands above; `ffprobe`, `ffmpeg -af ebur128`, `sha256sum`; `scripts/manifest.sh`.

@@ -600,3 +600,19 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   sources, a triage written (`log/audits/2026-12-18_m6_triage.md`). Nothing in the video, the cards, the Shorts or the
   configs is changed: the human rules on the triage first, as in Chapter One.
 - **Why:** M6; "any audit finding Claude rejects goes to the human".
+
+## 51. 2026-12-18 — The rulings on the audit triage; the audio cut again
+
+- **What:** on the triage's matters (`log/audits/2026-12-18_m6_triage.md`): "A: go with ChatGPT's suggestion"; "B: keep
+  and add the Ballmer line"; "C: yes, add the fairness card"; "D: yes, drop agents_on"; "E: updated audio placed in
+  ~/Downloads, same places as at initial import. I adjusted the timings of the both the suggested cut and also the
+  final one, and slightly modified the processing."; "Row 6: yes, do this".
+- **Read as** (the agent's reading): every "take up" row of the triage is approved as proposed. A: the third end card
+  is ChatGPT's "Target status: no newer update found (Dec 18, 2026)", dated again on the release-day check. B: the
+  shirt stays in the video and the Shorts, with the Ballmer line in the descriptions. C: the fairness card goes on
+  screen after the disclosure. D: the Shorts are storm, deadline, available, five_hundreds and doesnt_count. E: a new
+  Logic export of the cut and its eight stems (`~/Downloads/twelve-months-cut.wav`, `twelve-months-cut-stems/`), with
+  a longer silence after "a-fail-" (TM65) and after "pear-" (TM74). Row 6: the disclosure says the 4% is a share of
+  commits, not a measure of GitHub's load.
+- **Effect:** production log 64 (the audio); production log 65 (the cards, the closing cards, rough cut 10).
+- **Why:** M6.

@@ -1,0 +1,126 @@
+{
+ "_doc": "The human's cut (audio/cut, human interventions 39) against the Suno take, by scripts/edit_map.py. Each segment plays the take's [take] span at the cut's [cut] span (seconds; the stems' clock); shift = cut time minus take time. take null: no part of the take (a reverb throw, a tail, silence), stems_silent where its stems are silent. The cut's master plays lag_master_s behind its stems; the take lag_take_s behind the Suno stems.",
+ "lag_master_s": 0.00098,
+ "lag_take_s": 0.0,
+ "cut_stems_s": 281.941,
+ "take_stems_s": 283.6,
+ "master_s": 283.912,
+ "take_s": 283.6,
+ "segments": [
+  {
+   "cut": [
+    0.0,
+    116.25
+   ],
+   "take": [
+    0.0,
+    116.25
+   ],
+   "shift": 0.0,
+   "ncc_min": 1.0
+  },
+  {
+   "cut": [
+    116.25,
+    117.5
+   ],
+   "take": null,
+   "stems_silent": [
+    116.252,
+    117.498
+   ]
+  },
+  {
+   "cut": [
+    117.5,
+    144.75
+   ],
+   "take": [
+    116.28,
+    143.53
+   ],
+   "shift": 1.22,
+   "ncc_min": 0.854
+  },
+  {
+   "cut": [
+    144.75,
+    148.605
+   ],
+   "take": null,
+   "stems_silent": [
+    144.752,
+    147.998
+   ]
+  },
+  {
+   "cut": [
+    148.605,
+    226.805
+   ],
+   "take": [
+    152.184,
+    230.384
+   ],
+   "shift": -3.5785,
+   "ncc_min": 0.915
+  },
+  {
+   "cut": [
+    226.805,
+    228.0
+   ],
+   "take": null,
+   "stems_silent": [
+    227.002,
+    227.998
+   ]
+  },
+  {
+   "cut": [
+    228.0,
+    267.815
+   ],
+   "take": [
+    231.579,
+    271.394
+   ],
+   "shift": -3.5785,
+   "ncc_min": 0.654
+  },
+  {
+   "cut": [
+    267.815,
+    271.0
+   ],
+   "take": null,
+   "stems_silent": [
+    267.82,
+    270.998
+   ]
+  },
+  {
+   "cut": [
+    271.0,
+    281.5
+   ],
+   "take": [
+    272.939,
+    283.439
+   ],
+   "shift": -1.9385,
+   "ncc_min": 0.621
+  },
+  {
+   "cut": [
+    281.5,
+    281.941
+   ],
+   "take": null,
+   "stems_silent": [
+    281.664,
+    281.941
+   ]
+  }
+ ]
+}
