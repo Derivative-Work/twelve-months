@@ -3855,3 +3855,47 @@ Human interventions 56; decisions 38.
 - `docs/plan.md`: M6's row.
 
 **Runs:** as above; `.venv/bin/python -I scripts/wind.py`; `scripts/manifest.sh`.
+
+## 78. 2026-12-19 — M6: a 25-second test of a distant carillon under the credit, the storm in bells (CPU)
+
+Human interventions 57. Not in the release: candidate 6 is unchanged.
+
+- **The notes, from the take:** `librosa.pyin` (70–1,000 Hz, 22.05 kHz, hop 256) on the cut's lead vocal stem
+  (`audio/cut/stems/0 Lead Vocals.aif`), the median of each word's voiced frames, the words' times from
+  `timing/whisper_lead.json` (the take's clock; the cut's is 1.22 s later from 117.5 to 144.75 s: `timing/edit_map.json`).
+  Verse 1's first line is the carol's own tune in F major, "In the first month of outage my true love gave to me" on
+  C C C F F F E F G A B♭ G A (C3 to A3); verse 5's "FIVE HUNDREDS!" runs A4, B♭4, F4, C4; in the storm Suno's
+  "Developers" and "agents" sit on A♭4, F4 and B♭4, a turn to F minor.
+- **The bells** (`scripts/bells_test.py`, numpy, seeded from `config/seeds.json` main and each bell's name): each
+  strike adds a carillon bell's partials to the strike note (hum 0.5, prime 1, minor-third tierce 1.2, quint 1.5,
+  nominal 2, then 2.5, 2.67, 3, 4, 5, 5.33, 6, 8), each a beating pair (0.2–2.5 Hz) with its own decay (the hum's
+  T60 14 s × (262 Hz / f)^0.9, the upper partials shorter), a soft strike darker than a hard one, and a clapper's
+  click. A bell is the same bell every strike. Measured on the lone F3 bell: 86, 174, 209, 264, 348, 435, 466, 524 and
+  698 Hz (0.49, 1.00, 1.20, 1.51, 1.99, 2.49, 2.67, 3.00, 4.00 of 174.6 Hz).
+- **The score**, on the release's clock under the credit (TM84, 295.777 s): one bell alone (F3, 296.3 s); the tune's
+  first line at the take's word times, an octave and a fifth up (C5 to B♭5), with F3 and C4 under it (298.0–302.0
+  s); then verse 8 on the take's word times, moved so its hard cut (the cut's 144.75 s) falls as the credit starts to
+  blow away (319.76 s): "FIVE HUNDREDS!" as a full chord (304.0 s), the nine "Developers!" as four bells falling (A♭4,
+  F4, C4, then F3 or C3), unevenly, by a person's hand, growing; each "(Agents!)" as one small bell (C6) struck twice
+  on the sixteenth-note grid, every strike the same, with echoes an eighth apart that multiply from one to six as the
+  storm goes on. Everything cuts out at 319.76 s, the echo too; the wind goes on alone (226 strikes, 202 before the
+  cut).
+- **The distance:** a 12 dB/octave low-pass at 2.2 kHz (air and snow) and a high-pass at 70 Hz; a 4.5 s stereo echo
+  (T60 3.4 s below 900 Hz, 1.6 s above; five reflections off the street, 83–410 ms), mostly echo; the tower a little
+  to the left; the bells rise with the wind's gusts (0.3 dB a dB, −3 to +4 dB) and drift with a slow seeded
+  turbulence (±1.2 dB).
+- **The levels**, A-weighted (at this level the big bells' hums barely count to the ear): the bells' loudest 100 ms
+  set at −38 dB(A), under the gust that takes the credit (−26.6 dB(A)). The mean and the loudest 100 ms, bells against
+  the wind: the one bell −54.0/−48.1 against −45.0/−41.5; the line −51.4/−46.9 against −49.6/−40.9 (about level: a
+  bell's partials carry over noise of the same power); FIVE HUNDREDS and the first "Developers!" −44.6/−38.8 against
+  −49.5/−42.1; the "Developers, agents" groups −51.1/−46.5 against −54.3/−49.3; the agents multiplying −46.7/−38.1
+  against −49.8/−34.8; after the cut, the wind alone. The mix's sample peak −13.6 dBFS.
+- **Out:** `audio/fx/bells/test/bells_test_in_wind.wav` (the wind bed's 295.777–322.3 s with the bells, as the
+  release would mix them) and `bells_test_bells_only.wav` (the bells alone, 12 dB up); a first pass with the tune
+  quieter, the agents' bell louder and the level set unweighted (the storm about 11 dB over the wind) was not kept.
+  **`renders/tests/bells_test_480p.mp4`**, candidate 6's credit with this sound (`ffmpeg -ss 295.777 -t 26.523 -i
+  renders/final/twelve-months_1440p_rc6.mp4 -i audio/fx/bells/test/bells_test_in_wind.wav -map 0:v -map 1:a -vf
+  scale=-2:480 -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags
+  +faststart`).
+
+**Runs:** `.venv/bin/python -I scripts/bells_test.py` (6 s); the ffmpeg above; `scripts/manifest.sh`.

@@ -693,3 +693,17 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   card to the end, up under the power card, whose headline is "... kWh of wind energy". Release candidate 6.
 - **Effect:** production log 77; decisions 38.
 - **Why:** M6.
+
+## 57. 2026-12-19 — A distant carillon under the end cards: options, then a test
+
+- **What:** "The cards are dragging. I'm thinking about having a distant and quiet carillon bells version in the
+  background under the wind. Suno doesn't seem to be able to generate this convincingly. Suggest options to generate
+  this based on the track -- I particularly want to have the "DEVELOPERS" storm represented here (which obviously
+  won't be in any existing arrangements)." Then, on the agent's options (the notes from the take and the bells made in
+  code, recommended; the same notes as MIDI on a sampled carillon; the storm's own audio ringing tuned resonators; AI
+  audio models, not recommended) and its draft of where the bells would fall on the cards: "yes try the 20-second
+  test"
+- **Read as** (the agent's reading): a short sound test of the recommended route (one bell, a phrase of the tune and
+  the storm), as a file to hear, not yet in the release.
+- **Effect:** production log 78.
+- **Why:** M6.
