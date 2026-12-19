@@ -707,3 +707,38 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   the storm), as a file to hear, not yet in the release.
 - **Effect:** production log 78.
 - **Why:** M6.
+
+## 58. 2026-12-19 — The carillon: a carillonneur's arrangement, the storm minor; the holds shorter
+
+- **What** (on the test, production log 78): "Sound is fine, as is distance. The arrangement could use being more like
+  a carillon player would actually do: arpeggios and vamps instead of repeated notes, more space so there's less mud
+  if listened closer to the bells, etc. Yes make the storm go minor. Let's also shorten the holds - maybe half or a
+  third what they are now"
+- **Read as** (the agent's reading): keep the bells' sound and distance; arrange the whole end for the carillon as a
+  player would (the tune over broken chords and a light bass pattern, few low bells, rests between phrases), the
+  storm in F minor; the closing cards held half as long (the agent's pick in the range given: decisions 39); the
+  bells under all the end cards, as the plan the agent drafted with the options; release candidate 7.
+- **Effect:** production log 79; decisions 39.
+- **Why:** M6.
+
+## 59. 2026-12-19 — The bells louder
+
+- **What** (on the preview of the end with the new arrangement and the halved holds): "much better, just make it
+  louder"
+- **Read as** (the agent's reading): the arrangement as it is, the whole carillon up a clear step against the wind; the
+  agent's pick, 6 dB (the storm's loudest 100 ms from -38 to -32 dB(A)), the sections' balance kept.
+- **Effect:** production log 79.
+- **Why:** M6.
+
+## 60. 2026-12-19 — Playable arpeggios, the storm ringing out; the bells louder again
+
+- **What** (on the louder preview): "hm after listening more closely: those arpeggios are *way* too fast to be
+  playable on a carillon, and don't cut it out immediately for the wind storm"; then, while the agent worked: "also
+  make the bells even louder" (the app's reply in the agent's voice, which the human read: another 6 dB, the storm's
+  loudest moment from -32 to -26 dB(A), the sections' balance kept).
+- **Read as** (the agent's reading): every figure at a speed one carillonneur's hands and feet can play (the storm's
+  sixteenths, sweeps and trill, and the chant's sixteenths, were not); bells can't be damped, so where the song cuts
+  out the player stops and the bells ring on into the wind; the whole carillon 6 dB up again. The render of candidate
+  7 then running (3 minutes in) was stopped, so as not to finish a candidate with the old bells.
+- **Effect:** production log 79; decisions 39.
+- **Why:** M6.

@@ -744,3 +744,51 @@ itself carries (the envelope's J, the van's letters) are still cleared.
 - The wind reads the release's cut (`config/release.json`) from now: it has the same song and the same times as rough
   cut 10 up to TM81, so the storm and pear-gap passages are made bit for bit as before (checked). The TM81 part is a
   new draw of the same noise (the passage is longer): its gusts each within 3 dB of before, 1.6 dB louder on average.
+
+## 39. 2026-12-19 — A carillon under the end cards; the closing cards held half as long (agent; human interventions 57, 58)
+
+- **The holds: half, not a third.** The human gave "half or a third". At half the closing cards ask about 8 words a
+  second (the disclosure's 87 words in 11.9 s), enough to skim; at a third, 12 a second, they could only be paused
+  on, and the disclosure and fairness cards carry the conflict of interest. The share is one number
+  (`scripts/build_release.py` HOLD, from candidate 7; at least 4 s a card). The end cards (TM81: 4, 3.5 and 3 s,
+  already short and timed to the song's last note) and the series card (5 s, the shortest end screen) keep theirs.
+  The release goes from 7:42.38 to 6:21.98.
+- **The bells are made in code**, as the wind is, from the notes of the take (pitch-tracked, production log 78): no
+  samples, no AI audio model, nothing to license. The human kept the test's sound and distance; the arrangement is
+  new. It is written for the instrument: the tune on top; the left hand breaking the chord a beat at a time (root,
+  fifth, octave), the "vamp", with a bass bell only where the harmony changes; in major no third below C5, where it
+  would rub against the lower bell's own minor-third partial (in F minor the third is the bell's own); a low bell
+  (below C4) only if no other low bell rang in the last six beats, so at most one low bell rings at a time (checked:
+  at most one in any 3 s, the closest 1.3 s apart); one bell never struck twice at once; rests between the phrases
+  and around the chant. Verse 12 is broader (84 bpm, the feet and the left hand on each change, slowing to 62 bpm into "pear-").
+- **The storm**, as first arranged, followed the brief's design for verse 8 (five bars: "Developers!" on quarters,
+  eighths, sixteenths, a hard cut) at 122 bpm, with sweeps across the tower and the agents' trill: the human heard it
+  as "*way* too fast to be playable on a carillon" (human interventions 60). As arranged now, in F minor (Suno's own
+  turn in the take's storm, its A♭), it quickens by adding hands, not speed: FIVE HUNDREDS, a beat's rest, then four
+  bars at about 101 bpm (what fits between the credit's landing and its exit): the right hand's "Developers!" falling
+  through Fm, D♭, B♭m and C in eighths, the left hand on the beats (bar 1), then rising against it between its notes
+  (bars 2 and 3: the two hands make sixteenths, each hand eighths), then both hands climbing the dominant in
+  alternation (bar 4), the feet on each change, a last crash. Every figure is checked by limb: each hand at least
+  0.27 s between strikes (at most 4 a second), the feet at least 0.59 s, at most three bells at once. The chant
+  everywhere is in eighths. The "(Agents!)" bells are the tower's automatic play, not the player: exact and always the
+  same, one small bell a beat, then two, then three (each bell at most once a beat).
+- **Nothing is cut** (human interventions 60: "don't cut it out immediately for the wind storm"): bells can't be
+  damped, so where the song cuts out the player stops, and the bells ring on into the gust that takes the credit and
+  the power card's wind, which takes them over 8 s (a raised-cosine fade); "pear-" too is struck as the series card
+  blows away, left without its "tree", and rings into the black, fading with the wind's own fade to the end.
+- **Where:** verse 1 under the end cards (TM81); the storm under the credit, the player stopping as the credit blows
+  away; under the power card the storm's ringing dying in the wind, then the wind alone (the song's silence after its
+  storm, and the wind-energy card's wind); the
+  recovery (verses 9 and 10: the chant capped at three, rests of 1, 2 and 4 beats, each call lower) under the
+  disclosure; verse 12 under the fairness and series cards, "Developers?" rising, the machine's two small bells for
+  "(agents)", and "pear-" as the series card blows away. Each section is placed by the cards' times
+  and fits its tempo between them, so the bells follow the cards if the holds change again.
+- **The level:** the test's balance (the human: "Sound is fine, as is distance"), measured in the bells' band (500 to
+  2,500 Hz), where the ear hears them against the wind: the storm about 4 dB over the wind, the tune about 3.5 dB
+  under it (5.5 dB under TM81's gusts, so the storm stays the loudest part). Then, on the human's "just make it
+  louder" (human interventions 59), all of it 6 dB up, the balance between the sections kept: the storm's loudest
+  100 ms at -32 dB(A); in the bells' band the tune now level with the wind or 2.5 dB over it, the storm 9.6 dB over.
+  Then "also make the bells even louder" (human interventions 60): 6 dB more, as a fixed gain (the one heard, x2), so a
+  lighter arrangement doesn't move the rest; the playable storm, sparser and 3 dB quieter at that gain, gets its 3 dB
+  back so it stays the loudest part (its loudest 100 ms -26.9 dB(A)). In the bells' band the tune is now 6.5 to 8.7 dB
+  over the wind and the storm 15.5 dB over: no longer under the wind, as the human asked.

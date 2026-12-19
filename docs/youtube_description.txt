@@ -1,6 +1,6 @@
 A cumulative carol about GitHub’s 2026: each verse a month, each gift a reliability incident from GitHub’s own availability reports, sung to “The Twelve Days of Christmas”.
 
-AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:58 says how.
+AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:27 says how.
 
 0:00 Intro and January
 0:19 February

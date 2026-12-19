@@ -25,6 +25,10 @@ interventions 52).
 - Production log 77 (human interventions 56): after the last closing card, TM85d, the series card ("Derivative Work"
   and its two addresses, config/closing_cards.json "series"), held 5 s as the series' other videos hold theirs, then
   the second of black.
+- Production log 79 (human interventions 58: "Let's also shorten the holds - maybe half or a third what they are now"):
+  from release candidate 7 the closing cards and the power card hold half their reading time (HOLD; at least 4 s);
+  the end cards (TM81) and the series card keep theirs. The release names its bells (scripts/bells.py), mixed under
+  the master with the wind.
 
 Usage: .venv/bin/python -I scripts/build_release.py [rc]   (from the repo root; rc: the candidate's number, default 1)
 """
@@ -37,6 +41,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import power_card  # noqa: E402
 
 RC = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+HOLD = 0.5 if RC >= 7 else 1.0  # the closing cards' holds, a share of their reading time (production log 79)
 TITLE = ["The Twelve Months", "of (GitHub) Outage"]
 CHECKED = "Dec 19, 2026"  # the release day: the human checks GitHub's blog and status page that day
 CLOSING = json.loads(Path("config/closing_cards.json").read_text())
@@ -77,7 +82,7 @@ for e in keep:
             e["slate"]["foot"] = c["foot"]
         sl = e["slate"]
         words = sum(len(p.split()) for p in sl["paras"]) + len(sl.get("foot", "").split())
-        hold = max(8.0, round(words / 4 + 2, 1))
+        hold = max(8.0 * HOLD, round((words / 4 + 2) * HOLD, 1))
         e["t"] = round(t, 3)
         t += hold
         print(f"{e['tm']:6s} {e['t']:8.3f} s, {words} words, held {hold:g} s")
@@ -85,7 +90,7 @@ for e in keep:
         sl = e["slate"]
         prose = len(sl["headline"].split()) + len(sl["note"].split())
         table = sum(len(cell.split()) for row in [sl["columns"]] + sl["table"] for cell in row)
-        hold = max(8.0, round(prose / 4 + table / 6.5 + 2, 1))
+        hold = max(8.0 * HOLD, round((prose / 4 + table / 6.5 + 2) * HOLD, 1))
         e["t"] = round(t, 3)
         t += hold
         print(f"{e['tm']:6s} {e['t']:8.3f} s, {prose} words and a table of {table}, held {hold:g} s; "
@@ -100,6 +105,8 @@ t += SERIES["hold_s"]
 keep.append({"t": round(t, 3), "tm": "End", "src": "slate", "what": "Black, after the last card blows away",
              "slate": {"style": "black", "lines": []}})  # its own event, or the last card holds to the end (rc 1)
 cut["end"] = round(t + 1.0, 3)
+if RC >= 7:  # the bells under the end cards, mixed with the wind (scripts/bells.py; production log 79)
+    cut["bells"] = "audio/fx/bells/bells_bed.wav"
 cut["events"] = keep
 assert all(a["t"] < b["t"] for a, b in zip(keep, keep[1:]))
 out = Path("config/release.json")

@@ -37,7 +37,7 @@ triage in [`log/audits/`](log/audits/).
 | --- | --- | --- |
 | Brief and words | The concept, the lyric, the cast, the shot list and the cards, from a planning chat ([`docs/planning_chat/`](docs/planning_chat/), [`docs/brief.md`](docs/brief.md), [`docs/cast.md`](docs/cast.md)) | Claude; a human |
 | Song | One Suno v6 take, a cover of Suno's public-domain seed of the carol ([`docs/suno/`](docs/suno/)), with its 12 Suno Studio stems; what the generator changed is in [`log/ai_changes.md`](log/ai_changes.md) | Suno v6 |
-| Audio edit | The human's cut of the take (the hard cuts, the silences), post-filtered (music-deslop); wind made in code for the silences and under the end and closing cards | a human; Logic; scripts |
+| Audio edit | The human's cut of the take (the hard cuts, the silences), post-filtered (music-deslop); wind made in code for the silences and under the end and closing cards, and under them a distant carillon made in code from the take's notes, the storm in F minor ([`scripts/bells.py`](scripts/bells.py)) | a human; Logic; scripts |
 | Timing | The lyric aligned to the stems, the edit mapped against the take ([`timing/`](timing/)) | WhisperX; scripts |
 | Stills | The sets, the cast and every prop; every sign, card and page blank | FLUX.2 [dev] in ComfyUI |
 | Clips | Every moving shot from its still | LTX-2.3 image-to-video in ComfyUI |

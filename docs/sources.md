@@ -160,11 +160,11 @@ From every run's power log (`log/render_logs/*_power.json`, totalled by `scripts
 - Moving shots (LTX-2.3) · 14 · 2:41 · 1.78 kWh
 - The x2 upscale of every source, its test and probes (SeedVR2) · 8 · 10:25 · 4.16 kWh
 - The post-filter on the creator’s audio cut · 2 · 0:01 · 0.01 kWh
-- Rough cuts, the release, the Shorts · 17 · 1:19 · 0.27 kWh
+- Rough cuts, the release, the Shorts · 19 · 1:35 · 0.33 kWh
 - Checks: faces and plates measured, a seed diagnosed · 11 · 0:04 · 0.02 kWh
 - Left out: thumbnail stills · 1 · 0:19 · 0.20 kWh
-- Every logged run · 370 · 64:03 · 36.54 kWh
-- [ ] 36.5 kWh of wind energy = 120 cubic feet of natural gas not burned for heat: Energy over each run: the machine at the wall (its UPS; about 1% of its readings missed and bridged). Wall-clock time. Every run logged from Dec 13 to this render; not the first transcripts and test stills, before the meter, and not the servers of Suno, Claude or the auditors. 1 kWh = 3,412 Btu; 1 cubic foot of natural gas = 1,036 Btu (EIA).
+- Every logged run · 372 · 64:19 · 36.60 kWh
+- [ ] 36.6 kWh of wind energy = 121 cubic feet of natural gas not burned for heat: Energy over each run: the machine at the wall (its UPS; about 1% of its readings missed and bridged). Wall-clock time. Every run logged from Dec 13 to this render; not the first transcripts and test stills, before the meter, and not the servers of Suno, Claude or the auditors. 1 kWh = 3,412 Btu; 1 cubic foot of natural gas = 1,036 Btu (EIA).
   - https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php
 
 ## Notes (in the description)

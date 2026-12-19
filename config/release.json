@@ -1831,7 +1831,7 @@
    }
   },
   {
-   "t": 320.577,
+   "t": 308.177,
    "tm": "TM84a",
    "src": "slate",
    "what": "What it took: the power card (production logs 67, 69)",
@@ -1880,9 +1880,9 @@
      ],
      [
       "Rough cuts, the release, the Shorts",
-      "17",
-      "1:19",
-      "0.27 kWh"
+      "19",
+      "1:35",
+      "0.33 kWh"
      ],
      [
       "Checks: faces and plates measured, a seed diagnosed",
@@ -1898,17 +1898,17 @@
      ],
      [
       "Every logged run",
-      "370",
-      "64:03",
-      "36.54 kWh"
+      "372",
+      "64:19",
+      "36.60 kWh"
      ]
     ],
-    "headline": "36.5 kWh of wind energy = 120 cubic feet of natural gas not burned for heat",
+    "headline": "36.6 kWh of wind energy = 121 cubic feet of natural gas not burned for heat",
     "note": "Energy over each run: the machine at the wall (its UPS; about 1% of its readings missed and bridged). Wall-clock time. Every run logged from Dec 13 to this render; not the first transcripts and test stills, before the meter, and not the servers of Suno, Claude or the auditors. 1 kWh = 3,412 Btu; 1 cubic foot of natural gas = 1,036 Btu (EIA)."
    }
   },
   {
-   "t": 358.377,
+   "t": 327.077,
    "tm": "TM85",
    "src": "slate",
    "what": "The disclosure card",
@@ -1927,7 +1927,7 @@
    }
   },
   {
-   "t": 382.177,
+   "t": 338.977,
    "tm": "TM85a",
    "src": "slate",
    "what": "The disclosure card, continued",
@@ -1945,7 +1945,7 @@
    }
   },
   {
-   "t": 408.677,
+   "t": 352.177,
    "tm": "TM85b",
    "src": "slate",
    "what": "The fairness card",
@@ -1963,7 +1963,7 @@
    }
   },
   {
-   "t": 427.177,
+   "t": 361.377,
    "tm": "TM85c",
    "src": "slate",
    "what": "The fairness card, continued",
@@ -1982,7 +1982,7 @@
    }
   },
   {
-   "t": 456.377,
+   "t": 375.977,
    "tm": "TM85d",
    "src": "slate",
    "what": "The series card: Derivative Work and its addresses (production log 77)",
@@ -1999,7 +1999,7 @@
    }
   },
   {
-   "t": 461.377,
+   "t": 380.977,
    "tm": "End",
    "src": "slate",
    "what": "Black, after the last card blows away",
@@ -2009,7 +2009,7 @@
    }
   }
  ],
- "end": 462.377,
+ "end": 381.977,
  "windows": {
   "_doc": "The old house's windows in code (scripts/cut_fx.py Windows): each set's masks where its lit still and its dark edit differ; ids in reading order, top row first (review/m5/windows_<set>.jpg). 'storm': TM37-TM38's four cuts to W, one more window going out at each; 'rev_oct', 'rev_dec': G10's one window in ten flickering from the new house's lot (12 windows: one; in December the banner hides all but 1, 2 and 8, so 2, on the same set: w_rev_banner's pick sits within 0.1 px of w_rev's).",
   "front": {
@@ -2137,7 +2137,7 @@
  "fact_cards": "config/fact_cards.json",
  "cards": "config/cards.json",
  "wind": "audio/fx/wind/wind_bed.wav",
- "name": "twelve-months_1440p_rc6",
+ "name": "twelve-months_1440p_rc7",
  "out_size": [
   2560,
   1440
@@ -2146,5 +2146,6 @@
   2560,
   1440
  ],
- "upscaled": "assets/gen/upscaled"
+ "upscaled": "assets/gen/upscaled",
+ "bells": "audio/fx/bells/bells_bed.wav"
 }

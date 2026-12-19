@@ -3899,3 +3899,63 @@ Human interventions 57. Not in the release: candidate 6 is unchanged.
   +faststart`).
 
 **Runs:** `.venv/bin/python -I scripts/bells_test.py` (6 s); the ffmpeg above; `scripts/manifest.sh`.
+
+## 79. 2026-12-19 — M6: a carillon under all the end cards, arranged to be played, the storm in F minor; the closing cards held half as long; release candidate 7 (CPU)
+
+Human interventions 58, 59 and 60; decisions 39.
+
+- **The holds** (`scripts/build_release.py`, HOLD = 0.5 from candidate 7; `.venv/bin/python -I
+  scripts/build_release.py 7`): the closing cards and the power card hold half their reading time (at least 4 s): the
+  credit (TM84) 12.4 s from 295.777 s, the power card (TM84a) 18.9 s from 308.177 s, the disclosure (TM85, TM85a)
+  11.9 and 13.2 s, the fairness card (TM85b, TM85c) 9.2 and 14.6 s, the series card (TM85d) 5 s from 375.977 s, the
+  second of black: the end at 381.977 s (6:21.98; it was 7:42.38). The end cards (TM81) are as they were. 160 events.
+  The cut names its bells ("bells": `audio/fx/bells/bells_bed.wav`); `scripts/rough_cut.py` mixes them with the
+  wind under the master (a third input to the same amix, on the same clock).
+- **The wind** (`config/wind.json`; `.venv/bin/python -I scripts/wind.py`): the end cards' passage ends at 381.977 s;
+  its breeze set again on the new times (the power card's 0.55 from 310.1 to 324.2 s), two swells under the power card
+  (314.2 and 320.5 s) for its 18.9 s; the gusts on the cards follow them (288.83, 292.31, 295.31, 307.71, 326.63,
+  338.51, 351.71, 360.91, 375.51, 380.51 s). The bed is bit for bit the same up to 281.74 s, the storm and pear-gap
+  passages too (checked). The old files in `archive/audio/fx/wind_rc6/`. (A first run of `wind.py` had read the old
+  `wind.json` against the new cut, an edit to the config having failed; it was run again on the right one.)
+- **The bells** (`scripts/bells.py`, numpy; `.venv/bin/python -I scripts/bells.py`, 23 s): the test's bells and
+  distance (production log 78), a new arrangement, placed by the cards (decisions 39). As first arranged (verse 1 at
+  92 bpm, the storm at 122 bpm in the brief's five bars with sweeps and a trill, a hard cut at the credit's exit and at
+  "pear-"), its level was set by the storm's loudest 100 ms, -38 dB(A) as in the test, the tune lifted per section to
+  the test's balance in the bells' band (500-2,500 Hz): an audio preview went to the human; then 6 dB up (human
+  interventions 59); then made playable, ringing out, and 6 dB up again (human interventions 60): the first
+  arrangement's script and bed in `archive/scripts/bells_draft1.py` and `archive/audio/fx/bells_draft1/`. As kept:
+  264 strikes (191 bell sounds); verse 1 from 286.03 s at 92 bpm; the storm from 296.06 s at 100.9 bpm, its last
+  strike 306.82 s, before the credit's exit (307.36 s), its ringing taken by the wind by 315.36 s; the recovery from
+  327.66 s at 96 bpm; verse 12 from 351.39 s at 84 bpm slowing to 62, "pear-" at 380.16 s, the series card's exit,
+  ringing into the black with the wind's fade. By limb: the right hand at least 0.27 s between strikes (at most 4 a
+  second, in the storm), the left hand 0.27 s, the feet 0.59 s; at most three bells at once; the machine's bells each
+  at most once a beat (0.59 s); low bells (below C4) 18 strikes, never two different ones within 3 s. Levels, dB(A),
+  the mean and the loudest 100 ms, the bells against the wind: verse 1 -32.2/-27.5 against -39.7/-28.1; the storm
+  -32.1/-26.9 against -47.5/-36.0; its ringing -41.6/-29.0; the recovery -35.6/-28.8 against -46.3/-31.8; verse 12
+  -36.0/-26.7 against -44.5/-28.4. In the bells' band the bells are 6.5 dB over the wind under the end cards, 15.5 dB
+  in the storm, 8.4 to 8.7 dB under the disclosure and fairness cards. The bed's sample peak -12.6 dBFS, with the wind
+  -8.9 dBFS. Out: `audio/fx/bells/bells_bed.wav`, `bells_only_12db.wav`, `preview_end_cards.wav` (the song's master,
+  the wind and the bells from 278 s; the audio previews the human heard were made the same way at each step).
+- **Candidate 7** (`scripts/power_run.sh release_rc7 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py
+  release' > log/render_logs/release_rc7.out`): 14:02, 3.66 GB peak RSS, lowest available RAM 29.2 GB; GPU 3.76 Wh,
+  UPS 50.66 Wh. Two starts before it are not in it: one queued behind `scripts/wait_idle.sh` while another project's
+  batch ran, stopped before it began to make the bells louder (`log/render_logs/release_rc7_wait.out`), and one
+  stopped 3 minutes in (99 of 160 events) when the human asked for playable bells (`release_rc7_stopped1_*`, no
+  power summary). **`renders/final/twelve-months_1440p_rc7.mp4`** (806,298,377 bytes; H.264, 2560x1440, 9,549
+  frames, 6:21.96; BT.709, limited range; AAC 48 kHz) and `_send.mp4` (29,030,014 bytes, 27.7 MiB). The power card
+  counts candidate 6's render and Shorts: 372 runs, 64:19, 36.60 kWh ("36.6 kWh of wind energy = 121 cubic feet of
+  natural gas not burned for heat"). Checked:
+  - The sound: sample for sample candidate 6's up to 281.71 s (where the end cards' wind, a new draw, begins); after
+    the song the wind and the bells (r 0.9999; with the wind alone 0.40); the last 0.1 s at -80 dBFS.
+  - In the frame: TM81's card, the credit, the credit blowing away as the bells stop, the power card's numbers, the
+    disclosure and fairness cards at their new times, the series card and its exit, the black.
+  - `renders/tests/rc7_end_cards_480p.mp4`: from 278 s to the end at 480p, for the human.
+- **rc6 archived** (`archive/renders/final/twelve-months_1440p_rc6*.mp4`; its Shorts in `archive/renders/shorts/rc6/`).
+- **The Shorts again** (`scripts/power_run.sh shorts_rough_rc7 '/usr/bin/time -v .venv/bin/python -I
+  scripts/shorts.py' > log/render_logs/shorts_rough_rc7.out`, 44 s, UPS 3.65 Wh): the deadline Short ends on TM81's
+  end cards, which now have verse 1 in bells.
+- **The description** (`.venv/bin/python -I scripts/description.py`): the disclosure card at 5:27 (it was 5:58); the
+  chapters as before (14); 4,937 characters. `docs/sources.md` with the power card's numbers.
+- The README's audio row (the carillon); `docs/plan.md`: M6's row.
+
+**Runs:** as above; `scripts/manifest.sh`.

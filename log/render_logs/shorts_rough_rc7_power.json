@@ -1,0 +1,56 @@
+{
+  "name": "shorts_rough_rc7",
+  "run": {
+    "window": [
+      "2026-12-19T17:05:41-05:00",
+      "2026-12-19T17:06:31-05:00"
+    ],
+    "seconds": 50.0,
+    "gpu": {
+      "energy_wh": 0.221,
+      "samples": 51,
+      "peak_power_w": 16.61,
+      "mean_power_w": 15.9,
+      "peak_mem_mib": 272.0,
+      "peak_util_pct": 15.0
+    },
+    "ups": {
+      "energy_wh": 3.647,
+      "samples": 48,
+      "failed_samples": 0,
+      "peak_power_w": 315.0,
+      "mean_power_w": 278.8,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T17:05:44-05:00",
+        "2026-12-19T17:06:28-05:00"
+      ],
+      "seconds": 44.0,
+      "gpu": {
+        "energy_wh": 0.19,
+        "samples": 44,
+        "peak_power_w": 16.61,
+        "mean_power_w": 15.9,
+        "peak_mem_mib": 272.0,
+        "peak_util_pct": 15.0
+      },
+      "ups": {
+        "energy_wh": 3.453,
+        "samples": 43,
+        "failed_samples": 0,
+        "peak_power_w": 315.0,
+        "mean_power_w": 289.7,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "/usr/bin/time -v .venv/bin/python -I scripts/shorts.py"
+    }
+  ]
+}

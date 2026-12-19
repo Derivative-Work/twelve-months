@@ -22,6 +22,7 @@ drawn as carol cards that land and blow away (scripts/carol_cards.py, config/car
 Every cut: the words on the surfaces read the clip frame ffmpeg shows (clip_frame), and a pan's crop is one even
 position in both (pan_x, pan_filter) (human interventions 44: the lettering jumped).
 Rough cut 8 on (production log 58): the cut's "wind", a bed on the cut's clock (scripts/wind.py), mixed under the master.
+Release candidate 7 on (production log 79): the cut's "bells" too (scripts/bells.py), a bed on the same clock.
 The release (production log 66): "release" reads config/release.json (scripts/build_release.py: the cut without its
 review slates, placeholders and marks). The picture is made at 1280x720 as in the rough cuts, kept lossless (RGB),
 then scaled to the cut's "out_size" (1920x1080, Lanczos); the cards and TM65's words are drawn at that size, not
@@ -749,7 +750,12 @@ def main():
     total = (f_end - f0) / FPS
     off = (frame(0) - f0) / FPS  # the cut's time of the take's 0 s
     song = f"adelay=delays={round(off * 1000)}:all=1,apad=whole_dur={total:.3f}"
-    if CFG.get("wind"):  # the wind's bed (scripts/wind.py) under the master, both on the cut's clock
+    if CFG.get("wind") and CFG.get("bells"):  # and the bells (scripts/bells.py) with it (production log 79)
+        run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-i", ROOT / CFG["wind"], "-i", ROOT / CFG["bells"],
+             "-filter_complex", f"[0:a]{song}[s];[1:a]aresample=48000,{song}[w];[2:a]aresample=48000,{song}[b];"
+             f"[s][w][b]amix=inputs=3:normalize=0:duration=first",
+             "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
+    elif CFG.get("wind"):  # the wind's bed (scripts/wind.py) under the master, both on the cut's clock
         run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-i", ROOT / CFG["wind"], "-filter_complex",
              f"[0:a]{song}[s];[1:a]aresample=48000,{song}[w];[s][w]amix=inputs=2:normalize=0:duration=first",
              "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
