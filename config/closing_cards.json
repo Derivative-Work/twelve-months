@@ -110,5 +110,12 @@
   "sources": [
    "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php"
   ]
+ },
+ "series": {
+  "_doc": "TM85d, the series card after the last closing card (human interventions 56: \"Also put a 'Derivative Work' card at the end following the others\"): the series' name and its two addresses, the words of the series cards that end the series' other videos (Ration Your RAM, (Not) Immediate and Widespread, Chapter One: its config/sleeve.json), set as a carol card (scripts/carol_cards.py 'series'). Held 5 s, as Chapter One's (the shortest end screen the video site allows), then the second of black.",
+  "tm": "TM85d",
+  "title": "Derivative Work",
+  "socials": ["youtube.com/@DerivativeWork", "github.com/Derivative-Work"],
+  "hold_s": 5.0
  }
 }

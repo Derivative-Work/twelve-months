@@ -1,5 +1,7 @@
 """Wind, made in code, for the cut's largest inserted gaps and under the end cards (production log 58; human
-interventions 45; decisions 28; config/wind.json).
+interventions 45; decisions 28; config/wind.json). From production log 77 (human interventions 56) it reads the
+release's cut and runs on under every closing card to the end; a gust can follow any card that blows away, and a
+passage's breeze can rise and fall ("breeze_at").
 
 Each passage is noise shaped frame by frame in the frequency domain (STFT 4096, hop 512, 48 kHz), from a gust envelope:
 - the rush: pinkish noise under a low-pass that opens with the gusts (250 Hz in a lull, near 3 kHz at a gust's peak);
@@ -42,7 +44,8 @@ def card_exit(cut, tm, n):
     """When the n-th card slate of shot tm starts to blow away (scripts/rough_cut.py carol_cards: a slate of 2 s or
     more keeps its card to exit_s before its end; a shorter one to the cut)."""
     evs = cut["events"]
-    idx = [i for i, e in enumerate(evs) if e["tm"] == tm and e["src"] == "slate" and e["slate"].get("style") == "card"]
+    idx = [i for i, e in enumerate(evs) if e["tm"] == tm and e["src"] == "slate"
+           and e["slate"].get("style") in ("card", "closing", "power", "series")]  # the closing cards too (log 77)
     i = idx[n]
     a, b = round(evs[i]["t"] * FPS), round(evs[i + 1]["t"] * FPS)
     ex = round(CARDS["exit_s"] * FPS)
@@ -72,7 +75,12 @@ def passage(p, cut):
         u = np.clip((tt - (tk - rise)) / rise, 0, 1)
         up = 0.5 - 0.5 * np.cos(np.pi * u)
         return np.where(tt < tk, up, np.exp(-2.3 * (tt - tk) / fall))
-    base = p["breeze"] * (1 + 0.3 * smooth_noise(rng, n_frames, dt, 0.4))
+    def breeze(tt):  # the breeze, steady or (production log 77) rising and falling between the cut's times given
+        if "breeze_at" not in p:
+            return np.full(np.shape(tt), p["breeze"])
+        k, v = zip(*p["breeze_at"])
+        return np.interp(np.asarray(tt) + p["start"], k, v)
+    base = breeze(t) * (1 + 0.3 * smooth_noise(rng, n_frames, dt, 0.4))
     gs = sum(s * bump(t, tk, r, f) for tk, s, r, f in gusts)
     g = np.clip(base + gs, 0, 1.25)
     g = g * (1 + 0.12 * smooth_noise(rng, n_frames, dt, 0.06))  # flutter
@@ -103,7 +111,7 @@ def passage(p, cut):
     n0 = int(round(pad * SR))
     x = np.stack([c[n0:n0 + n_out] for c in chans], 1)
     ts = np.arange(n_out) / SR
-    w = np.full(n_out, p["breeze"] * 0.5)
+    w = breeze(ts) * 0.5
     pan = w * -0.15
     for tk, s, r, fl in gusts:
         b = s * bump(ts, tk, r, fl)

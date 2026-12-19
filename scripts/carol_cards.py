@@ -8,7 +8,8 @@ moving card is drawn with a half-frame shutter, its samples no more than about 2
 It is opaque on every frame: it lands a little large, as if nearer, and settles onto its shadow.
 
 Kinds: "title" (two lines and an ornament), "month" (the month in tracked capitals and its count), "fact" (a date or
-the month and count, the fact, its source), "slate" (lines on a card in the middle of a black slate).
+the month and count, the fact, its source), "slate" (lines on a card in the middle of a black slate), "closing" and
+"power" (the closing cards), "series" (the series' name, an ornament and its addresses: production log 77).
 Usage (scripts/rough_cut.py): Card(kind, content, a, hold_end, enter, pos, cid); card.draw(canvas, frame).
 Sizes are in the 1280x720 design's pixels; set_scale(1.5) draws everything at 1920x1080 for the release (production log
 66), the same cards at 1.5 times the pixels, not an upscaled picture of them.
@@ -144,6 +145,11 @@ def layout(kind, c):
         f1, f2 = face("head", 62), face("head", 38, italic=True)
         rows = [(c["lines"][0], f1, 74, ink, "c", 0), ("~", None, 26, ink2, "c", 0), (c["lines"][1], f2, 50, ink, "c", 0)]
         pad_x, pad_y, width = 58, 30, None
+    elif kind == "series":  # TM85d, the series card (production log 77): its name, the ornament, its addresses
+        f1, f2 = face("head", 56), face("body", 24)
+        rows = [(c["title"], f1, 68, ink, "c", 0), ("~", None, 26, ink2, "c", 0)]
+        rows += [(s, f2, 36, ink2, "c", 0) for s in c["socials"]]
+        pad_x, pad_y, width = 64, 30, None
     elif kind == "month":
         f1, f2 = face("head", 30), face("body", 21, italic=True)
         rows = [(c["month"].upper(), f1, 40, ink, "c", 5), ("~", None, 14, ink2, "c", 0), (c["count"], f2, 30, ink2, "c", 0)]

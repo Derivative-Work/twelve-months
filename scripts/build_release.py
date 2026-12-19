@@ -22,6 +22,9 @@ interventions 52).
   "out_size" 2560x1440, the picture made from the sources upscaled x2 with SeedVR2 ("upscaled":
   scripts/upscale_sources.py); the credit names SeedVR2, and the power card counts the upscale in a row of its own.
   (Candidates 1 to 4 were 1080p, from the sources at 720p.)
+- Production log 77 (human interventions 56): after the last closing card, TM85d, the series card ("Derivative Work"
+  and its two addresses, config/closing_cards.json "series"), held 5 s as the series' other videos hold theirs, then
+  the second of black.
 
 Usage: .venv/bin/python -I scripts/build_release.py [rc]   (from the repo root; rc: the candidate's number, default 1)
 """
@@ -87,6 +90,13 @@ for e in keep:
         t += hold
         print(f"{e['tm']:6s} {e['t']:8.3f} s, {prose} words and a table of {table}, held {hold:g} s; "
               f"{POWER['headline']}")
+SERIES = CLOSING["series"]  # the series card, last (production log 77)
+keep.append({"t": round(t, 3), "tm": SERIES["tm"], "src": "slate",
+             "what": "The series card: Derivative Work and its addresses (production log 77)",
+             "slate": {"style": "series", "lines": [SERIES["title"]], "title": SERIES["title"],
+                       "socials": SERIES["socials"]}})
+print(f"{SERIES['tm']:6s} {t:8.3f} s, the series card, held {SERIES['hold_s']:g} s")
+t += SERIES["hold_s"]
 keep.append({"t": round(t, 3), "tm": "End", "src": "slate", "what": "Black, after the last card blows away",
              "slate": {"style": "black", "lines": []}})  # its own event, or the last card holds to the end (rc 1)
 cut["end"] = round(t + 1.0, 3)

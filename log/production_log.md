@@ -3806,3 +3806,52 @@ Human interventions 55; decisions 35 to 37.
 - `docs/plan.md`: M6's row.
 
 **Runs:** as above; `scripts/manifest.sh`.
+
+## 77. 2026-12-19 — M6: the series card at the end (TM85d); the wind under every closing card, up under the power card; release candidate 6 (CPU)
+
+Human interventions 56; decisions 38.
+
+- **The series card, TM85d** (`config/closing_cards.json` "series"; `scripts/build_release.py`): "Derivative Work"
+  and the series' two addresses, youtube.com/@DerivativeWork and github.com/Derivative-Work, the words of the series
+  cards of the series' other videos (Chapter One's `config/sleeve.json`, Sitting On It's `config/endcards.json`).
+  A new carol-card kind, "series" (`scripts/carol_cards.py`): the name in the head face (56), the ornament, the
+  addresses in the body face (24), centred, 1082x460 at 1440p; `scripts/rough_cut.py` takes the style "series" as it
+  takes the closing cards. Held 5 s after TM85c, landing on the wind and blowing away like the others, then the
+  second of black. The release is 7:42.38 (it was 7:37.38).
+- **The wind** (`config/wind.json`; `scripts/wind.py`): the end cards' passage runs on from under the held "uptime"
+  (281.74 s) to the end (462.377 s): a gust takes each card (13 gusts: TM81's three, then 320.11, 357.91, 381.71,
+  408.23, 426.71, 455.91 and 460.91 s as each closing card goes); under the credit the breeze settles (0.3); the gust
+  that takes the credit is the strongest of the closing cards (1.1) and brings the power card in; under the power card
+  the breeze is up (0.55) with three slow swells (329.0, 338.5, 348.0 s); it settles again from 357.9 s; the last gust
+  takes the series card and the wind fades out in the black. `wind.py` takes two optional things: a gust on any card
+  that blows away (closing, power and series cards too), and "breeze_at", a breeze that rises and falls between
+  times given. Its cut is now `config/release.json`: the storm and pear-gap passages come out bit for bit as before;
+  the bed is the same up to 281.74 s. The passage's peak is set 0.6 dB up (−25.4 dBFS) so TM81's part is as loud as
+  before; its gusts are a new draw of the noise, each within 3 dB of before. The old files in
+  `archive/audio/fx/wind_rc5/`.
+- **Candidate 6** (`.venv/bin/python -I scripts/build_release.py 6`; `scripts/power_run.sh release_rc6
+  '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py release' > log/render_logs/release_rc6.out`): 160
+  events; 14:51, 3.65 GB peak RSS, lowest available RAM 29.6 GB; GPU 4.08 Wh, UPS 54.14 Wh.
+  **`renders/final/twelve-months_1440p_rc6.mp4`** (814,824,998 bytes; H.264 High, yuv420p, 2560x1440, 25 fps,
+  11,559 frames, 7:42.36; BT.709, limited range) and `_send.mp4` (30,783,590 bytes, 29.4 MiB, 1280x720). The power
+  card counts candidate 5's render and Shorts now: 370 runs, 64:03, 36.54 kWh ("36.5 kWh of wind energy = 120 cubic
+  feet of natural gas"). Checked:
+  - The sound: sample for sample rc5's up to 281.6 s; after the song, the wind bed (r 0.9994); the wind's level, the
+    loudest 100 ms and the mean: under TM81 −26.0 and −37.9 dBFS, the credit −25.9 (the gust that takes it) and
+    −44.0, the power card −27.6 and −35.6, the disclosure and fairness cards −26.1 and −43.0, the series card −28.8
+    and −38.7, the black −42.0 and −47.4, the last 0.1 s −85.
+  - In the frame: the power card's numbers; TM85c blowing away; the series card landing, held, blowing away; black
+    to the last frame (0 in every channel).
+- **rc5 archived** (`archive/renders/final/twelve-months_1440p_rc5*.mp4`; its Shorts in `archive/renders/shorts/rc5/`).
+- **The Shorts again** (`scripts/power_run.sh shorts_rough_rc6 '/usr/bin/time -v .venv/bin/python -I
+  scripts/shorts.py' > log/render_logs/shorts_rough_rc6.out`, 50 s, UPS 3.63 Wh): the deadline Short ends on TM81's
+  end cards, where the wind is new. The thumbnails are not made again: their frames (227.5 s and 265.0 s) and the
+  coda's still are as rc5's.
+- **The description** (`.venv/bin/python -I scripts/description.py`): unchanged (its chapters end before the series
+  card); `docs/sources.md` with the power card's new numbers.
+- **The README:** the series line the siblings' READMEs carry ("A series: Derivative Work" and the two addresses);
+  the wind under the end and closing cards; the series card among the carol cards; the upscale row now "SeedVR2 7B
+  sharp (its 3B tried and set aside)" (decisions 37).
+- `docs/plan.md`: M6's row.
+
+**Runs:** as above; `.venv/bin/python -I scripts/wind.py`; `scripts/manifest.sh`.

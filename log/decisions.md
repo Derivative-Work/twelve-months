@@ -724,3 +724,23 @@ upscaled with the 7B sharp, the 3B's 41 finished sources made again (about 4.9 h
 evening). The 3B's files are kept in `archive/upscaled/3b/` and, as mended, `3b_kept/`. Every place decisions 36 kept
 at Lanczos is looked at again in the 7B's files: what the 7B leaves as the clip had it stays upscaled; marks the clip
 itself carries (the envelope's J, the van's letters) are still cleared.
+
+## 38. 2026-12-19 — The series card and the wind under the closing cards (agent; human interventions 56)
+
+- **The series card** is TM85d, a letter after the last closing card (shot IDs never change; inserts take a letter).
+  Its words are the series cards' words (Chapter One's `config/sleeve.json`, Sitting On It's `config/endcards.json`,
+  Ration Your RAM's): the name and the two addresses, nothing more. It is set as a carol card of a new kind,
+  "series", the title card's arrangement (the name in the head face, the ornament, the addresses in the body face,
+  centred), as each sibling sets its series card in its own look; type from code, no logo. It is held 5 s, as Chapter
+  One's (the shortest end screen the video site allows), lands on the wind after TM85c and blows away like every other
+  card, then the second of black, which stays the end (release candidate 1 had the last card leave in its final
+  0.8 s). The video is 5 s longer: 7:42.38.
+- **The wind** is the end cards' passage carried on, not a new one, so there is no seam where TM81's last card
+  leaves: one passage from under the held "uptime" to the end. A gust takes each card, as under TM81. The emphasis on
+  the wind energy: the gust that takes the credit is the strongest of the closing cards and brings the power card in;
+  under the power card the breeze is up (0.55 against 0.3) with three slow swells, about 7 to 11 dB over the other
+  closing cards on average; it falls back as the power card goes, so the disclosure and fairness cards, read for
+  longer, have a quieter wind. The last gust takes the series card and the wind dies away in the black.
+- The wind reads the release's cut (`config/release.json`) from now: it has the same song and the same times as rough
+  cut 10 up to TM81, so the storm and pear-gap passages are made bit for bit as before (checked). The TM81 part is a
+  new draw of the same noise (the passage is longer): its gusts each within 3 dB of before, 1.6 dB louder on average.

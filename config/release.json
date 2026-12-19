@@ -1880,9 +1880,9 @@
      ],
      [
       "Rough cuts, the release, the Shorts",
-      "15",
-      "1:03",
-      "0.22 kWh"
+      "17",
+      "1:19",
+      "0.27 kWh"
      ],
      [
       "Checks: faces and plates measured, a seed diagnosed",
@@ -1898,9 +1898,9 @@
      ],
      [
       "Every logged run",
-      "368",
-      "63:46",
-      "36.49 kWh"
+      "370",
+      "64:03",
+      "36.54 kWh"
      ]
     ],
     "headline": "36.5 kWh of wind energy = 120 cubic feet of natural gas not burned for heat",
@@ -1983,6 +1983,23 @@
   },
   {
    "t": 456.377,
+   "tm": "TM85d",
+   "src": "slate",
+   "what": "The series card: Derivative Work and its addresses (production log 77)",
+   "slate": {
+    "style": "series",
+    "lines": [
+     "Derivative Work"
+    ],
+    "title": "Derivative Work",
+    "socials": [
+     "youtube.com/@DerivativeWork",
+     "github.com/Derivative-Work"
+    ]
+   }
+  },
+  {
+   "t": 461.377,
    "tm": "End",
    "src": "slate",
    "what": "Black, after the last card blows away",
@@ -1992,7 +2009,7 @@
    }
   }
  ],
- "end": 457.377,
+ "end": 462.377,
  "windows": {
   "_doc": "The old house's windows in code (scripts/cut_fx.py Windows): each set's masks where its lit still and its dark edit differ; ids in reading order, top row first (review/m5/windows_<set>.jpg). 'storm': TM37-TM38's four cuts to W, one more window going out at each; 'rev_oct', 'rev_dec': G10's one window in ten flickering from the new house's lot (12 windows: one; in December the banner hides all but 1, 2 and 8, so 2, on the same set: w_rev_banner's pick sits within 0.1 px of w_rev's).",
   "front": {
@@ -2120,7 +2137,7 @@
  "fact_cards": "config/fact_cards.json",
  "cards": "config/cards.json",
  "wind": "audio/fx/wind/wind_bed.wav",
- "name": "twelve-months_1440p_rc5",
+ "name": "twelve-months_1440p_rc6",
  "out_size": [
   2560,
   1440

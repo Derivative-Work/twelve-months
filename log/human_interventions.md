@@ -681,3 +681,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   human can read it while the upscale runs; pushed again as the work lands.
 - **Effect:** production logs 68 on.
 - **Why:** M6.
+
+## 56. 2026-12-19 — The series card at the end; the wind under the end cards
+
+- **What:** "Also put a "Derivative Work" card at the end following the others, and make the wind go throughout the
+  end cards (emphasizing the wind energy point)"
+- **Read as** (the agent's reading): after the last closing card, a card of the series, as the series' other videos
+  end (Ration Your RAM, (Not) Immediate and Widespread, Chapter One: the name "Derivative Work" and the two addresses
+  under it, youtube.com/@DerivativeWork and github.com/Derivative-Work), set in this video's look, a carol card that
+  lands and blows away like the others; the wind, which stopped as TM81's end cards left, runs on under every closing
+  card to the end, up under the power card, whose headline is "... kWh of wind energy". Release candidate 6.
+- **Effect:** production log 77; decisions 38.
+- **Why:** M6.

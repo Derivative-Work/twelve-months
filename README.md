@@ -37,15 +37,15 @@ triage in [`log/audits/`](log/audits/).
 | --- | --- | --- |
 | Brief and words | The concept, the lyric, the cast, the shot list and the cards, from a planning chat ([`docs/planning_chat/`](docs/planning_chat/), [`docs/brief.md`](docs/brief.md), [`docs/cast.md`](docs/cast.md)) | Claude; a human |
 | Song | One Suno v6 take, a cover of Suno's public-domain seed of the carol ([`docs/suno/`](docs/suno/)), with its 12 Suno Studio stems; what the generator changed is in [`log/ai_changes.md`](log/ai_changes.md) | Suno v6 |
-| Audio edit | The human's cut of the take (the hard cuts, the silences), post-filtered (music-deslop); wind made in code for the silences and the end cards | a human; Logic; scripts |
+| Audio edit | The human's cut of the take (the hard cuts, the silences), post-filtered (music-deslop); wind made in code for the silences and under the end and closing cards | a human; Logic; scripts |
 | Timing | The lyric aligned to the stems, the edit mapped against the take ([`timing/`](timing/)) | WhisperX; scripts |
 | Stills | The sets, the cast and every prop; every sign, card and page blank | FLUX.2 [dev] in ComfyUI |
 | Clips | Every moving shot from its still | LTX-2.3 image-to-video in ComfyUI |
 | Lip sync | The verses' openings and shouts, sung by the carolers in the take's voices | LongCat-Video-Avatar 1.6 (community node pack) |
 | Mattes | The cut-outs for the composites | SAM 3.1 |
-| Upscale | Every source the cut reads, x2, before any code layer, pan or push-in; the picture made at 2560x1440 ([`scripts/upscale_sources.py`](scripts/upscale_sources.py), [`config/upscale.json`](config/upscale.json)) | SeedVR2 3B and 7B sharp in ComfyUI |
+| Upscale | Every source the cut reads, x2, before any code layer, pan or push-in; the picture made at 2560x1440 ([`scripts/upscale_sources.py`](scripts/upscale_sources.py), [`config/upscale.json`](config/upscale.json)) | SeedVR2 7B sharp in ComfyUI (its 3B tried and set aside) |
 | Code layers | The words on the signs, the plaque, the stopwatch, the banner and the tag, corner-pinned to tracked surfaces; the old house's windows going dark; the snow; the push-ins ([`scripts/cut_fx.py`](scripts/cut_fx.py), [`config/lettering.json`](config/lettering.json)) | scripts (OpenCV, Pillow) |
-| Cards and edit | The title, month, fact, end and closing cards as printed carol cards that land and blow away ([`scripts/carol_cards.py`](scripts/carol_cards.py)); the cut ([`config/release.json`](config/release.json), [`scripts/rough_cut.py`](scripts/rough_cut.py)) | scripts (Pillow, ffmpeg) |
+| Cards and edit | The title, month, fact, end and closing cards and the series card as printed carol cards that land and blow away ([`scripts/carol_cards.py`](scripts/carol_cards.py)); the cut ([`config/release.json`](config/release.json), [`scripts/rough_cut.py`](scripts/rough_cut.py)) | scripts (Pillow, ffmpeg) |
 | Checks | Contact sheets and marked rough cuts for every step ([`review/`](review/)); the fact checks; audits by other labs' models | scripts; a human; other labs' chat apps |
 | Hardware | One NVIDIA GeForce RTX 5090, no cloud video model; GPU and UPS power logged for every heavy run ([`log/render_logs/`](log/render_logs/)), totalled on the card after the credit ([`scripts/power_card.py`](scripts/power_card.py)) | |
 
@@ -77,3 +77,6 @@ triage in [`log/audits/`](log/audits/).
 
 Video and assets: CC BY-NC-SA 4.0 ([`LICENSE-media.md`](LICENSE-media.md)) · Code: MIT ([`LICENSE`](LICENSE)). The
 fonts keep their own licence (SIL Open Font License, beside each font in [`assets/fonts/`](assets/fonts/)).
+
+A series: **Derivative Work** — [youtube.com/@DerivativeWork](https://youtube.com/@DerivativeWork) ·
+[github.com/Derivative-Work](https://github.com/Derivative-Work).
