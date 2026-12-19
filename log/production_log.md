@@ -3250,3 +3250,24 @@ Human interventions 49; decisions 31.
 
 **Checked:** each Short's stretch against the cut (first frame of 'from' to the last of 'to'); the cards listed
 against their windows; the storm's note against the fact check (the CTO's "client-side retry loop", no client named).
+
+## 63. 2026-12-18 — M6: the three audits filed and triaged (no GPU)
+
+Human interventions 50.
+
+- **Filed verbatim** (`cp`, compared byte for byte): `log/audits/2026-12-18_m6_chatgpt.md`, `_copilot.md`,
+  `_gemini.md`, from `~/Downloads/twelve-months-audit-*.md`.
+- **Checked at the sources** (four web-fetch agents): the August 17 post and report (a capacity failure "at their
+  core"; "a latent client retry bug" on an internal authentication endpoint; no agents named); the Nov 25 incident pages
+  (TM65's four updates as shown, each naming no service: the prompt's "one post per service" was a guess of mine);
+  the November report (no service count after Nov 9; nothing on the target); GitHub's company news and changelog to
+  Dec 18 (nothing newer on the migration); the June report (its six include Opus 4.8's on Jun 16); Copilot's
+  supported models (Grok 4.5 and 4.7, GA). Locally: the coda's words in the WhisperX transcripts (the lead "some
+  uptime", the backing "some more uptime"); the shirt in TM18, TM24 and TM60 (hanging, never worn: frames from rough
+  cut 9); Claudia's terms (production log 6).
+- **The triage** (`log/audits/2026-12-18_m6_triage.md`): 17 changes proposed, five matters for the human (the third
+  end card, the shirt, the fairness card on screen, which Shorts, TM65's hold), the findings not taken up, and a stake
+  check. One miss of mine found on the way: the disclosure draft left out the cast line `docs/cast.md` planned for it.
+
+**Runs:** the agents; `ffmpeg -ss <t> -i review/m5/rough_cut_v9.mp4 -frames:v 1` at six times (scratch); `grep` in
+`timing/whisper_*.json`.

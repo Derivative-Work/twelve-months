@@ -589,3 +589,14 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
 - **Why:** the Shorts go out with the video, each without its disclosure and fairness cards.
 - **Effect:** production log 62: six Shorts proposed (`config/shorts.json`), each in the audit prompt with what it
   shows and what it loses alone, and a check of their own; decisions 31. The human picks which to make.
+
+## 50. 2026-12-18 — The audits are in
+
+- **What:** "Audits are in, see ~/Downloads/twelve-months-audit-*.md"
+- **Done by the human:** ran `docs/audit_prompt.md` (as of production log 62) in three other labs' apps: ChatGPT
+  (OpenAI; web access; then rough cut 9 attached), Copilot (Microsoft; web access; no video) and Gemini (Google; no
+  web access; then rough cut 9 attached).
+- **Done by the agent:** production log 63: the three filed verbatim in `log/audits/`, their claims checked at the
+  sources, a triage written (`log/audits/2026-12-18_m6_triage.md`). Nothing in the video, the cards, the Shorts or the
+  configs is changed: the human rules on the triage first, as in Chapter One.
+- **Why:** M6; "any audit finding Claude rejects goes to the human".
