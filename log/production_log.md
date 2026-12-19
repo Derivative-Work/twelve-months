@@ -3230,3 +3230,23 @@ Human interventions 48.
   say so. The draft card (`config/closing_cards.json`) keeps "from 2014 to 2017" until the audits answer.
 
 **Runs:** `.venv/bin/python -I scripts/audit_prompt.py` (`docs/audit_prompt.md`, 45,560 characters).
+
+## 62. 2026-12-18 — M6: six Shorts proposed, in the audit prompt (no GPU)
+
+Human interventions 49; decisions 31.
+
+- **The proposals** (`config/shorts.json`, ranked): "The Retry Storm" (TM30-TM45, 40 s: verse 8, the storm, the
+  silence and the interlude), "Deadline Coming" (TM66-TM81, 62 s: verse 12, the tag, the coda, the end cards),
+  "Generally Available" (TM54-TM65, 49 s: verses 10 and 11 to the four updates), "FIVE HUNDREDS!" (TM15-TM19, 21 s),
+  "Doesn't Count" (TM26-TM29, 11 s: verse 7 to the 30% card) and "Left the Agents On" (TM02-TM07, 20 s: the intro and
+  verse 1). Each one unbroken stretch with the video's sound from its first frame, after Chapter One's; a layout, a
+  foot line and a description line proposed; not made.
+- **The prompt** (`scripts/audit_prompt.py` → `docs/audit_prompt.md`): section G, the Shorts, built from the cut list:
+  each one's times, what is sung, every card, sign and the shirt in its stretch, and what it loses alone; check 12 asks
+  whether any misleads out of context and whether its foot line and description disclose enough; Claude's own choices
+  include the stretches. The links, Claude's choices and what was checked move to H, I and J.
+
+**Runs:** `.venv/bin/python -I scripts/audit_prompt.py` (`docs/audit_prompt.md`, 51,723 characters, 7,510 words).
+
+**Checked:** each Short's stretch against the cut (first frame of 'from' to the last of 'to'); the cards listed
+against their windows; the storm's note against the fact check (the CTO's "client-side retry loop", no client named).

@@ -530,3 +530,17 @@ Human interventions 47; production log 60.
 - **The auditors** (the series': Chapter One ran Copilot, ChatGPT and Gemini; All Systems Operational's plan added
   Grok and an open-weights control): the human's choice. The prompt asks each to state its maker's stake first, and
   lists Microsoft's, Amazon's, OpenAI's, Google's, Moonshot's and xAI's, and Anthropic's first.
+
+## 31. 2026-12-18 — Six Shorts proposed; none carries the disclosure card (agent, for the human)
+
+Human interventions 49; production log 62.
+
+- **One unbroken stretch each, with the video's own sound**, as in Chapter One: a Short that re-edits the song would
+  need its own audio edit and its own check. Each starts on a verse's or the intro's first frame (music from frame 0).
+- **Six, ranked, for the human to cut down:** the storm and the interlude first (the song's centre and GitHub's own
+  lessons); the last verse with the end cards; the two GitHub-phrase punchlines ("generally available", "The
+  degradation has been mitigated."); the first chant; the 30% joke; the premise for Christmas week. All six go to the
+  audit, since a Short added after it would need an audit of its own.
+- **No disclosure card in a Short:** a foot line names the makers ("AI-generated satire by Claude and Suno") and the
+  description carries Claude's stake and links the full video. Each Short's "what it loses alone" is in the prompt, so
+  the auditors judge the out-of-context reading, the Ballmer echo in two of them above all.

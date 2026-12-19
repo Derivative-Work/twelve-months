@@ -1,0 +1,68 @@
+{
+ "_doc": "M6: the Shorts, proposed (production log 62; human interventions 49): vertical cuts, each one unbroken stretch of the video (from the first frame of shot 'from' to the last of shot 'to') with the video's own sound from its first frame, after Chapter One's (its config/shorts.json; decisions 55 there). Not made yet: the layout is the proposal in 'layout'. 'sung' is what the take sings in the stretch (section B of docs/audit_prompt.md has the words); 'why' is the hook; 'alone' is what the Short loses without the rest of the video, for the audit. Ranked: the first is the strongest. The human picks; scripts/audit_prompt.py lists them all.",
+ "layout": {
+  "size": [
+   1080,
+   1920
+  ],
+  "text": "The title above the picture; the video's own picture, enlarged and cropped to what matters in each shot; under it, the video's cards at the same moments (month, fact, the cards on black, TM65's words, the end cards); the sung line as a caption; the foot line.",
+  "foot": "The Twelve Months (of Outage) · AI-generated satire by Claude and Suno",
+  "description": "From the full video: [link], with every source and the disclosure. Claude (Anthropic), which wrote and made this, is part of the load the song is about, and Claude Code competes with GitHub Copilot."
+ },
+ "shorts": [
+  {
+   "id": "storm",
+   "title": "The Retry Storm",
+   "from": "TM30",
+   "to": "TM45",
+   "sung": "Verse 8 from its start: \"eight hours a-waiting (seven forty-seven)\" through \"FIVE HUNDREDS!\" and the storm of \"Developers!\" and \"Agents!\", a hard cut into near silence (wind), a flashlight click, then the spoken interlude: \"Lessons. Retry limits. Retry budgets. Timeouts. Availability, then capacity, then features.\"",
+   "why": "The song's centre: the outage, the storm, the cut, and GitHub's own lessons as the answer.",
+   "alone": "The shouts and the shirt (TM42) echo Ballmer, without the set's note that he left before the purchases. The storm's \"Agents!\" blames agents for a retry loop that GitHub's CTO calls client-side, without saying whose client."
+  },
+  {
+   "id": "deadline",
+   "title": "Deadline Coming",
+   "from": "TM66",
+   "to": "TM81",
+   "sung": "Verse 12, all twelve gifts, cut on \"pear-\"; black with one card; the aside \"(planted twenty twenty-one)\"; the coda \"We won't go until we get some (more) uptime\"; the end cards in the wind.",
+   "why": "The whole year in one verse, then the deadline: the video's ending as a minute on its own.",
+   "alone": "The end cards speak of a target and a January move without the closing cards' context; the nursery tag credits Copilot (2021) without the fairness card's note that the surge is many makers' agents, Claude Code among them."
+  },
+  {
+   "id": "available",
+   "title": "Generally Available",
+   "from": "TM54",
+   "to": "TM65",
+   "sung": "Verse 10, \"ten percent a-failing (generally available!)\", the banner unrolling; verse 11, \"eleven still migrating, ten percent a-fail-\", cut mid-word; the frozen frame and the four status updates.",
+   "why": "GitHub's own words as the two punchlines: \"generally available\" and \"The degradation has been mitigated.\"",
+   "alone": "The four identical updates rest on the creator's screenshot; the banner pairs a launch with a failure on the same day (F10 says so)."
+  },
+  {
+   "id": "five_hundreds",
+   "title": "FIVE HUNDREDS!",
+   "from": "TM15",
+   "to": "TM19",
+   "sung": "Verse 5 from its start: \"FIVE HUNDREDS!\", four \"Developers!\", then the gifts back down to \"an agent in a pear tree\".",
+   "why": "The first chant: the door bursts open on the shout.",
+   "alone": "The shirt is cut in on the second shout (TM18): the Ballmer echo with nothing to say he left in 2014."
+  },
+  {
+   "id": "doesnt_count",
+   "title": "Doesn't Count",
+   "from": "TM26",
+   "to": "TM29",
+   "sung": "Verse 7: \"seven hours of nothing, six degraded (doesn't co-\", a hard cut to black and the card.",
+   "why": "Eleven seconds, one joke: the verse stops on \"doesn't co-\", and the card says what a Partial Outage counts.",
+   "alone": "Without F06 and the fairness card, \"counts 30%\" may read as GitHub hiding outages, though its method is public."
+  },
+  {
+   "id": "agents_on",
+   "title": "Left the Agents On",
+   "from": "TM02",
+   "to": "TM07",
+   "sung": "The intro, \"We all went home for Christmas and left the agents on\", and verse 1.",
+   "why": "The premise, for Christmas week.",
+   "alone": "F01 (GitHub's CTO on agentic workflows) carries the premise; the SOLD signs go by without their meanings."
+  }
+ ]
+}

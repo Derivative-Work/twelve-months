@@ -28,6 +28,7 @@ CUT = rc.CFG
 FPS = rc.FPS
 FACTS = json.load(open(ROOT / "config/fact_cards.json"))["cards"]
 CLOSE = json.load(open(ROOT / "config/closing_cards.json"))
+SHORTS = json.load(open(ROOT / "config/shorts.json"))
 LET = json.load(open(ROOT / "config/lettering.json"))["letters"]
 DATE = "December 18, 2026"
 RELEASE = "the weekend of December 19 and 20, 2026"
@@ -295,6 +296,9 @@ CHECKS = [
     "Disclosure. Are the disclosure and fairness drafts complete and accurate, your own maker's stake included? Give "
     "the wording you would accept for the review line, given what an audit like this can and cannot check.",
     "Anything that reads as advice to leave GitHub, or as a claim about Microsoft's or GitHub's soundness.",
+    "The Shorts (section G). Each runs alone, without the disclosure, the fairness card or the set's meanings. Does "
+    "any of them mislead out of that context, or make a claim the full video qualifies? Is its foot line and "
+    "description enough disclosure? Which would you drop or change, and which stretch is missing?",
     "The music. A cover of Suno's public-domain seed of \"The Twelve Days of Christmas\"; the coda borrows \"We Wish You "
     "a Merry Christmas\" (traditional). If the audio is attached: anything taken from a copyrighted arrangement.",
 ]
@@ -316,6 +320,7 @@ OWN = [
     "TM65's four identical updates rest on the creator's screenshot, which an auditor can't see.",
     "\"Degraded performance (not counted)\" alone on black after verse 12 is cut on \"pear-\".",
     "The title, \"The Twelve Months (of Outage)\".",
+    "Which stretches became Shorts (section G), and that none carries the disclosure card.",
 ]
 
 CHECKED = [
@@ -335,6 +340,59 @@ CHECKED = [
     "\"since April\" for the commit growth; \"technical preview\" for Copilot's 2021 launch; the newsletter's GitLab "
     "and Bitbucket point worded as its supposition; Microsoft's investment in Anthropic added.",
 ]
+
+
+def shorts(evs, facts):
+    """Each Short's stretch of the video and every word on screen in it, from the cut list and the cards' windows."""
+    lay = SHORTS["layout"]
+    out = [f"Proposed: {len(SHORTS['shorts'])} Shorts, for the creator to choose from (not made yet). Each is one unbroken "
+           "stretch of the video with its own sound, 1080x1920: " + lay["text"][0].lower() + lay["text"][1:],
+           f"The foot line, on every Short: \"{lay['foot']}\"",
+           f"Each Short's description: \"{lay['description']}\"",
+           "No Short carries the disclosure card, the fairness card or the set's meanings (sections D and E).", ""]
+    lets = {}
+    for k, v in LET.items():
+        words = " ".join(i.get("text", i.get("segments", "")) for i in v["items"] if "text" in i or "segments" in i)
+        for e in evs:
+            if e["src"] == v["source"]:
+                lets.setdefault(e["tm"], set()).add(words)
+    for n, sh in enumerate(SHORTS["shorts"], 1):
+        i0 = next(i for i, e in enumerate(evs) if e["tm"] == sh["from"])
+        i1 = max(i for i, e in enumerate(evs) if e["tm"] == sh["to"])
+        a, b = evs[i0]["t"], evs[i1 + 1]["t"]
+        tms = []
+        for e in evs[i0:i1 + 1]:
+            if e["tm"] not in tms:
+                tms.append(e["tm"])
+        out.append(f"{n}. Short \"{sh['id']}\", titled \"{sh['title']}\": {mmss(a)} to {mmss(b)} of the video "
+                   f"({sh['from']} to {sh['to']}, {b - a:.0f} s).")
+        out.append(f"    Sung: {sh['sung']}")
+        seen = []
+        for e in evs[i0:i1 + 1]:
+            if "card" in e:
+                seen.append(f"{mmss(e['t'])} the month card \"{e['card'][0]} · {e['card'][1]}\"")
+            if e["src"] == "slate" and e["slate"]["style"] == "card":
+                seen.append(f"{mmss(e['t'])} \"{' '.join(e['slate']['lines'])}\"")
+            if "tm65" in e:
+                seen.append(f"{mmss(e['t'])} TM65's caption, ghost text and four updates (section C)")
+        for x in facts:
+            if a * FPS <= x["a"] < b * FPS:
+                seen.append(f"{mmss(x['a'] / FPS)} the fact card {x['id']}")
+        if i0 == 0:
+            seen.append(f"{mmss(a)} the title card \"{' '.join(evs[0]['title'])}\"")
+        signs = {}
+        for tm in tms:
+            for w in lets.get(tm, ()):
+                signs.setdefault(w, []).append(tm)
+        for w, where in sorted(signs.items()):
+            seen.append(f"{w} lettered on the set ({', '.join(where)})")
+        if "TM18" in tms or "TM42" in tms:
+            seen.append("the dress shirt on its hook (" + ", ".join(t for t in ("TM18", "TM42") if t in tms) + ")")
+        seen.sort(key=lambda z: (z[0] not in "0123456789", z))
+        out.append("    On screen: " + "; ".join(seen) + ".")
+        out.append(f"    Why this stretch: {sh['why']}")
+        out.append(f"    What it loses alone: {sh['alone']}")
+    return out
 
 
 def links(facts):
@@ -389,14 +447,14 @@ def main():
           "that changes a fact, above all about GitHub's datacenter exit, flag it.",
           "- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the "
           "bottom are not in the release, and shots 82, 84 and 85 are placeholders. The closing cards' text is in "
-          "section D.", ""]
+          "section D. The Shorts are proposals, described in section G.", ""]
     P += ["WHAT TO CHECK"]
     P += [f"{k}. {c}" for k, c in enumerate(CHECKS, 1)]
     P += ["", "OUTPUT FORMAT",
           "- First line: your stake (Step 0), whether you could open web pages, and whether you saw the video. Without "
           "web access, mark every factual finding \"unverified (no web access)\" rather than guessing.",
           "- Then numbered findings, most serious first. For each: severity (must fix / should fix / nit), the exact "
-          "item (a card by its ID or time, a shot by its ID, a lyric line, a closing-card line), the problem, the "
+          "item (a card by its ID or time, a shot by its ID, a lyric line, a closing-card line, a Short by its ID), the problem, the "
           "source (a URL, or \"none found\"), and the smallest fix. Mark each finding as fact or taste.",
           "- Then: claims you could not verify either way.",
           "- Then a stake check: list any finding where your fix would make your maker, its products, its investors or "
@@ -419,11 +477,13 @@ def main():
     P += the_set()
     P += ["", "F. THE CAST"]
     P += CAST
-    P += ["", "G. THE DESCRIPTION'S LINKS (every source link)"]
+    P += ["", "G. THE SHORTS (vertical cuts from the video, proposed)"]
+    P += shorts(evs, facts)
+    P += ["", "H. THE DESCRIPTION'S LINKS (every source link)"]
     P += links(facts)
-    P += ["", "H. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is in the business the song is about)"]
+    P += ["", "I. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is in the business the song is about)"]
     P += [f"- {o}" for o in OWN]
-    P += ["", "I. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your effort elsewhere; check it "
+    P += ["", "J. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your effort elsewhere; check it "
           "anyway if you doubt it)"]
     P += [f"- {c}" for c in CHECKED]
     P += ["- Nothing here has been checked by anyone outside the production yet: this audit is the first."]
@@ -431,7 +491,7 @@ def main():
     out = ROOT / "docs/audit_prompt.md"
     out.write_text(text)
     print(f"{out}: {len(text):,} characters, {len(text.split()):,} words; {len(shot_list(evs, end))} shots, "
-          f"{len(FACTS)} fact cards, {len(links(facts))} links")
+          f"{len(FACTS)} fact cards, {len(SHORTS['shorts'])} Shorts, {len(links(facts))} links")
 
 
 if __name__ == "__main__":

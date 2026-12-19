@@ -582,3 +582,10 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   at Microsoft (2014 to 2017).
 - **Effect:** production log 61: the audit prompt's Step 0 says so, and its check 8 asks the auditors whether the
   disclosure card should. The card's draft is unchanged.
+
+## 49. 2026-12-18 — Shorts, to be audited too
+
+- **What:** "Oh also suggest some shorts (these will need to be audited too)"
+- **Why:** the Shorts go out with the video, each without its disclosure and fairness cards.
+- **Effect:** production log 62: six Shorts proposed (`config/shorts.json`), each in the audit prompt with what it
+  shows and what it loses alone, and a check of their own; decisions 31. The human picks which to make.

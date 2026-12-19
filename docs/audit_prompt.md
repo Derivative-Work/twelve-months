@@ -16,7 +16,7 @@ THE PROJECT
 - This video: "The Twelve Months (of Outage)", 5:10.4 long, 1280x720 for now. "The Twelve Days of Christmas" as a cumulative carol in which each verse is a month of 2026 and each gift a real GitHub reliability event. The arrangement acts out GitHub's own terms: a hard cut at 30% (a Partial Outage counts 30%), a whispered "(doesn't count)" (Degraded Performance counts 0%), a retry storm of shouts, a spoken interlude of GitHub's own lessons. The picture is one snowy night on a cul-de-sac (section E).
 - Authorship: lyrics drafted by Claude (Anthropic) and approved by the creator. Music and every voice: Suno v6, one take, a cover of Suno's public-domain seed, edited by the creator (cuts, silences) and post-filtered. Video: made by Claude (Claude Code) from generated stills and clips; every word on screen is set in code from the files quoted below. The creator approved each step.
 - The material is current as of December 18, 2026; release is planned for the weekend of December 19 and 20, 2026. If you know of anything later that changes a fact, above all about GitHub's datacenter exit, flag it.
-- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the bottom are not in the release, and shots 82, 84 and 85 are placeholders. The closing cards' text is in section D.
+- If a video is attached, it is a rough cut: shot labels at the top left and the production's notes at the bottom are not in the release, and shots 82, 84 and 85 are placeholders. The closing cards' text is in section D. The Shorts are proposals, described in section G.
 
 WHAT TO CHECK
 1. Facts. Every card, against its source: open the links. The month cards' counts against GitHub's monthly reports. The set's meanings (section E) against theirs. The closing cards (section D) line by line.
@@ -30,11 +30,12 @@ WHAT TO CHECK
 9. The cast. Five people of different ages and backgrounds stand in for makers' agents (section F). Does any pairing of a person with a maker, or any role ("the prim one", "the pilot" who lives here), read as a stereotype or a slight? Do the accent colours read as the makers' endorsement?
 10. Disclosure. Are the disclosure and fairness drafts complete and accurate, your own maker's stake included? Give the wording you would accept for the review line, given what an audit like this can and cannot check.
 11. Anything that reads as advice to leave GitHub, or as a claim about Microsoft's or GitHub's soundness.
-12. The music. A cover of Suno's public-domain seed of "The Twelve Days of Christmas"; the coda borrows "We Wish You a Merry Christmas" (traditional). If the audio is attached: anything taken from a copyrighted arrangement.
+12. The Shorts (section G). Each runs alone, without the disclosure, the fairness card or the set's meanings. Does any of them mislead out of that context, or make a claim the full video qualifies? Is its foot line and description enough disclosure? Which would you drop or change, and which stretch is missing?
+13. The music. A cover of Suno's public-domain seed of "The Twelve Days of Christmas"; the coda borrows "We Wish You a Merry Christmas" (traditional). If the audio is attached: anything taken from a copyrighted arrangement.
 
 OUTPUT FORMAT
 - First line: your stake (Step 0), whether you could open web pages, and whether you saw the video. Without web access, mark every factual finding "unverified (no web access)" rather than guessing.
-- Then numbered findings, most serious first. For each: severity (must fix / should fix / nit), the exact item (a card by its ID or time, a shot by its ID, a lyric line, a closing-card line), the problem, the source (a URL, or "none found"), and the smallest fix. Mark each finding as fact or taste.
+- Then numbered findings, most serious first. For each: severity (must fix / should fix / nit), the exact item (a card by its ID or time, a shot by its ID, a lyric line, a closing-card line, a Short by its ID), the problem, the source (a URL, or "none found"), and the smallest fix. Mark each finding as fact or taste.
 - Then: claims you could not verify either way.
 - Then a stake check: list any finding where your fix would make your maker, its products, its investors or its executives look better, or a competitor look worse, and say why it is still warranted.
 - Do not write new lyrics or a new version of the song.
@@ -571,7 +572,44 @@ Five carolers, generated faces, visibly different people, none modelled on a rea
 - The twin: Gemini (Google). An East Asian woman in her mid-forties, a long black braid, a blue-to-violet ombre scarf, two blue-violet bead earrings ("Gemini": twins), a grey coat.
 - The maintainer: open-source agents, no single maker. A South Asian woman in her early sixties, a darned olive field jacket, a patchwork scarf in mismatched wools, a brass pin shaped like an open padlock; she shakes the sleigh bells.
 
-G. THE DESCRIPTION'S LINKS (every source link)
+G. THE SHORTS (vertical cuts from the video, proposed)
+Proposed: 6 Shorts, for the creator to choose from (not made yet). Each is one unbroken stretch of the video with its own sound, 1080x1920: the title above the picture; the video's own picture, enlarged and cropped to what matters in each shot; under it, the video's cards at the same moments (month, fact, the cards on black, TM65's words, the end cards); the sung line as a caption; the foot line.
+The foot line, on every Short: "The Twelve Months (of Outage) · AI-generated satire by Claude and Suno"
+Each Short's description: "From the full video: [link], with every source and the disclosure. Claude (Anthropic), which wrote and made this, is part of the load the song is about, and Claude Code competes with GitHub Copilot."
+No Short carries the disclosure card, the fairness card or the set's meanings (sections D and E).
+
+1. Short "storm", titled "The Retry Storm": 1:57.5 to 2:37.6 of the video (TM30 to TM45, 40 s).
+    Sung: Verse 8 from its start: "eight hours a-waiting (seven forty-seven)" through "FIVE HUNDREDS!" and the storm of "Developers!" and "Agents!", a hard cut into near silence (wind), a flashlight click, then the spoken interlude: "Lessons. Retry limits. Retry budgets. Timeouts. Availability, then capacity, then features."
+    On screen: 1:57.5 the month card "AUGUST · 5 incidents"; 2:02.9 the fact card F08; 2:13.8 the fact card F08b; 2:28.1 the fact card FL; 7:47 lettered on the set (TM32); the dress shirt on its hook (TM42).
+    Why this stretch: The song's centre: the outage, the storm, the cut, and GitHub's own lessons as the answer.
+    What it loses alone: The shouts and the shirt (TM42) echo Ballmer, without the set's note that he left before the purchases. The storm's "Agents!" blames agents for a retry loop that GitHub's CTO calls client-side, without saying whose client.
+2. Short "deadline", titled "Deadline Coming": 3:48.9 to 4:51.4 of the video (TM66 to TM81, 62 s).
+    Sung: Verse 12, all twelve gifts, cut on "pear-"; black with one card; the aside "(planted twenty twenty-one)"; the coda "We won't go until we get some (more) uptime"; the end cards in the wind.
+    On screen: 3:48.9 the month card "DECEMBER · deadline: end of 2026"; 3:53.3 the fact card F12; 4:27.8 "Degraded performance (not counted)"; 4:43.9 "Datacenter exit target: end of 2026 (GitHub, Aug 12)"; 4:46.4 "Last database, for Git storage: expected to move in January (GitHub, Dec 9)"; 4:48.9 "Check back: January 2027"; 7:47 lettered on the set (TM67); DECEMBER 2026 lettered on the set (TM67); NOW GENERALLY AVAILABLE lettered on the set (TM67); Planted June 2021 technical preview lettered on the set (TM75).
+    Why this stretch: The whole year in one verse, then the deadline: the video's ending as a minute on its own.
+    What it loses alone: The end cards speak of a target and a January move without the closing cards' context; the nursery tag credits Copilot (2021) without the fairness card's note that the surge is many makers' agents, Claude Code among them.
+3. Short "available", titled "Generally Available": 2:59.5 to 3:48.9 of the video (TM54 to TM65, 49 s).
+    Sung: Verse 10, "ten percent a-failing (generally available!)", the banner unrolling; verse 11, "eleven still migrating, ten percent a-fail-", cut mid-word; the frozen frame and the four status updates.
+    On screen: 2:59.5 the month card "OCTOBER · 8 incidents"; 3:04.7 the fact card F10; 3:37.1 the fact card F11a; 3:42.5 the fact card F11; 3:47.0 TM65's caption, ghost text and four updates (section C); 7:47 lettered on the set (TM57); NOW GENERALLY AVAILABLE lettered on the set (TM56).
+    Why this stretch: GitHub's own words as the two punchlines: "generally available" and "The degradation has been mitigated."
+    What it loses alone: The four identical updates rest on the creator's screenshot; the banner pairs a launch with a failure on the same day (F10 says so).
+4. Short "five_hundreds", titled "FIVE HUNDREDS!": 1:01.6 to 1:22.4 of the video (TM15 to TM19, 21 s).
+    Sung: Verse 5 from its start: "FIVE HUNDREDS!", four "Developers!", then the gifts back down to "an agent in a pear tree".
+    On screen: 1:01.6 the month card "MAY · 9 incidents"; 1:05.8 the fact card F05; the dress shirt on its hook (TM18).
+    Why this stretch: The first chant: the door bursts open on the shout.
+    What it loses alone: The shirt is cut in on the second shout (TM18): the Ballmer echo with nothing to say he left in 2014.
+5. Short "doesnt_count", titled "Doesn't Count": 1:46.7 to 1:57.5 of the video (TM26 to TM29, 11 s).
+    Sung: Verse 7: "seven hours of nothing, six degraded (doesn't co-", a hard cut to black and the card.
+    On screen: 1:46.7 the month card "JULY · 8 incidents"; 1:49.1 the fact card F07; 1:56.3 "Partial outage: counts 30%".
+    Why this stretch: Eleven seconds, one joke: the verse stops on "doesn't co-", and the card says what a Partial Outage counts.
+    What it loses alone: Without F06 and the fairness card, "counts 30%" may read as GitHub hiding outages, though its method is public.
+6. Short "agents_on", titled "Left the Agents On": 0:00.0 to 0:19.6 of the video (TM02 to TM07, 20 s).
+    Sung: The intro, "We all went home for Christmas and left the agents on", and verse 1.
+    On screen: 0:00.0 the title card "The Twelve Months (of Outage)"; 0:04.2 the fact card F01; 0:10.2 the month card "JANUARY · 2 incidents"; SOLD 2018 lettered on the set (TM02); SOLD 2020 lettered on the set (TM02, TM03).
+    Why this stretch: The premise, for Christmas week.
+    What it loses alone: F01 (GitHub's CTO on agentic workflows) carries the premise; the SOLD signs go by without their meanings.
+
+H. THE DESCRIPTION'S LINKS (every source link)
 - https://github.blog/news-insights/company-news/an-update-on-github-availability/
 - https://github.blog/news-insights/company-news/github-availability-report-february-2026/
 - https://github.blog/news-insights/company-news/addressing-githubs-recent-availability-issues-2/
@@ -608,7 +646,7 @@ G. THE DESCRIPTION'S LINKS (every source link)
 - https://www.aol.com/news/steve-ballmer-explains-viral-sweaty-090017454.html
 - https://www.techtarget.com/it-infrastructure/news/366649459/GitHub-outage-had-users-weighing-options-but-finding-few
 
-H. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is in the business the song is about)
+I. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is in the business the song is about)
 - Which incident became each month's gift, and how its number was reached (the carol needs one to twelve): the four April fools are the four carolers; "eight hours" is 7 hours 47 minutes; "eleven still migrating" is 151 - 140.
 - Showing GitHub's own incident count on each month's card.
 - The cast (section F): Claude's stand-in is the lead and has the close-ups; Copilot's is the eldest, who "lives here" and knows the door.
@@ -622,8 +660,9 @@ H. CLAUDE'S OWN CHOICES TO CHECK FIRST (its maker is in the business the song is
 - TM65's four identical updates rest on the creator's screenshot, which an auditor can't see.
 - "Degraded performance (not counted)" alone on black after verse 12 is cut on "pear-".
 - The title, "The Twelve Months (of Outage)".
+- Which stretches became Shorts (section G), and that none carries the disclosure card.
 
-I. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your effort elsewhere; check it anyway if you doubt it)
+J. WHAT THE PRODUCTION HAS ALREADY CHECKED AND CHANGED (so you can spend your effort elsewhere; check it anyway if you doubt it)
 - The fact cards against their sources (Dec 18): corrected before this audit: Oct 28's credential "had become invalid" (not "expired"); Nov 25's afternoon incident was a database write stall overloading a proxy, with no root-cause analysis promised; Sep 13's retry loop worsened an incident a cleanup job caused; the target is quoted as "line of sight"; Aug 17's 7 h 47 min is the CTO's figure (the August report has 7 h 35 min and 6 h 44 min); the status page's 30% and 0% rule has no start date on the page.
 - GitHub's statements on the target, newest first (Dec 18): the July report's "line of sight" is the only one; the September report (Oct 14) says GitHub missed its Sep 30 goal for Azure Central US; the November report (Dec 9) says nothing on the target.
 - The closing cards (Dec 18), from the brief's drafts: no overdubs (every voice is Suno's); Claude Code's share worded as OfficeChai reports SemiAnalysis's data (SemiAnalysis's original not found); Sonnet 4.5's incident was GitHub's misconfiguration, Opus 4.8's an upstream provider's; "OpenAI in January" dropped (GitHub's own configuration error; OpenAI's degradation only extended the recovery); "Anthropic in June" dropped (the provider is unnamed); a Microsoft executive's reported remark about Cursor and Claude Code dropped (unverified); "since April" for the commit growth; "technical preview" for Copilot's 2021 launch; the newsletter's GitLab and Bitbucket point worded as its supposition; Microsoft's investment in Anthropic added.
