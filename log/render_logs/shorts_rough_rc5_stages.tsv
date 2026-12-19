@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-19T11:47:39-05:00	2026-12-19T11:48:22-05:00	/usr/bin/time -v .venv/bin/python -I scripts/shorts.py

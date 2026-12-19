@@ -1,0 +1,32 @@
+=== 11:47:39 /usr/bin/time -v .venv/bin/python -I scripts/shorts.py
+storm          TM30-TM45   117.52- 157.62 s  ( 40.1 s)  -> renders/shorts/storm_rough.mp4
+deadline       TM66-TM81   229.80- 295.78 s  ( 66.0 s)  -> renders/shorts/deadline_rough.mp4
+available      TM54-TM65   179.52- 229.80 s  ( 50.3 s)  -> renders/shorts/available_rough.mp4
+five_hundreds  TM15-TM19    61.60-  82.40 s  ( 20.8 s)  -> renders/shorts/five_hundreds_rough.mp4
+doesnt_count   TM26-TM29   106.70- 117.52 s  ( 10.8 s)  -> renders/shorts/doesnt_count_rough.mp4
+	Command being timed: ".venv/bin/python -I scripts/shorts.py"
+	User time (seconds): 629.00
+	System time (seconds): 16.89
+	Percent of CPU this job got: 1477%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2025592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1193597
+	Voluntary context switches: 1824148
+	Involuntary context switches: 54771
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 175152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Memory: lowest available 32.9 GB, peak swap 5.9 GB, peak VRAM 0.3 GB
+Power, whole run: 50 s; GPU 0.218 Wh, mean 15.7 W, peak 16.77 W, peak 271.0 MiB; UPS 3.653 Wh, mean 279.6 W, peak 306.0 W, ONLINE
+  stage 1: 43 s; GPU 0.183 Wh, mean 15.7 W, peak 16.65 W, peak 271.0 MiB; UPS 3.424 Wh, mean 290.3 W, peak 306.0 W, ONLINE

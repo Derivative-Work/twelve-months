@@ -3769,3 +3769,40 @@ Decisions 36 and 37.
 **Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/shirt_dark/shirt_dark_s1225`;
 `/usr/bin/time -v nice .venv/bin/python -I scripts/upscale_review.py > log/render_logs/m6_upscale_review.out`;
 `scripts/manifest.sh` (15,937 files).
+
+## 76. 2026-12-19 — M6: release candidate 5 at 1440p, on the upscaled sources; the power card with the upscale; the thumbnails, the Shorts and the description again (CPU)
+
+Human interventions 55; decisions 35 to 37.
+
+- **The release's cut** (`.venv/bin/python -I scripts/build_release.py 5` -> `config/release.json`): 159 events,
+  `twelve-months_1440p_rc5`, the end at 7:37.38. The power card (TM84a) now has the upscale in its row: "The x2 upscale
+  of every source, its test and probes (SeedVR2)", 8 runs, 10:25, 4.16 kWh (the stopped 3B batch, the 7B test, the 7B
+  batch, the earlier tests and probes; the test that was "left out" now in it). Every logged run: 368, 63:46, 36.49
+  kWh; "36.5 kWh of wind energy = 120 cubic feet of natural gas not burned for heat". Held 37.8 s (81 words and a
+  table of 101). As before, the card counts every run up to this render, not the render itself.
+- **The window masks** at 720p (`renders/rough/release/src/windows_{front,rev}.npz`) copied to the 1440p cut's work
+  folder, `renders/rough/release_1440p/src/` (the masks are made at 720p and resized: production log 69).
+- **Candidate 5** (`scripts/power_run.sh release_rc5 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py
+  release' > log/render_logs/release_rc5.out`): 15:34, 3.66 GB peak RSS, lowest available RAM 29.8 GB; GPU 4.10 Wh,
+  UPS 54.18 Wh. **`renders/final/twelve-months_1440p_rc5.mp4`** (808,010,999 bytes; H.264 High, yuv420p, 2560x1440,
+  25 fps, 11,434 frames, 7:37.36, 13.9 Mb/s; BT.709 primaries, transfer and matrix, limited range; AAC 48 kHz
+  stereo) and `_send.mp4` (31,096,055 bytes, 29.7 MiB, 1280x720). Checked:
+  - The sound: sample for sample rc4's up to 296 s (largest difference 0); against the song at lag 0 (r 0.9998 to
+    1.0000 at 5, 60, 120, 180, 240, 265, 275 and 280 s; at 270 s the song is silent, the wind alone); digital silence
+    from 296 s and at the end. The fact cards' times as rc4's (the same SHORT warnings).
+  - In the frame at 2560x1440 (full frames, then 100% crops): the title; TM06's cap badge a blur; TM12's envelopes
+    blank; TM42's shirt damp patches, sweat; TM67's calendar lettered right (DECEMBER 2026, the 31st circled) and the
+    van without letters; the credit with "Upscaling: SeedVR2 (ByteDance)"; TM84a's new row and total; the end cards.
+- **rc4 archived:** `twelve-months_1080p_rc4.mp4` and `_send.mp4` to `archive/renders/final/`, its thumbnails to
+  `archive/renders/final/rc4_thumbnails/`, the Shorts cut from it to `archive/renders/shorts/rc4/`.
+- **The thumbnails again** (`.venv/bin/python -I scripts/thumbnail.py`, 2.5 s): from the 1440p picture shrunk to
+  1280x720; `thumbnail_door` as rc4's, a little crisper.
+- **The Shorts again** (`scripts/power_run.sh shorts_rough_rc5 '/usr/bin/time -v .venv/bin/python -I
+  scripts/shorts.py' > log/render_logs/shorts_rough_rc5.out`): 44 s, UPS 3.65 Wh; the same five stretches, cut from
+  rc5 (`renders/shorts/<id>_rough.mp4`, 4.6 to 29.7 MiB).
+- **The description** (`.venv/bin/python -I scripts/description.py`): 4,937 characters, 14 chapters; the tools line
+  with "Upscaling: SeedVR2 (ByteDance)"; the disclosure's time 5:58 (was 5:55, the power card longer).
+  `docs/sources.md`: the power card's table and headline as on screen.
+- `docs/plan.md`: M6's row.
+
+**Runs:** as above; `scripts/manifest.sh`.

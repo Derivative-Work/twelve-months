@@ -1,0 +1,56 @@
+{
+  "name": "release_rc5",
+  "run": {
+    "window": [
+      "2026-12-19T11:30:16-05:00",
+      "2026-12-19T11:45:57-05:00"
+    ],
+    "seconds": 940.6,
+    "gpu": {
+      "energy_wh": 4.103,
+      "samples": 941,
+      "peak_power_w": 17.42,
+      "mean_power_w": 15.7,
+      "peak_mem_mib": 271.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 54.178,
+      "samples": 938,
+      "failed_samples": 0,
+      "peak_power_w": 324.0,
+      "mean_power_w": 207.9,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T11:30:19-05:00",
+        "2026-12-19T11:45:53-05:00"
+      ],
+      "seconds": 934.0,
+      "gpu": {
+        "energy_wh": 4.068,
+        "samples": 933,
+        "peak_power_w": 17.42,
+        "mean_power_w": 15.7,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 54.003,
+        "samples": 934,
+        "failed_samples": 0,
+        "peak_power_w": 324.0,
+        "mean_power_w": 208.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": "/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py release"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 A cumulative carol about GitHub’s 2026: each verse a month, each gift a reliability incident from GitHub’s own availability reports, sung to “The Twelve Days of Christmas”.
 
-AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:55 says how.
+AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:58 says how.
 
 0:00 Intro and January
 0:19 February
@@ -40,7 +40,7 @@ THE SET
 • The coda, "We won't go until we get some (more) uptime": From "We Wish You a Merry Christmas" (traditional). After Aug 17, users weighed alternatives and found few.
 
 MADE WITH
-Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Made on the creator’s own RTX 5090. No cloud video models were used.
+Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Upscaling: SeedVR2 (ByteDance). Made on the creator’s own RTX 5090. No cloud video models were used.
 The lead caroler is a recast of Claudia, an open character by anabology (claudia.gallery).
 
 SOURCES
