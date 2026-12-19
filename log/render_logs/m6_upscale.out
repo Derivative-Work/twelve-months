@@ -1,0 +1,229 @@
+=== 01:31:07 .venv/bin/python -I scripts/upscale_sources.py
+{"source": "clips/reader_close/reader_close_s1226", "model": "7b_sharp", "frames": [0, 37], "seconds": 132.5, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/reader_close/reader_close_s1226", "model": "7b_sharp", "frames": [30, 66], "seconds": 130.4, "s_per_frame": 3.52, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/reader_close/reader_close_s1226", "model": "7b_sharp", "frames": [59, 96], "seconds": 151.6, "s_per_frame": 3.99, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/reader_close/reader_close_s1226: assets/gen/upscaled/clips/reader_close/reader_close_s1226.mp4
+{"source": "clips/reader_read/reader_read_s1227", "model": "7b_sharp", "frames": [0, 45], "seconds": 159.2, "s_per_frame": 3.46, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/reader_read/reader_read_s1227", "model": "7b_sharp", "frames": [38, 82], "seconds": 147.2, "s_per_frame": 3.27, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/reader_read/reader_read_s1227: assets/gen/upscaled/clips/reader_read/reader_read_s1227.mp4
+{"source": "clips/tm52_shush/tm52_shush_s1226", "model": "7b_sharp", "frames": [0, 33], "seconds": 123.2, "s_per_frame": 3.62, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/tm52_shush/tm52_shush_s1226: assets/gen/upscaled/clips/tm52_shush/tm52_shush_s1226.mp4
+{"source": "lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 43], "seconds": 134.2, "s_per_frame": 3.35, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs", "model": "7b_sharp", "frames": [36, 75], "seconds": 133.4, "s_per_frame": 3.33, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs", "model": "7b_sharp", "frames": [68, 107], "seconds": 133.4, "s_per_frame": 3.34, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs", "model": "7b_sharp", "frames": [100, 139], "seconds": 133.3, "s_per_frame": 3.33, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_02/v02_open_v3/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_04/v04_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 43], "seconds": 133.5, "s_per_frame": 3.34, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_04/v04_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [36, 74], "seconds": 133.5, "s_per_frame": 3.42, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_04/v04_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [91, 138], "seconds": 159.2, "s_per_frame": 3.32, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_04/v04_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_04/v04_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_05/v05_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 45], "seconds": 146.2, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_05/v05_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [38, 79], "seconds": 146.2, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_05/v05_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [72, 112], "seconds": 134.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_05/v05_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [105, 146], "seconds": 146.2, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_05/v05_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_05/v05_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_06/v06_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [1, 30], "seconds": 107.4, "s_per_frame": 3.58, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_06/v06_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [23, 53], "seconds": 108.1, "s_per_frame": 3.49, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_06/v06_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [66, 111], "seconds": 157.3, "s_per_frame": 3.42, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_06/v06_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [104, 148], "seconds": 147.3, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_06/v06_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [174, 217], "seconds": 146.2, "s_per_frame": 3.32, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_06/v06_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_06/v06_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_08/v08_shout/comp_s1225", "model": "7b_sharp", "frames": [0, 48], "seconds": 164.0, "s_per_frame": 3.35, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_08/v08_shout/comp_s1225: assets/gen/upscaled/lipsync/faces/verse_08/v08_shout/comp_s1225.mp4
+{"source": "lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [1, 42], "seconds": 150.6, "s_per_frame": 3.59, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [35, 76], "seconds": 146.2, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [69, 109], "seconds": 134.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [102, 143], "seconds": 146.2, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_08_snap/v08_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_09/v09_shout/comp_s1225", "model": "7b_sharp", "frames": [4, 41], "seconds": 132.4, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_09/v09_shout/comp_s1225", "model": "7b_sharp", "frames": [34, 71], "seconds": 132.3, "s_per_frame": 3.48, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_09/v09_shout/comp_s1225: assets/gen/upscaled/lipsync/faces/verse_09/v09_shout/comp_s1225.mp4
+{"source": "lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 44], "seconds": 133.5, "s_per_frame": 3.26, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [37, 77], "seconds": 133.3, "s_per_frame": 3.25, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [70, 110], "seconds": 133.4, "s_per_frame": 3.25, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [103, 143], "seconds": 133.3, "s_per_frame": 3.25, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_09_snap/v09_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_10/v10_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 43], "seconds": 133.5, "s_per_frame": 3.34, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_10/v10_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [36, 76], "seconds": 134.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_10/v10_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [69, 109], "seconds": 134.3, "s_per_frame": 3.28, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_10/v10_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [102, 141], "seconds": 134.2, "s_per_frame": 3.36, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_10/v10_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_10/v10_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_10/v10_shout/comp_s1225", "model": "7b_sharp", "frames": [21, 61], "seconds": 134.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_10/v10_shout/comp_s1225: assets/gen/upscaled/lipsync/faces/verse_10/v10_shout/comp_s1225.mp4
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [1, 42], "seconds": 145.3, "s_per_frame": 3.46, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [35, 76], "seconds": 145.2, "s_per_frame": 3.46, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [69, 109], "seconds": 133.4, "s_per_frame": 3.25, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [102, 143], "seconds": 145.2, "s_per_frame": 3.46, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [201, 230], "seconds": 108.2, "s_per_frame": 3.61, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_11/v11_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [223, 251], "seconds": 96.1, "s_per_frame": 3.32, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_11/v11_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_11/v11_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_12/v12_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [4, 48], "seconds": 146.5, "s_per_frame": 3.26, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_12/v12_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [41, 84], "seconds": 146.2, "s_per_frame": 3.32, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "lipsync/faces/verse_12/v12_open/comp_s1225_puffs", "model": "7b_sharp", "frames": [77, 121], "seconds": 147.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_12/v12_open/comp_s1225_puffs: assets/gen/upscaled/lipsync/faces/verse_12/v12_open/comp_s1225_puffs.mp4
+{"source": "lipsync/faces/verse_12/v12_shout/comp_s1225", "model": "7b_sharp", "frames": [9, 53], "seconds": 147.2, "s_per_frame": 3.27, "size": [1280, 720], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+lipsync/faces/verse_12/v12_shout/comp_s1225: assets/gen/upscaled/lipsync/faces/verse_12/v12_shout/comp_s1225.mp4
+{"source": "clips/c1_v01_m/c1_v01_m_s1225", "model": "3b", "frames": [0, 47], "seconds": 158.2, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v01_m/c1_v01_m_s1225", "model": "3b", "frames": [40, 88], "seconds": 163.6, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/c1_v01_m/c1_v01_m_s1225: assets/gen/upscaled/clips/c1_v01_m/c1_v01_m_s1225.mp4
+{"source": "clips/c1_v03_m/c1_v03_m_s1227", "model": "3b", "frames": [0, 35], "seconds": 127.2, "s_per_frame": 3.53, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v03_m/c1_v03_m_s1227", "model": "3b", "frames": [28, 63], "seconds": 121.2, "s_per_frame": 3.37, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v03_m/c1_v03_m_s1227", "model": "3b", "frames": [56, 91], "seconds": 125.4, "s_per_frame": 3.48, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/c1_v03_m/c1_v03_m_s1227: assets/gen/upscaled/clips/c1_v03_m/c1_v03_m_s1227.mp4
+{"source": "clips/c1_v07_m/c1_v07_m_s1227", "model": "3b", "frames": [0, 45], "seconds": 158.3, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v07_m/c1_v07_m_s1227", "model": "3b", "frames": [38, 82], "seconds": 146.2, "s_per_frame": 3.25, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v07_m/c1_v07_m_s1227", "model": "3b", "frames": [75, 120], "seconds": 159.2, "s_per_frame": 3.46, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/c1_v07_m/c1_v07_m_s1227: assets/gen/upscaled/clips/c1_v07_m/c1_v07_m_s1227.mp4
+{"source": "clips/coda/coda_s1226", "model": "3b", "frames": [0, 38], "seconds": 130.2, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/coda/coda_s1226", "model": "3b", "frames": [31, 69], "seconds": 130.2, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/coda/coda_s1226", "model": "3b", "frames": [62, 100], "seconds": 130.2, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/coda/coda_s1226", "model": "3b", "frames": [93, 131], "seconds": 130.2, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/coda/coda_s1226: assets/gen/upscaled/clips/coda/coda_s1226.mp4
+{"source": "clips/d5_gust_2/d5_gust_2_s1225", "model": "3b", "frames": [11, 43], "seconds": 109.2, "s_per_frame": 3.31, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/d5_gust_2/d5_gust_2_s1225", "model": "3b", "frames": [36, 68], "seconds": 109.2, "s_per_frame": 3.31, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/d5_gust_2/d5_gust_2_s1225: assets/gen/upscaled/clips/d5_gust_2/d5_gust_2_s1225.mp4
+{"source": "clips/door_bang_env/door_bang_env_s1225", "model": "3b", "frames": [4, 48], "seconds": 147.2, "s_per_frame": 3.27, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_bang_env/door_bang_env_s1225: assets/gen/upscaled/clips/door_bang_env/door_bang_env_s1225.mp4
+{"source": "clips/door_burst/door_burst_s1227", "model": "3b", "frames": [6, 40], "seconds": 121.2, "s_per_frame": 3.46, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_burst/door_burst_s1227: assets/gen/upscaled/clips/door_burst/door_burst_s1227.mp4
+{"source": "clips/door_burst_dec/door_burst_dec_s1225", "model": "3b", "frames": [6, 41], "seconds": 121.2, "s_per_frame": 3.37, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_burst_dec/door_burst_dec_s1225: assets/gen/upscaled/clips/door_burst_dec/door_burst_dec_s1225.mp4
+{"source": "clips/door_burst_env/door_burst_env_s1225", "model": "3b", "frames": [6, 33], "seconds": 96.3, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_burst_env/door_burst_env_s1225: assets/gen/upscaled/clips/door_burst_env/door_burst_env_s1225.mp4
+{"source": "clips/door_burst_half/door_burst_half_s1227", "model": "3b", "frames": [5, 30], "seconds": 95.3, "s_per_frame": 3.67, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_burst_half/door_burst_half_s1227: assets/gen/upscaled/clips/door_burst_half/door_burst_half_s1227.mp4
+{"source": "clips/door_in_burst/door_in_burst_s1225", "model": "3b", "frames": [9, 46], "seconds": 132.5, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_in_burst/door_in_burst_s1225: assets/gen/upscaled/clips/door_in_burst/door_in_burst_s1225.mp4
+{"source": "clips/door_in_slam/door_in_slam_s1227", "model": "3b", "frames": [6, 28], "seconds": 84.1, "s_per_frame": 3.66, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_in_slam/door_in_slam_s1227: assets/gen/upscaled/clips/door_in_slam/door_in_slam_s1227.mp4
+{"source": "clips/door_slam_dec/door_slam_dec_s1227", "model": "3b", "frames": [18, 40], "seconds": 82.4, "s_per_frame": 3.58, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_slam_dec/door_slam_dec_s1227: assets/gen/upscaled/clips/door_slam_dec/door_slam_dec_s1227.mp4
+{"source": "clips/door_slam_env/door_slam_env_s1225", "model": "3b", "frames": [3, 30], "seconds": 96.2, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_slam_env/door_slam_env_s1225: assets/gen/upscaled/clips/door_slam_env/door_slam_env_s1225.mp4
+{"source": "clips/door_slam_half/door_slam_half_s1227", "model": "3b", "frames": [6, 27], "seconds": 82.3, "s_per_frame": 3.74, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_slam_half/door_slam_half_s1227: assets/gen/upscaled/clips/door_slam_half/door_slam_half_s1227.mp4
+{"source": "clips/door_slow_dec/door_slow_dec_s1225", "model": "3b", "frames": [19, 50], "seconds": 108.5, "s_per_frame": 3.39, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/door_slow_dec/door_slow_dec_s1225", "model": "3b", "frames": [43, 73], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/door_slow_dec/door_slow_dec_s1225: assets/gen/upscaled/clips/door_slow_dec/door_slow_dec_s1225.mp4
+{"source": "clips/e_cord_l/e_cord_l_s1227", "model": "3b", "frames": [0, 23], "seconds": 85.1, "s_per_frame": 3.55, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/e_cord_l/e_cord_l_s1227: assets/gen/upscaled/clips/e_cord_l/e_cord_l_s1227.mp4
+{"source": "clips/g10_sag_l/g10_sag_l_s1225", "model": "3b", "frames": [74, 111], "seconds": 139.2, "s_per_frame": 3.66, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g10_sag_l/g10_sag_l_s1225: assets/gen/upscaled/clips/g10_sag_l/g10_sag_l_s1225.mp4
+{"source": "clips/g10_unroll/g10_unroll_s1225", "model": "3b", "frames": [0, 30], "seconds": 109.3, "s_per_frame": 3.53, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g10_unroll/g10_unroll_s1225", "model": "3b", "frames": [23, 53], "seconds": 109.2, "s_per_frame": 3.52, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g10_unroll/g10_unroll_s1225: assets/gen/upscaled/clips/g10_unroll/g10_unroll_s1225.mp4
+{"source": "clips/g11/g11_s1226", "model": "3b", "frames": [0, 37], "seconds": 140.3, "s_per_frame": 3.69, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g11/g11_s1226", "model": "3b", "frames": [30, 68], "seconds": 133.2, "s_per_frame": 3.42, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g11/g11_s1226: assets/gen/upscaled/clips/g11/g11_s1226.mp4
+{"source": "clips/g11_back/g11_back_s1226", "model": "3b", "frames": [0, 36], "seconds": 122.3, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g11_back/g11_back_s1226", "model": "3b", "frames": [29, 65], "seconds": 122.2, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g11_back/g11_back_s1226: assets/gen/upscaled/clips/g11_back/g11_back_s1226.mp4
+{"source": "clips/g12_calendar/g12_calendar_s1225", "model": "3b", "frames": [0, 43], "seconds": 144.2, "s_per_frame": 3.28, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g12_calendar/g12_calendar_s1225: assets/gen/upscaled/clips/g12_calendar/g12_calendar_s1225.mp4
+{"source": "clips/g12_van/g12_van_s1225", "model": "3b", "frames": [0, 31], "seconds": 109.2, "s_per_frame": 3.41, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g12_van/g12_van_s1225: assets/gen/upscaled/clips/g12_van/g12_van_s1225.mp4
+{"source": "clips/g1a_m/g1a_m_s1227", "model": "3b", "frames": [0, 42], "seconds": 144.5, "s_per_frame": 3.36, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1a_m/g1a_m_s1227", "model": "3b", "frames": [35, 78], "seconds": 145.2, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1a_m/g1a_m_s1227", "model": "3b", "frames": [71, 113], "seconds": 144.5, "s_per_frame": 3.36, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1a_m/g1a_m_s1227: assets/gen/upscaled/clips/g1a_m/g1a_m_s1227.mp4
+{"source": "clips/g1a_on/g1a_on_s1227", "model": "3b", "frames": [0, 48], "seconds": 159.2, "s_per_frame": 3.25, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1a_on/g1a_on_s1227: assets/gen/upscaled/clips/g1a_on/g1a_on_s1227.mp4
+{"source": "clips/g1b_l/g1b_l_s1225", "model": "3b", "frames": [0, 37], "seconds": 133.2, "s_per_frame": 3.5, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1b_l/g1b_l_s1225", "model": "3b", "frames": [30, 68], "seconds": 133.2, "s_per_frame": 3.41, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1b_l/g1b_l_s1225: assets/gen/upscaled/clips/g1b_l/g1b_l_s1225.mp4
+{"source": "clips/g1c_l/g1c_l_s1225", "model": "3b", "frames": [0, 37], "seconds": 132.5, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1c_l/g1c_l_s1225", "model": "3b", "frames": [30, 68], "seconds": 133.2, "s_per_frame": 3.42, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1c_l/g1c_l_s1225: assets/gen/upscaled/clips/g1c_l/g1c_l_s1225.mp4
+{"source": "clips/g1d_crack/g1d_crack_s1227", "model": "3b", "frames": [28, 56], "seconds": 97.1, "s_per_frame": 3.35, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1d_crack/g1d_crack_s1227: assets/gen/upscaled/clips/g1d_crack/g1d_crack_s1227.mp4
+{"source": "clips/g1d_l/g1d_l_s1225", "model": "3b", "frames": [0, 18], "seconds": 71.1, "s_per_frame": 3.74, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1d_l/g1d_l_s1225", "model": "3b", "frames": [76, 120], "seconds": 146.5, "s_per_frame": 3.25, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1d_l/g1d_l_s1225: assets/gen/upscaled/clips/g1d_l/g1d_l_s1225.mp4
+{"source": "clips/g1e_m/g1e_m_s1227", "model": "3b", "frames": [0, 45], "seconds": 158.2, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1e_m/g1e_m_s1227", "model": "3b", "frames": [38, 82], "seconds": 146.2, "s_per_frame": 3.25, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1e_m/g1e_m_s1227", "model": "3b", "frames": [75, 120], "seconds": 157.2, "s_per_frame": 3.42, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1e_m/g1e_m_s1227: assets/gen/upscaled/clips/g1e_m/g1e_m_s1227.mp4
+{"source": "clips/g1f_m/g1f_m_s1227", "model": "3b", "frames": [0, 45], "seconds": 158.2, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1f_m/g1f_m_s1227", "model": "3b", "frames": [38, 82], "seconds": 146.5, "s_per_frame": 3.25, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g1f_m/g1f_m_s1227", "model": "3b", "frames": [75, 120], "seconds": 158.2, "s_per_frame": 3.44, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g1f_m/g1f_m_s1227: assets/gen/upscaled/clips/g1f_m/g1f_m_s1227.mp4
+{"source": "clips/g2_flood/g2_flood_s1227", "model": "3b", "frames": [0, 30], "seconds": 110.2, "s_per_frame": 3.56, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_flood/g2_flood_s1227", "model": "3b", "frames": [23, 53], "seconds": 111.3, "s_per_frame": 3.59, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_flood/g2_flood_s1227: assets/gen/upscaled/clips/g2_flood/g2_flood_s1227.mp4
+{"source": "clips/g2_flood_half/g2_flood_half_s1227", "model": "3b", "frames": [0, 29], "seconds": 108.2, "s_per_frame": 3.61, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_flood_half/g2_flood_half_s1227", "model": "3b", "frames": [22, 50], "seconds": 97.1, "s_per_frame": 3.35, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_flood_half/g2_flood_half_s1227: assets/gen/upscaled/clips/g2_flood_half/g2_flood_half_s1227.mp4
+{"source": "clips/g2_flood_most/g2_flood_most_s1226", "model": "3b", "frames": [19, 49], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_flood_most/g2_flood_most_s1226", "model": "3b", "frames": [42, 72], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_flood_most/g2_flood_most_s1226: assets/gen/upscaled/clips/g2_flood_most/g2_flood_most_s1226.mp4
+{"source": "clips/g2_flood_q/g2_flood_q_s1227", "model": "3b", "frames": [0, 30], "seconds": 108.3, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_flood_q/g2_flood_q_s1227", "model": "3b", "frames": [23, 53], "seconds": 108.1, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_flood_q/g2_flood_q_s1227: assets/gen/upscaled/clips/g2_flood_q/g2_flood_q_s1227.mp4
+{"source": "clips/g2_in_flood/g2_in_flood_s1225", "model": "3b", "frames": [9, 40], "seconds": 108.4, "s_per_frame": 3.39, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_in_flood/g2_in_flood_s1225", "model": "3b", "frames": [33, 63], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_in_flood/g2_in_flood_s1225: assets/gen/upscaled/clips/g2_in_flood/g2_in_flood_s1225.mp4
+{"source": "clips/g2_slow/g2_slow_s1227", "model": "3b", "frames": [29, 61], "seconds": 109.2, "s_per_frame": 3.31, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_slow/g2_slow_s1227", "model": "3b", "frames": [54, 86], "seconds": 109.2, "s_per_frame": 3.31, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_slow/g2_slow_s1227: assets/gen/upscaled/clips/g2_slow/g2_slow_s1227.mp4
+{"source": "clips/g2_spill/g2_spill_s1225", "model": "3b", "frames": [0, 30], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g2_spill/g2_spill_s1225", "model": "3b", "frames": [23, 53], "seconds": 108.2, "s_per_frame": 3.49, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g2_spill/g2_spill_s1225: assets/gen/upscaled/clips/g2_spill/g2_spill_s1225.mp4
+{"source": "clips/g3_drift/g3_drift_s1225", "model": "3b", "frames": [0, 37], "seconds": 132.2, "s_per_frame": 3.48, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g3_drift/g3_drift_s1225", "model": "3b", "frames": [30, 66], "seconds": 121.2, "s_per_frame": 3.28, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g3_drift/g3_drift_s1225: assets/gen/upscaled/clips/g3_drift/g3_drift_s1225.mp4
+{"source": "clips/g3_heap/g3_heap_s1225", "model": "3b", "frames": [0, 36], "seconds": 122.2, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g3_heap/g3_heap_s1225", "model": "3b", "frames": [29, 65], "seconds": 122.2, "s_per_frame": 3.3, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g3_heap/g3_heap_s1225: assets/gen/upscaled/clips/g3_heap/g3_heap_s1225.mp4
+{"source": "clips/g3_maint_2/g3_maint_2_s1225", "model": "3b", "frames": [4, 36], "seconds": 110.2, "s_per_frame": 3.34, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/g3_maint_2/g3_maint_2_s1225", "model": "3b", "frames": [29, 61], "seconds": 109.5, "s_per_frame": 3.32, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+clips/g3_maint_2/g3_maint_2_s1225: assets/gen/upscaled/clips/g3_maint_2/g3_maint_2_s1225.mp4
+{"source": "clips/g3_pilot_2/g3_pilot_2_s1227", "model": "3b", "frames": [6, 43], "seconds": 132.3, "s_per_frame": 3.48, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+Traceback (most recent call last):
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/upscale_sources.py", line 306, in <module>
+    main()
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/upscale_sources.py", line 299, in main
+    run_piece(key, e, a, b, log)
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/upscale_sources.py", line 198, in run_piece
+    outs, secs = cc.run(graph(name, model, f"twelve-months/upscaled/{flat}/{model}_{a:05d}"), timeout=7200)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/comfy_client.py", line 46, in run
+    hist = json.loads(_req(f"/history/{pid}"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/comfy_client.py", line 17, in _req
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 1386, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+Stopped at this stage (exit 1)
+Memory: lowest available 11.2 GB, peak swap 7.8 GB, peak VRAM 18.9 GB
+After stop: 35647 MB available
+Power, whole run: 16424 s; GPU 1128.675 Wh, mean 247.4 W, peak 582.85 W, peak 18289.0 MiB; UPS 1830.2 Wh, mean 408.5 W, peak 864.0 W, ONLINE, 166 failed
+  stage 1: 16410 s; GPU 1128.452 Wh, mean 247.6 W, peak 582.85 W, peak 18289.0 MiB; UPS 1829.382 Wh, mean 408.7 W, peak 864.0 W, ONLINE, 166 failed

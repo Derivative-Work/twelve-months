@@ -6,8 +6,8 @@ sweat).
 config/upscale_keep.json: {"<source key>": [{"what": ..., "frame": f, "box": [x0, y0, x1, y1], "running": bool,
 "static": bool, "clear": bool, "frames": [a, b]}]}, the box in the source's own pixels at clip frame f ("static": the
 same box in every frame, for where a mark turns away and a template loses it; "clear": a dark mark on a pale surface,
-a stray letter, taken out of the source's frame first: the pixels 80 grey levels under the box's median, grown by 2
-px, inpainted (OpenCV's Telea, radius 3), so the Lanczos there shows the surface blank). Else the box is followed through the clip by
+a stray letter, taken out of the source's frame first: the pixels "dark" grey levels under the box's median (80 by
+default), grown by 2 px, inpainted (OpenCV's Telea, radius 3), so the Lanczos there shows the surface blank). Else the box is followed through the clip by
 template matching on the source (its own frames, grey; normalised cross-correlation within 24 px a frame of its last
 place, outward from f; the template the box at f, or with "running" the box as matched in the frame before, for a
 thing that turns), and inside it, feathered over 12 px at x2, in clip frames a to b (all by default), each frame of
@@ -94,7 +94,7 @@ def keep(key, spots):
         if s.get("clear"):
             for k, (x0, y0, x1, y1, _) in t.items():
                 g = grey[k][y0:y1, x0:x1]
-                m = cv2.dilate((g < np.median(g) - 80).astype(np.uint8), np.ones((5, 5), np.uint8))
+                m = cv2.dilate((g < np.median(g) - s.get("dark", 80)).astype(np.uint8), np.ones((5, 5), np.uint8))
                 frames[k][y0:y1, x0:x1] = cv2.inpaint(np.ascontiguousarray(frames[k][y0:y1, x0:x1]), m, 3,
                                                       cv2.INPAINT_TELEA)
         low = min(t.values(), key=lambda v: v[4])

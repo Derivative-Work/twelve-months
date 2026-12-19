@@ -3638,3 +3638,41 @@ Decisions 36; AI changes 3. The batch (`m6_upscale`) still running.
 
 **Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py <source>` for each, about 25 s each (CPU);
 `scripts/upscale_review.py` (about 1 min).
+
+## 72. 2026-12-19 — M6: the batch stopped by a GPU timeout; the 7B tested on the 3B's failures and made the model for every source; the batch run again; the van's letters cleared (GPU: SeedVR2; CPU)
+
+Decisions 37.
+
+- **The batch stopped** at 06:04 (`m6_upscale`, 4 h 34 min): in a piece of `g3_pilot_2`, CUDA_ERROR_LAUNCH_TIMEOUT in
+  SeedVR2's colour transfer (`_lab_color_transfer_on_vae_device`), the kernel's "RC watchdog: GPU is probably locked",
+  Xid 8; ComfyUI aborted and the client's connection was reset. The card drives the desktop, so the driver's watchdog
+  stops a kernel that runs too long; the GPU came back by itself (idle, 271 MiB). 48 pieces of 7B and 129 of 3B done,
+  41 of the 3B's sources assembled. Power, the whole run: UPS 1,830.2 Wh, GPU 1,128.7 Wh, 16,424 s
+  (`log/render_logs/m6_upscale_power.json`).
+- **The 7B tested on the 3B's failures** (`scripts/upscale_sources.py`, two new flags: `--model` for the sources
+  chosen, `--no-assemble` for their pieces only, even where the source's file exists): `scripts/comfy_batch.sh
+  m6_upscale_door7b '.venv/bin/python -I scripts/upscale_sources.py --only door_slam_half c1_v01_m --model 7b_sharp
+  --no-assemble'`, 3 pieces, 430 s, UPS 46.7 Wh. Lanczos | 3B | 7B at the door's rail, the siding's smudge and the
+  badge: the 7B leaves all three as the clip had them, no letters; detail x1.36 (`door_slam_half` frame 16) and x1.42
+  (`c1_v01_m` frame 23) over Lanczos, the 3B's x1.7; the 7B's mean colour difference from Lanczos 3.2 to 3.6, the 3B's
+  4.6 to 4.8; 3.32 to 3.87 s a frame, the 3B's 3.3 to 3.5.
+- **The 7B for every source** (`config/upscale.json`: `default` 7b_sharp; the script's docstring): the 3B's 41
+  sources moved to `archive/upscaled/3b/` (their files and sidecars), the 11 mended ones' kept files and records to
+  `archive/upscaled/3b_kept/`; their SeedVR2 frames stay in `assets/gen/upscaled/_frames/<key>/3b/`.
+- **The batch again:** `scripts/comfy_batch.sh m6_upscale_7b '.venv/bin/python -I scripts/upscale_sources.py' >
+  log/render_logs/m6_upscale_7b.out`, from 06:14: the 16 sources the 7B had made are skipped, the 88 others made (two
+  pieces of `c1_v01_m` and one of `door_slam_half` from the test). About 4.9 h.
+- **Reviewed on the 3B's files before the switch** (05:22 group; what carries over is checked again on the 7B's):
+  - The calendar (`g12_calendar`): the 3B drew the 720p's faint marks as wrong digits and the weekdays as glyphs;
+    the lettering's paper (a grey closing of 22 px at x2) wipes them inside the quad: the page lettered at 1440p
+    clean and right (the cut's `cut_fx.Lettering` on the upscaled frame, frames 21 and 42).
+  - The banners: the unrolled one blank; the sagging one's grime as creases and dirt, no letters.
+  - The van (`g12_van`, TM67): letters on its rear post, "EXL", faint in the clip since it was made (grey 57 to 88 on
+    105), crisp in the 3B; its three lit marker lights with shapes drawn in them. Cleared and kept
+    (`config/upscale_keep.json`; `scripts/upscale_keep.py`'s new "dark", the threshold under the box's median, 15
+    here); to be done again on the 7B's file.
+  - The cord's outlet and plug, the boxes, the buyer's door (paint wear), the tree's lanterns (blank), the snow: as
+    the clip had them.
+
+**Runs:** the two batches above; `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/g12_van/g12_van_s1225`
+(CPU, then archived with the 3B's).

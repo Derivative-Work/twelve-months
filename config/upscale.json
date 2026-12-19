@@ -1,5 +1,5 @@
 {
-  "_doc": "scripts/upscale_sources.py: every source the release's picture reads, upscaled x2 with SeedVR2 before any effect (production log 68; human interventions 55; decisions 35). 3B by default (the sharper: production log 67); the 7B sharp model, faithful to faces, for sources listed in 7b_sharp (path prefixes under assets/gen/). vae_tile: VAEEncodeTiled and VAEDecodeTiled's; chunk_overlap: latent frames shared by SeedVR2's temporal chunks, cross-faded at the merge (the test's chunks shared none). Runs of the cut's frames: gaps up to join frames filled, margin frames added each side, cut into pieces of segment frames (the test's 49: RAM) overlapping by overlap frames, cross-faded.",
+  "_doc": "scripts/upscale_sources.py: every source the release's picture reads, upscaled x2 with SeedVR2 before any effect (production log 68; human interventions 55; decisions 35). The 7B sharp model for every source (production log 72; decisions 36: the 3B drew letters and patterns into blurred marks, the 7B at the same speed did not); 3B was the default until then, and 7b_sharp (path prefixes under assets/gen/) the sources that had the 7B from the start. vae_tile: VAEEncodeTiled and VAEDecodeTiled's; chunk_overlap: latent frames shared by SeedVR2's temporal chunks, cross-faded at the merge (the test's chunks shared none). Runs of the cut's frames: gaps up to join frames filled, margin frames added each side, cut into pieces of segment frames (the test's 49: RAM) overlapping by overlap frames, cross-faded.",
   "factor": 2,
   "dir": "assets/gen/upscaled",
   "models": {
@@ -7,7 +7,7 @@
     "7b_sharp": "seedvr2_7b_sharp_int8_convrot.safetensors"
   },
   "vae": "seedvr2_ema_vae_fp16.safetensors",
-  "default": "3b",
+  "default": "7b_sharp",
   "7b_sharp": [
     "lipsync/",
     "clips/tm52_shush/",

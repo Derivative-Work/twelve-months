@@ -26,6 +26,12 @@
  "clips/door_slam_half/door_slam_half_s1227": [
   {"what": "a letter-like mark (a J) on an envelope in the pile, in the clip since it was made; cleared", "static": true, "clear": true, "frame": 16, "box": [680, 565, 712, 590]}
  ],
+ "clips/g12_van/g12_van_s1225": [
+  {"what": "letters on the van's rear post (EXL), faint in the clip since it was made, crisp in the 3B; cleared", "static": true, "clear": true, "dark": 15, "frame": 15, "box": [316, 221, 330, 231]},
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [330, 200, 350, 219]},
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [451, 219, 471, 237]},
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [519, 229, 539, 247]}
+ ],
  "clips/door_burst_dec/door_burst_dec_s1225": [
   {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 23, "box": [633, 302, 789, 557]}
  ]

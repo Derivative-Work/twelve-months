@@ -712,3 +712,15 @@ in `archive/upscaled/`. Before | after crops: `review/m6/upscale_sources/keep/`.
   this; the review is by eye: the place in each source where the upscaler added the most detail, every lettered
   surface, and every small prop that could take a letter (caps, pins, boxes, envelopes, plates, dials, the van, the
   pages), at 100%.
+
+## 37. 2026-12-19 — The 7B for every source, the 3B set aside (agent)
+
+Decisions 35 gave the 3B the sets and the B-roll, as the sharper on branches, siding and wires (production log 67),
+and the 7B sharp the faces. The 3B then drew letters into the pilot's cap badge, a print into the shirt's sweat, and a
+line of script into a door's grime (decisions 36, production log 71). The 7B on the same pieces (production log 72):
+the badge a blur, the grime grime, the siding's smudge a smudge, at x1.36 to x1.42 Lanczos's detail where the 3B gave
+x1.7, and at the same speed (3.4 s a frame: the VAE takes most of the time, not the model). So every source is
+upscaled with the 7B sharp, the 3B's 41 finished sources made again (about 4.9 h of the GPU; the release still this
+evening). The 3B's files are kept in `archive/upscaled/3b/` and, as mended, `3b_kept/`. Every place decisions 36 kept
+at Lanczos is looked at again in the 7B's files: what the 7B leaves as the clip had it stays upscaled; marks the clip
+itself carries (the envelope's J, the van's letters) are still cleared.

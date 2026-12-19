@@ -5,9 +5,11 @@ Which frames: the cut's own (config/release.json, through scripts/rough_cut.py):
 in runs (gaps of up to "join" frames filled), widened by "margin" frames each side and cut into pieces of "segment"
 frames that overlap by "overlap" frames, cross-faded where they overlap. A clean loop's source is its pick (the loop's
 clean ranges), so the loop is made again from the upscaled pick; a freeze is its one frame; a still is one frame.
-Which model (config/upscale.json): SeedVR2 3B by default, the sharper (production log 67: branches, siding, the
-lanterns' wires, window bars); the 7B "sharp" model, closer to its source, for the lip-synced verses and the B-roll
-with faces in it (the 3B drew wrinkles and lettering-like marks on faces).
+Which model (config/upscale.json): the 7B "sharp" model, closer to its source, for every source (production log 72;
+decisions 36). The 3B (the sharper on branches, siding, the lanterns' wires, window bars: production log 67) was the
+default for the sets and the B-roll until it drew letters into a cap's badge and a door's grime and a print into the
+shirt's sweat; the 7B, as fast (the VAE takes most of the time), left them as they were. Its 3B files are in
+archive/upscaled/3b/ (and 3b_kept/, those scripts/upscale_keep.py had mended).
 The graph: ComfyUI's own nodes in the graph of its template "Upscale Video (SeedVR2 3B Int8)", as in
 scripts/upscale_test.py, with the VAE's tiles and the temporal chunks' overlap from the config.
 Out, beside the source's path under assets/gen/ (renders/ for files the cut makes): assets/gen/upscaled/<path>.mp4,
@@ -17,7 +19,8 @@ copied) out of ComfyUI's output folder into assets/gen/upscaled/_frames/<key>/<m
 one folder a piece. Resumable: a source whose .mp4 exists is skipped, and a piece whose PNGs are all there is not run
 again.
 
-Usage: .venv/bin/python -I scripts/upscale_sources.py [--list] [--probe] [--only <path part> ...]
+Usage: .venv/bin/python -I scripts/upscale_sources.py [--list] [--probe] [--only <path part> ...] [--model <model>]
+       [--no-assemble]
        (inside scripts/comfy_batch.sh; --list needs no server)
 """
 import argparse
@@ -262,10 +265,16 @@ def main():
     ap.add_argument("--probe", action="store_true",
                     help="one 49-frame piece of verse 5 (frames 40-88, as the test's), into _probe/")
     ap.add_argument("--only", nargs="*", default=[], help="only sources whose path contains one of these")
+    ap.add_argument("--model", help="this model for the sources chosen, not the config's (a test: production log 72)")
+    ap.add_argument("--no-assemble", action="store_true",
+                    help="the pieces only, into _frames/<source>/<model>/, even where the source's file exists")
     args = ap.parse_args()
     srcs = plan()
     if args.only:
         srcs = {k: v for k, v in srcs.items() if any(o in k for o in args.only)}
+    if args.model:
+        for e in srcs.values():
+            e["model"] = args.model
     if args.list:
         tot = 0
         for k, e in sorted(srcs.items(), key=lambda kv: (kv[1]["model"], kv[0])):
@@ -289,7 +298,7 @@ def main():
     last = None
     for key in order:
         e = srcs[key]
-        if (OUT / f"{key}.{'png' if e['kind'] == 'still' else 'mp4'}").exists():
+        if not args.no_assemble and (OUT / f"{key}.{'png' if e['kind'] == 'still' else 'mp4'}").exists():
             print(f"{key}: exists, skipped", flush=True)
             continue
         if last and e["model"] != last:
@@ -297,7 +306,8 @@ def main():
         last = e["model"]
         for a, b in e["pieces"]:
             run_piece(key, e, a, b, log)
-        assemble(key, e)
+        if not args.no_assemble:
+            assemble(key, e)
     cc.free()
     print(f"{len(log)} pieces run, {sum(r['seconds'] for r in log) / 3600:.2f} h", flush=True)
 

@@ -1,0 +1,56 @@
+{
+  "name": "m6_upscale_door7b",
+  "run": {
+    "window": [
+      "2026-12-19T06:05:50-05:00",
+      "2026-12-19T06:13:01-05:00"
+    ],
+    "seconds": 430.3,
+    "gpu": {
+      "energy_wh": 29.378,
+      "samples": 431,
+      "peak_power_w": 579.27,
+      "mean_power_w": 245.3,
+      "peak_mem_mib": 19217.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 46.65,
+      "samples": 275,
+      "failed_samples": 7,
+      "peak_power_w": 765.0,
+      "mean_power_w": 421.7,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T06:06:00-05:00",
+        "2026-12-19T06:12:52-05:00"
+      ],
+      "seconds": 412.0,
+      "gpu": {
+        "energy_wh": 29.055,
+        "samples": 411,
+        "peak_power_w": 579.27,
+        "mean_power_w": 254.5,
+        "peak_mem_mib": 19217.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 46.156,
+        "samples": 272,
+        "failed_samples": 5,
+        "peak_power_w": 765.0,
+        "mean_power_w": 424.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/upscale_sources.py --only door_slam_half c1_v01_m --model 7b_sharp --no-assemble"
+    }
+  ]
+}

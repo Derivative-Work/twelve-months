@@ -1,0 +1,9 @@
+=== 06:06:00 .venv/bin/python -I scripts/upscale_sources.py --only door_slam_half c1_v01_m --model 7b_sharp --no-assemble
+{"source": "clips/c1_v01_m/c1_v01_m_s1225", "model": "7b_sharp", "frames": [0, 47], "seconds": 161.2, "s_per_frame": 3.36, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/c1_v01_m/c1_v01_m_s1225", "model": "7b_sharp", "frames": [40, 88], "seconds": 162.4, "s_per_frame": 3.32, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+{"source": "clips/door_slam_half/door_slam_half_s1227", "model": "7b_sharp", "frames": [6, 27], "seconds": 85.1, "s_per_frame": 3.87, "size": [1280, 736], "seed": 1225, "vae_tile": {"tile_size": 1536, "overlap": 128, "temporal_size": 64, "temporal_overlap": 8}, "chunk_overlap": 2}
+3 pieces run, 0.11 h
+Memory: lowest available 15.3 GB, peak swap 5.9 GB, peak VRAM 17.0 GB
+After stop: 35621 MB available
+Power, whole run: 430 s; GPU 29.378 Wh, mean 245.3 W, peak 579.27 W, peak 19217.0 MiB; UPS 46.65 Wh, mean 421.7 W, peak 765.0 W, ONLINE, 7 failed
+  stage 1: 412 s; GPU 29.055 Wh, mean 254.5 W, peak 579.27 W, peak 19217.0 MiB; UPS 46.156 Wh, mean 424.6 W, peak 765.0 W, ONLINE, 5 failed
