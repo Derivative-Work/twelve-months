@@ -1,6 +1,6 @@
 """The release's words off screen, from the configs the cards come from (production log 66):
 
-- docs/release/youtube_description.txt: the video's description for YouTube (plain text, at most 5,000 characters,
+- docs/youtube_description.txt: the video's description for YouTube (plain text, at most 5,000 characters,
   no angle brackets): what it is, who made it, the chapters (from config/release.json), the notes the M6 audits asked
   for (config/closing_cards.json "description"), what the set stands for ("set"), the tools, the main sources, and a
   link to the full list.
@@ -64,7 +64,7 @@ D += ["SOURCES",
 D += ["Video: CC BY-NC-SA 4.0. Code, prompts and logs: " + REPO]
 text = "\n".join(D) + "\n"
 bad = [ch for ch in "<>" if ch in text]
-out = Path("docs/release/youtube_description.txt")
+out = Path("docs/youtube_description.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(text)
 print(f"{out}: {len(text)} characters (YouTube: 5,000 at most){' ANGLE BRACKETS' if bad else ''}; "

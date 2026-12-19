@@ -591,7 +591,7 @@ Human interventions 52; production log 66.
   and the end cards keep their rough-cut form; the closing cards play without wind. No move to Remotion: the cards
   stay in Pillow, in the faces the human approved.
 - **One second of black** after the last card blows away.
-- **The description** (`docs/release/youtube_description.txt`, from `scripts/description.py`): under YouTube's
+- **The description** (`docs/youtube_description.txt`, from `scripts/description.py`): under YouTube's
   5,000 characters, so the full list of sources goes to `docs/sources.md` in the repo, linked from it (the repo is
   private: it has to be public for the link to work). The Ballmer note in `config/closing_cards.json` keeps only the
   creator's dates; the set's line on the chant already says the rest. January's verse (9.4 s) shares the first

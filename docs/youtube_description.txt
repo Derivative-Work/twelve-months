@@ -1,0 +1,51 @@
+A cumulative carol about GitHub’s 2026: each verse a month, each gift a reliability incident from GitHub’s own availability reports, sung to “The Twelve Days of Christmas”.
+
+AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:16 says how.
+
+0:00 Intro and January
+0:19 February
+0:31 March
+0:45 April
+1:01 May
+1:22 June
+1:46 July
+1:57 August
+2:37 September
+2:59 October
+3:37 November
+3:49 December
+4:45 End cards
+4:55 Credits, disclosure and fairness
+
+NOTES
+• The month cards count the incidents in GitHub’s monthly availability reports, not every status-page event.
+• Aug 17’s length: 7 hours 47 minutes is GitHub’s CTO’s figure; the August report gives 7 hours 35 minutes for the incident and about 6 hours 44 minutes of impact.
+• “Eleven still migrating” is 151 production services less the 140 in Azure Central US on Nov 9; GitHub has published no newer count. Its MySQL migration is a separate count: 46 of 51 primaries in Azure by Dec 9.
+• The storm’s “Agents!” is the song’s image, not GitHub’s finding: GitHub traced the retry storm to a client retry bug, and the outage to capacity.
+• The four “mitigated” updates frozen after “a-fail-” are on GitHub’s status page for the Nov 25 afternoon incident.
+• The cast is selective: Copilot also offers models from xAI, Moonshot AI and Microsoft itself. The carolers’ ages, looks and clothes are casting choices, not claims about anyone who makes or uses these tools.
+• A carol of reported incidents, not twelve months of total outage.
+• The creator accepted a Microsoft offer while Steve Ballmer was CEO and started after he stepped down in February 2014.
+• The reviewers’ makers: Microsoft owns GitHub, makes Copilot, runs Azure and invests in OpenAI and Anthropic; OpenAI’s ChatGPT and Codex compete with Copilot, and Microsoft is a major investor in OpenAI; Google’s Gemini competes with Copilot, and Google invests in Anthropic.
+• The review: Copilot read the script, the cards and their sources with web access; ChatGPT did too and then watched a rough cut; Gemini read them without web access and then watched it. None of them heard or saw the final cut.
+
+THE SET
+• The old house's sign, SOLD 2018: Microsoft bought GitHub; the acquisition closed in October 2018 (a $7.5 billion stock deal).
+• The parcel shed's sign, SOLD 2020: GitHub agreed to buy npm, the JavaScript package registry, in March 2020 and closed in April.
+• The community hall's plaque, PLATINUM MEMBER 2016: Microsoft joined the Linux Foundation as a Platinum member on Nov 16, 2016. In 2001, Steve Ballmer had called Linux a "cancer."
+• The pear tree's nursery tag, Planted June 2021 · technical preview; the aside "(planted twenty twenty-one)": GitHub launched Copilot as a technical preview on June 29, 2021, powered by OpenAI's Codex. The tag marks Copilot's preview, not the birth of AI coding.
+• The tree's roots under the old house: OpenAI said Codex was trained on billions of lines of public source code, including code in public GitHub repositories.
+• An orange extension cord from the neighbour's house into the old house, from June on: Business Insider reported in June that GitHub, short of Azure capacity, sourced compute elsewhere, reportedly from AWS; Microsoft spoke of a multi-cloud strategy and declined to discuss AWS.
+• The shouts "FIVE HUNDREDS!" and "Developers!"; a sweat-darkened dress shirt on a hook inside the door, never worn: HTTP 5xx codes are server errors. The chant echoes Steve Ballmer, Microsoft's CEO from 2000 to 2014, at a Microsoft event (sources date it 2000, 2001 or 2006); he later called it a call to action. He left in February 2014, before the purchases above. He never appears.
+• The coda, "We won't go until we get some (more) uptime": From "We Wish You a Merry Christmas" (traditional). After Aug 17, users weighed alternatives and found few.
+
+MADE WITH
+Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Made on the creator’s own RTX 5090.
+The lead caroler is a recast of Claudia, an open character by anabology (claudia.gallery).
+
+SOURCES
+Every card’s source, with links: https://github.com/Derivative-Work/twelve-months/blob/main/docs/sources.md
+Status-page method (Apr 17): https://github.blog/news-insights/company-news/bringing-more-transparency-to-githubs-status-page/
+The Aug 17 outage: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
+
+Video: CC BY-NC-SA 4.0. Code, prompts and logs: https://github.com/Derivative-Work/twelve-months

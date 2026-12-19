@@ -3385,7 +3385,7 @@ Human interventions 52; decisions 33.
   BT.601 the channels part: the matrix is right); frames at 1080p of the title, a month card, a fact card, TM65's
   words, TM29, TM74, TM75's tag, an end card, the credit and the last card; the last card gone by 414.6 s and the last
   25 frames black.
-- **The description and the sources** (`.venv/bin/python -I scripts/description.py`): `docs/release/youtube_description.txt`
+- **The description and the sources** (`.venv/bin/python -I scripts/description.py`): `docs/youtube_description.txt`
   (4,865 characters, 4,954 bytes; 14 chapters from the cut; the notes, the set, the tools, three links and the
   repo's) and `docs/sources.md` (154 lines, 63 links: the fact cards, the cards on black, the end cards, the closing
   cards, the notes, the set). The Ballmer note trimmed to the creator's dates (`config/closing_cards.json`).
