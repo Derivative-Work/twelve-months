@@ -1,0 +1,35 @@
+{
+ "file": "assets/gen/clips/door_in_burst/door_in_burst_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 49,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   9,
+   46
+  ]
+ ],
+ "events": [
+  "TM60",
+  "TM60",
+  "TM60",
+  "TM60"
+ ],
+ "cut_frames": 30,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

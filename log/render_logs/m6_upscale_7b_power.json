@@ -1,0 +1,56 @@
+{
+  "name": "m6_upscale_7b",
+  "run": {
+    "window": [
+      "2026-12-19T06:14:25-05:00",
+      "2026-12-19T11:22:16-05:00"
+    ],
+    "seconds": 18471.1,
+    "gpu": {
+      "energy_wh": 1280.436,
+      "samples": 18457,
+      "peak_power_w": 582.98,
+      "mean_power_w": 249.5,
+      "peak_mem_mib": 19473.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 2061.761,
+      "samples": 17428,
+      "failed_samples": 176,
+      "peak_power_w": 855.0,
+      "mean_power_w": 404.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T06:14:33-05:00",
+        "2026-12-19T11:22:07-05:00"
+      ],
+      "seconds": 18454.0,
+      "gpu": {
+        "energy_wh": 1280.027,
+        "samples": 18439,
+        "peak_power_w": 582.98,
+        "mean_power_w": 249.7,
+        "peak_mem_mib": 19473.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 2061.009,
+        "samples": 17423,
+        "failed_samples": 175,
+        "peak_power_w": 855.0,
+        "mean_power_w": 404.5,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/upscale_sources.py"
+    }
+  ]
+}

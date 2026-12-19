@@ -1,0 +1,36 @@
+{
+ "file": "assets/gen/clips/g2_in_flood/g2_in_flood_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 73,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   9,
+   40
+  ],
+  [
+   33,
+   63
+  ]
+ ],
+ "events": [
+  "TM19"
+ ],
+ "cut_frames": 47,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

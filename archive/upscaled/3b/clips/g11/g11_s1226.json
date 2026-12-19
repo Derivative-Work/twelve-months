@@ -1,0 +1,36 @@
+{
+ "file": "assets/gen/clips/g11/g11_s1226.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 161,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   37
+  ],
+  [
+   30,
+   68
+  ]
+ ],
+ "events": [
+  "TM63"
+ ],
+ "cut_frames": 65,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

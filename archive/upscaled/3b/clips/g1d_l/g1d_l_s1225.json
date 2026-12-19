@@ -1,0 +1,41 @@
+{
+ "file": "assets/gen/clips/g1d_l/g1d_l_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 121,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   18
+  ],
+  [
+   76,
+   120
+  ]
+ ],
+ "events": [
+  "TM38",
+  "TM38",
+  "TM38",
+  "TM38",
+  "TM38",
+  "TM38"
+ ],
+ "cut_frames": 56,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

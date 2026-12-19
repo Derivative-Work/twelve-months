@@ -1,0 +1,36 @@
+{
+ "file": "assets/gen/clips/g3_maint_2/g3_maint_2_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 73,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   4,
+   36
+  ],
+  [
+   29,
+   61
+  ]
+ ],
+ "events": [
+  "TM53"
+ ],
+ "cut_frames": 50,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "file": "assets/gen/clips/e_cord_l/e_cord_l_s1227.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 121,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   23
+  ]
+ ],
+ "events": [
+  "TM20"
+ ],
+ "cut_frames": 20,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

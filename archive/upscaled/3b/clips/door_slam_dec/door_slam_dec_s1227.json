@@ -1,0 +1,33 @@
+{
+ "file": "assets/gen/clips/door_slam_dec/door_slam_dec_s1227.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 49,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   18,
+   40
+  ]
+ ],
+ "events": [
+  "TM70",
+  "TM70"
+ ],
+ "cut_frames": 15,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

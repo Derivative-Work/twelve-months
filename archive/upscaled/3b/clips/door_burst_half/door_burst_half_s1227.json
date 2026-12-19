@@ -1,0 +1,34 @@
+{
+ "file": "assets/gen/clips/door_burst_half/door_burst_half_s1227.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 49,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   5,
+   30
+  ]
+ ],
+ "events": [
+  "TM51",
+  "TM51",
+  "TM51"
+ ],
+ "cut_frames": 18,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "file": "assets/gen/clips/g10_unroll/g10_unroll_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 73,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   30
+  ],
+  [
+   23,
+   53
+  ]
+ ],
+ "events": [
+  "TM56"
+ ],
+ "cut_frames": 50,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

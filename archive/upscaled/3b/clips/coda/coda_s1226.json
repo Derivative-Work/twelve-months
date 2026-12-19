@@ -1,0 +1,45 @@
+{
+ "file": "assets/gen/clips/coda/coda_s1226.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 161,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   38
+  ],
+  [
+   31,
+   69
+  ],
+  [
+   62,
+   100
+  ],
+  [
+   93,
+   131
+  ]
+ ],
+ "events": [
+  "TM76",
+  "TM79"
+ ],
+ "cut_frames": 127,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

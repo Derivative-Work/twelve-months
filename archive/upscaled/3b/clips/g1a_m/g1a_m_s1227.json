@@ -1,0 +1,40 @@
+{
+ "file": "assets/gen/clips/g1a_m/g1a_m_s1227.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 121,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   0,
+   42
+  ],
+  [
+   35,
+   78
+  ],
+  [
+   71,
+   113
+  ]
+ ],
+ "events": [
+  "TM07"
+ ],
+ "cut_frames": 110,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

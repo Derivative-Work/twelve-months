@@ -1,0 +1,33 @@
+{
+ "file": "assets/gen/clips/door_bang_env/door_bang_env_s1225.mp4",
+ "kind": "clip",
+ "model": "3b",
+ "n": 49,
+ "size": [
+  1280,
+  736
+ ],
+ "pieces": [
+  [
+   4,
+   48
+  ]
+ ],
+ "events": [
+  "TM24",
+  "TM24"
+ ],
+ "cut_frames": 41,
+ "graph": {
+  "vae_tile": {
+   "tile_size": 1536,
+   "overlap": 128,
+   "temporal_size": 64,
+   "temporal_overlap": 8
+  },
+  "chunk_overlap": 2,
+  "color": "lab",
+  "seed": 1225,
+  "factor": 2
+ }
+}

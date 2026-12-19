@@ -3737,3 +3737,35 @@ Decisions 36 and 37.
 
 **Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/g3_slot_2/g3_slot_2_s1227`; the review's
 `kept()` (`review/m6/upscale_sources/keep/g3_slot_2_s1227_{0,1,2}.jpg`); scratch tests of the clearing.
+
+## 75. 2026-12-19 — M6: the 7B batch done; the last shots reviewed, the shirt in the dark hall kept at Lanczos; every face checked again (CPU)
+
+Decisions 36 and 37.
+
+- **The batch** (`m6_upscale_7b`, production log 72): 143 pieces, 06:14 to 11:22, 18,471 s (4.95 h of pieces),
+  none failed. GPU 1,280.4 Wh (mean 249.5 W, peak 583 W, peak 19,473 MiB); the machine at the wall (UPS) 2,061.8 Wh
+  (mean 404.4 W, peak 855 W; 176 readings missed and bridged); available RAM never under 12.8 GB, swap unchanged
+  at 6.0 GB; ComfyUI stopped by its PID, 35.4 GB available after. `log/render_logs/m6_upscale_7b.*`.
+- **The upscale's power in all**, for the power card (TM84a): the 3B batch stopped by the GPU timeout
+  (`m6_upscale`, 16,424 s, UPS 1,830.2 Wh), the 7B test (`m6_upscale_door7b`, 430 s, 46.7 Wh), this batch, and the
+  earlier tests and probes: 8 runs, 10:25, 4.16 kWh (`scripts/power_card.py`, every run matching `^m6_upscale`; in
+  rc5's entry).
+- **The shirt in the dark hall** (`shirt_dark` s1225, TM42; Lanczos | 7B at 100% of 1440p, frame 9): the 7B
+  sharpens the damp patches' mottle and makes the clip's few faint brownish specks on the chest and down the front
+  crisp, and crisp they read as spatter. The shirt must read as sweat (blue damp patches), so it is kept at Lanczos,
+  as in the 720p cut: a static box over the whole shirt (`config/upscale_keep.json`; the shirt moves under 1 grey
+  level over the frames used). `shirt_lit_m` (frame 22, the shirt swinging): the 7B the same as Lanczos, the patches
+  sweat; left at 7B.
+- **The last shots:** `tm05_arrive_2` (backs only; the cap's leather and the branches sharper), `n_04_l`, `shed`,
+  `street_l`, `tm71_tilt`, `w_lit_l`, `w_rev_banner_l`, `w_rev_l` and the still `set_old_house_dark`: as the clips
+  had them; the signs, tag and banner blank.
+- **The review** (`scripts/upscale_review.py`, 2:12, 0.66 GB at most): 103 sources measured (the 19 kept places
+  listed apart), no marks; detail over Lanczos x1.08 to x1.71, median x1.36. The 26 sheets of what changed most:
+  fabric, bark, frost and snow more textured, no letters or marks drawn. The 14 lettered surfaces at 7B: blank. The
+  13 face sheets (each sung verse, Lanczos | 7B): the same people, a little crisper, no new likeness.
+- The cite in the TM12 envelopes' records read "production log 2263" (a line number): now "production log 44", in
+  `config/upscale_keep.json` and `review.md`.
+
+**Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/shirt_dark/shirt_dark_s1225`;
+`/usr/bin/time -v nice .venv/bin/python -I scripts/upscale_review.py > log/render_logs/m6_upscale_review.out`;
+`scripts/manifest.sh` (15,937 files).
