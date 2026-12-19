@@ -1,0 +1,9 @@
+=== 01:01:51 .venv/bin/python -I scripts/upscale_compare.py
+v05_open: review/m6/upscale_test/v05_open_f25.png, review/m6/upscale_test/v05_open.mp4 (49 frames)
+v11_open: review/m6/upscale_test/v11_open_f25.png, review/m6/upscale_test/v11_open.mp4 (49 frames)
+g1f_m: review/m6/upscale_test/g1f_m_f25.png, review/m6/upscale_test/g1f_m.mp4 (49 frames)
+street_l: review/m6/upscale_test/street_l_f25.png, review/m6/upscale_test/street_l.mp4 (49 frames)
+review/m6/upscale_test/sheet.jpg
+Memory: lowest available 34.0 GB, peak swap 4.5 GB, peak VRAM 0.3 GB
+Power, whole run: 56 s; GPU 0.247 Wh, mean 15.9 W, peak 16.84 W, peak 271.0 MiB; UPS 2.311 Wh, mean 148.6 W, peak 270.0 W, ONLINE
+  stage 1: 50 s; GPU 0.216 Wh, mean 15.9 W, peak 16.84 W, peak 271.0 MiB; UPS 1.989 Wh, mean 149.0 W, peak 270.0 W, ONLINE

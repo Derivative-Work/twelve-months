@@ -1,0 +1,15 @@
+=== 00:11:36 .venv/bin/python -I scripts/stills.py thumb_front
+thumb_front seed 1225: assets/gen/stills/thumb_front/thumb_front_s1225.png (406.6 s)
+thumb_front seed 1226: assets/gen/stills/thumb_front/thumb_front_s1226.png (400.6 s)
+Traceback (most recent call last):
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/stills.py", line 136, in <module>
+    main()
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/stills.py", line 123, in main
+    outputs, secs = cc.run(graph(prompt, seed, w, h, f"tm/{stem}_s{seed}", refs, init, spec.get("denoise", 1.0),
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antiai-aiclub/Projects/twelve-months/scripts/comfy_client.py", line 51, in run
+    raise RuntimeError(f"generation failed: {json.dumps(status.get('messages'))[:2000]}")
+RuntimeError: generation failed: [["execution_start", {"prompt_id": "e101552b-f149-4845-9e91-2ae13543e95e", "timestamp": 1797657904236}], ["execution_cached", {"nodes": ["12", "38", "10", "6", "26", "22", "16", "48", "47", "ref0_load", "ref0_scale", "ref0_enc", "ref0", "ref1_load", "ref1_scale", "ref1_enc", "ref1", "ref2_load", "ref2_scale", "ref2_enc", "ref2", "ref3_load", "ref3_scale", "ref3_enc", "ref3", "ref4_load", "ref4_scale", "ref4_enc", "ref4", "ref5_load", "ref5_scale", "ref5_enc", "ref5", "ref6_load", "ref6_scale", "ref6_enc", "ref6"], "prompt_id": "e101552b-f149-4845-9e91-2ae13543e95e", "timestamp": 1797657904278}], ["execution_interrupted", {"prompt_id": "e101552b-f149-4845-9e91-2ae13543e95e", "node_id": "13", "node_type": "SamplerCustomAdvanced", "executed": ["25"], "timestamp": 1797658063743}]]
+Stopped at this stage (exit 1)
+Memory: lowest available 31.1 GB, peak swap 4.5 GB, peak VRAM 28.5 GB
+After stop: 35426 MB available

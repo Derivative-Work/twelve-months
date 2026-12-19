@@ -1,4 +1,4 @@
-# The Twelve Months (of Outage)
+# The Twelve Months of (GitHub) Outage
 
 A cumulative carol, "The Twelve Days of Christmas," in which each verse is a month of 2026 and each gift a real GitHub
 reliability event, while the arrangement acts out GitHub's own reliability terms (Degraded Performance doesn't count,

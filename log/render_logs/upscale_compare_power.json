@@ -1,0 +1,56 @@
+{
+  "name": "upscale_compare",
+  "run": {
+    "window": [
+      "2026-12-19T01:01:48-05:00",
+      "2026-12-19T01:02:44-05:00"
+    ],
+    "seconds": 56.0,
+    "gpu": {
+      "energy_wh": 0.247,
+      "samples": 57,
+      "peak_power_w": 16.84,
+      "mean_power_w": 15.9,
+      "peak_mem_mib": 271.0,
+      "peak_util_pct": 28.0
+    },
+    "ups": {
+      "energy_wh": 2.311,
+      "samples": 55,
+      "failed_samples": 0,
+      "peak_power_w": 270.0,
+      "mean_power_w": 148.6,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T01:01:51-05:00",
+        "2026-12-19T01:02:41-05:00"
+      ],
+      "seconds": 50.0,
+      "gpu": {
+        "energy_wh": 0.216,
+        "samples": 50,
+        "peak_power_w": 16.84,
+        "mean_power_w": 15.9,
+        "peak_mem_mib": 271.0,
+        "peak_util_pct": 28.0
+      },
+      "ups": {
+        "energy_wh": 1.989,
+        "samples": 49,
+        "failed_samples": 0,
+        "peak_power_w": 270.0,
+        "mean_power_w": 149.0,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/upscale_compare.py"
+    }
+  ]
+}

@@ -393,7 +393,7 @@ def draw_slate(d, sl, carol=False):
     elif style == "card" and not carol:  # one line at 330, as before; more lines centred round it (rough cut 6's end cards)
         for k, ln in enumerate(lines):
             centered(d, 330 + (k - (len(lines) - 1) / 2) * 54, ln, font("DejaVuSerif.ttf", 36), (245, 238, 220))
-    elif style == "closing" and not carol:
+    elif style in ("closing", "power") and not carol:
         centered(d, 330, sl["head"], font("DejaVuSerif.ttf", 36), (245, 238, 220))
     elif style == "gap":
         d.rectangle((150, 200, W - 150, 460), outline=KIND["G"][1] + (255,), width=3)
@@ -554,12 +554,15 @@ def carol_cards(evs, starts, facts, card_len):
         if "card" in ev:
             out.append(cc.Card("month", {"month": ev["card"][0], "count": ev["card"][1]}, a, a + card_len, enter,
                                "bottom", f"month{i}"))
-        if ev["src"] == "slate" and ev["slate"]["style"] in ("card", "closing"):
+        if ev["src"] == "slate" and ev["slate"]["style"] in ("card", "closing", "power"):
             sl = ev["slate"]
             hold = b - ex if b - a >= 2 * FPS else b  # a short slate (TM29, 1.27 s) keeps its card to the cut
-            after = i > 0 and evs[i - 1]["src"] == "slate" and evs[i - 1]["slate"]["style"] in ("card", "closing")
+            after = i > 0 and evs[i - 1]["src"] == "slate" and evs[i - 1]["slate"]["style"] in ("card", "closing",
+                                                                                                "power")
             if sl["style"] == "closing":  # the credit, disclosure and fairness cards (production log 65)
                 kind, content = "closing", {"head": sl["head"], "paras": sl["paras"], "foot": sl.get("foot")}
+            elif sl["style"] == "power":  # TM84a, what it took (production log 67)
+                kind, content = "power", {k: sl[k] for k in ("head", "columns", "table", "headline", "note")}
             else:
                 kind, content = "slate", {"lines": sl["lines"], "source": sl.get("source")}
             out.append(cc.Card(kind, content, a, hold, enter if after else 0, "center",

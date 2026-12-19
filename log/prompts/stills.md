@@ -1308,3 +1308,5 @@ FLUX.2 [dev]: model `flux2_dev_fp8mixed.safetensors`, text encoder `mistral_3_sm
 | hang_pilot_dark_hook (refs: hang_pilot_dark) | 1226 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1226.png` | 92.1 | 2026-12-18T02:34:27-05:00 |
 | hang_pilot_dark_hook (refs: hang_pilot_dark) | 1227 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1227.png` | 91.4 | 2026-12-18T02:35:59-05:00 |
 | hang_pilot_dark_hook (refs: hang_pilot_dark) | 1228 | 1536×864 | `assets/gen/stills/hang_pilot_dark_hook/hang_pilot_dark_hook_s1228.png` | 91.1 | 2026-12-18T02:37:30-05:00 |
+| thumb_front (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero, sheet_oss_hero, prop_lantern, tree_g1f_wide) | 1225 | 1536×864 | `assets/gen/stills/thumb_front/thumb_front_s1225.png` | 406.6 | 2026-12-19T00:18:23-05:00 |
+| thumb_front (refs: sheet_claude_hero, sheet_copilot_hero, sheet_chatgpt_hero, sheet_gemini_hero, sheet_oss_hero, prop_lantern, tree_g1f_wide) | 1226 | 1536×864 | `assets/gen/stills/thumb_front/thumb_front_s1226.png` | 400.6 | 2026-12-19T00:25:04-05:00 |

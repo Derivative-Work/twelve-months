@@ -1,0 +1,56 @@
+{
+  "name": "m6_upscale_test",
+  "run": {
+    "window": [
+      "2026-12-19T00:28:22-05:00",
+      "2026-12-19T00:54:25-05:00"
+    ],
+    "seconds": 1563.0,
+    "gpu": {
+      "energy_wh": 92.451,
+      "samples": 1563,
+      "peak_power_w": 578.44,
+      "mean_power_w": 212.8,
+      "peak_mem_mib": 17587.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 157.831,
+      "samples": 1550,
+      "failed_samples": 8,
+      "peak_power_w": 783.0,
+      "mean_power_w": 368.4,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T00:28:31-05:00",
+        "2026-12-19T00:54:20-05:00"
+      ],
+      "seconds": 1549.0,
+      "gpu": {
+        "energy_wh": 92.164,
+        "samples": 1548,
+        "peak_power_w": 578.44,
+        "mean_power_w": 214.3,
+        "peak_mem_mib": 17587.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 157.589,
+        "samples": 1548,
+        "failed_samples": 8,
+        "peak_power_w": 783.0,
+        "mean_power_w": 368.6,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/upscale_test.py"
+    }
+  ]
+}

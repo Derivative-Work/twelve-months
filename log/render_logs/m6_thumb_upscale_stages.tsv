@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-19T00:11:36-05:00	2026-12-19T00:27:44-05:00	.venv/bin/python -I scripts/stills.py thumb_front

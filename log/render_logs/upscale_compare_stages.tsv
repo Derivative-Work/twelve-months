@@ -1,0 +1,2 @@
+start	end	stage
+2026-12-19T01:01:51-05:00	2026-12-19T01:02:41-05:00	.venv/bin/python -I scripts/upscale_compare.py

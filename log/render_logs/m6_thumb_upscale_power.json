@@ -1,0 +1,56 @@
+{
+  "name": "m6_thumb_upscale",
+  "run": {
+    "window": [
+      "2026-12-19T00:11:27-05:00",
+      "2026-12-19T00:30:24-05:00"
+    ],
+    "seconds": 1136.7,
+    "gpu": {
+      "energy_wh": 139.784,
+      "samples": 1137,
+      "peak_power_w": 576.85,
+      "mean_power_w": 442.4,
+      "peak_mem_mib": 31121.0,
+      "peak_util_pct": 100.0
+    },
+    "ups": {
+      "energy_wh": 197.695,
+      "samples": 1125,
+      "failed_samples": 12,
+      "peak_power_w": 783.0,
+      "mean_power_w": 646.5,
+      "statuses": [
+        "ONLINE"
+      ]
+    }
+  },
+  "stages": [
+    {
+      "window": [
+        "2026-12-19T00:11:36-05:00",
+        "2026-12-19T00:27:44-05:00"
+      ],
+      "seconds": 968.0,
+      "gpu": {
+        "energy_wh": 132.037,
+        "samples": 967,
+        "peak_power_w": 551.84,
+        "mean_power_w": 491.5,
+        "peak_mem_mib": 31121.0,
+        "peak_util_pct": 100.0
+      },
+      "ups": {
+        "energy_wh": 182.638,
+        "samples": 960,
+        "failed_samples": 7,
+        "peak_power_w": 747.0,
+        "mean_power_w": 694.1,
+        "statuses": [
+          "ONLINE"
+        ]
+      },
+      "stage": ".venv/bin/python -I scripts/stills.py thumb_front"
+    }
+  ]
+}

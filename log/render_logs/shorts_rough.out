@@ -1,0 +1,9 @@
+=== 00:09:28 .venv/bin/python -I scripts/shorts.py
+storm          TM30-TM45   117.52- 157.62 s  ( 40.1 s)  -> renders/shorts/storm_rough.mp4
+deadline       TM66-TM81   229.80- 295.78 s  ( 66.0 s)  -> renders/shorts/deadline_rough.mp4
+available      TM54-TM65   179.52- 229.80 s  ( 50.3 s)  -> renders/shorts/available_rough.mp4
+five_hundreds  TM15-TM19    61.60-  82.40 s  ( 20.8 s)  -> renders/shorts/five_hundreds_rough.mp4
+doesnt_count   TM26-TM29   106.70- 117.52 s  ( 10.8 s)  -> renders/shorts/doesnt_count_rough.mp4
+Memory: lowest available 32.8 GB, peak swap 4.5 GB, peak VRAM 0.3 GB
+Power, whole run: 46 s; GPU 0.202 Wh, mean 15.8 W, peak 17.21 W, peak 271.0 MiB; UPS 3.533 Wh, mean 288.8 W, peak 315.0 W, ONLINE
+  stage 1: 40 s; GPU 0.171 Wh, mean 15.8 W, peak 17.21 W, peak 271.0 MiB; UPS 3.147 Wh, mean 297.7 W, peak 315.0 W, ONLINE

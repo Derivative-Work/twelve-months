@@ -72,6 +72,28 @@ def wrap(d, text, f, width):
     return out + [cur] if cur else out
 
 
+def wrap_runs(d, text, f, fb, width):
+    """wrap() for a text with **bold** spans: lines as lists of (text, font) runs, the space after a word in its face."""
+    words = []
+    for k, seg in enumerate(text.split("**")):
+        if k % 2 and d.textlength(seg.strip(), font=fb, features=FEAT) <= width:
+            words.append((seg.strip(), fb))  # a bold span that fits a line is not broken
+        else:
+            words += [(w, fb if k % 2 else f) for w in seg.split()]
+    out, cur, x = [], [], 0.0
+    for w, font in words:
+        ww = d.textlength(w, font=font, features=FEAT)
+        sp = d.textlength(" ", font=font, features=FEAT)
+        if cur and x + ww > width:
+            out.append(cur)
+            cur, x = [], 0.0
+        cur.append((w + " ", font))
+        x += ww + sp
+    if cur:
+        out.append(cur)
+    return [[(t.rstrip(), f_) if i == len(ln) - 1 else (t, f_) for i, (t, f_) in enumerate(ln)] for ln in out]
+
+
 def tracked_width(d, text, f, track):
     if not track:
         return d.textlength(text, font=f, features=FEAT)
@@ -141,10 +163,39 @@ def layout(kind, c):
         for k, para in enumerate(c["paras"]):
             if k:
                 rows.append(("", fb, 11, ink, "l", 0))
-            rows += [(ln, fb, 29, ink, "l", 0) for ln in wrap(probe, para, fb, inner)]
+            if "**" in para:  # a bold sentence (human interventions 54); runs drawn one after another
+                rows += [(("runs", ln), None, 29, ink, "l", 0)
+                         for ln in wrap_runs(probe, para, fb, face("body", 21, bold=True), inner)]
+            else:
+                rows += [(ln, fb, 29, ink, "l", 0) for ln in wrap(probe, para, fb, inner)]
         if c.get("foot"):
             rows += [("", fb, 8, ink, "l", 0), ("-", None, 14, ink2, "l", 0)]
             rows += [(ln, ff, 23, ink2, "l", 0) for ln in wrap(probe, c["foot"], ff, inner)]
+    elif kind == "power":  # TM84a, what it took (human interventions 54): Ration Your RAM's table on a carol card
+        fh, fc, fb, fbb = face("head", 34), face("body", 15, italic=True), face("body", 19), face("body", 19, bold=True)
+        fl, ff = face("head", 27), face("body", 16, italic=True)
+        width = CFG.get("closing_width", 1080)
+        pad_x, pad_y = 50, 30
+        inner = (width - 2 * pad_x) * S
+        cols = [(inner - 330 * S, "l"), (80 * S, "r"), (100 * S, "r"), (150 * S, "r")]  # widths: what, runs, time, energy
+
+        def cells(vals, font, col):
+            x, out = 0.0, []
+            for (cw, al), v in zip(cols, vals):
+                out.append((v, font, x, x + cw, al, col))
+                x += cw
+            return ("cells", out)
+        rows = [(c["head"], fh, 46, ink, "c", 0), ("~", None, 24, ink2, "c", 0),
+                (cells(c["columns"], fc, ink2), None, 24, ink2, "l", 0), ("-", None, 8, ink2, "l", 0)]
+        for k, r in enumerate(c["table"][:-1]):
+            if k:
+                rows.append((".", None, 6, ink2, "l", 0))
+            rows.append((cells(r, fb, ink), None, 30, ink, "l", 0))
+        rows += [("-", None, 10, ink2, "l", 0), (cells(c["table"][-1], fbb, ink), None, 31, ink, "l", 0),
+                 ("=", None, 12, ink2, "l", 0), ("", fb, 10, ink, "l", 0)]
+        rows += [(ln, fl, 37, ink, "c", 0) for ln in wrap(probe, c["headline"], fl, inner)]
+        rows += [("", fb, 10, ink, "l", 0)]
+        rows += [(ln, ff, 23, ink2, "l", 0) for ln in wrap(probe, c["note"], ff, inner)]
     else:  # fact
         fh, fb, fs = face("head", 26), face("body", 20), face("body", 14, italic=True)
         inner = (CFG["fact_width"] - 2 * 30) * S
@@ -168,8 +219,25 @@ def layout(kind, c):
     y = pad_y + 2 * S
     for t, f, lh, col, align, tr in rows:
         if f is None:
-            if t == "~":
+            if isinstance(t, tuple) and t[0] == "runs":  # words in two faces, one after another
+                x = pad_x
+                for txt, font in t[1]:
+                    d.text((x, y), txt, font=font, fill=col, features=FEAT)
+                    x += d.textlength(txt, font=font, features=FEAT)
+            elif isinstance(t, tuple) and t[0] == "cells":  # a table row: each cell in its column
+                for txt, font, x0, x1, al, col_ in t[1]:
+                    xx = pad_x + (x1 - d.textlength(txt, font=font, features=FEAT) if al == "r" else x0)
+                    d.text((xx, y), txt, font=font, fill=col_, features=FEAT)
+            elif t == "~":
                 ornament(d, w / 2, y + lh / 2, min(90 * S, w / 4), col)
+            elif t == ".":  # a dashed line between a table's rows
+                yy, dash = y + lh / 2, 6 * S
+                for x in np.arange(pad_x, w - pad_x, 2 * dash):
+                    d.line((x, yy, min(x + dash, w - pad_x), yy), fill=tuple(CFG["rule"]), width=max(1, round(S / 2)))
+            elif t == "=":  # a double rule under a table's total
+                for off in (-1.5 * S, 1.5 * S):
+                    d.line((pad_x, y + lh / 2 + off, w - pad_x, y + lh / 2 + off), fill=tuple(CFG["rule"]),
+                           width=max(1, round(S / 2)))
             else:  # a hairline under the head
                 d.line((pad_x, y + lh / 2, w - pad_x, y + lh / 2), fill=tuple(CFG["rule"]), width=round(S))
         else:

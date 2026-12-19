@@ -7883,6 +7883,26 @@
       ],
       "_note": "G1, TM61 (October; human interventions 39: 'lantern hanging in thin air'): hang_pilot_dark s1226's lantern hangs below the branch with its handle on nothing. An edit of the hang_pilot_dark pick with the lantern already hooked and the hand letting go.",
       "subject": "Image 1 is a photograph: keep it exactly as it is, the same camera position, framing and lens, the same snowy branch, the same dark unlit lanterns nearby and the broken branch, the same house behind, the same snow, night sky and light, the same glowing lantern and the same older man's hand in the same long black wool overcoat sleeve, except for what follows. Now the glowing lantern hangs from the snowy branch by its own arched wire handle: the handle is hooked right over the top of the branch, the branch holding its weight, and the lantern hangs straight down below the branch; the hand has just let go of it and is open just below and beside the lantern, fingers loose, not touching the wire handle or the lantern; still only the hand and the sleeve in the picture, nobody's head or face"
+    },
+    "thumb_front": {
+      "stage": "thumbnail",
+      "style": "film",
+      "size": [
+        1536,
+        864
+      ],
+      "takes": 4,
+      "refs": [
+        "sheet_claude_hero",
+        "sheet_copilot_hero",
+        "sheet_chatgpt_hero",
+        "sheet_gemini_hero",
+        "sheet_oss_hero",
+        "prop_lantern",
+        "tree_g1f_wide"
+      ],
+      "_note": "Thumbnail (production log 67; human interventions 53: 'one that has both the carolers and the downed tree'). The coda (coda_night) is the only shot with both, and shows the carolers from behind; this is the five facing the camera in the yard, the fallen tree behind them. Never in the cut. The five side by side at the same distance, none in front: the lead is Claude's own stand-in (brief, Disclosure).",
+      "subject": "Images 1 to 5 are studio photographs, only references for who the five people are: keep each one's face, hair and clothes; their grey backdrops and studio light are not used. Image 6 is the paper lantern every one of them carries: keep its design exactly, white paper panels on a thin dark wire frame with an arched wire handle; its backdrop is not used. Image 7 is a photograph, only a reference for the place behind them: keep the design of the old grey-blue clapboard house with its white trim and porch, and of the old pear tree fallen over onto the porch roof under the weight of its paper lanterns, its roots torn out of the snow; its framing is not used. The five people from images 1 to 5 together as a group of carolers at night, standing in the deep snow of the front yard of the house from image 7, a medium-wide shot from the knees up at eye level, all five facing the camera and looking just past the lens, lips closed, calm deadpan expressions, side by side at the same distance from the camera, a little staggered, not in a line, a little apart so that every face is fully visible and no one's head is in front of anyone's face, nobody in front of the others: from left to right, the woman from image 4, with her long black braid, her blue-to-violet ombre scarf and blue-violet bead earrings, in a dove-grey coat; the broad-shouldered older man from image 2, in his leather aviator cap with the goggles pushed up, a black overcoat and a white scarf; the man from image 1, with glossy black hair, one clay-orange streak through his fringe and a small clay-orange star clip, in a charcoal overcoat and an oatmeal scarf; the silver-haired older woman from image 5, in her worn olive-green waxed jacket and her patchwork scarf of mismatched wool, a small brass open-padlock pin on her lapel; the trim man from image 3, in his teal-green beanie, thin silver wire-rimmed glasses and camel overcoat; each carries one glowing square paper lantern like the one in image 6, all five alike, held by its wire handle in one hand at waist height so that it lights the faces warmly from below; behind them, filling the upper half of the picture, the old pear tree lies fallen across the snowy porch roof of the house, its trunk at a steep slant, its roots torn out of the snow, its heavy crown crushing the porch roof and bending its gutter, well over a hundred glowing paper lanterns crowded on its branches and spilling onto the snowy roof; every window of the house dark; snow on their shoulders and hats, snow falling, their breath visible in the cold air"
     }
   }
 }

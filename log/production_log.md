@@ -3397,3 +3397,87 @@ Human interventions 52; decisions 33.
   on the human (decisions 2).
 
 **Runs:** the commands above; `ffprobe`; the frame, colour and sound checks in numpy (scratch); `scripts/manifest.sh`.
+
+## 67. 2026-12-19 — M6: the title, the repo's link, the date; the credit's "No cloud video models"; the power card; release candidates 3 and 4; the repo for release; thumbnails; the Shorts' rough cuts; an AI upscaler tested (CPU, GPU: FLUX.2, SeedVR2)
+
+Human interventions 53 and 54; decisions 34.
+
+- **The release's cut** (`scripts/build_release.py 4` -> `config/release.json`): the title "The Twelve Months of
+  (GitHub) Outage" on the title card; the credit (`config/closing_cards.json`) headed with it, its tools line ending
+  in a bold "No cloud video models were used." and a last line, "Code, prompts, logs and every source:
+  github.com/Derivative-Work/twelve-months"; the third end card "Target status: no newer update found (Dec 19,
+  2026)"; after the credit, TM84a, "What it took", the power card. 159 events; the closing cards from 4:55.78 to
+  7:33.98, the end at 7:34.98.
+- **The power card** (`scripts/power_card.py`, `config/closing_cards.json` "power"): Ration Your RAM's card (its
+  `config/credits.json` power and `video/src/scenes/Scenes3.jsx`: the columns what, runs, time and energy, the rows by
+  purpose, the bold total, the headline and the note) as a carol card, a new kind in `scripts/carol_cards.py`
+  (cells in columns, dashed lines between rows, a double rule under the total). Every `*_power.json` in
+  `log/render_logs/` and `archive/` (180 batches): each stage a run, in the row of the scripts it ran; the UPS's
+  energy, wall-clock time. 360 runs, 53:41, 32.47 kWh: stills 23.11 kWh, the sung verses 7.00, the moving shots 1.78,
+  the post-filter 0.01, the cuts and renders 0.19, checks 0.02, the left-out tests 0.36. "32.5 kWh of wind energy =
+  107 cubic feet of natural gas not burned for heat" (EIA, read by a subagent: 1 kWh = 3,412 Btu, 1 cubic foot =
+  1,036 Btu). 1.1% of the UPS's readings had failed (1,990 of 176,478), bridged by the trapezoid. Held 36.2 s.
+- **Bold in the closing cards** (`carol_cards.wrap_runs`): a paragraph with `**...**` is drawn as runs of words in
+  the body face and its 700 weight; a bold span that fits a line is kept whole. Every other card is byte-identical to
+  before at scales 1 and 1.5 (ten test cards).
+- **Candidate 3** (`scripts/power_run.sh release_rc3 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py
+  release'`): 5:37, 1.96 GB peak RSS, UPS 22.3 Wh; 6:57.28, the new title, the repo's line and the date checked in
+  the frame, the sound at lag 0 (r 0.9999-1.0000 at seven times), silence after 296 s, BT.709 tags. Superseded by 4
+  (human interventions 54) and archived with candidate 2 in `archive/renders/final/`.
+- **Candidate 4** (`scripts/power_run.sh release_rc4 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py
+  release' > log/render_logs/release_rc4.out`): 6:01, 2.04 GB peak RSS, lowest available RAM 31.6 GB; GPU 1.74 Wh,
+  UPS 22.98 Wh. **`renders/final/twelve-months_1080p_rc4.mp4`** (294,960,741 bytes; H.264 High, yuv420p, 1920x1080,
+  25 fps, 11,374 frames, 7:34.96, BT.709 primaries, transfer and matrix, limited range) and `_send.mp4` (28.9 MiB).
+  Checked: the sound at lag 0 at six times (r 1.0000, and 0.90 at 270 s, in the pear gap's wind), silence from 296 s,
+  peak at the end −240 dBFS (digital silence); the credit with its bold line and TM84a in the frame at 1080p; black at
+  the end.
+- **The description and the sources** (`.venv/bin/python -I scripts/description.py`): the description at 4,905
+  characters, its chapter "Credits, power, disclosure and fairness", the disclosure at 5:55, the tools line without
+  its markup. `docs/sources.md` is now a list to check by hand (220 lines, 63 boxes): the pages the agent could not
+  read first; under each fact card and closing line the page's words as read on Dec 18 (26, from
+  `log/fact_checks/2026-12-18_cards.md` and `_closing.md`); the set's lines the agent never fetched marked; the power
+  card's table and EIA's page.
+- **The repo for release:** `README.md` written again (Chapter One's: the release, the conflict of interest, the
+  sources, how it was made, how it's staged, where things are, the licences); `LICENSE-media.md` with the new title
+  and the licences confirmed (human interventions 53); the title in `CLAUDE.md`, `package.json` and
+  `pyproject.toml`. Scanned: no keys or tokens in tracked files, the only addresses the fonts' designers' in their OFL
+  files, no file of `assets/human/` tracked.
+- **Thumbnails** (`.venv/bin/python -I scripts/thumbnail.py [id ...]`): `thumbnail_door` and `thumbnail_tree` again
+  with the new title; two from the coda's still (`coda_night` s1228, scaled down), the only shot with the carolers
+  and the fallen tree: `thumbnail_coda_low` and `thumbnail_coda_sky`. A front-facing still with the tree,
+  `thumb_front` (`config/stills.json`; `scripts/comfy_batch.sh m6_thumb_upscale '.venv/bin/python -I
+  scripts/stills.py thumb_front' ...`): 407 s and 401 s a take (FLUX.2 [dev] with seven references at 1536x864, 14 s
+  a step); s1225 rejected (three carolers of five, the prim one's pin on the pilot, linked arms); the human dropped
+  the idea (human interventions 54), the batch was interrupted in its third take (`POST /interrupt`) and stopped,
+  the server stopped by the batch (35.4 GB available after). Its power summary made after:
+  `python3 -I scripts/power_summary.py m6_thumb_upscale` (UPS 197.7 Wh). Its GPU and UPS loggers outlived the
+  batch (the agent's `kill` reached the batch before its cleanup; stopped by PID at 01:06, so its CSVs run on to
+  then), and the summary, made at 00:30, runs about 2.5 minutes past the batch's end: up to 15 Wh too many on the
+  power card, left as is. The thumbnail is `thumbnail_door`.
+- **The Shorts' rough cuts** (`scripts/power_run.sh shorts_rough '.venv/bin/python -I scripts/shorts.py'`, new):
+  `renders/shorts/<id>_rough.mp4`, 1080x1920, each one stretch of candidate 3 (the same picture and sound as 4 there)
+  with its sound: five_hundreds 20.8 s, doesnt_count 10.8 s, storm 40.1 s, available 50.3 s, deadline 66.0 s. The
+  title as a carol card above, the frame at full width on a blurred copy of itself, the foot line under it. Not yet:
+  the crops, the cards at the Shorts' size (too small inside the 16:9 frame), the captions; five_hundreds ends on the
+  music, faded over 0.25 s.
+- **An AI upscaler tested** (`scripts/upscale_test.py`, `scripts/upscale_compare.py`, new). SeedVR2's weights from
+  Comfy-Org/SeedVR2 at a31b4bb (Apache-2.0), checked against the listing's SHA-256: `vae/seedvr2_ema_vae_fp16`,
+  `diffusion_models/seedvr2_3b_int8_convrot` and `seedvr2_7b_sharp_int8_convrot` in `~/ComfyUI/models`. ComfyUI's own
+  nodes in the graph of its template "Upscale Video (SeedVR2 3B Int8)", temporal chunks on (auto), colour by "lab",
+  seed 1225; four 49-frame segments of the cut's sources upscaled x2: v05_open (five faces), v11_open (the lead's
+  close-up), g1f_m (the fallen tree), street_l (the plate the opening pans). `scripts/comfy_batch.sh m6_upscale_test
+  '.venv/bin/python -I scripts/upscale_test.py'`: 3B 279-285 s a segment at 1280x720 (5.6-5.7 s a frame), 395 s at
+  1920x672 (7.9 s); 7B sharp 282 s (5.6 s a frame) on v05_open, then interrupted so the release could render (lowest
+  available RAM 9.8 GB, on street_l; UPS 157.8 Wh). The sampler's one step takes 1-5 s a segment: the time is the
+  tiled VAE (512-pixel tiles, 128 overlap) and the PNGs. The first run's frames were numbered one late (LoadVideo's
+  preview of the input was kept as frame 1): those folders went to `archive/assets/upscale_test_misnumbered/`, the
+  frames were copied again from ComfyUI's output folder, and the script now keeps only the SaveImage node's.
+  Comparisons (`scripts/power_run.sh upscale_compare '.venv/bin/python -I scripts/upscale_compare.py'`):
+  `review/m6/upscale_test/<segment>_f25.png` and `.mp4`, a 960x540 region at 100% of the x2 frame, Lanczos over 3B
+  (over 7B sharp); `sheet.jpg`. Found: 3B far sharper (branches, the lanterns' wires, siding, window bars, skin), but
+  it adds wrinkles and texture to faces, letter-like marks on the pilot's goggle strap, and dark halos on the
+  lip-sync composites' matte seams; 7B sharp is close to the source and much softer than 3B. The detail it adds moves:
+  the high-frequency change between frames is 1.8-2.7 times Lanczos's (3B), 1.4 (7B), against 1.4-2.0 and 1.1 times
+  the detail, with a mild pulse every fourth frame (the VAE's four-frame latents), strongest on faces.
+
+**Runs:** the commands above; `ffprobe`; the frame, colour and sound checks in numpy (scratch); `scripts/manifest.sh`.

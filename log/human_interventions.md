@@ -630,3 +630,40 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   releasing the cover; the release on Dec 19, 2026.
 - **Effect:** production log 66 (the release render); the closing cards' clarification in the reply.
 - **Why:** M6.
+
+## 53. 2026-12-19 — The credit keeps its tools; the end card dated Dec 19; the licence; the title; thumbnails, Shorts, upscaling
+
+- **What:** "1. Keep the tool list. Also put a link to this repository. 2. Re-date it for tomorrow. I'll check it for
+  release. (Also clean up the repository for release, including the sources this relies on so I can manually check
+  those as well.) 3. I will make it public prior to release. 4. License is good. 5. Suggest some other thumbnails: I
+  want one that has both the carolers and the downed tree (may need to composite them together or regenerate since
+  they never actually appear in the same shot). I'm probably going to go with "The Twelve Months of (GitHub) Outage"
+  -- more clickable as that's what the video actually delivers 6. Make me rough cuts of the shorts for now." And:
+  "This is turning out rather soft due to the upscaling -- based on how it looks, I assume you're using bilinear
+  filtering? Suggest some other options for upscaling that could work better -- perhaps local AI upscaling models?
+  This will need to be run prior to any compositing and pan/zooms so the end result is as crisp as possible"
+- **Read as** (the agent's reading): the credit keeps its tool list and gains a line linking the repo; the third end
+  card reads "(Dec 19, 2026)", the human checking GitHub's blog and status page before release; the repo made ready
+  for release (README, the sources as a list to check by hand); the repo public before release (the human); the
+  licences confirmed (decisions 2: CC BY-NC-SA 4.0 for the video and assets, MIT for the code); the title "The Twelve
+  Months of (GitHub) Outage" on the title card, the credit and the thumbnails; thumbnail candidates with the carolers
+  and the fallen tree together; rough cuts of the five Shorts; upscaling options, an AI upscaler run on the sources
+  before any code layer, pan or push-in.
+- **Effect:** production log 67.
+- **Why:** M6.
+
+## 54. 2026-12-19 — The thumbnail with only the carolers; the credit's "No cloud video models"; the power card
+
+- **What:** "hm, if that's the size, the carolers are going to be way too small to be legible on the thumbnail, but if
+  they become bigger, then they cover the tree. Yeah, that's not going to work. I'll stick with the one with just the
+  carolers -- the characters themselves sell it." And: "oh for the tools card: add something to the effect of "No
+  cloud video models were used" in bold after the 5090 sentence. This one could also use the power disclosure on the
+  card immediately afterwards -- copy Ration's format for this, but use cubic feet of natural gas instead of BTU"
+- **Read as** (the agent's reading): the thumbnail is `thumbnail_door` (the carolers at the door, TM65's frame); the
+  front-facing still with the fallen tree (`thumb_front`) is dropped and its remaining takes stopped (two made, kept
+  as rejects); the coda thumbnails stay candidates the human didn't take. The credit's tools line ends with a bold
+  "No cloud video models were used."; a new card after the credit, TM84a, is Ration Your RAM's power card (its
+  columns, its rows by purpose, its total, its headline and note) with cubic feet of natural gas for BTU; the release
+  is rendered again.
+- **Effect:** production log 67.
+- **Why:** M6.

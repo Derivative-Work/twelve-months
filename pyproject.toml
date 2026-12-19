@@ -1,7 +1,7 @@
 [project]
 name = "twelve-months"
 version = "0.1.0"
-description = "Audio, timing and generation scripts for the Twelve Months (of Outage) video"
+description = "Audio, timing and generation scripts for the Twelve Months of (GitHub) Outage video"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "numpy",

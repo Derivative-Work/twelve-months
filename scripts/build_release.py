@@ -9,6 +9,15 @@ interventions 52).
 - One second of black after the last card blows away, then the end (an event of its own: release candidate 1 had the
   last card leave in its final 0.8 s).
 - "out_size" 1920x1080 and the file's name, for scripts/rough_cut.py release.
+- Production log 67 (human interventions 53): the title "The Twelve Months of (GitHub) Outage" on the title card; the
+  closing cards made again from config/closing_cards.json (the credit's new head and its line to the repo); the third
+  end card dated for the release ("Target status: no newer update found (Dec 19, 2026)"), the human checking GitHub's
+  blog and status page before it goes up.
+- Production log 67 (human interventions 54): the credit's bold "No cloud video models were used." (in
+  config/closing_cards.json), and TM84a after it, what it took: Ration Your RAM's power card in cubic feet of natural
+  gas, its numbers from every logged run (scripts/power_card.py). It holds for its headline and note at four words a
+  second, its table at Ration's pace for a list that is scanned (260 words a minute for its 160 of prose: 6.5 a
+  second), and 2 s.
 
 Usage: .venv/bin/python -I scripts/build_release.py [rc]   (from the repo root; rc: the candidate's number, default 1)
 """
@@ -17,7 +26,15 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+import power_card  # noqa: E402
+
 RC = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+TITLE = ["The Twelve Months", "of (GitHub) Outage"]
+CHECKED = "Dec 19, 2026"  # the release day: the human checks GitHub's blog and status page that day
+CLOSING = json.loads(Path("config/closing_cards.json").read_text())
+CLOSE = {c["tm"]: c for c in CLOSING["cards"]}
+POWER = power_card.card(CLOSING["power"])
 v10 = json.loads(Path("config/rough_cut_v10.json").read_text())
 cut = copy.deepcopy(v10)
 cut["_doc"] = __doc__.split("\n\n")[0].replace("\n", " ") + " Built by scripts/build_release.py."
@@ -29,15 +46,38 @@ last = max(i for i, e in enumerate(evs) if e.get("slate", {}).get("style") == "c
 i82 = next(i for i, e in enumerate(evs) if e["tm"] == "TM82")
 keep = [e for i, e in enumerate(evs) if i <= last and i != i82]
 t = evs[i82]["t"]  # the closing cards start where TM82 did
+assert CLOSE["TM84"]["head"] == " ".join(TITLE)
+i84 = next(i for i, e in enumerate(keep) if e["tm"] == "TM84")
+keep.insert(i84 + 1, {"t": keep[i84]["t"], "tm": CLOSING["power"]["tm"], "src": "slate",
+                      "what": "What it took: the power card (production log 67)",
+                      "slate": {"style": "power", "lines": [POWER["head"]],
+                                **{k: POWER[k] for k in ("head", "columns", "table", "headline", "note")}}})
 for e in keep:
     e.pop("marks", None)
+    if "title" in e:
+        e["title"] = TITLE
+    if e["tm"] == "TM81" and e["slate"]["lines"][0].startswith("Target status"):
+        e["slate"]["lines"] = ["Target status: no newer update found", f"({CHECKED})"]
     if e.get("slate", {}).get("style") == "closing":
+        c = CLOSE[e["tm"]]
+        e["slate"].update(lines=[c["head"]], head=c["head"], paras=[ln["text"] for ln in c["lines"]])
+        if c.get("foot"):
+            e["slate"]["foot"] = c["foot"]
         sl = e["slate"]
         words = sum(len(p.split()) for p in sl["paras"]) + len(sl.get("foot", "").split())
         hold = max(8.0, round(words / 4 + 2, 1))
         e["t"] = round(t, 3)
         t += hold
         print(f"{e['tm']:6s} {e['t']:8.3f} s, {words} words, held {hold:g} s")
+    elif e.get("slate", {}).get("style") == "power":
+        sl = e["slate"]
+        prose = len(sl["headline"].split()) + len(sl["note"].split())
+        table = sum(len(cell.split()) for row in [sl["columns"]] + sl["table"] for cell in row)
+        hold = max(8.0, round(prose / 4 + table / 6.5 + 2, 1))
+        e["t"] = round(t, 3)
+        t += hold
+        print(f"{e['tm']:6s} {e['t']:8.3f} s, {prose} words and a table of {table}, held {hold:g} s; "
+              f"{POWER['headline']}")
 keep.append({"t": round(t, 3), "tm": "End", "src": "slate", "what": "Black, after the last card blows away",
              "slate": {"style": "black", "lines": []}})  # its own event, or the last card holds to the end (rc 1)
 cut["end"] = round(t + 1.0, 3)

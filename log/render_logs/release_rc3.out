@@ -1,0 +1,44 @@
+=== 00:02:54 /usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py release
+1/158 events2/158 events3/158 events4/158 events5/158 events6/158 events7/158 events8/158 events9/158 events10/158 events11/158 events12/158 events13/158 events14/158 events15/158 events16/158 events17/158 events18/158 events19/158 events20/158 events21/158 events22/158 events23/158 events24/158 events25/158 events26/158 events27/158 events28/158 events29/158 events30/158 events31/158 events32/158 events33/158 events34/158 events35/158 events36/158 events37/158 events38/158 events39/158 events40/158 events41/158 events42/158 events43/158 events44/158 events45/158 events46/158 events47/158 events48/158 events49/158 events50/158 events51/158 events52/158 events53/158 events54/158 events55/158 events56/158 events57/158 events58/158 events59/158 events60/158 events61/158 events62/158 events63/158 events64/158 events65/158 events66/158 events67/158 events68/158 events69/158 events70/158 events71/158 events72/158 events73/158 events74/158 events75/158 events76/158 events77/158 events78/158 events79/158 events80/158 events81/158 events82/158 events83/158 events84/158 events85/158 events86/158 events87/158 events88/158 events89/158 events90/158 events91/158 events92/158 events93/158 events94/158 events95/158 events96/158 events97/158 events98/158 events99/158 events100/158 events101/158 events102/158 events103/158 events104/158 events105/158 events106/158 events107/158 events108/158 events109/158 events110/158 events111/158 events112/158 events113/158 events114/158 events115/158 events116/158 events117/158 events118/158 events119/158 events120/158 events121/158 events122/158 events123/158 events124/158 events125/158 events126/158 events127/158 events128/158 events129/158 events130/158 events131/158 events132/158 events133/158 events134/158 events135/158 events136/158 events137/158 events138/158 events139/158 events140/158 events141/158 events142/158 events143/158 events144/158 events145/158 events146/158 events147/158 events148/158 events149/158 events150/158 events151/158 events152/158 events153/158 events154/158 events155/158 events156/158 events157/158 events158/158 events
+fact card F01   0:04.20-0:09.88  5.7 s for 17 words (reading time 6.7 s)  SHORT
+fact card F02   0:24.72-0:30.96  6.2 s for 18 words (reading time 7.0 s)  SHORT
+fact card F03   0:36.40-0:43.40  7.0 s for 18 words (reading time 7.0 s)
+fact card F04   0:50.40-0:59.40  9.0 s for 24 words (reading time 9.0 s)
+fact card F05   1:05.80-1:12.48  6.7 s for 17 words (reading time 6.7 s)
+fact card F06   1:27.00-1:39.00 12.0 s for 33 words (reading time 12.0 s)
+fact card F07   1:49.12-1:55.92  6.8 s for 20 words (reading time 7.7 s)  SHORT
+fact card F08   2:02.92-2:12.60  9.7 s for 26 words (reading time 9.7 s)
+fact card F08b  2:13.84-2:24.16 10.3 s for 28 words (reading time 10.3 s)
+fact card FL    2:28.08-2:37.32  9.2 s for 26 words (reading time 9.7 s)  SHORT
+fact card F09   2:42.92-2:58.60 15.7 s for 44 words (reading time 15.7 s)
+fact card F10   3:04.72-3:16.04 11.3 s for 31 words (reading time 11.3 s)
+fact card F11a  3:37.12-3:42.20  5.1 s for 16 words (reading time 6.3 s)  SHORT
+fact card F11   3:42.52-3:46.68  4.2 s for 16 words (reading time 6.3 s)  SHORT
+fact card F12   3:54.20-4:03.20  9.0 s for 24 words (reading time 9.0 s)
+158 events, 1105 overlay spans, 417.28 s -> /home/antiai-aiclub/Projects/twelve-months/renders/final/twelve-months_1080p_rc3.mp4
+	Command being timed: ".venv/bin/python -I scripts/rough_cut.py release"
+	User time (seconds): 2554.39
+	System time (seconds): 136.89
+	Percent of CPU this job got: 798%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:37.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1960868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 20184774
+	Voluntary context switches: 6939450
+	Involuntary context switches: 686613
+	Swaps: 0
+	File system inputs: 13902376
+	File system outputs: 14611144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Memory: lowest available 31.6 GB, peak swap 4.5 GB, peak VRAM 0.3 GB
+Power, whole run: 345 s; GPU 1.507 Wh, mean 15.8 W, peak 17.35 W, peak 271.0 MiB; UPS 22.276 Wh, mean 233.0 W, peak 333.0 W, ONLINE
+  stage 1: 338 s; GPU 1.476 Wh, mean 15.8 W, peak 17.35 W, peak 271.0 MiB; UPS 21.91 Wh, mean 234.6 W, peak 333.0 W, ONLINE

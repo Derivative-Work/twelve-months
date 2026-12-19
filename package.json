@@ -2,7 +2,7 @@
   "name": "twelve-months",
   "private": true,
   "type": "module",
-  "description": "The Twelve Months (of Outage): a cumulative carol of GitHub reliability events; captures in Puppeteer, cards, captions and assembly in Remotion.",
+  "description": "The Twelve Months of (GitHub) Outage: a cumulative carol of GitHub reliability events; captures in Puppeteer, cards, captions and assembly in Remotion.",
   "dependencies": {
     "puppeteer": "24.43.1",
     "remotion": "4.0.534",

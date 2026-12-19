@@ -598,3 +598,50 @@ Human interventions 52; production log 66.
   chapter, under YouTube's 10 s.
 - **The third end card stays dated Dec 18,** the day of the last check of GitHub's blog and status page; for a
   release on Dec 19 the check is to be made again that day, and the card re-dated (a 15-minute render).
+
+## 34. 2026-12-19 — The title, the repo's link, the date; thumbnails with the carolers and the tree; the Shorts' rough form; an AI upscaler before the code layers (agent, for the human)
+
+Human interventions 53; production log 67.
+
+- **The title** is the human's, "The Twelve Months of (GitHub) Outage": on the title card, the credit's head, the
+  thumbnails and the Shorts' cards, and in the README, `LICENSE-media.md`, `CLAUDE.md` and the package descriptions.
+  The brief, the audit prompt and rough cut 10's list keep the old title: they record what was briefed and audited.
+- **The credit links the repo** in words, "Code, prompts, logs and every source: github.com/Derivative-Work/twelve-months"
+  (a card can't be clicked; the description carries the link). The tool list stays (the human). The credit now holds
+  22.5 s for its 82 words, so the closing cards run 2:01.5; the video, 6:57.28.
+- **The third end card is dated Dec 19, 2026,** the day of release. The human checks GitHub's blog and status page
+  before publishing; if GitHub has said the target is met or missed, that card changes (the brief's ending branches),
+  and the release is rendered again (6 minutes).
+- **The sources as a list to tick** (`docs/sources.md`, from `scripts/description.py`): a box for every claim; under
+  each fact card, what its page said when the agents read it on Dec 18 (the quotes in `log/fact_checks/`); first, the
+  pages the agent could not read (Business Insider's report behind the extension cord, relayed by TechRadar;
+  SemiAnalysis's own estimate, relayed by OfficeChai) and the set's lines it never fetched (the two SOLD signs, the
+  plaque, the roots, the chant and the shirt, the coda). Generated, so it follows the configs.
+- **The thumbnail with the carolers and the tree:** they do share one shot, the coda (TM80), from behind. Its still
+  (`coda_night` s1228, 1536x864, sharper than any frame of the video) was offered whole, with the title card in two
+  places. A picture with their faces was started as a new FLUX.2 still (`thumb_front`): the five side by side at the
+  same distance, none in front, because the lead is Claude's own stand-in and a thumbnail is advertising. Its first
+  take was rejected (three people, not five; the prim one's pin on the pilot; linked arms), and the human dropped the
+  idea before the rest came (human interventions 54: the carolers too small beside the tree, or covering it): the
+  thumbnail is `thumbnail_door`, the carolers at the door, with the new title. Two takes made, kept as rejects.
+- **The Shorts in a rough form:** each an unbroken stretch of the release with its own sound, the 16:9 frame at full
+  width on a blurred copy of itself, the Short's title as a carol card over it and the foot line under it. Not yet:
+  the crop to what matters in each shot, the cards redrawn at the Shorts' size (inside the 16:9 frame they are too
+  small to read on a phone) and the sung lines as captions.
+- **"No cloud video models were used."** in bold after the credit's RTX 5090 sentence (human interventions 54). True
+  of every picture: FLUX.2 [dev], LTX-2.3, LongCat-Video-Avatar and SAM 3.1 all ran on this machine. The cloud did
+  the rest: Suno made the music and the voices, Claude wrote and directed (Anthropic's servers), and the auditors
+  read the cards and, two of them, watched a rough cut. The card says what it says; the disclosure says the rest. The
+  bold sentence keeps to its own line rather than breaking.
+- **What it took (TM84a),** Ration Your RAM's power card on a carol card: its columns (what, runs, time, energy), its
+  rows by purpose, its bold total over a double rule, a headline and a note. Cubic feet of natural gas for BTU (the
+  human): 1 kWh = 3,412 Btu and 1 cubic foot = 1,036 Btu (EIA's units page). Kept from Ration: "wind energy" (the
+  creator's framing there) and "not burned for heat" for Ration's "not heated via". A run is one command, a stage of
+  a batch, as Ration counted its run folders: a batch's stages go to their own rows (by the scripts they ran), so M4's
+  batches of stills then clips count in both rows; what a batch spent outside its stages goes to its largest row. The
+  energy is the UPS's, the whole machine at the wall; about 1.1% of its readings failed and the trapezoid bridges
+  them (Ration's card said "a floor"; here it isn't one). Not counted, and the note says so: the first transcripts
+  and test stills before the meter (production log 5), the servers of Suno, Claude and the auditors, and the render
+  of the cut that shows the card. The card holds 36.2 s by the pace rule (its prose at four words a second, its
+  table at Ration's scanning pace); the closing cards now run 2:39, the video 7:35. Shorter if the human wants it.
+
