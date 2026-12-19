@@ -3676,3 +3676,33 @@ Decisions 37.
 
 **Runs:** the two batches above; `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/g12_van/g12_van_s1225`
 (CPU, then archived with the 3B's).
+
+## 73. 2026-12-19 — M6: the 7B's porch, door and van shots reviewed; the badge, the shirt, the J and the van's letters kept or cleared again (CPU)
+
+Decisions 36 and 37. Lanczos | 3B | 7B at each place `config/upscale_keep.json` names (scratch crops), then Lanczos |
+7B | as the cut takes it (`review/m6/upscale_sources/keep/`, from `scripts/upscale_review.py`'s `kept()`, which now
+passes over a source not kept yet).
+
+- **The 7B, against Lanczos inside the boxes**, mean grey difference: the shirt 3.1 to 6.4 (the 3B 4.5 to 8.6), the
+  badge 7.5 to 8.1 (14.7 and 10.1), the J 5.5 to 5.7, the van's letters 4.6 and its lights 7.5 to 8.0 (7.0; 10.5 to
+  11.9).
+- **The shirt:** the 7B draws no print, but in four of the seven shots (`door_bang_env`, `door_burst_env`,
+  `door_slow_dec`, `door_burst_dec`) it sharpens the clip's mottle toward one, and in `door_burst` it draws an X-like
+  mark on the left sleeve. All seven kept at Lanczos, as in the 720p cut: damp patches, sweat (checked in each).
+- **The badge:** the 7B makes it an embossed relief whose shapes can pass for letters (frames 30, 44): kept a blur,
+  as the clip has it.
+- **The J** (`door_burst_half`, `door_slam_half`): the 7B leaves it as the clip has it: cleared, as decided.
+- **The van** (`g12_van`): the 7B leaves the clip's own "EXL" (fainter than the 3B's): cleared; its lit marker lights
+  with fainter shapes than the 3B's: kept at Lanczos. Where the letters were, the post is a touch paler than the 7B
+  round it, seen at twice 1440p's size only; the shot holds 28 frames.
+- **Left as the clip has it:** a faint letter-like smudge on the lower panel of the door in `door_slow_dec`, the same
+  in the Lanczos frame and in rc4; the door's rail and siding grime (the 7B's grime).
+- The 7B's files before the keep: `archive/upscaled/clips/...` (the keep's own archive); the 3B's in
+  `archive/upscaled/3b/` and `3b_kept/`.
+
+**Runs:** `nice -n 10 .venv/bin/python -I scripts/upscale_keep.py clips/c1_v01_m/c1_v01_m_s1225
+clips/d5_gust_2/d5_gust_2_s1225 clips/door_bang_env/door_bang_env_s1225 clips/door_burst/door_burst_s1227
+clips/door_burst_env/door_burst_env_s1225 clips/door_burst_half/door_burst_half_s1227
+clips/door_slow_dec/door_slow_dec_s1225 clips/door_burst_dec/door_burst_dec_s1225
+clips/door_slam_half/door_slam_half_s1227` (103 s, 3.7 GB); the same for `clips/g12_van/g12_van_s1225`;
+`.venv/bin/python -I -c "import sys; sys.path.insert(0,'scripts'); import upscale_review as r; r.kept()"`.

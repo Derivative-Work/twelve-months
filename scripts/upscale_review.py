@@ -104,6 +104,9 @@ def kept():
     for key, spots in json.load(open(ROOT / "config/upscale_keep.json")).items():
         if key.startswith("_"):
             continue
+        if not (UP / "_keep" / f"{key}.json").exists():
+            print(f"{key}: not kept yet", flush=True)
+            continue
         e = json.loads((UP / f"{key}.json").read_text())
         w, h = e["size"]
         rec = json.loads((UP / "_keep" / f"{key}.json").read_text())

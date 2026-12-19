@@ -1,38 +1,38 @@
 {
- "_doc": "Places in an upscaled source kept at Lanczos x2: where SeedVR2 drew letters into a blurred mark, or a pattern into the shirt's damp patches; 'clear' takes a stray mark out of the source first (scripts/upscale_keep.py; production log 71). Boxes in the source's own pixels at clip frame 'frame'; 'frames' the clip frames it applies to; 'static' the same box every frame.",
+ "_doc": "Places in an upscaled source kept at Lanczos x2: where SeedVR2 drew letters into a blurred mark, or a pattern into the shirt's damp patches; 'clear' takes a stray mark out of the source first (scripts/upscale_keep.py; production log 71; with the 7B, production log 73). Boxes in the source's own pixels at clip frame 'frame'; 'frames' the clip frames it applies to; 'static' the same box every frame.",
  "clips/c1_v01_m/c1_v01_m_s1225": [
-  {"what": "the pilot's cap badge, from behind (3B drew letters on it)", "frame": 23, "box": [384, 256, 422, 292], "frames": [0, 47]},
-  {"what": "the badge turning away with his head", "static": true, "frame": 48, "box": [396, 252, 442, 300], "frames": [44, 58]}
+  {"what": "the pilot's cap badge, from behind: the 3B drew letters on it, the 7B a relief whose shapes can pass for letters; kept a blur, as the clip has it", "frame": 23, "box": [384, 256, 422, 292], "frames": [0, 47]},
+  {"what": "the badge turning away with his head (as above, 3B and 7B)", "static": true, "frame": 48, "box": [396, 252, 442, 300], "frames": [44, 58]}
  ],
  "clips/d5_gust_2/d5_gust_2_s1225": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 52, "box": [678, 203, 822, 377]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 52, "box": [678, 203, 822, 377]}
  ],
  "clips/door_bang_env/door_bang_env_s1225": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 26, "box": [641, 295, 785, 498]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 26, "box": [641, 295, 785, 498]}
  ],
  "clips/door_burst/door_burst_s1227": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 23, "box": [606, 281, 774, 512]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 23, "box": [606, 281, 774, 512]}
  ],
  "clips/door_burst_env/door_burst_env_s1225": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 19, "box": [635, 282, 791, 560]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 19, "box": [635, 282, 791, 560]}
  ],
  "clips/door_burst_half/door_burst_half_s1227": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 17, "box": [639, 283, 784, 543]},
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 17, "box": [639, 283, 784, 543]},
   {"what": "a letter-like mark (a J) on an envelope in the pile, in the clip since it was made; cleared", "static": true, "clear": true, "frame": 17, "box": [680, 565, 712, 592]}
  ],
  "clips/door_slow_dec/door_slow_dec_s1225": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 58, "box": [639, 297, 797, 573]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 58, "box": [639, 297, 797, 573]}
  ],
  "clips/door_slam_half/door_slam_half_s1227": [
   {"what": "a letter-like mark (a J) on an envelope in the pile, in the clip since it was made; cleared", "static": true, "clear": true, "frame": 16, "box": [680, 565, 712, 590]}
  ],
  "clips/g12_van/g12_van_s1225": [
   {"what": "letters on the van's rear post (EXL), faint in the clip since it was made, crisp in the 3B; cleared", "static": true, "clear": true, "dark": 15, "frame": 15, "box": [316, 221, 330, 231]},
-  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [330, 200, 350, 219]},
-  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [451, 219, 471, 237]},
-  {"what": "the lit marker lights over its door: the 3B drew shapes in them", "static": true, "frame": 15, "box": [519, 229, 539, 247]}
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them (the 7B fainter ones)", "static": true, "frame": 15, "box": [330, 200, 350, 219]},
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them (the 7B fainter ones)", "static": true, "frame": 15, "box": [451, 219, 471, 237]},
+  {"what": "the lit marker lights over its door: the 3B drew shapes in them (the 7B fainter ones)", "static": true, "frame": 15, "box": [519, 229, 539, 247]}
  ],
  "clips/door_burst_dec/door_burst_dec_s1225": [
-  {"what": "the shirt on its hook: 3B drew its damp patches as line patterns, a print, not sweat; kept as in the 720p cut", "static": true, "frame": 23, "box": [633, 302, 789, 557]}
+  {"what": "the shirt on its hook: the 3B drew its damp patches as line patterns, a print, not sweat; the 7B sharpens their mottle toward one in four of these shots; kept as in the 720p cut, in all seven", "static": true, "frame": 23, "box": [633, 302, 789, 557]}
  ]
 }
