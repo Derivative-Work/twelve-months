@@ -3716,7 +3716,7 @@ Decisions 36 and 37.
 - **The flood** (`g2_*`): the cards blank in all six shots.
 - **The hands** (`g3_maint_2`, `g3_pilot_2`, `g3_prim`, `g3_twin`, `g3_slot_2`, `g3_drift`; Lanczos | 7B at 100% of
   1440p): the same hands, the fingers as in the clip, sharper skin and creases.
-- **The envelopes of TM12** (`g3_slot_2` s1227): when the take was picked (production log 39's second tries) it was
+- **The envelopes of TM12** (`g3_slot_2` s1227): when the take was picked (production log 44's second tries) it was
   "three envelopes through the slot into the hand; a small mark at one corner of each, to paint out at M5 if it
   shows". It was not painted out, and at 1440p it shows: a round seal on the front envelope (frames 40 on), a pen-like
   scribble at the corner of the second (44 on), and a hatched stamp with a line under it on the back envelope as it
