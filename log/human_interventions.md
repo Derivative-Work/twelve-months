@@ -742,3 +742,16 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   7 then running (3 minutes in) was stopped, so as not to finish a candidate with the old bells.
 - **Effect:** production log 79; decisions 39.
 - **Why:** M6.
+
+## 61. 2026-12-19 — Candidate 7 for the upload; the subtitles; the Shorts legible
+
+- **What** (on candidate 7, its end at 480p and the send copy): "* rc7 is good to go (still need to go through the
+  sources before making public) * Make the subtitles file * Reformat the shorts so the text is legible -- see Chapter
+  One's implementation, which handles separated cards"
+- **Read as** (the agent's reading): the M6 gate is passed on candidate 7
+  (`renders/final/twelve-months_1440p_rc7.mp4`), the human still to tick `docs/sources.md` before the repository is
+  made public; an SRT of the lines as sung, as Chapter One's (`subtitles/`), for the upload; the Shorts made again
+  with their words out of the 16:9 frame and drawn at the Short's size, as Chapter One's Shorts set the card under the
+  picture (`../chapter-one/remotion/src/Shorts.tsx`), the sung line as a caption as there too.
+- **Effect:** production log 80; decisions 40.
+- **Why:** M6, the release.

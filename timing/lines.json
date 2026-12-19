@@ -1,0 +1,782 @@
+{
+ "_doc": "The lines as sung in the cut, on the video's clock (scripts/srt.py): start and end of the heard words, cue_end the subtitle's end; heard: the line's words WhisperX placed, of all.",
+ "lines": [
+  {
+   "start": 0.757,
+   "end": 3.34,
+   "text": "We all went home for Christmas",
+   "heard": "6/6",
+   "cue_end": 3.46
+  },
+  {
+   "start": 3.46,
+   "end": 5.202,
+   "text": "and left the agents on.",
+   "heard": "5/5",
+   "cue_end": 5.452
+  },
+  {
+   "start": 10.293,
+   "end": 12.795,
+   "text": "In the first month of outage",
+   "heard": "6/6",
+   "cue_end": 12.875
+  },
+  {
+   "start": 12.875,
+   "end": 14.577,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 14.597
+  },
+  {
+   "start": 14.597,
+   "end": 18.92,
+   "text": "an agent in a pear tree.",
+   "heard": "6/6",
+   "cue_end": 19.66
+  },
+  {
+   "start": 19.66,
+   "end": 22.162,
+   "text": "In the second month of outage",
+   "heard": "6/6",
+   "cue_end": 22.242
+  },
+  {
+   "start": 22.242,
+   "end": 24.004,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 24.824
+  },
+  {
+   "start": 24.824,
+   "end": 26.546,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 26.766
+  },
+  {
+   "start": 26.766,
+   "end": 29.888,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 31.309
+  },
+  {
+   "start": 31.309,
+   "end": 33.831,
+   "text": "In the third month of outage",
+   "heard": "6/6",
+   "cue_end": 33.891
+  },
+  {
+   "start": 33.891,
+   "end": 35.592,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 36.453
+  },
+  {
+   "start": 36.453,
+   "end": 38.214,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 38.815
+  },
+  {
+   "start": 38.815,
+   "end": 40.576,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 40.776
+  },
+  {
+   "start": 40.776,
+   "end": 44.679,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 45.359
+  },
+  {
+   "start": 45.359,
+   "end": 47.861,
+   "text": "In the fourth month of outage",
+   "heard": "6/6",
+   "cue_end": 47.921
+  },
+  {
+   "start": 47.921,
+   "end": 49.642,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 50.503
+  },
+  {
+   "start": 50.503,
+   "end": 52.184,
+   "text": "Four April fools,",
+   "heard": "3/3",
+   "cue_end": 52.805
+  },
+  {
+   "start": 52.805,
+   "end": 54.586,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 55.166
+  },
+  {
+   "start": 55.166,
+   "end": 56.928,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 57.148
+  },
+  {
+   "start": 57.148,
+   "end": 60.21,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 61.691
+  },
+  {
+   "start": 61.691,
+   "end": 64.173,
+   "text": "In the fifth month of outage",
+   "heard": "6/6",
+   "cue_end": 64.213
+  },
+  {
+   "start": 64.213,
+   "end": 65.874,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 65.894
+  },
+  {
+   "start": 65.894,
+   "end": 66.794,
+   "text": "FIVE HUNDREDS!",
+   "heard": "2/2",
+   "cue_end": 67.074
+  },
+  {
+   "start": 67.074,
+   "end": 71.297,
+   "text": "Developers! Developers! Developers! Developers!",
+   "heard": "4/4",
+   "cue_end": 71.377
+  },
+  {
+   "start": 71.377,
+   "end": 73.118,
+   "text": "Four April fools,",
+   "heard": "3/3",
+   "cue_end": 73.658
+  },
+  {
+   "start": 73.658,
+   "end": 75.379,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 75.979
+  },
+  {
+   "start": 75.979,
+   "end": 77.72,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 77.94
+  },
+  {
+   "start": 77.94,
+   "end": 81.422,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 82.523
+  },
+  {
+   "start": 82.523,
+   "end": 85.004,
+   "text": "In the sixth month of outage",
+   "heard": "6/6",
+   "cue_end": 85.064
+  },
+  {
+   "start": 85.064,
+   "end": 86.965,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 87.105
+  },
+  {
+   "start": 87.105,
+   "end": 87.966,
+   "text": "six degraded",
+   "heard": "2/2",
+   "cue_end": 87.986
+  },
+  {
+   "start": 87.986,
+   "end": 88.506,
+   "text": "(doesn't count)",
+   "heard": "2/2",
+   "cue_end": 89.4
+  },
+  {
+   "start": 89.4,
+   "end": 90.701,
+   "text": "FIVE HUNDREDS!",
+   "heard": "2/2",
+   "cue_end": 90.801
+  },
+  {
+   "start": 90.801,
+   "end": 93.383,
+   "text": "Developers! Developers! Developers! Developers!",
+   "heard": "4/4",
+   "cue_end": 93.403
+  },
+  {
+   "start": 93.403,
+   "end": 95.745,
+   "text": "Developers! Developers! Developers! Developers!",
+   "heard": "4/4",
+   "cue_end": 95.765
+  },
+  {
+   "start": 95.765,
+   "end": 97.187,
+   "text": "Four April fools,",
+   "heard": "3/3",
+   "cue_end": 97.437
+  },
+  {
+   "start": 98.788,
+   "end": 100.289,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 100.349
+  },
+  {
+   "start": 100.349,
+   "end": 100.77,
+   "text": "two cache stampedes",
+   "heard": "1/3",
+   "cue_end": 102.251
+  },
+  {
+   "start": 102.251,
+   "end": 106.655,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 106.835
+  },
+  {
+   "start": 106.835,
+   "end": 109.397,
+   "text": "In the seventh month of outage",
+   "heard": "6/6",
+   "cue_end": 109.457
+  },
+  {
+   "start": 109.457,
+   "end": 111.299,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 111.539
+  },
+  {
+   "start": 111.539,
+   "end": 113.881,
+   "text": "seven hours of nothing,",
+   "heard": "4/4",
+   "cue_end": 113.961
+  },
+  {
+   "start": 113.961,
+   "end": 114.862,
+   "text": "six degraded",
+   "heard": "2/2",
+   "cue_end": 115.182
+  },
+  {
+   "start": 115.182,
+   "end": 116.25,
+   "text": "(doesn't co-",
+   "heard": "1/2",
+   "cue_end": 116.25
+  },
+  {
+   "start": 117.647,
+   "end": 120.19,
+   "text": "In the eighth month of outage",
+   "heard": "6/6",
+   "cue_end": 120.23
+  },
+  {
+   "start": 120.23,
+   "end": 122.092,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 122.993
+  },
+  {
+   "start": 122.993,
+   "end": 124.534,
+   "text": "eight hours a-waiting",
+   "heard": "3/3",
+   "cue_end": 124.595
+  },
+  {
+   "start": 124.595,
+   "end": 124.896,
+   "text": "(seven forty-seven)",
+   "heard": "1/2",
+   "cue_end": 125.496
+  },
+  {
+   "start": 125.496,
+   "end": 126.998,
+   "text": "seven hours of nothing,",
+   "heard": "4/4",
+   "cue_end": 127.018
+  },
+  {
+   "start": 127.018,
+   "end": 128.179,
+   "text": "six degraded",
+   "heard": "2/2",
+   "cue_end": 128.199
+  },
+  {
+   "start": 128.199,
+   "end": 129.581,
+   "text": "(doesn't count)\nFIVE HUNDREDS!",
+   "heard": "2/2+2/2",
+   "cue_end": 129.601
+  },
+  {
+   "start": 129.601,
+   "end": 131.383,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 131.543
+  },
+  {
+   "start": 131.543,
+   "end": 133.045,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 133.881
+  },
+  {
+   "start": 133.881,
+   "end": 136.122,
+   "text": "Developers! (Agents! Agents! Agents!)",
+   "heard": "4/4",
+   "cue_end": 136.182
+  },
+  {
+   "start": 136.182,
+   "end": 138.443,
+   "text": "Developers! (Agents! Agents! Agents!)",
+   "heard": "4/4",
+   "cue_end": 138.523
+  },
+  {
+   "start": 138.523,
+   "end": 140.724,
+   "text": "Developers! (Agents! Agents! Agents!)",
+   "heard": "4/4",
+   "cue_end": 140.784
+  },
+  {
+   "start": 140.784,
+   "end": 143.065,
+   "text": "(Agents! Agents! Agents! Agents!)",
+   "heard": "4/4",
+   "cue_end": 143.105
+  },
+  {
+   "start": 143.105,
+   "end": 144.766,
+   "text": "(Agents! Agents! Agents! Agents!)",
+   "heard": "4/4",
+   "cue_end": 144.75
+  },
+  {
+   "start": 148.692,
+   "end": 149.053,
+   "text": "Lessons.",
+   "heard": "1/1",
+   "cue_end": 150.013
+  },
+  {
+   "start": 150.013,
+   "end": 152.954,
+   "text": "Retry limits. Retry budgets. Timeouts.",
+   "heard": "5/5",
+   "cue_end": 153.815
+  },
+  {
+   "start": 153.815,
+   "end": 157.496,
+   "text": "Availability, then capacity, then features.",
+   "heard": "5/5",
+   "cue_end": 157.736
+  },
+  {
+   "start": 157.736,
+   "end": 160.319,
+   "text": "In the ninth month of outage",
+   "heard": "6/6",
+   "cue_end": 160.379
+  },
+  {
+   "start": 160.379,
+   "end": 162.139,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 163.061
+  },
+  {
+   "start": 163.061,
+   "end": 164.762,
+   "text": "nine-tenths of signups,",
+   "heard": "3/3",
+   "cue_end": 164.823
+  },
+  {
+   "start": 164.823,
+   "end": 167.125,
+   "text": "seven hours of nothing,",
+   "heard": "4/4",
+   "cue_end": 167.145
+  },
+  {
+   "start": 167.145,
+   "end": 168.567,
+   "text": "FIVE HUNDREDS!",
+   "heard": "2/2",
+   "cue_end": 168.829
+  },
+  {
+   "start": 168.829,
+   "end": 170.612,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 170.632
+  },
+  {
+   "start": 170.632,
+   "end": 172.472,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 173.008
+  },
+  {
+   "start": 173.008,
+   "end": 174.811,
+   "text": "three post-mortems",
+   "heard": "2/2",
+   "cue_end": 175.012
+  },
+  {
+   "start": 175.012,
+   "end": 178.716,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 179.597
+  },
+  {
+   "start": 179.597,
+   "end": 182.16,
+   "text": "In the tenth month of outage",
+   "heard": "6/6",
+   "cue_end": 182.22
+  },
+  {
+   "start": 182.22,
+   "end": 184.023,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 184.864
+  },
+  {
+   "start": 184.864,
+   "end": 185.764,
+   "text": "ten percent a-failing",
+   "heard": "2/3",
+   "cue_end": 187.254
+  },
+  {
+   "start": 187.254,
+   "end": 188.514,
+   "text": "(Now generally available!)",
+   "heard": "3/3",
+   "cue_end": 189.255
+  },
+  {
+   "start": 189.255,
+   "end": 190.956,
+   "text": "nine-tenths of signups,",
+   "heard": "3/3",
+   "cue_end": 191.696
+  },
+  {
+   "start": 191.696,
+   "end": 193.858,
+   "text": "eight hours a-waiting\n(seven forty-seven)",
+   "heard": "3/3+2/2",
+   "cue_end": 193.898
+  },
+  {
+   "start": 193.898,
+   "end": 195.559,
+   "text": "seven hours of nothing,",
+   "heard": "4/4",
+   "cue_end": 195.659
+  },
+  {
+   "start": 195.659,
+   "end": 196.499,
+   "text": "six degraded",
+   "heard": "2/2",
+   "cue_end": 196.799
+  },
+  {
+   "start": 196.799,
+   "end": 197.94,
+   "text": "(doesn't count)\nFIVE HUNDREDS!",
+   "heard": "2/2+2/2",
+   "cue_end": 198.139
+  },
+  {
+   "start": 198.139,
+   "end": 200.8,
+   "text": "Developers! Developers! Developers! Developers!",
+   "heard": "4/4",
+   "cue_end": 200.821
+  },
+  {
+   "start": 200.821,
+   "end": 202.621,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 203.222
+  },
+  {
+   "start": 203.222,
+   "end": 205.044,
+   "text": "Four April fools,",
+   "heard": "3/3",
+   "cue_end": 205.644
+  },
+  {
+   "start": 205.644,
+   "end": 207.445,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 208.105
+  },
+  {
+   "start": 208.105,
+   "end": 209.946,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 210.167
+  },
+  {
+   "start": 210.167,
+   "end": 215.99,
+   "text": "and an agent in a pear tree.",
+   "heard": "7/7",
+   "cue_end": 217.258
+  },
+  {
+   "start": 217.258,
+   "end": 219.942,
+   "text": "In the eleventh month of outage",
+   "heard": "6/6",
+   "cue_end": 220.062
+  },
+  {
+   "start": 220.062,
+   "end": 221.766,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 222.668
+  },
+  {
+   "start": 222.668,
+   "end": 224.451,
+   "text": "eleven still migrating,",
+   "heard": "3/3",
+   "cue_end": 225.19
+  },
+  {
+   "start": 225.19,
+   "end": 227.0,
+   "text": "ten percent a-fail-",
+   "heard": "2/3",
+   "cue_end": 227.0
+  },
+  {
+   "start": 229.894,
+   "end": 232.437,
+   "text": "In the twelfth month of outage",
+   "heard": "6/6",
+   "cue_end": 232.517
+  },
+  {
+   "start": 232.517,
+   "end": 234.459,
+   "text": "my true love gave to me",
+   "heard": "6/6",
+   "cue_end": 234.499
+  },
+  {
+   "start": 234.499,
+   "end": 236.841,
+   "text": "twelve months, deadline coming,",
+   "heard": "4/4",
+   "cue_end": 237.121
+  },
+  {
+   "start": 237.121,
+   "end": 239.724,
+   "text": "eleven still migrating,",
+   "heard": "3/3",
+   "cue_end": 239.784
+  },
+  {
+   "start": 239.784,
+   "end": 240.545,
+   "text": "ten percent a-failing",
+   "heard": "2/3",
+   "cue_end": 241.886
+  },
+  {
+   "start": 241.886,
+   "end": 242.967,
+   "text": "(generally available!)",
+   "heard": "2/2",
+   "cue_end": 243.135
+  },
+  {
+   "start": 243.135,
+   "end": 244.889,
+   "text": "nine-tenths of signups,",
+   "heard": "3/3",
+   "cue_end": 245.29
+  },
+  {
+   "start": 245.29,
+   "end": 247.492,
+   "text": "eight hours a-waiting",
+   "heard": "3/3",
+   "cue_end": 247.532
+  },
+  {
+   "start": 247.532,
+   "end": 247.792,
+   "text": "(seven forty-seven)",
+   "heard": "2/2",
+   "cue_end": 248.353
+  },
+  {
+   "start": 248.353,
+   "end": 249.534,
+   "text": "seven hours of nothing,",
+   "heard": "4/4",
+   "cue_end": 249.774
+  },
+  {
+   "start": 249.774,
+   "end": 250.535,
+   "text": "six degraded",
+   "heard": "2/2",
+   "cue_end": 250.855
+  },
+  {
+   "start": 250.855,
+   "end": 252.255,
+   "text": "(doesn't count)\nFIVE HUNDREDS!",
+   "heard": "2/2+2/2",
+   "cue_end": 252.315
+  },
+  {
+   "start": 252.315,
+   "end": 254.857,
+   "text": "Developers! Developers! Developers!\nDevelopers!",
+   "heard": "3/3+1/1",
+   "cue_end": 254.877
+  },
+  {
+   "start": 254.877,
+   "end": 256.698,
+   "text": "Developers! Developers! Developers!",
+   "heard": "3/3",
+   "cue_end": 257.298
+  },
+  {
+   "start": 257.298,
+   "end": 259.1,
+   "text": "Four April fools,",
+   "heard": "3/3",
+   "cue_end": 259.66
+  },
+  {
+   "start": 259.66,
+   "end": 261.441,
+   "text": "three post-mortems,",
+   "heard": "2/2",
+   "cue_end": 262.081
+  },
+  {
+   "start": 262.081,
+   "end": 263.923,
+   "text": "two cache stampedes",
+   "heard": "3/3",
+   "cue_end": 264.123
+  },
+  {
+   "start": 264.123,
+   "end": 268.7,
+   "text": "and an agent in a pear-",
+   "heard": "6/6",
+   "cue_end": 268.7
+  },
+  {
+   "start": 272.38,
+   "end": 273.68,
+   "text": "(planted twenty twenty-one)",
+   "heard": "3/3",
+   "cue_end": 273.93
+  },
+  {
+   "start": 275.482,
+   "end": 276.802,
+   "text": "We won't go, we won't go,",
+   "heard": "6/6",
+   "cue_end": 277.143
+  },
+  {
+   "start": 277.143,
+   "end": 278.643,
+   "text": "we won't go, we won't go",
+   "heard": "6/6",
+   "cue_end": 278.824
+  },
+  {
+   "start": 278.824,
+   "end": 281.105,
+   "text": "until we get some (more) uptime",
+   "heard": "6/6",
+   "cue_end": 281.355
+  }
+ ]
+}

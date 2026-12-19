@@ -1,0 +1,449 @@
+1
+00:00:00,757 --> 00:00:03,460
+We all went home for Christmas
+
+2
+00:00:03,460 --> 00:00:05,452
+and left the agents on.
+
+3
+00:00:10,293 --> 00:00:12,875
+In the first month of outage
+
+4
+00:00:12,875 --> 00:00:14,597
+my true love gave to me
+
+5
+00:00:14,597 --> 00:00:19,660
+an agent in a pear tree.
+
+6
+00:00:19,660 --> 00:00:22,242
+In the second month of outage
+
+7
+00:00:22,242 --> 00:00:24,824
+my true love gave to me
+
+8
+00:00:24,824 --> 00:00:26,766
+two cache stampedes
+
+9
+00:00:26,766 --> 00:00:31,309
+and an agent in a pear tree.
+
+10
+00:00:31,309 --> 00:00:33,891
+In the third month of outage
+
+11
+00:00:33,891 --> 00:00:36,453
+my true love gave to me
+
+12
+00:00:36,453 --> 00:00:38,815
+three post-mortems,
+
+13
+00:00:38,815 --> 00:00:40,776
+two cache stampedes
+
+14
+00:00:40,776 --> 00:00:45,359
+and an agent in a pear tree.
+
+15
+00:00:45,359 --> 00:00:47,921
+In the fourth month of outage
+
+16
+00:00:47,921 --> 00:00:50,503
+my true love gave to me
+
+17
+00:00:50,503 --> 00:00:52,805
+Four April fools,
+
+18
+00:00:52,805 --> 00:00:55,166
+three post-mortems,
+
+19
+00:00:55,166 --> 00:00:57,148
+two cache stampedes
+
+20
+00:00:57,148 --> 00:01:01,691
+and an agent in a pear tree.
+
+21
+00:01:01,691 --> 00:01:04,213
+In the fifth month of outage
+
+22
+00:01:04,213 --> 00:01:05,894
+my true love gave to me
+
+23
+00:01:05,894 --> 00:01:07,074
+FIVE HUNDREDS!
+
+24
+00:01:07,074 --> 00:01:11,377
+Developers! Developers! Developers! Developers!
+
+25
+00:01:11,377 --> 00:01:13,658
+Four April fools,
+
+26
+00:01:13,658 --> 00:01:15,979
+three post-mortems,
+
+27
+00:01:15,979 --> 00:01:17,940
+two cache stampedes
+
+28
+00:01:17,940 --> 00:01:22,523
+and an agent in a pear tree.
+
+29
+00:01:22,523 --> 00:01:25,064
+In the sixth month of outage
+
+30
+00:01:25,064 --> 00:01:27,105
+my true love gave to me
+
+31
+00:01:27,105 --> 00:01:27,986
+six degraded
+
+32
+00:01:27,986 --> 00:01:29,400
+(doesn't count)
+
+33
+00:01:29,400 --> 00:01:30,801
+FIVE HUNDREDS!
+
+34
+00:01:30,801 --> 00:01:33,403
+Developers! Developers! Developers! Developers!
+
+35
+00:01:33,403 --> 00:01:35,765
+Developers! Developers! Developers! Developers!
+
+36
+00:01:35,765 --> 00:01:37,437
+Four April fools,
+
+37
+00:01:38,788 --> 00:01:40,349
+three post-mortems,
+
+38
+00:01:40,349 --> 00:01:42,251
+two cache stampedes
+
+39
+00:01:42,251 --> 00:01:46,835
+and an agent in a pear tree.
+
+40
+00:01:46,835 --> 00:01:49,457
+In the seventh month of outage
+
+41
+00:01:49,457 --> 00:01:51,539
+my true love gave to me
+
+42
+00:01:51,539 --> 00:01:53,961
+seven hours of nothing,
+
+43
+00:01:53,961 --> 00:01:55,182
+six degraded
+
+44
+00:01:55,182 --> 00:01:56,250
+(doesn't co-
+
+45
+00:01:57,647 --> 00:02:00,230
+In the eighth month of outage
+
+46
+00:02:00,230 --> 00:02:02,993
+my true love gave to me
+
+47
+00:02:02,993 --> 00:02:04,595
+eight hours a-waiting
+
+48
+00:02:04,595 --> 00:02:05,496
+(seven forty-seven)
+
+49
+00:02:05,496 --> 00:02:07,018
+seven hours of nothing,
+
+50
+00:02:07,018 --> 00:02:08,199
+six degraded
+
+51
+00:02:08,199 --> 00:02:09,601
+(doesn't count)
+FIVE HUNDREDS!
+
+52
+00:02:09,601 --> 00:02:11,543
+Developers! Developers! Developers!
+
+53
+00:02:11,543 --> 00:02:13,881
+Developers! Developers! Developers!
+
+54
+00:02:13,881 --> 00:02:16,182
+Developers! (Agents! Agents! Agents!)
+
+55
+00:02:16,182 --> 00:02:18,523
+Developers! (Agents! Agents! Agents!)
+
+56
+00:02:18,523 --> 00:02:20,784
+Developers! (Agents! Agents! Agents!)
+
+57
+00:02:20,784 --> 00:02:23,105
+(Agents! Agents! Agents! Agents!)
+
+58
+00:02:23,105 --> 00:02:24,750
+(Agents! Agents! Agents! Agents!)
+
+59
+00:02:28,692 --> 00:02:30,013
+Lessons.
+
+60
+00:02:30,013 --> 00:02:33,815
+Retry limits. Retry budgets. Timeouts.
+
+61
+00:02:33,815 --> 00:02:37,736
+Availability, then capacity, then features.
+
+62
+00:02:37,736 --> 00:02:40,379
+In the ninth month of outage
+
+63
+00:02:40,379 --> 00:02:43,061
+my true love gave to me
+
+64
+00:02:43,061 --> 00:02:44,823
+nine-tenths of signups,
+
+65
+00:02:44,823 --> 00:02:47,145
+seven hours of nothing,
+
+66
+00:02:47,145 --> 00:02:48,829
+FIVE HUNDREDS!
+
+67
+00:02:48,829 --> 00:02:50,632
+Developers! Developers! Developers!
+
+68
+00:02:50,632 --> 00:02:53,008
+Developers! Developers! Developers!
+
+69
+00:02:53,008 --> 00:02:55,012
+three post-mortems
+
+70
+00:02:55,012 --> 00:02:59,597
+and an agent in a pear tree.
+
+71
+00:02:59,597 --> 00:03:02,220
+In the tenth month of outage
+
+72
+00:03:02,220 --> 00:03:04,864
+my true love gave to me
+
+73
+00:03:04,864 --> 00:03:07,254
+ten percent a-failing
+
+74
+00:03:07,254 --> 00:03:09,255
+(Now generally available!)
+
+75
+00:03:09,255 --> 00:03:11,696
+nine-tenths of signups,
+
+76
+00:03:11,696 --> 00:03:13,898
+eight hours a-waiting
+(seven forty-seven)
+
+77
+00:03:13,898 --> 00:03:15,659
+seven hours of nothing,
+
+78
+00:03:15,659 --> 00:03:16,799
+six degraded
+
+79
+00:03:16,799 --> 00:03:18,139
+(doesn't count)
+FIVE HUNDREDS!
+
+80
+00:03:18,139 --> 00:03:20,821
+Developers! Developers! Developers! Developers!
+
+81
+00:03:20,821 --> 00:03:23,222
+Developers! Developers! Developers!
+
+82
+00:03:23,222 --> 00:03:25,644
+Four April fools,
+
+83
+00:03:25,644 --> 00:03:28,105
+three post-mortems,
+
+84
+00:03:28,105 --> 00:03:30,167
+two cache stampedes
+
+85
+00:03:30,167 --> 00:03:37,258
+and an agent in a pear tree.
+
+86
+00:03:37,258 --> 00:03:40,062
+In the eleventh month of outage
+
+87
+00:03:40,062 --> 00:03:42,668
+my true love gave to me
+
+88
+00:03:42,668 --> 00:03:45,190
+eleven still migrating,
+
+89
+00:03:45,190 --> 00:03:47,000
+ten percent a-fail-
+
+90
+00:03:49,894 --> 00:03:52,517
+In the twelfth month of outage
+
+91
+00:03:52,517 --> 00:03:54,499
+my true love gave to me
+
+92
+00:03:54,499 --> 00:03:57,121
+twelve months, deadline coming,
+
+93
+00:03:57,121 --> 00:03:59,784
+eleven still migrating,
+
+94
+00:03:59,784 --> 00:04:01,886
+ten percent a-failing
+
+95
+00:04:01,886 --> 00:04:03,135
+(generally available!)
+
+96
+00:04:03,135 --> 00:04:05,290
+nine-tenths of signups,
+
+97
+00:04:05,290 --> 00:04:07,532
+eight hours a-waiting
+
+98
+00:04:07,532 --> 00:04:08,353
+(seven forty-seven)
+
+99
+00:04:08,353 --> 00:04:09,774
+seven hours of nothing,
+
+100
+00:04:09,774 --> 00:04:10,855
+six degraded
+
+101
+00:04:10,855 --> 00:04:12,315
+(doesn't count)
+FIVE HUNDREDS!
+
+102
+00:04:12,315 --> 00:04:14,877
+Developers! Developers! Developers!
+Developers!
+
+103
+00:04:14,877 --> 00:04:17,298
+Developers! Developers! Developers!
+
+104
+00:04:17,298 --> 00:04:19,660
+Four April fools,
+
+105
+00:04:19,660 --> 00:04:22,081
+three post-mortems,
+
+106
+00:04:22,081 --> 00:04:24,123
+two cache stampedes
+
+107
+00:04:24,123 --> 00:04:28,700
+and an agent in a pear-
+
+108
+00:04:32,380 --> 00:04:33,930
+(planted twenty twenty-one)
+
+109
+00:04:35,482 --> 00:04:37,143
+We won't go, we won't go,
+
+110
+00:04:37,143 --> 00:04:38,824
+we won't go, we won't go
+
+111
+00:04:38,824 --> 00:04:41,355
+until we get some (more) uptime
+

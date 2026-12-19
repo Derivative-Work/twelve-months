@@ -3959,3 +3959,43 @@ Human interventions 58, 59 and 60; decisions 39.
 - The README's audio row (the carillon); `docs/plan.md`: M6's row.
 
 **Runs:** as above; `scripts/manifest.sh`.
+
+## 80. 2026-12-19 — M6: candidate 7 for the upload; the subtitles; the Shorts with their words at their own size (CPU)
+
+Human interventions 61; decisions 40.
+
+- **The gate:** candidate 7 (`renders/final/twelve-months_1440p_rc7.mp4`, production log 79) is the one to upload;
+  the human ticks `docs/sources.md` before the repository goes public.
+- **The subtitles** (`scripts/srt.py`, after Chapter One's; `.venv/bin/python -I scripts/srt.py`, 1 s):
+  `subtitles/twelve-months.en.srt`, 111 cues from 0:00.757 to 4:41.355, the shortest 0.82 s on screen; and
+  `timing/lines.json`, the same 111 cues with the heard words' times, for the Shorts. The lines as the cut sings
+  them (decisions 40), timed by WhisperX's words on the lead, song and backing stems (`timing/whisper_*.json`, in that
+  order for a word the one before missed) moved onto the cut's clock (`timing/edit_map.json`). Of the 116 lines, 110
+  had every word heard and six at least one ("two cache stampedes" in verse 6, sung as "cash-stamped peas"; the
+  spoken "(seven forty-seven)" in verse 8; "ten percent a-failing" in verses 10 and 12; the two lines cut
+  mid-word). Five short lines joined the cue before them (the
+  asides "(seven forty-seven)" in verses 10 and 12, "FIVE HUNDREDS!" in verses 8, 10 and 12 after "(doesn't
+  count)", verse 12's lone "Developers!"). No cue runs past one of the edit's cuts into the wind (116.25, 144.75,
+  227.0, 268.7 s).
+- **The Shorts made again** (`scripts/shorts.py`, rewritten; `scripts/power_run.sh shorts_rc7 '/usr/bin/time -v
+  .venv/bin/python -I scripts/shorts.py' > log/render_logs/shorts_rc7.out`; 1:55, 2.7 GB peak RSS, UPS 6.76 Wh):
+  1080x1920, 25 fps, H.264 CRF 18, BT.709, AAC 256 kb/s from candidate 7's sound. The picture from the release's
+  pass 1 (`renders/rough/release_1440p/picture.mkv`, before its words), the cards drawn again with
+  `scripts/carol_cards.py` at the Short's size (the release's own list of cards, from `scripts/rough_cut.py`), the
+  sung line from `timing/lines.json`, TM65's caption, ghost text and updates. The cards' sizes, against the video's
+  design: month cards 2.2x, fact cards 1.54x to 2.01x, the slates 1.25x to 1.69x (the rough cuts showed them at
+  0.84x). Out, `renders/shorts/`: `storm.mp4` (40.12 s, 17.7 MB), `deadline.mp4` (65.96 s, 27.1 MB),
+  `available.mp4` (50.28 s, 21.3 MB), `five_hundreds.mp4` (20.80 s, 8.8 MB), `doesnt_count.mp4` (10.80 s, 4.6 MB);
+  the layers in `renders/shorts/work/<id>/`. The rough cuts from candidate 7 (production log 79) in
+  `archive/renders/shorts/rough_rc7/`. A first run of `doesnt_count` alone (not logged by power_run, 10 s) failed
+  on a scale the font helper reset; its second reused a layer image saved under the first's name without the month
+  card: the layers are now named by their content, as the release's overlay is, and every Short was made fresh.
+- **Checked:**
+  - The frames, in sheets: every card legible, landing and blowing away as in the video; TM29's card leaving at
+    the storm's start; the storm's black (TM40) empty; TM65's caption with its grey "ing", then the updates stacking;
+    the end cards (TM81) over the black picture.
+  - The picture against candidate 7's, in the top 300 rows of its box, at 12 frames across the five Shorts, offset
+    by -2 to +2 frames: the least difference at 0 every time.
+  - Within y = 140 to 1500: the title from 150, the foot line to about 1490.
+
+**Runs:** as above; `scripts/manifest.sh`.

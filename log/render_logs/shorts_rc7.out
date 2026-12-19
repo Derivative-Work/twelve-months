@@ -1,0 +1,47 @@
+=== 17:56:25 /usr/bin/time -v .venv/bin/python -I scripts/shorts.py
+fact card F01   0:04.20-0:09.88  5.7 s for 17 words (reading time 6.7 s)  SHORT
+fact card F02   0:24.72-0:30.96  6.2 s for 18 words (reading time 7.0 s)  SHORT
+fact card F03   0:36.40-0:43.40  7.0 s for 18 words (reading time 7.0 s)
+fact card F04   0:50.40-0:59.40  9.0 s for 24 words (reading time 9.0 s)
+fact card F05   1:05.80-1:12.48  6.7 s for 17 words (reading time 6.7 s)
+fact card F06   1:27.00-1:39.00 12.0 s for 33 words (reading time 12.0 s)
+fact card F07   1:49.12-1:55.92  6.8 s for 20 words (reading time 7.7 s)  SHORT
+fact card F08   2:02.92-2:12.60  9.7 s for 26 words (reading time 9.7 s)
+fact card F08b  2:13.84-2:24.16 10.3 s for 28 words (reading time 10.3 s)
+fact card FL    2:28.08-2:37.32  9.2 s for 26 words (reading time 9.7 s)  SHORT
+fact card F09   2:42.92-2:58.60 15.7 s for 44 words (reading time 15.7 s)
+fact card F10   3:04.72-3:16.04 11.3 s for 31 words (reading time 11.3 s)
+fact card F11a  3:37.12-3:42.20  5.1 s for 16 words (reading time 6.3 s)  SHORT
+fact card F11   3:42.52-3:46.68  4.2 s for 16 words (reading time 6.3 s)  SHORT
+fact card F12   3:54.20-4:03.20  9.0 s for 24 words (reading time 9.0 s)
+storm          TM30-TM45   117.52- 157.64 s  ( 40.1 s)  125 layers; cards: slate 1.45x, month 2.20x, fact 1.73x, fact 1.73x, fact 1.63x  -> renders/shorts/storm.mp4
+deadline       TM66-TM81   229.80- 295.76 s  ( 66.0 s)  179 layers; cards: month 2.20x, slate 1.25x, slate 1.42x, slate 1.36x, slate 1.69x, fact 1.98x  -> renders/shorts/deadline.mp4
+available      TM54-TM65   179.52- 229.80 s  ( 50.3 s)  125 layers; cards: month 2.20x, fact 1.54x, fact 1.71x, fact 2.01x  -> renders/shorts/available.mp4
+five_hundreds  TM15-TM19    61.60-  82.40 s  ( 20.8 s)  63 layers; cards: month 2.20x, fact 2.01x  -> renders/shorts/five_hundreds.mp4
+doesnt_count   TM26-TM29   106.72- 117.52 s  ( 10.8 s)  53 layers; cards: month 2.20x, slate 1.45x, fact 1.78x  -> renders/shorts/doesnt_count.mp4
+	Command being timed: ".venv/bin/python -I scripts/shorts.py"
+	User time (seconds): 833.76
+	System time (seconds): 31.71
+	Percent of CPU this job got: 752%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:55.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2718872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4470519
+	Voluntary context switches: 1355553
+	Involuntary context switches: 89349
+	Swaps: 0
+	File system inputs: 35607592
+	File system outputs: 1329736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Memory: lowest available 31.1 GB, peak swap 5.8 GB, peak VRAM 0.3 GB
+Power, whole run: 121 s; GPU 0.56 Wh, mean 16.7 W, peak 18.0 W, peak 272.0 MiB; UPS 6.759 Wh, mean 208.0 W, peak 315.0 W, ONLINE
+  stage 1: 115 s; GPU 0.528 Wh, mean 16.7 W, peak 18.0 W, peak 272.0 MiB; UPS 6.661 Wh, mean 210.4 W, peak 315.0 W, ONLINE

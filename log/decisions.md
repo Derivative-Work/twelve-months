@@ -792,3 +792,28 @@ itself carries (the envelope's J, the van's letters) are still cleared.
   lighter arrangement doesn't move the rest; the playable storm, sparser and 3 dB quieter at that gain, gets its 3 dB
   back so it stays the loudest part (its loudest 100 ms -26.9 dB(A)). In the bells' band the tune is now 6.5 to 8.7 dB
   over the wind and the storm 15.5 dB over: no longer under the wind, as the human asked.
+
+## 40. 2026-12-19 — The subtitles as sung; the Shorts' words drawn at their own size (agent; human interventions 61)
+
+- **The subtitles are the cut's words, not the lyric Suno was given:** four "Developers!" in verse 5, eight in verse
+  6, six in verse 9, seven in verses 10 and 12 (verse 12's "Developers?" and whispered "agents" not sung); the storm
+  as the lead sings it and as the cut keeps it, "Developers! (Agents! Agents! Agents!)", the shouts in parentheses as
+  the lyric has the echo choir's; the lines the edit cuts end on their hyphen ("(doesn't co-", "ten percent a-fail-",
+  "and an agent in a pear-"); the coda's "(more)" as in the list of differences in the audit prompt. The asides keep
+  their parentheses. WhisperX's spellings ("cash stampies", "Free postmortems", "Planet 2021") are matched to the
+  lyric, never copied. A line on screen less than 0.7 s (an aside, a shout) joins the cue before it as a second line,
+  so nothing flashes by. The wind and the bells have no cues: there are no words in them.
+- **The Shorts follow Chapter One's:** the words come out of the picture and are set at the Short's size; the
+  picture is the release's before its words, so no card is drawn twice. The cards keep the video's paper, faces and
+  motion (landing, then blown away), each laid out again: a card on black over the picture, as large as fits; a month
+  or fact card in a band under the picture, a fact card at the width (520 to 960 design pixels) that makes its words
+  largest, from 1.5x to 2.2x the video's design size (the video's own, in the Shorts' rough cut, came out at 0.84x).
+  TM65's four status updates move from the top of the frozen frame to that band, and its caption and ghost text to
+  the caption line. The sung line is added under the picture (as Chapter One's pad, but plain words on the night
+  background, an aside in italic): the video has no captions, a Short is often watched without sound.
+- **Not done, as `config/shorts.json` proposed:** the picture enlarged and cropped to what matters in each shot. It
+  stays whole at full width (1080x608): five carolers across a door don't survive a square crop, and a view per shot
+  for the Shorts' 53 shots is a pass of its own. The words on surfaces (signs, stopwatch, banner, calendar) are in the
+  picture at its size.
+- **The background** is a plain winter-night gradient (no blurred copy of the picture, which put a second, unreadable
+  copy of every card behind the first), no brand's colour.
