@@ -616,3 +616,17 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   commits, not a measure of GitHub's load.
 - **Effect:** production log 64 (the audio); production log 65 (the cards, the closing cards, rough cut 10).
 - **Why:** M6.
+
+## 52. 2026-12-18 — The release: TM82 cut, the marks accepted, 1080p, a release on December 19
+
+- **What:** "Let's cut TM82." "I'm calling the marks good at this point." "For the full-resolution render, let's do
+  the 1080p upscale. I'm good with the font that's in the preview renders. The Suno plan does allow release." "I'm
+  going with a release tomorrow (December 19)." "Clarify what you're suggesting regarding the closing cards".
+- **Read as** (the agent's reading): TM82 retires (no screen recordings); every mark of rough cut 10 is accepted as it
+  stands, the nine CODE marks included (the effects not yet made are not made: breath clouds, the envelopes' marks,
+  G6's half-light, the lanterns' flashes, the eleventh box, the lanterns going out; TM65's text and the end cards as
+  they are), and the closing cards play in silence (TM84's CHECK); the release at 1920x1080 from the 720p clips; the
+  cards' faces as in the review renders, so no move to Remotion (decisions 24); the human's Suno plan covers
+  releasing the cover; the release on Dec 19, 2026.
+- **Effect:** production log 66 (the release render); the closing cards' clarification in the reply.
+- **Why:** M6.

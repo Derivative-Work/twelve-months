@@ -10,6 +10,8 @@ It is opaque on every frame: it lands a little large, as if nearer, and settles 
 Kinds: "title" (two lines and an ornament), "month" (the month in tracked capitals and its count), "fact" (a date or
 the month and count, the fact, its source), "slate" (lines on a card in the middle of a black slate).
 Usage (scripts/rough_cut.py): Card(kind, content, a, hold_end, enter, pos, cid); card.draw(canvas, frame).
+Sizes are in the 1280x720 design's pixels; set_scale(1.5) draws everything at 1920x1080 for the release (production log
+66), the same cards at 1.5 times the pixels, not an upscaled picture of them.
 """
 import json
 import math
@@ -24,6 +26,13 @@ ROOT = Path(__file__).resolve().parents[1]
 CFG = json.load(open(ROOT / "config/cards.json"))
 SEED = json.load(open(ROOT / "config/seeds.json"))["main"]
 W, H, FPS = 1280, 720, 25
+S = 1.0  # pixels per design pixel (set_scale)
+
+
+def set_scale(s):
+    """Draw at s times the 1280x720 design (the release: 1.5, 1920x1080)."""
+    global S, W, H
+    S, W, H = s, round(1280 * s), round(720 * s)
 FEAT = ["-liga", "-dlig", "-hlig"]  # no ligatures: Libre Caslon's italic sets "st" as a historical ligature
 
 
@@ -32,7 +41,7 @@ def face(role, size, bold=False, italic=False, which=None):
     others' x-heights, a variable face set to its weight and optical size."""
     spec = CFG["faces"][which or CFG[role]]
     path = spec["italic" if italic else "roman"]
-    f = ImageFont.truetype(str(path if path.startswith("/") else ROOT / path), round(size * spec.get("scale", 1)))
+    f = ImageFont.truetype(str(path if path.startswith("/") else ROOT / path), round(size * S * spec.get("scale", 1)))
     try:
         axes = f.get_variation_axes()
     except (OSError, AttributeError):
@@ -84,7 +93,7 @@ def paper(w, h, seed, colour):
                      (w, h))[..., None] * 4.0
     yy, xx = np.mgrid[0:h, 0:w]
     edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
-    vig = (1 - 0.06 * np.clip(1 - edge / 12, 0, 1))[..., None]
+    vig = (1 - 0.06 * np.clip(1 - edge / (12 * S), 0, 1))[..., None]
     rgb = np.clip((base + fine + low) * vig, 0, 255).astype(np.uint8)
     return Image.fromarray(np.dstack([rgb, np.full((h, w), 255, np.uint8)]), "RGBA")
 
@@ -92,15 +101,16 @@ def paper(w, h, seed, colour):
 def rules(d, w, h):
     """The printed double rule round the card: a firm line, then a hairline inside it."""
     col = tuple(CFG["rule"])
-    d.rectangle((7, 7, w - 8, h - 8), outline=col, width=2)
-    d.rectangle((11, 11, w - 12, h - 12), outline=col, width=1)
+    a, b = round(7 * S), round(11 * S)
+    d.rectangle((a, a, w - 1 - a, h - 1 - a), outline=col, width=round(2 * S))
+    d.rectangle((b, b, w - 1 - b, h - 1 - b), outline=col, width=round(S))
 
 
 def ornament(d, cx, y, span, col):
     """A short rule, a lozenge, a short rule."""
-    d.line((cx - span, y, cx - 9, y), fill=col, width=1)
-    d.line((cx + 9, y, cx + span, y), fill=col, width=1)
-    d.polygon([(cx - 6, y), (cx, y - 4), (cx + 6, y), (cx, y + 4)], fill=col)
+    d.line((cx - span, y, cx - 9 * S, y), fill=col, width=round(S))
+    d.line((cx + 9 * S, y, cx + span, y), fill=col, width=round(S))
+    d.polygon([(cx - 6 * S, y), (cx, y - 4 * S), (cx + 6 * S, y), (cx, y + 4 * S)], fill=col)
 
 
 def layout(kind, c):
@@ -126,7 +136,7 @@ def layout(kind, c):
         fh, fb, ff = face("head", 34), face("body", 21), face("body", 16, italic=True)
         width = CFG.get("closing_width", 1080)
         pad_x, pad_y = 50, 30
-        inner = width - 2 * pad_x
+        inner = (width - 2 * pad_x) * S
         rows = [(c["head"], fh, 46, ink, "c", 0), ("~", None, 24, ink2, "c", 0)]
         for k, para in enumerate(c["paras"]):
             if k:
@@ -137,7 +147,7 @@ def layout(kind, c):
             rows += [(ln, ff, 23, ink2, "l", 0) for ln in wrap(probe, c["foot"], ff, inner)]
     else:  # fact
         fh, fb, fs = face("head", 26), face("body", 20), face("body", 14, italic=True)
-        inner = CFG["fact_width"] - 2 * 30
+        inner = (CFG["fact_width"] - 2 * 30) * S
         if "month" in c:
             rows = [(c["month"][0].upper(), face("head", 28), 36, ink, "c", 5), (c["month"][1], face("body", 19, italic=True), 28, ink2, "c", 0)]
         else:
@@ -146,20 +156,22 @@ def layout(kind, c):
         rows += [(ln, fb, 28, ink, "l", 0) for ln in wrap(probe, c["body"], fb, inner)]
         rows += [(c["source"], fs, 24, ink2, "l", 0)]
         pad_x, pad_y, width = 30, 22, None
+    rows = [(t, f, lh * S, col, al, tr * S) for t, f, lh, col, al, tr in rows]  # the design's pixels at scale
+    pad_x, pad_y = pad_x * S, pad_y * S
     tw = max(tracked_width(probe, t, f, tr) for t, f, _, _, _, tr in rows if f is not None)
-    w = int(math.ceil(tw + 2 * pad_x)) if width is None else width
-    h = int(2 * pad_y + sum(r[2] for r in rows) + 4)
+    w = int(math.ceil(tw + 2 * pad_x)) if width is None else round(width * S)
+    h = int(2 * pad_y + sum(r[2] for r in rows) + 4 * S)
     seed = SEED + zlib.crc32(c["_id"].encode()) % 100000
     im = paper(w, h, seed, CFG["paper"])
     d = ImageDraw.Draw(im)
     rules(d, w, h)
-    y = pad_y + 2
+    y = pad_y + 2 * S
     for t, f, lh, col, align, tr in rows:
         if f is None:
             if t == "~":
-                ornament(d, w / 2, y + lh / 2, min(90, w / 4), col)
+                ornament(d, w / 2, y + lh / 2, min(90 * S, w / 4), col)
             else:  # a hairline under the head
-                d.line((pad_x, y + lh / 2, w - pad_x, y + lh / 2), fill=tuple(CFG["rule"]), width=1)
+                d.line((pad_x, y + lh / 2, w - pad_x, y + lh / 2), fill=tuple(CFG["rule"]), width=round(S))
         else:
             tw_ = tracked_width(d, t, f, tr)
             x = (w - tw_) / 2 if align == "c" else pad_x
@@ -189,9 +201,9 @@ class Card:
         self.sprite, self.back = layout(kind, dict(content, _id=cid))
         self.w, self.h = self.sprite.size
         if pos == "bottom":
-            self.cx, self.cy = W / 2, H - CFG["bottom_margin"] - self.h / 2
+            self.cx, self.cy = W / 2, H - CFG["bottom_margin"] * S - self.h / 2
         elif pos == "title":
-            self.cx, self.cy = W / 2, 335
+            self.cx, self.cy = W / 2, 335 * S
         else:
             self.cx, self.cy = W / 2, H / 2
         self.pos = pos
@@ -224,13 +236,13 @@ class Card:
         if f < self.a + self.enter:  # landing from upwind, a little nearer the camera, onto its shadow
             p = (f - self.a + 1 + sub) / self.enter
             e = ease_out(min(max(p, 0), 1))
-            sc, dx, dy, rz = 1 + 0.07 * (1 - e), -70 * (1 - e), -22 * (1 - e), math.radians(-5) * (1 - e)
+            sc, dx, dy, rz = 1 + 0.07 * (1 - e), -70 * S * (1 - e), -22 * S * (1 - e), math.radians(-5) * (1 - e)
             lift = 0.7 * (1 - e)
         elif f >= self.hold_end:  # blowing away
             p = min(max((f - self.hold_end + 0.5 + sub) / self.exit, 0), 1)
             lift = min(1.0, p * 3)
-            dx = (W * 0.62 + self.w * 0.8) * p ** 2.1 + 30 * p
-            dy = -260 * p ** 1.6 + 16 * math.sin(p * math.pi * 2.2)
+            dx = (W * 0.62 + self.w * 0.8) * p ** 2.1 + 30 * S * p
+            dy = (-260 * p ** 1.6 + 16 * math.sin(p * math.pi * 2.2)) * S
             rz = math.radians(30) * p ** 1.3
             rx = math.radians(130) * p ** 1.4
             ry = math.radians(28) * math.sin(p * math.pi)
@@ -238,7 +250,7 @@ class Card:
                                  [self.w / 2, self.h / 2, 0], [-self.w / 2, self.h / 2, 0]], float)
         R = rot(rx, ry, rz)
         q = corners @ R.T
-        fl = 1800.0
+        fl = 1800.0 * S
         s = fl / (fl + q[:, 2])
         quad = np.stack([self.cx + dx + q[:, 0] * s, self.cy + dy + q[:, 1] * s], 1).astype(np.float32)
         facing_back = (R @ np.array([0, 0, -1.0]))[2] > 0
@@ -249,7 +261,7 @@ class Card:
         if self.static(f):
             return [0.0]
         q0, q1 = self.pose(f, -0.25)[0], self.pose(f, 0.25)[0]
-        n = int(min(32, max(1, math.ceil(np.abs(q1 - q0).max() / 2.0) + 1)))
+        n = int(min(32, max(1, math.ceil(np.abs(q1 - q0).max() / (2.0 * S)) + 1)))
         return list(np.linspace(-0.25, 0.25, n)) if n > 1 else [0.0]
 
     def _render(self, f):
@@ -257,10 +269,10 @@ class Card:
         sh = CFG["shadow"]
         poses = [self.pose(f, s) for s in self.shutter(f)]
         lift_mid = poses[len(poses) // 2][1]
-        sig = sh["blur"] * (1 + 2.5 * lift_mid)
+        sig = sh["blur"] * S * (1 + 2.5 * lift_mid)
         pts = []
         for quad, lift, _ in poses:
-            off = np.float32([sh["dx"] + 46 * lift, sh["dy"] + 64 * lift])
+            off = np.float32([sh["dx"] + 46 * lift, sh["dy"] + 64 * lift]) * S
             pts += [quad, quad + off]
         pts = np.concatenate(pts)
         pad = 3 * sig + 2
@@ -276,8 +288,8 @@ class Card:
             spr = self.bk if back else self.spr
             card += cv2.warpPerspective(spr, M, (bw, bh), flags=cv2.INTER_LINEAR, borderValue=0)
             Ms = M.copy()
-            Ms[0] += Ms[2] * (sh["dx"] + 46 * lift)
-            Ms[1] += Ms[2] * (sh["dy"] + 64 * lift)
+            Ms[0] += Ms[2] * (sh["dx"] + 46 * lift) * S
+            Ms[1] += Ms[2] * (sh["dy"] + 64 * lift) * S
             shadow += cv2.warpPerspective(spr[..., 3], Ms, (bw, bh), flags=cv2.INTER_LINEAR,
                                           borderValue=0) * (1 - 0.75 * lift)
         card /= len(poses)

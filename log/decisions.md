@@ -566,3 +566,35 @@ Human interventions 51; production log 65.
 - **TM75:** bold lettering at 80 px, a pool of light, and a push to 1.8x, all in code; no new generation.
 - **The 30% and 0% cards name their source on the card,** in a small italic line, rather than in a fact card: they
   sit on black between verses, where a fact card would need its own window.
+
+## 33. 2026-12-18 — The release: how the 1080p is made, the credit's hold, what stays as it is (agent, for the human)
+
+Human interventions 52; production log 66.
+
+- **1080p from the 720p clips by Lanczos, the words drawn at 1080p.** Every clip is 1280x736 (LTX-2.3; the lip sync
+  at 1280x720). No AI upscaler: none is installed, and a video one would mean a new node pack and model, an hour or
+  more on the GPU, and every face checked again against the guardrails (an upscaler can change a face), the night
+  before the release. The picture is made exactly as in the rough cuts, at 1280x720 with its code layers (the
+  lettering on the signs, the windows, the push-ins, the snow), kept lossless in RGB, then scaled to 1920x1080 with
+  Lanczos. What lies over the picture (the cards, TM65's words) is drawn at 1920x1080 by the same code at 1.5 times its
+  sizes (`carol_cards.set_scale`, byte-identical to before at scale 1), so the words are sharp. A 1080p upload also
+  streams at a higher bitrate on YouTube than a 720p one. Offered to the human: an AI upscaler after the release.
+- **BT.709, tagged:** the rough cuts went from RGB to 4:2:0 with ffmpeg's default (BT.601) matrix, untagged, which
+  players read as BT.709 at HD sizes (a small colour shift; Chapter One met the same). The release converts with the
+  BT.709 matrix and tags it.
+- **The credit is held for its reading time** (20.8 s for 75 words, as the other closing cards), not rough cut 10's
+  12 s, too short for its words. Or the tool list goes to the description and the credit takes 12 s: the human's call.
+  The Azure and Amazon line and The Pragmatic Engineer's critique stay on the cards (triage rows 6, 12: the auditors
+  asked for them), so the closing cards run 1:59 (118.8 s).
+- **The marks accepted as they stand** (human interventions 52): six code effects stay unmade (breath clouds, the
+  envelopes' marks, G6's half-light, the lanterns' flashes, the eleventh box, the lanterns going out); TM65's words
+  and the end cards keep their rough-cut form; the closing cards play without wind. No move to Remotion: the cards
+  stay in Pillow, in the faces the human approved.
+- **One second of black** after the last card blows away.
+- **The description** (`docs/release/youtube_description.txt`, from `scripts/description.py`): under YouTube's
+  5,000 characters, so the full list of sources goes to `docs/sources.md` in the repo, linked from it (the repo is
+  private: it has to be public for the link to work). The Ballmer note in `config/closing_cards.json` keeps only the
+  creator's dates; the set's line on the chant already says the rest. January's verse (9.4 s) shares the first
+  chapter, under YouTube's 10 s.
+- **The third end card stays dated Dec 18,** the day of the last check of GitHub's blog and status page; for a
+  release on Dec 19 the check is to be made again that day, and the card re-dated (a 15-minute render).

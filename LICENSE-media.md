@@ -9,8 +9,8 @@ Copyright 2026 Albert Armea.
 The code is under the MIT licence instead: see [LICENSE](LICENSE).
 
 This follows the rest of the series (decisions 2) and is waiting for the human's confirmation. The take is a Suno
-remix (a cover) of Suno's public-domain seed "The Twelve Days of Christmas"; whether the human's Suno plan covers
-remixes of the holiday seeds for this release is an open question in the brief.
+remix (a cover) of Suno's public-domain seed "The Twelve Days of Christmas"; the human's Suno plan allows its release
+(human interventions 52).
 
 ## What this covers
 

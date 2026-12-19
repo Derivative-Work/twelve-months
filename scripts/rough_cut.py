@@ -22,7 +22,11 @@ drawn as carol cards that land and blow away (scripts/carol_cards.py, config/car
 Every cut: the words on the surfaces read the clip frame ffmpeg shows (clip_frame), and a pan's crop is one even
 position in both (pan_x, pan_filter) (human interventions 44: the lettering jumped).
 Rough cut 8 on (production log 58): the cut's "wind", a bed on the cut's clock (scripts/wind.py), mixed under the master.
-Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8|v9|v10]
+The release (production log 66): "release" reads config/release.json (scripts/build_release.py: the cut without its
+review slates, placeholders and marks). The picture is made at 1280x720 as in the rough cuts, kept lossless (RGB),
+then scaled to the cut's "out_size" (1920x1080, Lanczos); the cards and TM65's words are drawn at that size, not
+scaled; no labels, marks or timecode; BT.709, tagged -> renders/final/<name>.mp4 and a _send copy.
+Usage: .venv/bin/python -I scripts/rough_cut.py [v1|v2|v3|v4|v5|v6|v7|v8|v9|v10|release]
 """
 import glob
 import hashlib
@@ -42,20 +46,24 @@ import cut_fx  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 V = sys.argv[1] if len(sys.argv) > 1 else "v1"
-CFG_NAME = "config/rough_cut.json" if V == "v1" else f"config/rough_cut_{V}.json"
+RELEASE = V == "release"
+CFG_NAME = ("config/release.json" if RELEASE else "config/rough_cut.json" if V == "v1" else
+            f"config/rough_cut_{V}.json")
 CFG = json.load(open(ROOT / CFG_NAME))
-LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57, "v8": 58, "v9": 59, "v10": 65}  # the production log entry that made each cut
+LOG = {"v1": 45, "v2": 50, "v3": 53, "v4": 54, "v5": 55, "v6": 56, "v7": 57, "v8": 58, "v9": 59, "v10": 65, "release": 66}  # the production log entry that made each cut
 PICKS = json.load(open(ROOT / "config/picks.json"))["clips"]
 VERSE = {c["id"]: c for c in json.load(open(ROOT / "config/verse_clips.json"))["clips"]}
 FPS, (W, H) = CFG["fps"], CFG["size"]
 AT = CFG["song_at"]
 WORK = ROOT / "renders/rough" / V
-OUT = ROOT / "review/m5"
+OUT = ROOT / ("renders/final" if RELEASE else "review/m5")
+OW, OH = CFG.get("out_size", [W, H])  # the output's size: the picture is scaled to it, the words drawn at it
 FONT = "/usr/share/fonts/truetype/dejavu/"
 FACTS = json.load(open(ROOT / CFG["fact_cards"])) if CFG.get("fact_cards") else None
 CARDS = bool(CFG.get("cards"))  # the carol cards (rough cut 7 on)
 if CARDS:
     import carol_cards as cc  # noqa: E402
+    cc.set_scale(OH / H)
 KIND = {"A": ("AUDIO", (232, 84, 72)), "C": ("CODE", (240, 178, 40)), "R": ("CHECK", (76, 170, 232)),
         "G": ("GAP", (204, 96, 204))}
 
@@ -487,22 +495,26 @@ def draw_title(d, lines):
     centered(d, 352, lines[1], f2, (245, 238, 220))
 
 
-def draw_tm65(d, ex, phase):
-    f = font("DejaVuSerif.ttf", 32)
+def draw_tm65(d, ex, phase, k_=1.0):
+    """TM65's caption, its ghost text and the stacked updates; k_ the output's pixels per design pixel."""
+    f = font("DejaVuSerif.ttf", round(32 * k_))
     cap = ex["caption"]
     w = d.textlength(cap, font=f)
-    x = (W - w - d.textlength(ex["ghost"], font=f)) / 2
-    y = 455
-    box(d, (x - 16, y - 8, x + w + d.textlength(ex["ghost"], font=f) + 16, y + 46), (0, 0, 0, 150))
+    x = (W * k_ - w - d.textlength(ex["ghost"], font=f)) / 2
+    y = 455 * k_
+    rr = round(6 * k_)
+    d.rounded_rectangle((x - 16 * k_, y - 8 * k_, x + w + d.textlength(ex["ghost"], font=f) + 16 * k_, y + 46 * k_),
+                        radius=rr, fill=(0, 0, 0, 150))
     d.text((x, y), cap, font=f, fill="white")
     if phase == 0:
         d.text((x + w, y), ex["ghost"], font=f, fill=(150, 150, 150, 200))
     for k in range(max(0, phase)):
-        ty = 150 + k * 46
+        ty = (150 + k * 46) * k_
         s = f"{ex['stamps'][k]}   {ex['line']}"
-        fs = font("DejaVuSans.ttf", 22)
-        box(d, (360, ty, 360 + d.textlength(s, font=fs) + 28, ty + 38), (250, 250, 248, 235))
-        d.text((374, ty + 6), s, font=fs, fill=(30, 30, 30))
+        fs = font("DejaVuSans.ttf", round(22 * k_))
+        d.rounded_rectangle((360 * k_, ty, 360 * k_ + d.textlength(s, font=fs) + 28 * k_, ty + 38 * k_), radius=rr,
+                            fill=(250, 250, 248, 235))
+        d.text((374 * k_, ty + 6 * k_), s, font=fs, fill=(30, 30, 30))
 
 
 def draw_notes(d, notes, bottom=H - 14, most=9):
@@ -558,6 +570,14 @@ def carol_cards(evs, starts, facts, card_len):
 
 
 def layer(ev, label, card, notes, tm65_phase, fact=None, cards=(), f=0):
+    if RELEASE:  # the cards and TM65's words only, drawn at the output's size
+        canvas = np.zeros((OH, OW, 4), np.float32)
+        for c in cards:
+            c.draw(canvas, f)
+        im = cc.to_image(canvas)
+        if "tm65" in ev:
+            draw_tm65(ImageDraw.Draw(im), ev["tm65"], tm65_phase, OH / H)
+        return im
     if cards:
         canvas = np.zeros((H, W, 4), np.float32)
         for c in cards:
@@ -589,6 +609,31 @@ def layer(ev, label, card, notes, tm65_phase, fact=None, cards=(), f=0):
     return im
 
 
+def release(pic, total):
+    """Pass 3 for the release: the picture scaled to the output's size (Lanczos), the layer over it in RGB, then
+    BT.709 limited-range 4:2:0, tagged; AAC 384 kb/s. A _send copy at 1280x720 under the 30 MiB upload limit."""
+    TAGS = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
+    graph = (f"[0:v]scale={OW}:{OH}:flags=lanczos+accurate_rnd+full_chroma_int,format=gbrp[p];[1:v]format=gbrap[o];"
+             f"[p][o]overlay=0:0:eof_action=pass:format=gbrp,"
+             f"scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p,"
+             f"setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv[v]")  # the frames' own tags win
+    # over the encoder's options (release candidate 1 came out with its primaries and transfer unknown)
+    (WORK / "final.fc").write_text(graph)
+    out = OUT / f"{CFG['name']}.mp4"
+    run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-i", WORK / "overlay.mov", "-i", WORK / "audio.wav",
+         "-filter_complex_script", WORK / "final.fc", "-map", "[v]", "-map", "2:a", "-t", f"{total:.3f}",
+         "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-profile:v", "high"] + TAGS +
+        ["-c:a", "aac", "-b:a", "384k", "-ar", "48000", "-movflags", "+faststart", out])
+    send = OUT / f"{CFG['name']}_send.mp4"
+    for crf in range(27, 40):
+        run(["ffmpeg", "-v", "error", "-y", "-i", out, "-vf",
+             "scale=1280:720:flags=lanczos:in_color_matrix=bt709:out_color_matrix=bt709", "-c:v", "libx264",
+             "-preset", "slow", "-crf", str(crf)] + TAGS + ["-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
+                                                            send])
+        if send.stat().st_size < 30 * 2 ** 20 - 2 ** 18:
+            break
+
+
 def main():
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / "overlay").mkdir(exist_ok=True)
@@ -598,9 +643,11 @@ def main():
     f0, f_end = starts[0], starts[-1]
 
     # pass 1: every event's frames, raw, into one encoder
+    pic = WORK / ("picture.mkv" if RELEASE else "picture.mp4")
+    codec = (["-c:v", "libx264rgb", "-preset", "ultrafast", "-crf", "0"] if RELEASE else  # lossless RGB
+             ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p"])
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14",
-                            "-pix_fmt", "yuv420p", str(WORK / "picture.mp4")], stdin=subprocess.PIPE)
+                            "-r", str(FPS), "-i", "-"] + codec + [str(pic)], stdin=subprocess.PIPE)
     for i, ev in enumerate(evs):
         segment(i, ev, starts[i + 1] - starts[i], enc.stdin)
         print(f"\r{i + 1}/{len(evs)} events", end="", flush=True)
@@ -676,6 +723,10 @@ def main():
     else:
         run(["ffmpeg", "-v", "error", "-y", "-i", ROOT / CFG["song"], "-af", song,
              "-ar", "48000", "-t", f"{total:.3f}", WORK / "audio.wav"])
+    if RELEASE:
+        release(pic, total)
+        print(f"{len(evs)} events, {len(cuts) - 1} overlay spans, {total:.2f} s -> {OUT / CFG['name']}.mp4")
+        return
     graph = (f"[0:v][1:v]overlay=0:0:eof_action=pass:format=auto,"
              f"drawtext=fontfile={FONT}DejaVuSansMono.ttf:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.6:"
              f"boxborderw=6:x=w-tw-14:y=14:text='" +

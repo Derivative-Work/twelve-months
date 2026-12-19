@@ -3355,3 +3355,45 @@ Human interventions 51; decisions 32; the triage, `log/audits/2026-12-18_m6_tria
 
 **Runs:** the commands above; `ffmpeg -ss <t> -i review/m5/rough_cut_v10.mp4 -frames:v 1` (scratch); the sound and
 picture checks in numpy (scratch); `scripts/manifest.sh`.
+
+## 66. 2026-12-18 — M6: the release render at 1080p (candidate 2), the description, the sources, two thumbnails (CPU)
+
+Human interventions 52; decisions 33.
+
+- **The release's cut** (`scripts/build_release.py 2` -> `config/release.json`, from rough cut 10's): TM82 retired;
+  the legend, the appendix and every mark gone; the credit held its reading time (20.8 s for 75 words); the closing
+  cards from 4:55.78 (TM84) to 6:54.58; a black event, then the end at 6:55.58. 158 events.
+- **The release mode** (`scripts/rough_cut.py release`): pass 1 as in the rough cuts, at 1280x720, into lossless RGB
+  H.264 (`renders/rough/release/picture.mkv`, 4.9 GB); pass 2 draws the cards and TM65's words at 1920x1080
+  (`scripts/carol_cards.py` `set_scale(1.5)`: at scale 1 all 20 test sprites and motion frames are byte-identical to
+  rough cut 10's); pass 3 scales the picture with Lanczos, lays the layer over it in RGB, converts with the BT.709
+  matrix to limited-range 4:2:0 and tags it; x264 slow, CRF 16, High; AAC 384 kb/s asked (the encoder gives 264); no
+  labels, marks or timecode.
+- **Candidate 1** (archived: `archive/renders/final/twelve-months_1080p_rc1*.mp4`, `archive/log/render_logs/release_rc1*`):
+  6:09, 1.99 GB peak RSS, 730% CPU; GPU 1.93 Wh, UPS 23.05 Wh. Rejected: its primaries and transfer untagged (the
+  frames' own unset values won over the encoder's options), and the last card blew away in the final 0.8 s, with no
+  black after it. Fixed: `setparams` at the graph's end; the black as an event of its own.
+- **Candidate 2** (`scripts/power_run.sh release_rc2 '/usr/bin/time -v .venv/bin/python -I scripts/rough_cut.py
+  release' > log/render_logs/release_rc2.out`): 5:24, 2.03 GB peak RSS, 819% CPU; lowest available RAM 31.9 GB; GPU
+  1.47 Wh, UPS 20.85 Wh. **`renders/final/twelve-months_1080p_rc2.mp4`** (290,311,220 bytes; H.264 High, yuv420p,
+  1920x1080, 25 fps, 10,389 frames, 6:55.56, BT.709 primaries, transfer and matrix, limited range; AAC 48 kHz
+  stereo) and `renders/final/twelve-months_1080p_rc2_send.mp4` (28.3 MiB, 1280x720).
+- **Checks** (candidate 1, the same picture and sound as 2 but for the tail; the sound and the tail again on 2): the
+  sound against the post-filtered master and the wind at eight times, lag 0 ms, r 0.998-1.0000, the same RMS as the
+  master, peak −0.61 dBFS, silence after 296 s; the picture against the lossless 720p one scaled the same way (the
+  top half, clear of the cards) within about one grey level, evenly in R, G and B, when read as BT.709 (read as
+  BT.601 the channels part: the matrix is right); frames at 1080p of the title, a month card, a fact card, TM65's
+  words, TM29, TM74, TM75's tag, an end card, the credit and the last card; the last card gone by 414.6 s and the last
+  25 frames black.
+- **The description and the sources** (`.venv/bin/python -I scripts/description.py`): `docs/release/youtube_description.txt`
+  (4,865 characters, 4,954 bytes; 14 chapters from the cut; the notes, the set, the tools, three links and the
+  repo's) and `docs/sources.md` (154 lines, 63 links: the fact cards, the cards on black, the end cards, the closing
+  cards, the notes, the set). The Ballmer note trimmed to the creator's dates (`config/closing_cards.json`).
+- **Thumbnails** (`.venv/bin/python -I scripts/thumbnail.py`): two candidates at 1280x720 from the lossless picture,
+  the title as a carol card: `renders/final/thumbnail_tree.{png,jpg}` (TM73, the pear tree fallen on the old house,
+  265.0 s; the card at 1.2x over the sky) and `thumbnail_door.{png,jpg}` (TM65's frozen frame, 227.5 s; the card
+  under the faces: a first placement over them was moved).
+- **`LICENSE-media.md`:** the Suno plan allows the release (human interventions 52); the licence itself still waits
+  on the human (decisions 2).
+
+**Runs:** the commands above; `ffprobe`; the frame, colour and sound checks in numpy (scratch); `scripts/manifest.sh`.
