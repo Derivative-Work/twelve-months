@@ -4037,3 +4037,21 @@ Human interventions 63.
   public (the human), then the upload, the Shorts after the main video with its link.
 
 **Runs:** as above.
+
+## 83. 2026-12-19 — The release: the main video public; its link in the README and the Shorts' descriptions (CPU)
+
+Human interventions 64.
+
+- Checked: the repository is public (`gh repo view Derivative-Work/twelve-months --json visibility`: PUBLIC), and
+  YouTube's oEmbed for https://www.youtube.com/watch?v=27sTzfIRxZI gives the title "The Twelve Months of (GitHub)
+  Outage: GitHub's 2026 as a Christmas Carol" (METADATA.md's title 2) on the channel Derivative Work.
+- `scripts/metadata.py`: `VIDEO` set to the link, which replaces `[link]` in the five Shorts' descriptions;
+  `UPLOADED` marks title 2 as uploaded; "Before uploading" records the human's checks (GitHub's blog and status page,
+  nothing new on Dec 19; the repository public). `METADATA.md` written again (`.venv/bin/python -I
+  scripts/metadata.py rc7`, 1 s).
+- `config/shorts.json`: the "deadline" Short's description reads "No newer word on the target as of Dec 19" (was Dec
+  18), the day the human checked. Its video is unchanged: the Shorts draw no description.
+- `README.md`: "Watch it on YouTube" under the opening paragraph, as Chapter One's. `docs/plan.md`: M6 done, released.
+- Left: the five Shorts, for the human to upload from `METADATA.md`, each with the main video as its related video.
+
+**Runs:** as above.

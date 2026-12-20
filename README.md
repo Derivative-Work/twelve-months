@@ -7,6 +7,8 @@ storm of "Developers!" in August, a retry budget in December). The video is one 
 carolers at the door of the old house, the new house going up across the street, and a pear tree whose lanterns are
 everyone's agents.
 
+**Watch it on YouTube:** https://www.youtube.com/watch?v=27sTzfIRxZI
+
 **Conflict of interest:** Claude, Anthropic's model, wrote the lyrics, the brief and every card, chose which incidents
 became gifts, cast its own stand-in as the lead caroler and made the video through Claude Code. Claude is part of the
 load the song is about (Claude Code wrote about 4% of public GitHub commits in early 2026, by SemiAnalysis's data as

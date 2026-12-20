@@ -774,3 +774,15 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   change in the video, the description or the Shorts. The list's boxes stay empty, for any reader to tick.
 - **Effect:** production log 82.
 - **Why:** M6, the release.
+
+## 64. 2026-12-19 — Nothing new from GitHub; the repository public; the video public
+
+- **What:** "Nothing new on the blog and status page. Repo is public, video is uploaded and public. YouTube URL is
+  https://www.youtube.com/watch?v=27sTzfIRxZI"
+- **Read as** (the agent's reading): the human checked GitHub's blog and status page on Dec 19 and found nothing
+  newer, so the third end card (dated Dec 19) stands and the release is not rendered again; the human made the
+  repository public and uploaded the main video, now public (YouTube gives its title as "The Twelve Months of
+  (GitHub) Outage: GitHub's 2026 as a Christmas Carol", METADATA.md's title 2). The link goes in the README and the
+  Shorts' descriptions; the Shorts are still to be uploaded.
+- **Effect:** production log 83.
+- **Why:** M6, the release.

@@ -22,7 +22,8 @@ SRT = ROOT / "subtitles/twelve-months.en.srt"
 VIDEO_FILE = f"renders/final/twelve-months_1440p_{TAG}.mp4"
 THUMB = "renders/final/thumbnail_door.jpg"
 REPO = "https://github.com/Derivative-Work/twelve-months"
-VIDEO = None  # the main video's YouTube link, once uploaded: it replaces [link] in the Shorts' descriptions
+VIDEO = "https://www.youtube.com/watch?v=27sTzfIRxZI"  # the main video, public (human interventions 64): it replaces [link] in the Shorts' descriptions
+UPLOADED = 1  # the title it went up under, of TITLES below (YouTube's oEmbed gives it; human interventions 64)
 TITLE = " ".join(next(e["title"] for e in REL["events"] if "title" in e))
 EVS = REL["events"]
 ASCII_QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"'})  # as description.py
@@ -105,19 +106,20 @@ YouTube metadata for the main video and the five vertical Shorts, ready to paste
 (`scripts/description.py`), `config/shorts.json`, `config/release.json`, `timing/lines.json` and the rendered files:
 run it again after any change to them. The human uploads.
 
-**Before uploading:**
+**The main video is public** (2026-12-19, human interventions 64): {VIDEO}, under title {UPLOADED + 1} below. Its link
+is in `README.md` ("Watch it on YouTube") and in each Short's description. The Shorts are next.
+
+**Before uploading** (all done for the main video):
 - **The M6 gate is passed** on release candidate 7 (human interventions 61).
 - **The sources are read by the human** (2026-12-19, human interventions 63: "read through the sources, the facts
   check out"): `docs/sources.md`, which lists first the pages the agent could not read and the set's lines it never
   fetched. Its boxes stay empty, for any reader to tick (`scripts/description.py` writes the list again).
-- **GitHub's blog and status page:** check for anything newer. The third end card is dated Dec 19, 2026, and the
-  "deadline" Short's description says "No newer word on the target as of Dec 18" (`config/shorts.json`). If GitHub
-  has said the target is met or missed, that card changes (the brief's ending branches) and the release is rendered
-  again (`scripts/rough_cut.py release`, then `scripts/shorts.py`, `scripts/description.py` and this script).
-- **Make the repository public.** The description and every Short link {REPO}
-  and its `docs/sources.md`, which are private until then.
-- **After the main video is up:** put its link in place of `[link]` in each Short's description (or set `VIDEO` in
-  this script and run it again), choose it as each Short's related video, and add it to `README.md`.
+- **GitHub's blog and status page:** checked by the human on Dec 19, 2026: nothing new (human interventions 64). The
+  third end card, dated Dec 19, stands; the "deadline" Short's description says "No newer word on the target as of
+  Dec 19" (`config/shorts.json`).
+- **The repository is public** (the human, human interventions 64): {REPO}, linked by the description and every Short.
+- **The Shorts:** each description below carries the main video's link; choose the main video as each Short's
+  related video too.
 - **Altered content:** the description's second paragraph and every Short's first line and foot line say
   "AI-generated satire"; set YouTube's altered-content label as below.
 
@@ -133,8 +135,10 @@ Thumbnail: `{THUMB}` (1280×720, {tsize / 1e3:,.0f} kB): the carolers at the doo
 
 | # | Title | Characters | Why it's true |
 | --- | --- | --- | --- |
-""" + "\n".join(f"| {i + 1}{' (recommended)' if i == 0 else ''} | `{t}` | {len(t)} | {why} |"
+""" + "\n".join(f"| {i + 1}{' (recommended)' if i == 0 else ''}{' (as uploaded)' if i == UPLOADED else ''} | `{t}` | {len(t)} | {why} |"
                 for i, (t, why) in enumerate(TITLES)) + f"""
+
+**As uploaded** (the human's pick, human interventions 64): `{TITLES[UPLOADED][0]}`.
 
 The title is the human's; the others keep it whole. It does not claim twelve months of outage: the description's note
 says "A carol of reported incidents, not twelve months of total outage."

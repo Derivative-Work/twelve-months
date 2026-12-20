@@ -5,19 +5,20 @@ YouTube metadata for the main video and the five vertical Shorts, ready to paste
 (`scripts/description.py`), `config/shorts.json`, `config/release.json`, `timing/lines.json` and the rendered files:
 run it again after any change to them. The human uploads.
 
-**Before uploading:**
+**The main video is public** (2026-12-19, human interventions 64): https://www.youtube.com/watch?v=27sTzfIRxZI, under title 2 below. Its link
+is in `README.md` ("Watch it on YouTube") and in each Short's description. The Shorts are next.
+
+**Before uploading** (all done for the main video):
 - **The M6 gate is passed** on release candidate 7 (human interventions 61).
 - **The sources are read by the human** (2026-12-19, human interventions 63: "read through the sources, the facts
   check out"): `docs/sources.md`, which lists first the pages the agent could not read and the set's lines it never
   fetched. Its boxes stay empty, for any reader to tick (`scripts/description.py` writes the list again).
-- **GitHub's blog and status page:** check for anything newer. The third end card is dated Dec 19, 2026, and the
-  "deadline" Short's description says "No newer word on the target as of Dec 18" (`config/shorts.json`). If GitHub
-  has said the target is met or missed, that card changes (the brief's ending branches) and the release is rendered
-  again (`scripts/rough_cut.py release`, then `scripts/shorts.py`, `scripts/description.py` and this script).
-- **Make the repository public.** The description and every Short link https://github.com/Derivative-Work/twelve-months
-  and its `docs/sources.md`, which are private until then.
-- **After the main video is up:** put its link in place of `[link]` in each Short's description (or set `VIDEO` in
-  this script and run it again), choose it as each Short's related video, and add it to `README.md`.
+- **GitHub's blog and status page:** checked by the human on Dec 19, 2026: nothing new (human interventions 64). The
+  third end card, dated Dec 19, stands; the "deadline" Short's description says "No newer word on the target as of
+  Dec 19" (`config/shorts.json`).
+- **The repository is public** (the human, human interventions 64): https://github.com/Derivative-Work/twelve-months, linked by the description and every Short.
+- **The Shorts:** each description below carries the main video's link; choose the main video as each Short's
+  related video too.
 - **Altered content:** the description's second paragraph and every Short's first line and foot line say
   "AI-generated satire"; set YouTube's altered-content label as below.
 
@@ -34,9 +35,11 @@ Thumbnail: `renders/final/thumbnail_door.jpg` (1280×720, 206 kB): the carolers 
 | # | Title | Characters | Why it's true |
 | --- | --- | --- | --- |
 | 1 (recommended) | `The Twelve Months of (GitHub) Outage` | 36 | The human's title (human interventions 53), on the title card, the credit and the thumbnail. |
-| 2 | `The Twelve Months of (GitHub) Outage: GitHub's 2026 as a Christmas Carol` | 72 | Each verse is a month of GitHub's 2026. |
+| 2 (as uploaded) | `The Twelve Months of (GitHub) Outage: GitHub's 2026 as a Christmas Carol` | 72 | Each verse is a month of GitHub's 2026. |
 | 3 | `The Twelve Months of (GitHub) Outage: AI-Generated Christmas Carol Satire` | 73 | What it is. |
 | 4 | `FIVE HUNDREDS! The Twelve Months of (GitHub) Outage` | 51 | The chant, shouted in six of the cut's verses. |
+
+**As uploaded** (the human's pick, human interventions 64): `The Twelve Months of (GitHub) Outage: GitHub's 2026 as a Christmas Carol`.
 
 The title is the human's; the others keep it whole. It does not claim twelve months of outage: the description's note
 says "A carol of reported incidents, not twelve months of total outage."
@@ -147,7 +150,7 @@ AI-generated satire by Claude (Anthropic) and Suno.
 
 GitHub traced the Aug 17 outage to capacity and the retry storm to a client retry bug; the "Agents!" are the song's image, not GitHub's finding. The chant recalls Steve Ballmer's "Developers!"; he stepped down as Microsoft's CEO in 2014, before Microsoft bought GitHub.
 
-From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
+From the full video: https://www.youtube.com/watch?v=27sTzfIRxZI, with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
 Code, prompts and logs: https://github.com/Derivative-Work/twelve-months
 
 #Shorts #AIgenerated #satire
@@ -164,9 +167,9 @@ AI-generated satire by Claude (Anthropic) and Suno.
 
 "twelve months, deadline coming" From The Twelve Months of (GitHub) Outage, a cumulative carol about GitHub's 2026: each verse a month, each gift a reliability incident from GitHub's own availability reports, sung to "The Twelve Days of Christmas".
 
-GitHub's target (Aug 12) is a "line of sight" to moving github.com's traffic out of its datacenters by the end of 2026; its last database, for Git storage, is expected to move in January. No newer word on the target as of Dec 18.
+GitHub's target (Aug 12) is a "line of sight" to moving github.com's traffic out of its datacenters by the end of 2026; its last database, for Git storage, is expected to move in January. No newer word on the target as of Dec 19.
 
-From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
+From the full video: https://www.youtube.com/watch?v=27sTzfIRxZI, with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
 Code, prompts and logs: https://github.com/Derivative-Work/twelve-months
 
 #Shorts #AIgenerated #satire
@@ -185,7 +188,7 @@ AI-generated satire by Claude (Anthropic) and Suno.
 
 The Oct 28 failures hit requests to several GPT-family models in Copilot (GitHub's credential with the provider had become invalid); GitHub Agentic Workflows' launch the same day was a separate event.
 
-From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
+From the full video: https://www.youtube.com/watch?v=27sTzfIRxZI, with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
 Code, prompts and logs: https://github.com/Derivative-Work/twelve-months
 
 #Shorts #AIgenerated #satire
@@ -204,7 +207,7 @@ AI-generated satire by Claude (Anthropic) and Suno.
 
 HTTP 5xx codes are server errors. The chant recalls Steve Ballmer's "Developers!"; he stepped down as Microsoft's CEO in 2014, before Microsoft bought GitHub.
 
-From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
+From the full video: https://www.youtube.com/watch?v=27sTzfIRxZI, with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
 Code, prompts and logs: https://github.com/Derivative-Work/twelve-months
 
 #Shorts #AIgenerated #satire
@@ -223,7 +226,7 @@ AI-generated satire by Claude (Anthropic) and Suno.
 
 GitHub's status page publishes its method: a Partial Outage counts 30% of its length toward downtime, a Degraded Performance incident 0%.
 
-From the full video: [link], with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
+From the full video: https://www.youtube.com/watch?v=27sTzfIRxZI, with every source, the disclosure and the fairness card. Claude (Anthropic), which wrote and made this and cast its own stand-in as the lead, is part of the load the song is about, and Claude Code competes with GitHub Copilot; Microsoft invests in Anthropic.
 Code, prompts and logs: https://github.com/Derivative-Work/twelve-months
 
 #Shorts #AIgenerated #satire
