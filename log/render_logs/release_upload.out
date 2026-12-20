@@ -1,0 +1,52 @@
+inputs-suno.tar: 13 files
+inputs-mix.tar: 17 files
+takes-1.tar: 1379 files
+takes-2.tar: 1253 files
+takes-3.tar: 475 files
+total 7039736
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub       1264 Dec 19 21:32 SHA256SUMS
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub 1022402560 Dec 19 21:32 inputs-mix.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub  707901440 Dec 19 21:32 inputs-suno.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub 1897297920 Dec 19 21:32 takes-1.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub 1900574720 Dec 19 21:32 takes-2.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub  793221120 Dec 19 21:32 takes-3.tar
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub       6684 Dec 19 21:32 twelve-months.en.srt
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub  806298377 Dec 19 17:03 twelve-months_1440p.mp4
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   21309427 Dec 19 17:57 twelve-months_short_available.mp4
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   27129267 Dec 19 17:57 twelve-months_short_deadline.mp4
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub    4623087 Dec 19 17:58 twelve-months_short_doesnt_count.mp4
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub    8778378 Dec 19 17:58 twelve-months_short_five_hundreds.mp4
+-rw-rw-r-- 2 antiai-aiclub antiai-aiclub   17691286 Dec 19 17:56 twelve-months_short_storm.mp4
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub     205945 Dec 19 21:32 twelve-months_thumbnail.jpg
+-rw-rw-r-- 1 antiai-aiclub antiai-aiclub    1190235 Dec 19 21:32 twelve-months_thumbnail.png
+8d04d9932b3cd63536520ff50160fdf54ee06d07e35be5d5a4781fcba90afe89  twelve-months_1440p.mp4
+e306092aa24b4689d65d9b8e111d52523c42945da3f3136e8d840e29cdbfa80b  twelve-months_short_storm.mp4
+4f2e9b8f9c3115767881eda315825787198dbcfc5c795f33d081896faf7c88ea  twelve-months_short_deadline.mp4
+11e68e03af6ff46e17259bfb363982413f23dc4739ecc94623af6c232a3b2f91  twelve-months_short_available.mp4
+95d1c4a114de396d3914b58116ad0f539ae25570c4c4f44bc6d86cbeadc91eaa  twelve-months_short_five_hundreds.mp4
+36f64399701e8006c2af96ff48429bf81cac5a5af4de8840038cbcc39e0e7aa3  twelve-months_short_doesnt_count.mp4
+042e8f6d4721efced87ea568d1f0ce5ff1ce4a71e8d21c1cf6437ee059a59d56  twelve-months.en.srt
+69969de4b59da556221165b34892c50fac0e040bbf1f8d020d000dadc2cd3866  twelve-months_thumbnail.jpg
+8df1eeae51033ed38bef86f1e1c82998ec7c01bc2985b9cb90f066bfc1c5027e  twelve-months_thumbnail.png
+cf01d4f6b96a0aa2c3fdb2601e1ce5cd809bb72679f957bdd49930c2492bbf7c  inputs-suno.tar
+2d3408b425466334e9ed30e354be1f1354eb9340c1c16d181e61e124e806dd8b  inputs-mix.tar
+8281fbfa4a31ac5f12aaa9d411b17baf95e562217552d5681decfbcf0db0bd6c  takes-1.tar
+2df1512ee8bb173ad085999a0646db84565139b50b77d4d717d44fa6eff9dfba  takes-2.tar
+5dc571e52fd9e9de60a2878affbac03a6376b7ed335159f73dd46c22cf08781f  takes-3.tar
+https://github.com/Derivative-Work/twelve-months/releases/tag/untagged-99429cb0c31b80e06780
+twelve-months_1440p.mp4: uploaded now
+twelve-months_short_storm.mp4: uploaded now
+twelve-months_short_deadline.mp4: uploaded now
+twelve-months_short_available.mp4: uploaded now
+twelve-months_short_five_hundreds.mp4: uploaded now
+twelve-months_short_doesnt_count.mp4: uploaded now
+twelve-months.en.srt: uploaded now
+twelve-months_thumbnail.jpg: uploaded now
+twelve-months_thumbnail.png: uploaded now
+inputs-suno.tar: uploaded now
+inputs-mix.tar: uploaded now
+takes-1.tar: uploaded now
+takes-2.tar: uploaded now
+takes-3.tar: uploaded now
+SHA256SUMS: uploaded now
+exit 0

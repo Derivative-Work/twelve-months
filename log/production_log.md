@@ -4074,6 +4074,9 @@ Human interventions 65; decisions 41.
 - **The draft:** `scripts/release.sh --create` makes the release v1.0 as a draft on main with the notes and uploads
   the 15 files (about 7.1 GB), skipping any already up at the same size, so a stopped upload resumes with the same
   command. Its outcome is in `log/render_logs/release_upload.out`.
+  Done: the draft "The Twelve Months of (GitHub) Outage v1.0" on main, all 15 assets uploaded at their local sizes;
+  the tars staged again came out the same (`SHA256SUMS` identical to the first staging's). The tag v1.0 is made
+  when the human publishes it.
 - `README.md` lists the release script.
 
 **Runs:** as above.
