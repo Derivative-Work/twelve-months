@@ -765,3 +765,12 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   files they are made from, with what is left before the upload.
 - **Effect:** production log 81.
 - **Why:** M6, the release.
+
+## 63. 2026-12-19 — The sources read: the facts check out
+
+- **What:** "read through the sources, the facts check out"
+- **Read as** (the agent's reading): the human has read the pages behind every claim in `docs/sources.md` and found
+  them to hold, the check asked for before the repository is made public (human interventions 53 and 61). Nothing to
+  change in the video, the description or the Shorts. The list's boxes stay empty, for any reader to tick.
+- **Effect:** production log 82.
+- **Why:** M6, the release.

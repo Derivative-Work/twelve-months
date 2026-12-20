@@ -107,8 +107,9 @@ run it again after any change to them. The human uploads.
 
 **Before uploading:**
 - **The M6 gate is passed** on release candidate 7 (human interventions 61).
-- **The sources, by hand:** tick `docs/sources.md` (the human, before the repository is made public). The pages the
-  agent could not read and the set's lines it never fetched come first in it.
+- **The sources are read by the human** (2026-12-19, human interventions 63: "read through the sources, the facts
+  check out"): `docs/sources.md`, which lists first the pages the agent could not read and the set's lines it never
+  fetched. Its boxes stay empty, for any reader to tick (`scripts/description.py` writes the list again).
 - **GitHub's blog and status page:** check for anything newer. The third end card is dated Dec 19, 2026, and the
   "deadline" Short's description says "No newer word on the target as of Dec 18" (`config/shorts.json`). If GitHub
   has said the target is met or missed, that card changes (the brief's ending branches) and the release is rendered

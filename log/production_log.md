@@ -4024,3 +4024,16 @@ Human interventions 62.
 - `README.md` lists `METADATA.md`.
 
 **Runs:** as above.
+
+## 82. 2026-12-19 — M6: the sources read by the human; the upload sheet says so (CPU)
+
+Human interventions 63.
+
+- The human read the sources (`docs/sources.md`): "the facts check out". No card, line or description changes.
+- `scripts/metadata.py`: the sources' item in "Before uploading" now records the read and its date
+  (`.venv/bin/python -I scripts/metadata.py rc7`, 1 s; `METADATA.md` written again). `docs/sources.md` is left as
+  generated, its boxes empty for any reader to tick.
+- Left before the upload: GitHub's blog and status page checked for anything newer than Dec 18, the repository made
+  public (the human), then the upload, the Shorts after the main video with its link.
+
+**Runs:** as above.
