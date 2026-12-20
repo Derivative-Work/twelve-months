@@ -62,12 +62,16 @@ D += ["SOURCES",
       f"Status-page method (Apr 17): {STATUS_POST}",
       f"The Aug 17 outage: {FID['F08']['refs'][0]}", ""]
 D += ["Video: CC BY-NC-SA 4.0. Code, prompts and logs: " + REPO]
-text = "\n".join(D) + "\n"
+# Straight quotes (production log 81): the Data API counts the description in UTF-8 bytes (5,000 at most), and a
+# curly quote is 3 of them; with them the text was 4,937 characters but 5,026 bytes. The bullets stay.
+ASCII_QUOTES = str.maketrans({"\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"'})
+text = ("\n".join(D) + "\n").translate(ASCII_QUOTES)
 bad = [ch for ch in "<>" if ch in text]
 out = Path("docs/youtube_description.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
+assert len(text.encode()) <= 5000, f"the description is {len(text.encode())} bytes (YouTube: 5,000 at most)"
 out.write_text(text)
-print(f"{out}: {len(text)} characters (YouTube: 5,000 at most){' ANGLE BRACKETS' if bad else ''}; "
+print(f"{out}: {len(text)} characters, {len(text.encode())} bytes (YouTube: 5,000 at most){' ANGLE BRACKETS' if bad else ''}; "
       f"{len(chapters)} chapters")
 
 # ---------- docs/sources.md: a list to check by hand ----------

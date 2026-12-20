@@ -3999,3 +3999,28 @@ Human interventions 61; decisions 40.
   - Within y = 140 to 1500: the title from 150, the foot line to about 1490.
 
 **Runs:** as above; `scripts/manifest.sh`.
+
+## 81. 2026-12-19 — M6: the upload sheet, METADATA.md; the description's quotes straight (CPU)
+
+Human interventions 62.
+
+- **`scripts/metadata.py`** (new, after Chapter One's; `.venv/bin/python -I scripts/metadata.py rc7`, 1 s) writes
+  `METADATA.md`: what is left before the upload (the sources ticked, GitHub's blog and status page checked, the
+  repository made public, the main video's link in the Shorts after it is up), then the main video (its file, 6:22.0,
+  806.3 MB; the thumbnail `thumbnail_door`; the subtitles; four titles, the human's first; the description; 22 tags,
+  320 characters; the settings: Music, not for kids, altered content yes and why, the standard licence, the end screen
+  over the series card from 6:16.0, 6.0 s), then the five Shorts in `config/shorts.json`'s order, each with its file,
+  title and description. A Short's description: the foot line's first half, a line it sings
+  (`timing/lines.json`; checked to be sung inside its stretch), the description's first sentence, its own note
+  (`config/shorts.json`), the shared paragraph with `[link]` for the main video (the `VIDEO` constant fills it once
+  the video is up) and the repository. Checked by the script: the description under 5,000 bytes with no angle
+  brackets, the tags under 500 characters, the titles under 100, each Short's file as long as its stretch (within
+  0.1 s), the end screen 5 to 20 s, the thumbnail under 2 MB.
+- **The description's quotes straight** (`scripts/description.py`; `.venv/bin/python -I scripts/description.py`):
+  it was 4,937 characters but 5,026 bytes in UTF-8, and the YouTube Data API's limit for a description is 5,000
+  bytes (Studio's help page says 5,000 characters): its 26 curly quotes and apostrophes, 3 bytes each, are now
+  straight, as in the series' other descriptions; now 4,937 characters, 4,974 bytes. The bullets stay. No word
+  changed; `docs/sources.md`, written by the same script, came out the same. The script now checks the bytes.
+- `README.md` lists `METADATA.md`.
+
+**Runs:** as above.

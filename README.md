@@ -68,7 +68,8 @@ triage in [`log/audits/`](log/audits/).
   and rendered by `scripts/rough_cut.py release`; the YouTube description, [`docs/youtube_description.txt`](docs/youtube_description.txt)
   (from [`scripts/description.py`](scripts/description.py)); the subtitles, [`subtitles/twelve-months.en.srt`](subtitles/twelve-months.en.srt)
   (from [`scripts/srt.py`](scripts/srt.py)); the Shorts, [`config/shorts.json`](config/shorts.json), made by
-  [`scripts/shorts.py`](scripts/shorts.py).
+  [`scripts/shorts.py`](scripts/shorts.py); the upload sheet (titles, descriptions, tags, settings), [`METADATA.md`](METADATA.md)
+  (from [`scripts/metadata.py`](scripts/metadata.py)).
 - Where it stands and what is open: [`docs/plan.md`](docs/plan.md).
 - Every step: [`log/production_log.md`](log/production_log.md); every choice and deviation from the brief:
   [`log/decisions.md`](log/decisions.md); every prompt and seed: [`log/prompts/`](log/prompts/); every file with

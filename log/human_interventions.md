@@ -755,3 +755,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   picture (`../chapter-one/remotion/src/Shorts.tsx`), the sung line as a caption as there too.
 - **Effect:** production log 80; decisions 40.
 - **Why:** M6, the release.
+
+## 62. 2026-12-19 — The YouTube metadata in METADATA.md
+
+- **What:** "put the youtube metadata in METADATA.md, like the others"
+- **Read as** (the agent's reading): an upload sheet at the repository's root, as the series' other projects have
+  (Chapter One's `METADATA.md` and the `scripts/metadata.py` that writes it read for method): the main video's file,
+  thumbnail, captions, title, description, tags and settings, and each Short's file, title and description, from the
+  files they are made from, with what is left before the upload.
+- **Effect:** production log 81.
+- **Why:** M6, the release.

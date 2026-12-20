@@ -1,4 +1,4 @@
-A cumulative carol about GitHub’s 2026: each verse a month, each gift a reliability incident from GitHub’s own availability reports, sung to “The Twelve Days of Christmas”.
+A cumulative carol about GitHub's 2026: each verse a month, each gift a reliability incident from GitHub's own availability reports, sung to "The Twelve Days of Christmas".
 
 AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made this video with Claude Code; Suno v6 generated the music and every voice, a cover of its public-domain seed of the carol. The creator edited the audio and approved each step. Claude is part of the load the song is about, and Claude Code competes with GitHub Copilot: the disclosure card at 5:27 says how.
 
@@ -18,15 +18,15 @@ AI-generated satire. Claude (Anthropic) wrote the lyrics and every card and made
 4:55 Credits, power, disclosure and fairness
 
 NOTES
-• The month cards count the incidents in GitHub’s monthly availability reports, not every status-page event.
-• Aug 17’s length: 7 hours 47 minutes is GitHub’s CTO’s figure; the August report gives 7 hours 35 minutes for the incident and about 6 hours 44 minutes of impact.
-• “Eleven still migrating” is 151 production services less the 140 in Azure Central US on Nov 9; GitHub has published no newer count. Its MySQL migration is a separate count: 46 of 51 primaries in Azure by Dec 9.
-• The storm’s “Agents!” is the song’s image, not GitHub’s finding: GitHub traced the retry storm to a client retry bug, and the outage to capacity.
-• The four “mitigated” updates frozen after “a-fail-” are on GitHub’s status page for the Nov 25 afternoon incident.
-• The cast is selective: Copilot also offers models from xAI, Moonshot AI and Microsoft itself. The carolers’ ages, looks and clothes are casting choices, not claims about anyone who makes or uses these tools.
+• The month cards count the incidents in GitHub's monthly availability reports, not every status-page event.
+• Aug 17's length: 7 hours 47 minutes is GitHub's CTO's figure; the August report gives 7 hours 35 minutes for the incident and about 6 hours 44 minutes of impact.
+• "Eleven still migrating" is 151 production services less the 140 in Azure Central US on Nov 9; GitHub has published no newer count. Its MySQL migration is a separate count: 46 of 51 primaries in Azure by Dec 9.
+• The storm's "Agents!" is the song's image, not GitHub's finding: GitHub traced the retry storm to a client retry bug, and the outage to capacity.
+• The four "mitigated" updates frozen after "a-fail-" are on GitHub's status page for the Nov 25 afternoon incident.
+• The cast is selective: Copilot also offers models from xAI, Moonshot AI and Microsoft itself. The carolers' ages, looks and clothes are casting choices, not claims about anyone who makes or uses these tools.
 • A carol of reported incidents, not twelve months of total outage.
 • The creator accepted a Microsoft offer while Steve Ballmer was CEO and started after he stepped down in February 2014.
-• The reviewers’ makers: Microsoft owns GitHub, makes Copilot, runs Azure and invests in OpenAI and Anthropic; OpenAI’s ChatGPT and Codex compete with Copilot, and Microsoft is a major investor in OpenAI; Google’s Gemini competes with Copilot, and Google invests in Anthropic.
+• The reviewers' makers: Microsoft owns GitHub, makes Copilot, runs Azure and invests in OpenAI and Anthropic; OpenAI's ChatGPT and Codex compete with Copilot, and Microsoft is a major investor in OpenAI; Google's Gemini competes with Copilot, and Google invests in Anthropic.
 • The review: Copilot read the script, the cards and their sources with web access; ChatGPT did too and then watched a rough cut; Gemini read them without web access and then watched it. None of them heard or saw the final cut.
 
 THE SET
@@ -40,11 +40,11 @@ THE SET
 • The coda, "We won't go until we get some (more) uptime": From "We Wish You a Merry Christmas" (traditional). After Aug 17, users weighed alternatives and found few.
 
 MADE WITH
-Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Upscaling: SeedVR2 (ByteDance). Made on the creator’s own RTX 5090. No cloud video models were used.
+Stills: FLUX.2 [dev] (Black Forest Labs). Clips: LTX-2.3 (Lightricks). Lip sync: LongCat-Video-Avatar 1.6 (Meituan). Mattes: SAM 3.1 (Meta). Upscaling: SeedVR2 (ByteDance). Made on the creator's own RTX 5090. No cloud video models were used.
 The lead caroler is a recast of Claudia, an open character by anabology (claudia.gallery).
 
 SOURCES
-Every card’s source, with links: https://github.com/Derivative-Work/twelve-months/blob/main/docs/sources.md
+Every card's source, with links: https://github.com/Derivative-Work/twelve-months/blob/main/docs/sources.md
 Status-page method (Apr 17): https://github.blog/news-insights/company-news/bringing-more-transparency-to-githubs-status-page/
 The Aug 17 outage: https://github.blog/news-insights/company-news/the-august-17-outage-and-the-work-ahead/
 
