@@ -817,3 +817,25 @@ itself carries (the envelope's J, the van's letters) are still cleared.
   picture at its size.
 - **The background** is a plain winter-night gradient (no blurred copy of the picture, which put a second, unreadable
   copy of every card behind the first), no brand's colour.
+
+## 41. 2026-12-19 — What the v1.0 release holds, and what it leaves out (agent; human interventions 65)
+
+- **As the series does** (Chapter One's `scripts/release.sh`, read for method): the upload files under their release
+  names (the video, the five Shorts, the captions, the thumbnail), Suno's audio, the mix and what it is made from, and
+  every generated take under `assets/gen`, used or not, in tars under GitHub's 2 GiB per asset; checksums for all; a
+  draft release the human publishes.
+- **The takes in three tars by size,** not by folder: the stills alone are 2.35 GB, over one asset's limit. In name
+  order, cut at 1.9 GB, so the same files give the same tars.
+- **Left out: the SeedVR2 upscales** (`assets/gen/upscaled`, 49 GB, and `upscale_test`, 2 GB). The cut is built on
+  them, so the release does not rebuild the 1440p picture without a run of the upscaler (logged, with its seeds and
+  models, production logs 68 to 76). Twenty-six more assets of 1.9 GB is more than the record needs, and the disk has
+  52 GB free. Every upscaled file is in `MANIFEST.sha256` with its hash.
+- **Left out: the still of the creator's hand** (`assets/gen/snap_plate/snap_hand_ref2_f86.png`), a cut-out of their
+  own snap footage, which stays in the git-ignored `assets/human/` with the rest of it. The snap guides
+  (`assets/gen/lipsync/faces/verse_0{8,9}_snap/`) are kept: they hold only the hand's edges, drawn white on black.
+  `release.sh` fails if a tar holds `assets/human`, `snap_plate` or an upscale.
+- **Also left out,** as in Chapter One: the frames and layers of every render, the derived stems that drive the lip
+  sync, the audio tests and the bells' test and preview, the earlier candidates and every reject (`archive/`), and the
+  session transcript.
+- **The repository's About box** (description, website) is the human's to fill in: the agent's token is refused
+  repository settings (HTTP 403), as in All Systems Operational.

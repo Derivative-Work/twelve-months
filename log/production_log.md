@@ -4055,3 +4055,25 @@ Human interventions 64.
 - Left: the five Shorts, for the human to upload from `METADATA.md`, each with the main video as its related video.
 
 **Runs:** as above.
+
+## 84. 2026-12-19 — The release v1.0, staged and drafted (CPU, network)
+
+Human interventions 65; decisions 41.
+
+- **The About box:** `gh repo edit Derivative-Work/twelve-months --description … --homepage
+  https://www.youtube.com/watch?v=27sTzfIRxZI` was refused (HTTP 403, "Resource not accessible by personal access
+  token"); the text is for the human to paste.
+- **`scripts/release.sh`** (new, after Chapter One's) and **`docs/release_notes.md`** (new). Staged:
+  `nice -n 19 ionice -c3 scripts/release.sh > log/render_logs/release_stage.out` (about 2 minutes, at low priority
+  beside Sugar Push's CPU jobs; no GPU), into `release/` (git-ignored, added to `.gitignore`): the video and the
+  Shorts hard-linked, the captions and thumbnail copied, `inputs-suno.tar` (13 files, 708 MB), `inputs-mix.tar` (17
+  files, 1.02 GB), `takes-1.tar` (1,379 files, 1.90 GB), `takes-2.tar` (1,253 files, 1.90 GB), `takes-3.tar` (475
+  files, 793 MB), `SHA256SUMS`. Checked by the script: each asset under 2 GiB; no tar holds `assets/human`, the
+  hand's still or an upscale; every file in the tars is listed in `MANIFEST.sha256`, and the manifest's hashes still
+  match them, the videos and the thumbnail. Disk 58 GB free before, 52 GB after.
+- **The draft:** `scripts/release.sh --create` makes the release v1.0 as a draft on main with the notes and uploads
+  the 15 files (about 7.1 GB), skipping any already up at the same size, so a stopped upload resumes with the same
+  command. Its outcome is in `log/render_logs/release_upload.out`.
+- `README.md` lists the release script.
+
+**Runs:** as above.

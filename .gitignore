@@ -60,3 +60,6 @@ archive/lipsync/
 # The human's own footage, used only as a guide for generated motion (the snapping hand, production log 41): it shows
 # their face; never published, never in a frame of the video.
 assets/human/
+
+# The release staged for GitHub (scripts/release.sh): copies and tars of files listed in MANIFEST.sha256.
+release/

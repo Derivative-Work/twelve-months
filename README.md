@@ -71,7 +71,8 @@ triage in [`log/audits/`](log/audits/).
   (from [`scripts/description.py`](scripts/description.py)); the subtitles, [`subtitles/twelve-months.en.srt`](subtitles/twelve-months.en.srt)
   (from [`scripts/srt.py`](scripts/srt.py)); the Shorts, [`config/shorts.json`](config/shorts.json), made by
   [`scripts/shorts.py`](scripts/shorts.py); the upload sheet (titles, descriptions, tags, settings), [`METADATA.md`](METADATA.md)
-  (from [`scripts/metadata.py`](scripts/metadata.py)).
+  (from [`scripts/metadata.py`](scripts/metadata.py)); the GitHub release's files and notes, [`scripts/release.sh`](scripts/release.sh)
+  and [`docs/release_notes.md`](docs/release_notes.md).
 - Where it stands and what is open: [`docs/plan.md`](docs/plan.md).
 - Every step: [`log/production_log.md`](log/production_log.md); every choice and deviation from the brief:
   [`log/decisions.md`](log/decisions.md); every prompt and seed: [`log/prompts/`](log/prompts/); every file with

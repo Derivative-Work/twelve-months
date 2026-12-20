@@ -786,3 +786,13 @@ Append-only. Every human action: when, what, and why. Planning-chat message numb
   Shorts' descriptions; the Shorts are still to be uploaded.
 - **Effect:** production log 83.
 - **Why:** M6, the release.
+
+## 65. 2026-12-19 — The About box and a draft v1.0 release
+
+- **What** (on the agent's question, "Want me to fill in the repository's About description and set its website to
+  the YouTube link, and draft a v1.0 GitHub release for you to publish?"): "yes, go ahead"
+- **Read as** (the agent's reading): the repository's description and website set (refused: the agent's token has no
+  access to repository settings, so the human pastes them); a release v1.0 made as the series makes them (Chapter
+  One's `scripts/release.sh` and `docs/release_notes.md`), left as a draft for the human to publish.
+- **Effect:** production log 84; decisions 41.
+- **Why:** the release.
